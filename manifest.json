@@ -1,0 +1,20 @@
+{
+  "name": "డైలీ కరెంట్ అఫైర్స్ (తెలుగు)",
+  "short_name": "కరెంట్ అఫైర్స్",
+  "description": "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB తెలుగు కరెంట్ అఫైర్స్ మరియు MCQ ప్రాక్టీస్ యాప్",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#1d4ed8",
+  "lang": "te",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
+

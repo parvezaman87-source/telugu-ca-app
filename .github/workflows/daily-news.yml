@@ -1,0 +1,129 @@
+name: Update Daily Telugu Current Affairs
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Generate daily-feed.json
+        env:
+          TZ: Asia/Kolkata
+        run: |
+          python - << 'EOF'
+          import datetime
+          import hashlib
+          import html
+          import json
+          import re
+          import urllib.parse
+          import urllib.request
+          import xml.etree.ElementTree as ET
+
+          MONTHS_TE = {
+              1: "జనవరి",
+              2: "ఫిబ్రవరి",
+              3: "మార్చి",
+              4: "ఏప్రిల్",
+              5: "మే",
+              6: "జూన్",
+              7: "జూలై",
+              8: "ఆగస్టు",
+              9: "సెప్టెంబర్",
+              10: "అక్టోబర్",
+              11: "నవంబర్",
+              12: "డిసెంబర్",
+          }
+
+          def gnews_te_rss(query):
+              params = urllib.parse.urlencode({
+                  "q": query,
+                  "hl": "te",
+                  "gl": "IN",
+                  "ceid": "IN:te",
+              })
+              return "https://news.google.com/rss/search?" + params
+
+          FEEDS = [
+              ("తెలంగాణ & ఏపీ", gnews_te_rss("తెలంగాణ OR ఆంధ్రప్రదేశ్ ప్రభుత్వం")),
+              ("జాతీయం", gnews_te_rss("భారతదేశం కేంద్ర ప్రభుత్వం OR పార్లమెంట్")),
+              ("ఆర్థికం", gnews_te_rss("ఆర్బీఐ OR భారత ఆర్థిక వ్యవస్థ")),
+              ("అంతర్జాతీయం", gnews_te_rss("అంతర్జాతీయ వార్తలు OR ఐక్యరాజ్యసమితి OR బ్రిక్స్")),
+              ("సైన్స్ & టెక్", gnews_te_rss("ఇస్రో OR సైన్స్ టెక్నాలజీ")),
+              ("క్రీడలు", gnews_te_rss("భారత క్రికెట్ OR క్రీడలు")),
+          ]
+
+          now = datetime.datetime.now()
+          date_te = f"{now.day} {MONTHS_TE[now.month]} {now.year}"
+
+          def clean_text(raw):
+              text = re.sub(r"<[^>]+>", " ", raw or "")
+              text = html.unescape(text)
+              return re.sub(r"\s+", " ", text).strip()
+
+          items = []
+          seen_titles = set()
+
+          for category, url in FEEDS:
+              try:
+                  req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+                  with urllib.request.urlopen(req, timeout=20) as resp:
+                      root = ET.fromstring(resp.read())
+              except Exception:
+                  continue
+
+              count = 0
+              for entry in root.findall("./channel/item"):
+                  title = clean_text(entry.findtext("title"))
+                  if not title or title in seen_titles:
+                      continue
+                  seen_titles.add(title)
+                  summary = clean_text(entry.findtext("description")) or title
+                  if len(summary) > 220:
+                      summary = summary[:217].rstrip() + "..."
+                  item_id = int(hashlib.md5(f"{date_te}:{title}".encode("utf-8")).hexdigest()[:12], 16)
+                  items.append({
+                      "id": item_id,
+                      "category": category,
+                      "date": date_te,
+                      "title": title,
+                      "summary": summary,
+                      "isCustom": True,
+                  })
+                  count += 1
+                  if count >= 3:
+                      break
+
+          payload = {
+              "version": 1,
+              "exportedAt": now.isoformat(),
+              "customNews": items,
+              "customQuiz": [],
+              "bookmarks": [],
+          }
+
+          with open("daily-feed.json", "w", encoding="utf-8") as f:
+              json.dump(payload, f, ensure_ascii=False, indent=2)
+          EOF
+
+      - name: Commit updated feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daily-feed.json
+          git diff --cached --quiet || git commit -m "Update daily Telugu current affairs feed"
+          git push

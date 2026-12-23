@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>డైలీ కరెంట్ అఫైర్స్ - తెలుగు</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1d4ed8" />
+
+    <link rel="icon" type="image/x-icon" href="./favicon.ico?v=2" />
+  <link rel="icon" type="image/png" href="./icon.png?v=2" />
+</head>
+<body>
+    <header>
+    <h1>డైలీ కరెంట్ అఫైర్స్ (తెలుగు)</h1>
+    <p>UPSC, TGPSC, APPSC, SI, DSC, SSC &amp; RRB ప్రాక్టీస్ యాప్</p>
+    <div class="header-controls">
+      <button type="button" id="font-dec" class="ctrl-btn" aria-label="ఫాంట్ తగ్గించు">A-</button>
+      <button type="button" id="font-inc" class="ctrl-btn" aria-label="ఫాంట్ పెంచు">A+</button>
+      <button type="button" id="theme-toggle" class="ctrl-btn">డార్క్ మోడ్</button>
+      <button type="button" id="pdf-btn" class="ctrl-btn">PDF సేవ్</button>
+
+    </div>
+  </header>
+
+
+  <main class="container">
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="news">వార్తలు</button>
+      <button class="tab-btn" data-tab="bookmarks">బుక్‌మార్క్స్ (<span id="bm-count">0</span>)</button>
+      <button class="tab-btn" data-tab="quiz">MCQ క్విజ్</button>
+      <button class="tab-btn" data-tab="add">+ వార్త చేర్చు</button>
+    </div>
+    <div id="print-header" class="print-only">
+      <h2>డైలీ కరెంట్ అఫైర్స్ (తెలుగు)</h2>
+      <p id="print-meta"></p>
+    </div>
+
+    <section id="news-section">
+      <input
+        type="text"
+        id="search-input"
+        class="search-box"
+        placeholder="అంశం లేదా కీవర్డ్‌తో వెతకండి..."
+      />
+      <div class="filters" id="category-filters"></div>
+      <div id="news-list"></div>
+    </section>
+
+    <section id="quiz-section" class="hidden">
+      <div class="score-box">
+        <span>స్కోర్: <span id="score">0</span> / <span id="total-q">0</span></span>
+        <button class="reset-btn" id="reset-quiz">మళ్లీ రాయండి</button>
+      </div>
+      <div id="quiz-list"></div>
+      <div id="print-answer-key" class="print-only card"></div>
+
+    </section>
+
+    <section id="add-section" class="hidden">
+      <div class="card backup-card">
+        <h3>డేటా బ్యాకప్ (Export / Import)</h3>
+        <p>మీరు సేవ్ చేసిన వార్తలు, MCQ ప్రశ్నలు, బుక్‌మార్క్స్‌ను JSON ఫైల్‌గా దాచుకోండి.</p>
+        <div class="backup-actions">
+          <button type="button" id="export-btn" class="backup-btn export">JSON డౌన్‌లోడ్ (Export)</button>
+          <label for="import-file" class="backup-btn import">JSON అప్‌లోడ్ (Import)</label>
+          <input type="file" id="import-file" accept=".json,application/json" class="hidden" />
+        </div>
+        <p id="backup-msg" class="form-msg"></p>
+      </div>
+
+      <form id="add-news-form" class="card form-card">
+        <h3>కొత్త కరెంట్ అఫైర్స్ వార్త జోడించండి</h3>
+
+        <label for="news-title">శీర్షిక (Title)</label>
+        <input
+          type="text"
+          id="news-title"
+          class="form-input"
+          placeholder="ఉదా: తెలంగాణలో కొత్త సాగునీటి ప్రాజెక్టు"
+          required
+        />
+
+        <label for="news-category">విభాగం (Category)</label>
+        <select id="news-category" class="form-input">
+  <option value="తెలంగాణ">తెలంగాణ</option>
+  <option value="ఆంధ్రప్రదేశ్">ఆంధ్రప్రదేశ్</option>
+  <option value="జాతీయం">జాతీయం</option>
+  <option value="అంతర్జాతీయం">అంతర్జాతీయం</option>
+  <option value="సైన్స్ & టెక్">సైన్స్ & టెక్</option>
+  <option value="ఆర్థికం">ఆర్థికం</option>
+  <option value="క్రీడలు">క్రీడలు</option>
+  <option value="అవార్డులు">అవార్డులు</option>
+</select>
+<select id="news-category" class="form-input">
+  <option value="తెలంగాణ">తెలంగాణ</option>
+  <option value="ఆంధ్రప్రదేశ్">ఆంధ్రప్రదేశ్</option>
+  <option value="జాతీయం">జాతీయం</option>
+  <option value="అంతర్జాతీయం">అంతర్జాతీయం</option>
+  <option value="సైన్స్ & టెక్">సైన్స్ & టెక్</option>
+  <option value="ఆర్థికం">ఆర్థికం</option>
+  <option value="క్రీడలు">క్రీడలు</option>
+  <option value="అవార్డులు">అవార్డులు</option>
+</select>
+
+        <label for="news-date">తేదీ (Date)</label>
+        <input
+          type="text"
+          id="news-date"
+          class="form-input"
+          placeholder="ఉదా: 20 డిసెంబర్ 2026"
+          required
+        />
+
+        <label for="news-summary">సారాంశం (Summary)</label>
+        <textarea
+          id="news-summary"
+          class="form-input form-textarea"
+          rows="4"
+          placeholder="ముఖ్య అంశాలను సంక్షిప్తంగా రాయండి..."
+          required
+        ></textarea>
+
+        <button type="submit" class="submit-btn">వార్త సేవ్ చేయండి</button>
+        <p id="form-msg" class="form-msg"></p>
+      </form>
+
+      <form id="add-quiz-form" class="card form-card">
+        <h3>కొత్త MCQ ప్రశ్న జోడించండి</h3>
+
+        <label for="quiz-q">ప్రశ్న (Question)</label>
+        <input
+          type="text"
+          id="quiz-q"
+          class="form-input"
+          placeholder="ఉదా: తెలంగాణ రాష్ట్ర అవతరణ దినోత్సవం ఎప్పుడు?"
+          required
+        />
+
+        <label for="opt-0">ఆప్షన్ 1</label>
+        <input type="text" id="opt-0" class="form-input" placeholder="మొదటి ఆప్షన్" required />
+
+        <label for="opt-1">ఆప్షన్ 2</label>
+        <input type="text" id="opt-1" class="form-input" placeholder="రెండో ఆప్షన్" required />
+
+        <label for="opt-2">ఆప్షన్ 3</label>
+        <input type="text" id="opt-2" class="form-input" placeholder="మూడో ఆప్షన్" required />
+
+        <label for="opt-3">ఆప్షన్ 4</label>
+        <input type="text" id="opt-3" class="form-input" placeholder="నాలుగో ఆప్షన్" required />
+
+        <label for="quiz-answer">సరైన ఆప్షన్</label>
+        <select id="quiz-answer" class="form-input" required>
+          <option value="0">ఆప్షన్ 1</option>
+          <option value="1">ఆప్షన్ 2</option>
+          <option value="2">ఆప్షన్ 3</option>
+          <option value="3">ఆప్షన్ 4</option>
+        </select>
+
+        <button type="submit" class="submit-btn">ప్రశ్న సేవ్ చేయండి</button>
+        <p id="quiz-msg" class="form-msg"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
