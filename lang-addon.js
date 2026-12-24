@@ -74,7 +74,7 @@ function applyFullLanguage() {
   document.documentElement.lang = isEn ? "en" : "te";
     const h1 = document.querySelector("header h1");
   const hp = document.querySelector("header p");
-  const headerText = "డైలీ కరెంట్ అఫైర్స్ (తెలుగు / English)";
+  const headerText = isEn ? "Daily Current Affairs (Telugu / English)" : "\u0C21\u0C48\u0C32\u0C40 \u0C15\u0C30\u0C46\u0C02\u0C1F\u0C4D \u0C05\u0C2B\u0C48\u0C30\u0C4D\u0C38\u0C4D (\u0C24\u0C46\u0C32\u0C41\u0C17\u0C41 / English)";
   const subText = isEn
     ? "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB Practice App"
     : "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB ప్రాక్టీస్ యాప్ / Practice App";

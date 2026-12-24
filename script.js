@@ -473,9 +473,7 @@ function renderFilters() {
         }
         updateTabLabels(); renderFilters();
         renderNews();
-        if (activeTab === "quiz") renderQuiz();
-        if (activeTab === "quiz") renderQuiz();
-      };
+        if (activeTab === "quiz") renderQuiz();};
 
       pbar.appendChild(btn);
     });
