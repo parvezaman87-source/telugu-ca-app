@@ -1,16 +1,16 @@
 {
-  "name": "Current Affairs",
-  "short_name": "Current Affairs",
+  "name": "Daily Current Affairs",
+  "short_name": "Daily Current Affairs",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#1d4ed8",
-  "theme_color": "#1d4ed8",
+  "background_color": "#021819",
+  "theme_color": "#021819",
   "icons": [
     {
-      "src": "./icon.png?v=3",
+      "src": "./icon.png?v=5",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
