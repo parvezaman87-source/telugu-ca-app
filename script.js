@@ -924,3 +924,30 @@ document.addEventListener("click", function () {
   setTimeout(updateHeaderTitle, 0);
 });
 setTimeout(updateHeaderTitle, 50);
+
+function forceHeaderLang() {
+  var isEn = appLang === "en";
+  var teTitle = "\u0C21\u0C48\u0C32\u0C40 \u0C15\u0C30\u0C46\u0C02\u0C1F\u0C4D \u0C05\u0C2B\u0C48\u0C30\u0C4D\u0C38\u0C4D (\u0C24\u0C46\u0C32\u0C41\u0C17\u0C41 / English)";
+  var enTitle = "Daily Current Affairs (Telugu / English)";
+  var teSub = "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB \u0C2A\u0C4D\u0C30\u0C3E\u0C15\u0C4D\u0C1F\u0C40\u0C38\u0C4D \u0C2F\u0C3E\u0C2A\u0C4D / Practice App";
+  var enSub = "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB Practice App";
+
+  document.title = isEn ? enTitle : teTitle;
+
+  var els = document.querySelectorAll("header *, h1, h2, h3, p, div, span");
+  for (var i = 0; i < els.length; i++) {
+    var el = els[i];
+    if (el.children.length > 0) continue;
+    var txt = (el.textContent || "").replace(/\s+/g, " ").trim();
+    if (!txt) continue;
+    if (txt.indexOf("Daily Current Affairs") === 0 || (txt.indexOf("/ English)") >= 0 && txt.length < 60)) {
+      el.textContent = isEn ? enTitle : teTitle;
+    } else if (txt.indexOf("UPSC, TGPSC, APPSC") === 0) {
+      el.textContent = isEn ? enSub : teSub;
+    }
+  }
+}
+document.addEventListener("click", function () {
+  setTimeout(forceHeaderLang, 20);
+});
+setTimeout(forceHeaderLang, 100);
