@@ -1,5 +1,4 @@
-const CACHE_NAME = "te-current-affairs-v44";
-
+const CACHE_NAME = "te-current-affairs-v45";
 
 const APP_FILES = [
   "./",
@@ -7,7 +6,7 @@ const APP_FILES = [
   "./style.css",
   "./script.js",
   "./manifest.json",
-  "./icon.png"
+  "./icon.png?v=3"
 ];
 
 self.addEventListener("install", event => {
@@ -33,21 +32,12 @@ self.addEventListener("activate", event => {
 self.addEventListener("fetch", event => {
   if (event.request.method !== "GET") return;
   event.respondWith(
-    caches.match(event.request).then(cached => {
-      return (
-        cached ||
-        fetch(event.request).then(response => {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy));
-          return response;
-        })
-      );
-    })
+    fetch(event.request)
+      .then(response => {
+        const copy = response.clone();
+        caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy));
+        return response;
+      })
+      .catch(() => caches.match(event.request))
   );
 });
-
-
-
-
-
-
