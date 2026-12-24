@@ -1,6 +1,6 @@
 {
-  "name": "Daily Current Affairs",
-"short_name": "Daily CA",
+  "name": "Daily Current Affairs (English & Telugu)",
+"short_name": "Daily Current Affairs",
   "description": "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB తెలుగు కరెంట్ అఫైర్స్ మరియు MCQ ప్రాక్టీస్ యాప్",
   "start_url": "./index.html",
   "scope": "./",
