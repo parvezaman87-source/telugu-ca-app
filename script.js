@@ -42,8 +42,6 @@ const EXAM_ALLOW_WORDS = [
   "tiger reserve", "climate", "cop", "military exercise", "olympics",
   "asian games", "world cup", "cabinet", "parliament", "assembly",
   "policy", "mission", "portal", "census", "gi tag", "unesco",
-  "sebi", "fpi", "shakti", "quantum", "consumer rights", "g20", "brics", "tgpsc", "appsc",  
-  "policy", "mission", "portal", "census", "gi tag", "unesco",
   "sebi", "fpi", "shakti", "quantum", "consumer rights", "g20", "brics", "tgpsc", "appsc",
   "indira gandhi", "peace", "parliament", "immigration", "oci",
   "foreigners", "ministry", "government", "india", "indian", "navy",
