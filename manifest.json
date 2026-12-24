@@ -1,6 +1,6 @@
 {
-  "name": "డైలీ కరెంట్ అఫైర్స్ (తెలుగు / English)",
-"short_name": "కరెంట్ అఫైర్స్ (TE/EN)",
+  "name": "Daily Current Affairs",
+"short_name": "Daily CA",
   "description": "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB తెలుగు కరెంట్ అఫైర్స్ మరియు MCQ ప్రాక్టీస్ యాప్",
   "start_url": "./index.html",
   "scope": "./",
