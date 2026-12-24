@@ -72,10 +72,16 @@ function formatDateByLang(dateStr) {
 function applyFullLanguage() {
   const isEn = appLang === "en";
   document.documentElement.lang = isEn ? "en" : "te";
-  const h1 = document.querySelector("header h1");
+    const h1 = document.querySelector("header h1");
   const hp = document.querySelector("header p");
-  if (h1) h1.textContent = isEn ? "Daily Current Affairs (English)" : "\u0C21\u0C48\u0C32\u0C40 \u0C15\u0C30\u0C46\u0C02\u0C1F\u0C4D \u0C05\u0C2B\u0C48\u0C30\u0C4D\u0C38\u0C4D (\u0C24\u0C46\u0C32\u0C41\u0C17\u0C41)";
-  if (hp) hp.textContent = isEn ? "TGPSC, APPSC, SI, DSC, SSC & RRB Practice App" : "TGPSC, APPSC, SI, DSC, SSC & RRB \u0C2A\u0C4D\u0C30\u0C3E\u0C15\u0C4D\u0C1F\u0C40\u0C38\u0C4D \u0C2F\u0C3E\u0C2A\u0C4D";
+  const headerText = "డైలీ కరెంట్ అఫైర్స్ (తెలుగు / English)";
+  const subText = isEn
+    ? "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB Practice App"
+    : "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB ప్రాక్టీస్ యాప్ / Practice App";
+  document.title = headerText;
+  if (h1) h1.textContent = headerText;
+  if (hp) hp.textContent = subText;
+
   if (themeToggleBtn) themeToggleBtn.textContent = isEn ? (isDark ? "Light Mode" : "Dark Mode") : (isDark ? "\u0C32\u0C48\u0C1F\u0C4D \u0C2E\u0C4B\u0C21\u0C4D" : "\u0C21\u0C3E\u0C30\u0C4D\u0C15\u0C4D \u0C2E\u0C4B\u0C21\u0C4D");
   if (pdfBtn) pdfBtn.textContent = isEn ? "Save PDF" : "PDF \u0C38\u0C47\u0C35\u0C4D";
   const wBtn = document.getElementById("weekly-bm-pdf-btn");
@@ -137,8 +143,40 @@ function applyFullLanguage() {
     });
   }
 }
+const EXAM_HIDE_WORDS = [
+  "సీజ్", "కేసు", "ఢీకొట్టిన", "ప్రమాదం", "రోడ్డు ప్రమాదం", "హత్య",
+  "ఆత్మహత్య", "దొంగతనం", "దొంగ", "అరెస్ట్", "దాడి", "ఘర్షణ", "మృతి",
+  "గాయాలు", "పోలీసుల అదుపులో", "సినిమా", "హీరో", "హీరోయిన్", "ట్రైలర్",
+  "రాశిఫలాలు", "వాస్తు", "బంగారం ధర", "వెండి ధర", "బస్సు", "గేదెలు",
+  "ముగ్గు", "వైరల్", "సెలవులు", "హాలిడేస్", "అబద్ధాలు", "e paper",
+  "allu arjun", "actor", "egg latest news", "toll gate", "sitemap", ".xml",
+  "accident", "seized", "murder", "suicide", "theft", "robbery",
+  "arrested", "clash", "injured", "killed", "box office", "trailer",
+  "horoscope", "gold rate", "silver rate", "viral", "crime", "fertilizer jihad"
+];
 
-const _rn = renderNews; renderNews = function () { _rn(); applyFullLanguage(); };
+
+
+function hideNonExamCards() {
+  if (!newsList) return;
+  newsList.querySelectorAll("article.card").forEach(function (card) {
+    const h3 = card.querySelector("h3");
+    const txt = (h3 ? h3.textContent : "").toLowerCase();
+    const isGeneral = EXAM_HIDE_WORDS.some(function (w) {
+      return txt.includes(w.toLowerCase());
+    });
+    card.style.display = isGeneral ? "none" : "";
+  });
+}
+
+
+const _rn = renderNews;
+renderNews = function () {
+  _rn();
+  applyFullLanguage();
+  hideNonExamCards();
+};
+
 const _rf = renderFilters; renderFilters = function () { _rf(); applyFullLanguage(); };
 const _rq = renderQuiz; renderQuiz = function () { _rq(); applyFullLanguage(); };
 if (!document.getElementById("lang-toggle-btn") && themeToggleBtn && themeToggleBtn.parentNode) {
