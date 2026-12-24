@@ -652,7 +652,7 @@ if (themeToggleBtn) {
   themeToggleBtn.onclick = function () {
     isDark = !isDark;
     document.body.classList.toggle("dark", isDark);
-    try { localStorage.setItem("te_ca_dark", isDark ? "1" : "0"); } catch (e) {} if (typeof updateHeaderButtons === "function") updateHeaderButtons();
+    try { localStorage.setItem("te_ca_dark", isDark ? "1" : "0"); } catch (e) {} if (typeof updateHeaderButtons === "function") updateHeaderButtons(); if (typeof updateHeaderTitle === "function") updateHeaderTitle();
     renderNews();
   };
 }
@@ -731,7 +731,7 @@ function updateHeaderButtons() {
     pdfBtn.textContent = isEn ? "Save PDF" : "PDF \u0C38\u0C47\u0C35\u0C4D";
   }
 }
-updateHeaderButtons();
+updateHeaderButtons(); if (typeof updateHeaderTitle === "function") updateHeaderTitle();
 
 var QUIZ_EN_BY_ID = {
   20261224915: {
@@ -896,3 +896,20 @@ function buildDailyQuizFromFeed() {
     }
   ];
 }
+
+function updateHeaderTitle() {
+  var isEn = appLang === "en";
+  var h1 = document.querySelector("header h1, h1");
+  if (h1) {
+    h1.textContent = isEn
+      ? "Daily Current Affairs (Telugu / English)"
+      : "\u0C21\u0C48\u0C32\u0C40 \u0C15\u0C30\u0C46\u0C02\u0C1F\u0C4D \u0C05\u0C2B\u0C48\u0C30\u0C4D\u0C38\u0C4D (\u0C24\u0C46\u0C32\u0C41\u0C17\u0C41 / English)";
+  }
+  var sub = document.querySelector("header p");
+  if (sub) {
+    sub.textContent = isEn
+      ? "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB Practice App"
+      : "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB \u0C2A\u0C4D\u0C30\u0C3E\u0C15\u0C4D\u0C1F\u0C40\u0C38\u0C4D \u0C2F\u0C3E\u0C2A\u0C4D / Practice App";
+  }
+}
+updateHeaderTitle();
