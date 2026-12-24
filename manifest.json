@@ -1,6 +1,6 @@
 {
-  "name": "Daily Current Affairs",
-  "short_name": "Daily Current Affairs",
+  "name": "Current Affairs",
+  "short_name": "Current Affairs",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#1d4ed8",
