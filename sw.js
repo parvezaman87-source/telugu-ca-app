@@ -1,4 +1,4 @@
-const CACHE_NAME = "te-current-affairs-v48";
+const CACHE_NAME = "te-current-affairs-v49";
 
 const APP_FILES = [
   "./",
@@ -6,7 +6,7 @@ const APP_FILES = [
   "./style.css",
   "./script.js",
   "./manifest.json",
-  "./icon.png?v=6"
+  "./icon.png?v=7"
 ];
 
 self.addEventListener("install", event => {
