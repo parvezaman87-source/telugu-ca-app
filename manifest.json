@@ -1,20 +1,16 @@
 {
-  "name": "Daily Current Affairs (ENGLISH/\u0C24\u0C46\u0C32\u0C41\u0C17\u0C41)",
-"short_name": "Daily Current Affairs",
-  "description": "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB తెలుగు కరెంట్ అఫైర్స్ మరియు MCQ ప్రాక్టీస్ యాప్",
+  "name": "Daily Current Affairs",
+  "short_name": "Daily Current Affairs",
   "start_url": "./index.html",
-  "scope": "./",
   "display": "standalone",
-  "background_color": "#f4f6fb",
+  "background_color": "#1d4ed8",
   "theme_color": "#1d4ed8",
-  "lang": "te",
   "icons": [
     {
-      "src": "./icon.png",
-      "sizes": "192x192 512x512",
+      "src": "./icon.png?v=3",
+      "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }
-
