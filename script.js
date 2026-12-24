@@ -91,6 +91,16 @@ var ALLOWED_PAPER_KEYS = [
 var VALID_CATS = ["తెలంగాణ", "ఆంధ్రప్రదేశ్", "జాతీయం", "అంతర్జాతీయం", "సైన్స్ & టెక్", "ఆర్థికం", "క్రీడలు", "అవార్డులు"];
 var EXAM_QA_ONLY = [
   {
+    id: 2026122486,
+    lang: "te",
+    category: "\u0C15\u0C4D\u0C30\u0C40\u0C21\u0C32\u0C41",
+    date: "24 \u0C21\u0C3F\u0C38\u0C46\u0C02\u0C2C\u0C30\u0C4D 2026",
+    title: "RRB / SSC Bit: U-19 \u0C2E\u0C39\u0C3F\u0C33\u0C32 T20 \u0C06\u0C38\u0C3F\u0C2F\u0C3E \u0C15\u0C2A\u0C4D \u0C35\u0C3F\u0C1C\u0C47\u0C24 \u0C2D\u0C3E\u0C30\u0C24\u0C4D",
+    summary: "\u0C2E\u0C42\u0C32\u0C02: Eenadu",
+    examQ: "U-19 \u0C2E\u0C39\u0C3F\u0C33\u0C32 T20 \u0C06\u0C38\u0C3F\u0C2F\u0C3E \u0C15\u0C2A\u0C4D \u0C2B\u0C48\u0C28\u0C32\u0C4D\u200C\u0C32\u0C4B \u0C2D\u0C3E\u0C30\u0C24\u0C4D \u0C0F \u0C1C\u0C1F\u0C4D\u0C1F\u0C41\u0C28\u0C41 \u0C13\u0C21\u0C3F\u0C02\u0C1A\u0C3F \u0C1F\u0C48\u0C1F\u0C3F\u0C32\u0C4D \u0C17\u0C46\u0C32\u0C41\u0C1A\u0C41\u0C15\u0C41\u0C02\u0C26\u0C3F?",
+    examA: "\u0C36\u0C4D\u0C30\u0C40\u0C32\u0C02\u0C15"
+  },
+  {
     id: 2026122484,
     lang: "en",
     category: "\u0C38\u0C48\u0C28\u0C4D\u0C38\u0C4D & \u0C1F\u0C46\u0C15\u0C4D",
