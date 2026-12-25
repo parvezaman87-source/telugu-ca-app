@@ -1008,3 +1008,52 @@ function applyThemeState() {
   };
   applyThemeState();
 })();
+function setThemeDirect(dark) {
+  isDark = !!dark;
+  document.documentElement.classList.toggle("dark", isDark);
+  document.body.classList.toggle("dark", isDark);
+  document.documentElement.style.background = isDark ? "#0f172a" : "";
+  document.body.style.background = isDark ? "#0f172a" : "";
+  document.body.style.color = isDark ? "#f1f5f9" : "";
+  try { localStorage.setItem("te_ca_dark", isDark ? "1" : "0"); } catch (e) {}
+
+  document.querySelectorAll("header button, .ctrl-btn").forEach(function (b) {
+    var txt = (b.textContent || "").trim();
+    if (/^(Dark Mode|Light Mode|డార్క్ మోడ్|లైట్ మోడ్)$/i.test(txt)) {
+      b.textContent = appLang === "en"
+        ? (isDark ? "Light Mode" : "Dark Mode")
+        : (isDark ? "లైట్ మోడ్" : "డార్క్ మోడ్");
+    }
+  });
+}
+
+document.addEventListener("click", function (ev) {
+  var btn = ev.target && ev.target.closest ? ev.target.closest("button") : null;
+  if (!btn) return;
+  var txt = (btn.textContent || "").trim();
+  if (/^(Dark Mode|Light Mode|డార్క్ మోడ్|లైట్ మోడ్)$/i.test(txt)) {
+    ev.preventDefault();
+    ev.stopImmediatePropagation();
+    setThemeDirect(!isDark);
+    return;
+  }
+  if (btn.classList.contains("tab-btn") && btn.getAttribute("data-tab") === "add") {
+    setTimeout(function () {
+      var addEl = document.getElementById("add-section") || document.querySelector("[data-section='add']");
+      if (addEl) {
+        addEl.hidden = false;
+        addEl.classList.remove("hidden");
+        addEl.style.display = "block";
+      }
+      document.querySelectorAll("main section, .tab-panel").forEach(function (sec) {
+        if (sec.querySelector("form") || /JSON|Export|Import/i.test(sec.textContent || "")) {
+          sec.hidden = false;
+          sec.classList.remove("hidden");
+          sec.style.display = "block";
+        }
+      });
+    }, 0);
+  }
+}, true);
+
+setThemeDirect(isDark);
