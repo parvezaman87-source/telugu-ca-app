@@ -802,6 +802,11 @@ function renderGuaranteedQuiz() {
         } else {
           ob.style.background = "#fee2e2";
           ob.style.borderColor = "#dc2626";
+          var allBtns = card.querySelectorAll(".option-btn");
+          if (allBtns[qItem.answer]) {
+            allBtns[qItem.answer].style.background = "#dcfce7";
+            allBtns[qItem.answer].style.borderColor = "#16a34a";
+          }
         }
         if (sEl) sEl.textContent = String(score);
         exp.style.display = "block";
