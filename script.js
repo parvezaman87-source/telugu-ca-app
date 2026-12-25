@@ -982,3 +982,10 @@ renderNews = function () {
 
 syncBookmarksWithAvailable();
 if (activeTab === "bookmarks") renderNews();
+if (typeof enWords === "object" && enWords) {
+  enWords["విద్య & ఉద్యోగాలు"] = "Education & Jobs";
+  enWords["పర్యావరణం & భౌగోళికం"] = "Environment & Geography";
+  enWords["రాజ్యాంగం & పాలన"] = "Polity & Governance";
+}
+var dupToggle = document.getElementById("lang-toggle-btn");
+if (dupToggle) dupToggle.style.display = "none";
