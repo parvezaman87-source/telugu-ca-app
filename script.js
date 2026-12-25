@@ -1131,3 +1131,28 @@ renderNews();
     }
   });
 })();
+EXAM_QA_ONLY.push(
+  {
+    id: 2026122591,
+    lang: "te",
+    category: "రాజ్యాంగం & పాలన",
+    date: getDateByOffset(0, "te"),
+    title: "UPSC / SSC Bit: రాజ్యాంగంలోని ఆర్టికల్ 32 ద్వారా సుప్రీంకోర్టు రిట్ అధికారాలు",
+    summary: "మూలం: PIB",
+    examQ: "ప్రాథమిక హక్కుల అమలు కోసం నేరుగా సుప్రీంకోర్టును ఆశ్రయించే హక్కు ఏ ఆర్టికల్ కింద ఉంది?",
+    examA: "ఆర్టికల్ 32 (రాజ్యాంగ పరిహారపు హక్కు)"
+  },
+  {
+    id: 2026122592,
+    lang: "en",
+    category: "రాజ్యాంగం & పాలన",
+    date: getDateByOffset(0, "en"),
+    title: "UPSC / SSC Bit: Supreme Court writ jurisdiction under Article 32 of the Constitution",
+    summary: "Source: PIB",
+    examQ: "Which Article of the Indian Constitution guarantees the right to move the Supreme Court for enforcement of Fundamental Rights?",
+    examA: "Article 32 (Right to Constitutional Remedies)"
+  }
+);
+
+renderFilters();
+renderNews();
