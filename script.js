@@ -1156,92 +1156,38 @@ EXAM_QA_ONLY.push(
 
 renderFilters();
 renderNews();
+
+var COMPETITIVE_MCQS_EN = [{"q":"Which river originates at Mahabaleshwar and flows through Telangana and Andhra Pradesh?","options":["Godavari","Krishna","Mahanadi","Kaveri"],"answer":1,"explanation":"Krishna rises at Mahabaleshwar and meets the Bay of Bengal at Hamsaladeevi."},{"q":"Which Constitutional Amendment lowered India's voting age from 21 to 18 years?","options":["42nd Amendment","44th Amendment","61st Amendment","73rd Amendment"],"answer":2,"explanation":"The 61st Amendment Act, 1988 amended Article 326."},{"q":"Ramappa Temple (UNESCO site) is located in which district of Telangana?","options":["Mulugu","Warangal","Karimnagar","Siddipet"],"answer":0,"explanation":"Located at Palampet in Mulugu district; UNESCO status in 2021."},{"q":"Which UN organ is headquartered at The Hague in the Netherlands?","options":["Security Council","General Assembly","Trusteeship Council","International Court of Justice"],"answer":3,"explanation":"The ICJ sits at the Peace Palace in The Hague."},{"q":"Which gas primarily depletes the stratospheric ozone layer?","options":["Methane","Chlorofluorocarbons","Argon","Nitrous oxide"],"answer":1,"explanation":"CFCs release chlorine atoms under UV light that destroy ozone."},{"q":"Who serves as the ex-officio Chairperson of NITI Aayog?","options":["President of India","Union Finance Minister","Prime Minister of India","Cabinet Secretary"],"answer":2,"explanation":"Formed on 1 January 2015, NITI Aayog is chaired by the Prime Minister."},{"q":"Papikonda National Park lies along which river in Andhra Pradesh?","options":["Godavari","Pennar","Tungabhadra","Nagavali"],"answer":0,"explanation":"Papikonda National Park spans the Eastern Ghats along the Godavari basin."},{"q":"What is the SI unit of electrical resistance?","options":["Volt","Ampere","Watt","Ohm"],"answer":3,"explanation":"Electrical resistance is measured in Ohms."},{"q":"Which Five-Year Plan adopted the Mahalanobis heavy-industry model?","options":["First Plan","Second Plan","Third Plan","Fifth Plan"],"answer":1,"explanation":"The Second Plan (1956-1961) focused on heavy industries."},{"q":"Under which Article is a Money Bill defined in Parliament?","options":["Article 108","Article 112","Article 110","Article 123"],"answer":2,"explanation":"Article 110 defines a Money Bill certified by the Lok Sabha Speaker."}];
+var COMPETITIVE_MCQS_TE = [{"q":"మహాబలేశ్వరం వద్ద జన్మించి తెలంగాణ, ఏపీ గుండా ప్రవహించే నది ఏది?","options":["గోదావరి","కృష్ణా","మహానది","కావేరి"],"answer":1,"explanation":"కృష్ణా నది మహాబలేశ్వరంలో పుట్టి హంసలదీవి వద్ద సముద్రంలో కలుస్తుంది."},{"q":"ఓటు వయస్సును 21 నుంచి 18 ఏళ్లకు తగ్గించిన రాజ్యాంగ సవరణ ఏది?","options":["42వ సవరణ","44వ సవరణ","61వ సవరణ","73వ సవరణ"],"answer":2,"explanation":"1988 నాటి 61వ సవరణ ఆర్టికల్ 326ను సవరించింది."},{"q":"యునెస్కో గుర్తింపు పొందిన రామప్ప ఆలయం ఏ జిల్లాలో ఉంది?","options":["ములుగు","వరంగల్","కరీంనగర్","సిద్దిపేట"],"answer":0,"explanation":"ములుగు జిల్లా పాలంపేటలో ఉంది (2021 యునెస్కో గుర్తింపు)."},{"q":"ది హేగ్‌లో ప్రధాన కార్యాలయం కలిగిన ఐరాస అంగం ఏది?","options":["భద్రతా మండలి","సాధారణ సభ","ధర్మకర్తృత్వ మండలి","అంతర్జాతీయ న్యాయస్థానం"],"answer":3,"explanation":"అంతర్జాతీయ న్యాయస్థానం (ICJ) ది హేగ్‌లోని పీస్ ప్యాలెస్‌లో ఉంది."},{"q":"ఓజోన్ పొర క్షీణతకు ప్రధాన కారణమయ్యే వాయువు ఏది?","options":["మీథేన్","క్లోరోఫ్లోరో కార్బన్లు","ఆర్గాన్","నైట్రస్ ఆక్సైడ్"],"answer":1,"explanation":"CFCs అతినీలలోహిత కిరణాల వల్ల ఓజోన్ అణువులను విచ్ఛిన్నం చేస్తాయి."},{"q":"నీతి ఆయోగ్ ఎక్స్-అఫీషియో చైర్‌పర్సన్‌గా ఎవరు వ్యవహరిస్తారు?","options":["రాష్ట్రపతి","కేంద్ర ఆర్థిక మంత్రి","ప్రధానమంత్రి","కేబినెట్ కార్యదర్శి"],"answer":2,"explanation":"2015 జనవరి 1న ఏర్పాటైన నీతి ఆయోగ్‌కు ప్రధానమంత్రి అధ్యక్షుడు."},{"q":"పాపికొండలు జాతీయ ఉద్యానవనం ఏ నది వెంట విస్తరించి ఉంది?","options":["గోదావరి","పెన్నా","తుంగభద్ర","నాగావళి"],"answer":0,"explanation":"పాపికొండలు గోదావరి పరివాహక ప్రాంతంలో ఉంది."},{"q":"విద్యుత్ నిరోధం (Electrical Resistance) యొక్క SI ప్రమాణం ఏమిటి?","options":["వోల్ట్","ఆంపియర్","వాట్","ఓమ్"],"answer":3,"explanation":"విద్యుత్ నిరోధాన్ని ఓమ్‌లో కొలుస్తారు."},{"q":"మహలనోబిస్ నమూనా ఆధారంగా రూపొందించిన పంచవర్ష ప్రణాళిక ఏది?","options":["మొదటి ప్రణాళిక","రెండో ప్రణాళిక","మూడో ప్రణాళిక","ఐదో ప్రణాళిక"],"answer":1,"explanation":"రెండో పంచవర్ష ప్రణాళిక (1956-1961) భారీ పరిశ్రమలపై దృష్టి పెట్టింది."},{"q":"పార్లమెంట్‌లో ద్రవ్య బిల్లును నిర్వచించే రాజ్యాంగ ఆర్టికల్ ఏది?","options":["ఆర్టికల్ 108","ఆర్టికల్ 112","ఆర్టికల్ 110","ఆర్టికల్ 123"],"answer":2,"explanation":"ఆర్టికల్ 110 ద్రవ్య బిల్లును నిర్వచిస్తుంది."}];
+function shuffleExamItem(item) {
+  var order = [0, 1, 2, 3];
+  for (var i = order.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var tmp = order[i]; order[i] = order[j]; order[j] = tmp;
+  }
+  var opts = order.map(function (k) { return item.options[k]; });
+  var a = order.indexOf(item.answer);
+  return { q: item.q, options: opts, answer: a, explanation: opts[a] + ' - ' + item.explanation };
+}
 getGuaranteedQuizItems = function () {
-  var isEn = appLang === "en";
-  var extraBlock = /అగ్నిప్రమాదం|అగ్ని ప్రమాదం|లోయలోకి|మంటలు|వాహనం బోల్తా|fire accident|fell into gorge|bus accident/i;
-  var pool = new Array();
-  if (Array.isArray(window.LOCAL_DAILY_NEWS)) pool = pool.concat(window.LOCAL_DAILY_NEWS);
-  if (typeof customNews !== "undefined" && Array.isArray(customNews)) pool = pool.concat(customNews);
-  if (typeof EXAM_QA_ONLY !== "undefined" && Array.isArray(EXAM_QA_ONLY)) pool = pool.concat(EXAM_QA_ONLY);
-
-  var seen = {};
-  var filtered = pool.filter(function (it) {
-    if (!it || !it.title) return false;
-    var raw = String(it.title).trim();
-    if (extraBlock.test(raw) || !isExamOnlyItem(it)) return false;
-    var body = raw.replace(/^(?:[^:]{2,35}:\s*)+/, "").trim();
-    var hasTe = /[\u0C00-\u0C7F]/.test(body);
-    if (isEn ? hasTe : !hasTe) return false;
-    if (seen[body]) return false;
-    seen[body] = true;
-    return true;
-  }).slice(0, 10);
-
-  var fallbackCats = isEn
-    ? ["Telangana", "Andhra Pradesh", "National", "Economy"]
-    : ["తెలంగాణ", "ఆంధ్రప్రదేశ్", "జాతీయం", "ఆర్థికం"];
-
-  function labelCat(c) {
-    return isEn ? (BADGE_EN_MAP[c] || c) : c;
+  var bank = (appLang === 'en' ? COMPETITIVE_MCQS_EN : COMPETITIVE_MCQS_TE).slice();
+  for (var i = bank.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var t = bank[i]; bank[i] = bank[j]; bank[j] = t;
   }
-
-  var allAnswers = filtered.map(function (it) {
-    return String(it.examA || labelCat(autoFixCategory(it))).trim();
-  });
-
-  return filtered.map(function (it, idx) {
-    var body = String(it.title || "").replace(/^(?:[^:]{2,35}:\s*)+/, "").trim();
-    var cat = autoFixCategory(it);
-    var correct = String(it.examA || labelCat(cat)).trim();
-    var others = new Array();
-    allAnswers.forEach(function (a) {
-      if (a && a !== correct && others.indexOf(a) === -1) others.push(a);
-    });
-    fallbackCats.forEach(function (fb) {
-      if (fb !== correct && others.indexOf(fb) === -1) others.push(fb);
-    });
-    var opts = [
-      correct,
-      others.at(idx % others.length),
-      others.at((idx + 1) % others.length),
-      others.at((idx + 2) % others.length)
-    ];
-    var shift = idx % opts.length;
-    var rot = opts.slice(shift).concat(opts.slice(0, shift));
-    return {
-      q: it.examQ || (isEn ? ("Which category matches: " + body) : ("ఈ పరీక్షా అంశం ఏ విభాగానికి చెందినది: " + body)),
-      options: rot,
-      answer: rot.indexOf(correct),
-      explanation: correct
-    };
-  });
+  return bank.map(shuffleExamItem);
 };
-
-if (activeTab === "quiz") openQuizPanel();
-var _origAutoFixTribunal = autoFixCategory;
-autoFixCategory = function (item) {
-  var t = ((item && item.title) || "") + " " + ((item && item.summary) || "");
-  if (/tribunal|ట్రిబ్యునల్|judgment|judgement|ruling|తీర్పు|electoral|ఎన్నికల|writ|రిట్/i.test(t)) {
-    return "రాజ్యాంగం & పాలన";
-  }
-  return _origAutoFixTribunal(item);
-};
-
 var _origUpdateLangQuizBar = updateLangUI;
 updateLangUI = function () {
   _origUpdateLangQuizBar();
-  var isEn = appLang === "en";
-  var resetBtn = document.getElementById("reset-quiz");
-  if (resetBtn) resetBtn.textContent = isEn ? "Retry Quiz" : "మళ్లీ రాయండి";
-  var sEl = document.getElementById("score");
+  var isEn = appLang === 'en';
+  var resetBtn = document.getElementById('reset-quiz');
+  if (resetBtn) resetBtn.textContent = isEn ? 'Retry Quiz' : 'మళ్లీ రాయండి';
+  var sEl = document.getElementById('score');
   if (sEl && sEl.parentElement) {
     var html = sEl.parentElement.innerHTML;
-    sEl.parentElement.innerHTML = isEn
-      ? html.replace(/స్కోర్\s*:/g, "Score:")
-      : html.replace(/Score\s*:/g, "స్కోర్:");
+    sEl.parentElement.innerHTML = isEn ? html.replace(/స్కోర్\s*:/g, 'Score:') : html.replace(/Score\s*:/g, 'స్కోర్:');
   }
 };
-
 updateLangUI();
-if (activeTab === "quiz") openQuizPanel();
-
+if (activeTab === 'quiz') openQuizPanel();
