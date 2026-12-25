@@ -4,9 +4,9 @@ window.LOCAL_DAILY_NEWS = [
         "category":  "రాజ్యాంగం \u0026 పాలన",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: ఏఐ చిప్ ఎగుమతుల నియంత్రణ బిల్లుపై సంతకానికి ట్రంప్ ఓకే.. చైనా హెచ్చరిక!",
-        "summary":  "మూలం: Andhrajyothy",
-        "link":  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZlFpaDlTdk1wenJPYzFDZVptelUwbHVZQU8wdE5UZzk4cEsyMGRvWFNQcGxLaFIyRWROYTdPOVVORmZmS09kNmY0ck1wQUZuLWtGc1NhaW9heVpzaVVVQjNZLUFvQURMVXFfa051bTdZNFVCN0FjQjU4blhKWldFX1NRSjI5ckpMak1sTFR4S0tXZE9SdDgyTTFuU0VJdFMzOGYzWGV4RWE0cXRaVVVSOXlFNHRXTGRhYXMtNXlodzF6aDB6d3RLLU01bnB5Q3VKZGZTdFB3?oc=5",
+        "title":  "UPSC / SSC Bit: Banking Reform Bill 2026: ప్రభుత్వ బ్యాంకుల్లో FDI పరిమితి 49 శాతానికి పెంపు?.. లోక్‌సభలో కీలక బిల్లు..!",
+        "summary":  "మూలం: NTV Telugu",
+        "link":  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOci1iMmlKVDQ4X2ZnTnVqX3JORHJrWjZ3NlA4elVITDYteWE2Yld5Yk9tUGM2QnI2bDFmdEhEd092MWdSdjhFdnpUZGZ1ZHo5UkdyYkNhcTJkYUNpZmMyTkU4cWg2ZkR2cjUzbzJMeFNLQjh5QkI3Wlc0NFB4QTQ5VUFCMm00V3k5enR2aTV1S2NNSHpxNnFrcjd3ZkdycUUzakdxZXJwNllMSzlQTWZuUNIBtgFBVV95cUxPQV9nV2NvNk1GTmd6ZWtNQ0k3SjdCa2o1cEpZc3kxS0FfMUUyR0lWMmE3QmowMm5nNVBfcjR4VmlYN1dvallPRFNmaUljSERYc3RKblVCcW8yY0k5T21INEx1OTJLVDFlQUxORy13ME5fMjdaeEM0MHJpMkowdXJnQXhzYWYxS0hOMUtWVk5SYW5vMXp3WW1VZy1kWXB3M3cwTWpTR0ZlRWY3VkloOUo2a1I0QUZtQQ?oc=5",
         "isCustom":  true
     },
     {
@@ -14,9 +14,9 @@ window.LOCAL_DAILY_NEWS = [
         "category":  "రాజ్యాంగం \u0026 పాలన",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: Banking Reform Bill 2026: ప్రభుత్వ బ్యాంకుల్లో FDI పరిమితి 49 శాతానికి పెంపు?.. లోక్‌సభలో కీలక బిల్లు..!",
-        "summary":  "మూలం: NTV Telugu",
-        "link":  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOci1iMmlKVDQ4X2ZnTnVqX3JORHJrWjZ3NlA4elVITDYteWE2Yld5Yk9tUGM2QnI2bDFmdEhEd092MWdSdjhFdnpUZGZ1ZHo5UkdyYkNhcTJkYUNpZmMyTkU4cWg2ZkR2cjUzbzJMeFNLQjh5QkI3Wlc0NFB4QTQ5VUFCMm00V3k5enR2aTV1S2NNSHpxNnFrcjd3ZkdycUUzakdxZXJwNllMSzlQTWZuUNIBtgFBVV95cUxPQV9nV2NvNk1GTmd6ZWtNQ0k3SjdCa2o1cEpZc3kxS0FfMUUyR0lWMmE3QmowMm5nNVBfcjR4VmlYN1dvallPRFNmaUljSERYc3RKblVCcW8yY0k5T21INEx1OTJLVDFlQUxORy13ME5fMjdaeEM0MHJpMkowdXJnQXhzYWYxS0hOMUtWVk5SYW5vMXp3WW1VZy1kWXB3M3cwTWpTR0ZlRWY3VkloOUo2a1I0QUZtQQ?oc=5",
+        "title":  "UPSC / SSC Bit: ఏఐ చిప్ ఎగుమతుల నియంత్రణ బిల్లుపై సంతకానికి ట్రంప్ ఓకే.. చైనా హెచ్చరిక!",
+        "summary":  "మూలం: Andhrajyothy",
+        "link":  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZlFpaDlTdk1wenJPYzFDZVptelUwbHVZQU8wdE5UZzk4cEsyMGRvWFNQcGxLaFIyRWROYTdPOVVORmZmS09kNmY0ck1wQUZuLWtGc1NhaW9heVpzaVVVQjNZLUFvQURMVXFfa051bTdZNFVCN0FjQjU4blhKWldFX1NRSjI5ckpMak1sTFR4S0tXZE9SdDgyTTFuU0VJdFMzOGYzWGV4RWE0cXRaVVVSOXlFNHRXTGRhYXMtNXlodzF6aDB6d3RLLU01bnB5Q3VKZGZTdFB3?oc=5",
         "isCustom":  true
     },
     {
@@ -44,9 +44,9 @@ window.LOCAL_DAILY_NEWS = [
         "category":  "రాజ్యాంగం \u0026 పాలన",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: Karimnagar: కేసీఆర్ హయాంలో ఉచిత విద్యుత్.. కాంగ్రెస్ పాలనలో బిల్లుల ఒత్తిడి!",
-        "summary":  "మూలం: HMTV",
-        "link":  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGp4eFdwOXRYQ0tiM0czNlFHYzZqNGJWcjAxMmh3Wl9OZ29PcnlPMHJnNUE1NHlCdGt6LXQtbkRLRzNPQlZBWm1vUWowZUk3SmhSb2UwQlFCQjJkaThvVE1ldmwtWF9xZmNjYWdwM1dVa1Ruc0FmX2pHbGVUZ3U1SlVvZDgzNU8xeF9CS3NycFJUNWRMUGhmZHhORC1aTFlvSURJSGJlT0hkd9IBrwFBVV95cUxOX2RVdkdpZ1kyQUdXQnNiVjlWdXBKeTB4dEJtWThxWXFOdmE1eE13eXdlcF9Gc3ctUFJUQXF0VnRRR0pQZGJGVHhETVJ6NWljeDQ2ZE9LVnVMR3VwUzkxcHprTDU4QXpQRXVHV002d2NRbDhiZU9fOEZXUFlxcm5EV3M3dTBaLXVxLUVKZ0J4VC1iVEQ1RTlMeHVQMW4wZjZVZkkyVXFDbjhtV2l0Rldz?oc=5",
+        "title":  "UPSC / SSC Bit: సూక్ష్మ, చిన్న, మధ్య తరహా పరిశ్రమల అభివృద్ధి (సవరణ) బిల్లు–2026",
+        "summary":  "మూలం: Press Information Bureau",
+        "link":  "https://news.google.com/rss/articles/CBMid0FVX3lxTE43RnVYQXFXUnpNcTJ5MFR1Qk93aVhjUFhGdnpQYU42c0ZfTWNuenhvSWZSWFRlMm9odmk4eDhRVGVfekZvZ3NMRjQ2VENmdDZxamRxNFItZEw4STVzWHB6N0xwY1l0ZHFaWGNwVURCNkVxenFidFdv?oc=5",
         "isCustom":  true
     },
     {
@@ -154,23 +154,13 @@ window.LOCAL_DAILY_NEWS = [
         "category":  "తెలంగాణ",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
-        "title":  "TGPSC / SI Bit: సెక్యూరిటీ గార్డుల నియామకంపై పోలీసుల కీలక ఆదేశాలు.. వెరిఫికేషన్ తప్పనిసరి !",
-        "summary":  "మూలం: V6 Velugu",
-        "link":  "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUmxmU0pJb19MbjBUcWFwdWNaaEd6Nml4eVRVM1Q1cVRCQnN6Vm1UcFFRN081RlV3MUllR3pZY3VxMGdRcFAzR3ZHVmpwTWw5cTZrLThjS0x5aHdvZkxIUVVqNV8wZkNQdXN5bjFqdXZRQUowUGZaTlRicGM1Z25NYU9jUWtZNWJLblFYdUYwUzFZTXFi?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225017,
-        "category":  "తెలంగాణ",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
         "title":  "TGPSC / SI Bit: మూడు నెలల్లో హైదరాబాద్ మెట్రో ఫేజ్-2 పనులు స్టార్ట్: సీఎం రేవంత్",
         "summary":  "మూలం: V6 Velugu",
         "link":  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbVRqRnpZNERTc2YxYmpwU0hNWF9TNEJpUkc3WEI5YzEyLURhN0RqWC1BdnBQbjlUd2szVTQ4ZkdMdGxETU1VQW5NVFc3cDNYQ1g1TzlTMFpRZEgxa1hkcHByT2VIWTN5VXJSSS1WaDN4X3RnY2pxaTBHTWNQVW5Nb2FUSXpWendhdnVzRUpLVnBvaFcw?oc=5",
         "isCustom":  true
     },
     {
-        "id":  20261225018,
+        "id":  20261225017,
         "category":  "తెలంగాణ",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
@@ -180,7 +170,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225019,
+        "id":  20261225018,
         "category":  "ఆంధ్రప్రదేశ్",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
@@ -190,7 +180,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225020,
+        "id":  20261225019,
         "category":  "ఆంధ్రప్రదేశ్",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
@@ -200,7 +190,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225021,
+        "id":  20261225020,
         "category":  "ఆంధ్రప్రదేశ్",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
@@ -210,13 +200,23 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
+        "id":  20261225021,
+        "category":  "ఆంధ్రప్రదేశ్",
+        "lang":  "te",
+        "date":  "25 డిసెంబర్ 2026",
+        "title":  "APPSC / DSC Bit: బిల్లులిస్తే.. భవనం అప్పగిస్తా!",
+        "summary":  "మూలం: Eenadu",
+        "link":  "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iR1ZibGtmLXZydi02dkcyaVVSMDlqTXRaRElHM3pvSXJMSmhhSlVyM2xYVXpFYnNncmg4NF8wMHRqOWRlcE80UEo2VEpBekxub1VwX1V5eGwyRl96b2JmWnV2QXAwUHktVmNraHE2WlAydnJzenVnYVkyYw?oc=5",
+        "isCustom":  true
+    },
+    {
         "id":  20261225022,
         "category":  "ఆంధ్రప్రదేశ్",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: UPSC Jobs Last Date 2027 : ఆఫీసర్ కొలువులకు ఆఖరి ఛాన్స్.. నేడే దరఖాస్తులకు చివరి తేదీ",
-        "summary":  "మూలం: eenadu pratibha",
-        "link":  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa3pndFIwRTFCNVBwWlRUSXJheUQ5a2E1VVNYYk53Uk9YZ2NuVEJlbFVIM3BCbWozRXlMN2pNMy12UWhUMUhPNHEzNlNDby1OaGhkSl9VMlBmaVdicVpla0JJN0VTQUxjNV81enhxRTgtZW1qQ1BKQzkwUnRfdjBGRFVLekI5TjZqZmRRNGoyOEwzMHhRcUdtakVzRWF4NmRFdzJvRWdvYndGRVd4bF82dUY2N0ZIVV9pZW0tVHZtd2ZHNzNoQU15Xw?oc=5",
+        "title":  "APPSC / DSC Bit: ప్రభుత్వ-ప్రైవేటు భాగస్వామ్యంలో ఒడిశా రైల్వే ప్రాజెక్టులు",
+        "summary":  "మూలం: Eenadu",
+        "link":  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IYTcyTTVKYVA1U0xOLWVuY09zSzBFRmNrVXVPajBZNWx4T2VpWHFlMGUyNUdjUEd6a3VpRzFiYUNVaTVGU2dyY0NWV1lLSl9YSHBVTjQ0QWlSalB2U2d0SjJ6ZmdzaVdSODJpSGVxRmvSAXBBVV95cUxOSGE3Mk01SmFQNVNMTi1lbmNPc0swRUZja1V1T2owWTVseE9laVhxZTBlMjVHY1BHemt1aUcxYmFDVWk1RlNncmNDVldZS0pfWEhwVU40NEFpUmpQdlNndEoyemZnc2lXUjgyaUhlcUZr?oc=5",
         "isCustom":  true
     },
     {
@@ -224,9 +224,9 @@ window.LOCAL_DAILY_NEWS = [
         "category":  "ఆంధ్రప్రదేశ్",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: బిల్లులిస్తే.. భవనం అప్పగిస్తా!",
-        "summary":  "మూలం: Eenadu",
-        "link":  "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iR1ZibGtmLXZydi02dkcyaVVSMDlqTXRaRElHM3pvSXJMSmhhSlVyM2xYVXpFYnNncmg4NF8wMHRqOWRlcE80UEo2VEpBekxub1VwX1V5eGwyRl96b2JmWnV2QXAwUHktVmNraHE2WlAydnJzenVnYVkyYw?oc=5",
+        "title":  "APPSC / DSC Bit: RailwayJobs2027",
+        "summary":  "మూలం: Sakshi Education",
+        "link":  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NbVltRllwWWtWUGtwQ3VuOXU4eUNUR1dRX0ZUSkdoSG5mNHlsUUtPMERseFdNVldYWWVtX1ZmXzVuc2tLS3RhZlMtNnRRMFlkY2JwZmpwRlVYNUhQeHc?oc=5",
         "isCustom":  true
     },
     {
@@ -274,23 +274,13 @@ window.LOCAL_DAILY_NEWS = [
         "category":  "ఆంధ్రప్రదేశ్",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: ఉషోదయ చీకటి పెట్టుబడులపై ఫిర్యాదులు... సాగర్‌ డిఫెన్స్‌పై సెబీ దృష్టి",
-        "summary":  "మూలం: Sakshi",
-        "link":  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUpKbm9Ec1dWbzVvYmllX1Vta09oMlJOUV9nNHM2WGtoT09fekpqTDEzVmFLX24tR0x3WEwyZXo4NjJlcTZsZXVyeUxYZ2ZiYlRTQXlFNVlUeEhUbDVpaEo2YWp1TnZ0NFBEcDZ5ZjBnMUZKMDBSM0tYdWp3VHBTUEdBbVVhS2hiQ0hIT2FRUEMyczhFMC1mU2RtVFZBWFNOSmtHSUQ2aW96RXZac3p1c2IzWEk4NWNpMkNR?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225029,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
         "title":  "APPSC / DSC Bit: Delimitation bill Latest News in Telugu, Delimitation bill Top Headline, Photos, Videos Online",
         "summary":  "మూలం: Andhrajyothy",
         "link":  "https://news.google.com/rss/articles/CBMiakFVX3lxTE53MU9la0tKWDV1eklkb3BfclR1a3IwR2dFLUFFU0p2WmVabVJ2S0N0TVNwT1c5ejVobWRPZ0FrQkdQQVkwQ19zeFlGQkRvODVYcEtZOVRYWm9TS2hubGNsN2pOWGtidU9sSXc?oc=5",
         "isCustom":  true
     },
     {
-        "id":  20261225030,
+        "id":  20261225029,
         "category":  "ఆంధ్రప్రదేశ్",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
@@ -300,7 +290,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225031,
+        "id":  20261225030,
         "category":  "ఆంధ్రప్రదేశ్",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
@@ -310,7 +300,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225032,
+        "id":  20261225031,
         "category":  "ఆంధ్రప్రదేశ్",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
@@ -320,7 +310,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225033,
+        "id":  20261225032,
         "category":  "ఆంధ్రప్రదేశ్",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
@@ -330,7 +320,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225034,
+        "id":  20261225033,
         "category":  "జాతీయం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -340,7 +330,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225035,
+        "id":  20261225034,
         "category":  "జాతీయం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -350,7 +340,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225036,
+        "id":  20261225035,
         "category":  "జాతీయం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -360,7 +350,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225037,
+        "id":  20261225036,
         "category":  "జాతీయం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -370,7 +360,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225038,
+        "id":  20261225037,
         "category":  "జాతీయం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -380,7 +370,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225039,
+        "id":  20261225038,
         "category":  "జాతీయం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -390,7 +380,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225040,
+        "id":  20261225039,
         "category":  "జాతీయం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -400,7 +390,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225041,
+        "id":  20261225040,
         "category":  "జాతీయం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -410,7 +400,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225042,
+        "id":  20261225041,
         "category":  "జాతీయం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -420,7 +410,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225043,
+        "id":  20261225042,
         "category":  "జాతీయం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -430,7 +420,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225044,
+        "id":  20261225043,
         "category":  "ఆర్థికం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -440,7 +430,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225045,
+        "id":  20261225044,
         "category":  "ఆర్థికం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -450,7 +440,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225046,
+        "id":  20261225045,
         "category":  "ఆర్థికం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -460,7 +450,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225047,
+        "id":  20261225046,
         "category":  "ఆర్థికం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -470,13 +460,23 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225048,
+        "id":  20261225047,
         "category":  "ఆర్థికం",
         "lang":  "en",
         "date":  "25 December 2026",
         "title":  "UPSC / SSC Bit: Nifty 50 target 2027: Can index hit 36,500 by year-end? Smallcase managers bet on defence, AI, manufacturing and financi",
         "summary":  "మూలం: Livemint",
         "link":  "https://news.google.com/rss/articles/CBMilAJBVV95cUxNaEtOR1BIOG02QzVCUTdqUXBVUVJpZ1VfaDJFWFZYVi1QRThBQ3ZjVWJPYWo4T2lZd3l2MF83NEpQNERrNWpOYzZpRnJRbElCbDNvWm5UaHlOdFl6czJWajFEZmZvYktWZWtnS1NxeXF5Y0phdmZsenVnZ2pJdTBteEs5Vl9yTGp6ekFBX2xyaHRDZmw0bGZFQ3NTWksxTnpZa05KUXVIMkZVYzQ1dFIzYzJldWl1ZERtQmczSlNxelAxbHpzNzFneWtqbGlmcTBCY2lKNkhjaXZTeW9GaVk4aHVET0NNbWpYQ1lXRklZQWV5a3Bpd1Z4NnJZM0ZkT2xKVlgxLUFFTzI3TlFxc252VVgyeWTSAZoCQVVfeXFMT3ZkSWpyS09JY0lwWVI2ME5Gd18wVVZVN1JEaXh2U0tiVmlEZEtrbHNxb2dKUDlSNThsMl9lemRjVkpLTWVxcE5zN0pfVmxTU0pJOENhWlBoSlJNbWNrbmtRUXUxTTBqdXhXTEh3UnN6c2NqNE5GbkdnZjVBSHBINGhpMDdJMnpkbDNOX255RnlxNDdLVGpHTVp4ZGVTb3c1aUhuUU5KTmRRaDE1WGhCb29zNmpsbDF2RWxKblM1c0J6NjRZMk92QzJmVjI0Qk5MYVA5RDBQZUhuLThpZUhKMVZKdWdfS0pQbFdJY1kxVDZzSFRGekNrQ0Z1TDZkb3FRS1loSEJzMTBEcWY4NXlfUUNRQWxlOVVJczln?oc=5",
+        "isCustom":  true
+    },
+    {
+        "id":  20261225048,
+        "category":  "జాతీయం",
+        "lang":  "en",
+        "date":  "25 December 2026",
+        "title":  "UPSC / SSC Bit: Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model), increasing the existing network of Indian Railways by about 163 km",
+        "summary":  "మూలం: Press Information Bureau",
+        "link":  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zeXQ2R253dVdhaThEeDExMzliZVM4YVpva19OY295Mm9ZZ3pTZ1gtc1l3cUF0U2ZNcnNjS09Zd3R1UWtXWTgyc0VGb25rblh0dTQ0RUR2dWdlYXFObDd0UHRTaU9MYjJMWENEQ0tUYWg4bGN3UGI4WDdUZGc?oc=5",
         "isCustom":  true
     },
     {
@@ -494,23 +494,13 @@ window.LOCAL_DAILY_NEWS = [
         "category":  "జాతీయం",
         "lang":  "en",
         "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model), increasing the existing network of Indian Railways by about 163 km",
-        "summary":  "మూలం: Press Information Bureau",
-        "link":  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fR1AzVUREWWtvOTlrdTBzaF9McjNrOUY1NUg4TzgtX09uUVB5bDRRb0Vra3g5c0FFMno1Z3FzTjM0LVZRUXREZXlGRW9vOG5TeFhkNmtFNVBtLWRiMTlWYnU5MEg0cnVP?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225051,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
         "title":  "UPSC / SSC Bit: PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana",
         "summary":  "మూలం: Press Information Bureau",
         "link":  "https://news.google.com/rss/articles/CBMifEFVX3lxTE52djZEQ0duYnlPcGRCeE9BcHRuNlhnd0RJcEpNZ2lGM2FoYmJzRi13UUktRmpOdkRTNGdMME9ZOThJNC1aTUVzVnFxV2MxM1ZqRHByeVFzS0FPNW9PQTd0MnppTkFDYkltbmJLVkQyU0F3ZkctdWpLQS05QzU?oc=5",
         "isCustom":  true
     },
     {
-        "id":  20261225052,
+        "id":  20261225051,
         "category":  "జాతీయం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -520,7 +510,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225053,
+        "id":  20261225052,
         "category":  "జాతీయం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -530,7 +520,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225054,
+        "id":  20261225053,
         "category":  "ఆర్థికం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -540,7 +530,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225055,
+        "id":  20261225054,
         "category":  "ఆర్థికం",
         "lang":  "en",
         "date":  "25 December 2026",
@@ -550,13 +540,23 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225056,
+        "id":  20261225055,
         "category":  "ఆర్థికం",
         "lang":  "en",
         "date":  "25 December 2026",
         "title":  "UPSC / SSC Bit: India\u0027s trade policy needs to move from facilitation to active promotion",
         "summary":  "మూలం: Business Standard",
         "link":  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaTJ1dHVVOXRWcWhjRkJ1N3M0d191dEFsTV9SdHQwWklnX0dqTTl0VXN2Z1V4R0NmdFoyOFVWbnVkU0dVX3F3a093emJYam4wbEo2TGFCZmRZQjdRUWZ3bVU2VDZHTE1jS2VIWHJ6UG12WFZRdFluakVNS1RGeTVSUG1JNld3WUdvWFJsQ3g3NS1aLWF2cklfS0MwVXZ4X2MyQTQwV0tRVHc0YU9rVFJsTmpac09zRHJVMVA1RFBMUE1qNUNhMnJIRk9xWldGWGFBeGctWEZGSVdaUdIB3wFBVV95cUxQTTgzVnltVGdUYkdpdmo4aDNVN25CNmE0Tmx6OFl1UjlQZzFkQVlROGtTMkN1NzgwcXpia2NyeFZsYjV1SjJkVzFtX2RETlBVSFhFdGZ4OXBsdHE3R2JsaXhLV3RiRW00VkRsang5VEliS2FfWVlJWk1tdGRpaUFkaVpXOWJDLWo2UUpHd0lQTTJRZVpQejJ0bGdjSHRzX1JJeWpRZF9KX2NiSE1aYTBiNUpGWU5qeFZmd19hSGEtU3ZlR2R5dzFyQnNqdndLY0pCZ2JQMVEyVVZNTnVHaldv?oc=5",
+        "isCustom":  true
+    },
+    {
+        "id":  20261225056,
+        "category":  "ఆర్థికం",
+        "lang":  "en",
+        "date":  "25 December 2026",
+        "title":  "UPSC / SSC Bit: Gwalior telecom hub to create 20,000 jobs, attract ₹5,000 crore investment",
+        "summary":  "మూలం: Business Standard",
+        "link":  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb1B6eUdMaVprV1VFbnRKdGRrdzczWjV2LUk5MDREVDFtaVctelY1c2RoWEdHdWpsZi1naEw5YnFxSF9PZ1Jqc25Db1Z5SUtmRE5lbE1qS3FwaFZEeWFWZGlReC01WDdlbnJHenNYNDJncVRlRXpDeFJvXzJ3TnFhbzZNZFFMcjRaVDVXSU4zQWdneHI3c2U5TWR3Y1hHallpUm9EY3ZQekR2c0F6cTdCaUFZUlNOc2Y0YlpNcENGdmRGbWt2Z1hRRGRSNWREdk9QV0NkYkJjc9IB3AFBVV95cUxOYnRJbGwtRXJ5WlNyWkZlUy1HUUVKazgzYjZjYjZfcHBYUXJOZGN2SlZjd0NyYVhwaldJSnhyT1JWaURXRFBKaTJkcjFkam9aZXBpNGgyZTF4T0FhZUc5bGRQY1FsY19ZaWFjLU9Ia0lwOGF6UUllaEV2Y3pkUFRuTmNQRGVHOWc0R1lib0VVbWQyN1FMLXY2c1VDeENIdERNY25Jb3QzT2poNk1wZ05EQnY1SDBiTlYxWDFuVEFLWkZnc3FSZkZuaEhZMEVfOFZpdVl2TVZqcjBDbkhH?oc=5",
         "isCustom":  true
     },
     {
@@ -571,12 +571,12 @@ window.LOCAL_DAILY_NEWS = [
     },
     {
         "id":  20261225058,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Budget phones may disappear as India faces another year of shipment decline",
-        "summary":  "మూలం: Business Standard",
-        "link":  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTFpaaWFORVF0M0tUY2h2N1JFZUw1a2hvcU5scC16TGxna3hvNEF6QnAyWE1nRUpJUml4MHFOaTJMb01wUWVwaGNvcURVZk0zOGxHNmVtN0ZVZXRVNzRpNTlCNU1vVE9raHBMWjJodTVDeUxpVmFXR09qOVNmMDg0NHBPQkhyb0VFTk9aTGp0Z3BUaUNmN241UTJnUDhKdTFPaXA1TDdESjI5ZjEtbXNaN2J4Xzc4cHMtcGpRaTk5R0trZTVPM1pQNVNVVnlGUS14eDhNQ1lDclBlUHZCNHFGSzZESmvSAeoBQVVfeXFMT2tQdlZPd19VTGZUSWFaM2xGaFpGQlh5cWtNdENCOXpRTGJFM0tGUjhWMGVrTDVXSld3VWhfUDZ4UkJYcGRsZGVHcVk5SG52QXJBQTh1MW1DSmdqQTVxQ00ybUUtTGd5R2tfZHRrUDh2Q19IQ181UHZoaHJNcl9xQmJrYnpSYjFoS2dKdTJGX0FvOUJ1U2FleGd2a1hVN1lQcFo5M3htcVp0ZHJsWUY4SFF1V0VUOElrTmlmQVdFclhrSDhmakx4bjAyNEVJTE05Y3Bnc0xtN1JRa0MtRV9tVmhSNjRnYXhudXJn?oc=5",
+        "category":  "అంతర్జాతీయం",
+        "lang":  "te",
+        "date":  "25 డిసెంబర్ 2026",
+        "title":  "UPSC / SSC Bit: చైనా నుంచి జె-10సీఈ యుద్ధ విమానాలను కొనుగోలు చేసేందుకు బంగ్లాదేశ్ ఒప్పందం.. ఈశాన్యంలో భారత్‌కు సవాళ్లు పెరగనున్నాయా?",
+        "summary":  "మూలం: BBC",
+        "link":  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NSl82dFZKcDhBSjllYnozODhCMGNfbEk3elVwM0pHbzBTMU1rX0Vscl9Zc01aSHNiY3VBSkdVWDExZFlEdnJFaUtONVRoMTBaUUg5alJ4VFJYWUxTNkHSAWNBVV95cUxOQTVCOWp4cE9JZ2htM2g5dXR3SGpiSGdMeVpUaVdsdTg0c25JQ0l4eEFnb3BvNENudUQ2bzAzS2tIdUVmWlpISFB6SHhvWUVzRHU4ZGY4OWFCdmxqWW1OY2ZuUFk?oc=5",
         "isCustom":  true
     },
     {
@@ -621,16 +621,6 @@ window.LOCAL_DAILY_NEWS = [
     },
     {
         "id":  20261225063,
-        "category":  "అంతర్జాతీయం",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: పీఎస్ఎల్ 2027లో డేవిడ్ వార్నర్ కొత్త ప్రయాణం: రావల్పిండిజ్‌తో ఒప్పందం.. కెప్టెన్సీపై ఆసక్తికర చర్చ",
-        "summary":  "మూలం: Suryaa News",
-        "link":  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRTFKamc3eUd3YnFMZ01FMXpsWU9ENmVYcFI3RkZJN3F1elp0bkhKM2lFTld5NUgycXBTYW81X182Qm5pMnRBd0xOeTZoRVctRkdXa3ExcURTbHcwTmtBV0h3NzBtQ2ZQa1lINTFIMVFLc3JNcjItclN5cHVadjdTNTZJa3RISUlvLU1OcTVFdzRJMG5nbjd3a3ZSdUhKbkdjd3BKOGlBMC1PNm11QWxua1I3SHkyNjc0Tl9yaEI3NVZLeGRsSXlJZ9IBvgFBVV95cUxOZ2RTSnNHNDYwOGRJODYyQUc5OFhLdlRfQzNhT2dISXRIT2U1RDVjWXJEcXpiNVZQcDY5UUN1Q1d1QzBNMGN1N3daeG16TmEzV3QxWmtvekNWWHZvaWUyY0xRdlNEZU9aSmJpSVFodGoxMmtKbzBTNlNsLWQwYVNKcEhnd0prS0poMTV2bWQtVEZMcjhXOW8xMVEtVWpMd1JyeUcwTkQtdlFWMVpOY3lFTk4wODN1cEtPbEZIbk5R?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225064,
         "category":  "సైన్స్ \u0026 టెక్",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
@@ -640,7 +630,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225065,
+        "id":  20261225064,
         "category":  "సైన్స్ \u0026 టెక్",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
@@ -650,7 +640,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225066,
+        "id":  20261225065,
         "category":  "సైన్స్ \u0026 టెక్",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",
@@ -660,7 +650,7 @@ window.LOCAL_DAILY_NEWS = [
         "isCustom":  true
     },
     {
-        "id":  20261225067,
+        "id":  20261225066,
         "category":  "సైన్స్ \u0026 టెక్",
         "lang":  "te",
         "date":  "25 డిసెంబర్ 2026",

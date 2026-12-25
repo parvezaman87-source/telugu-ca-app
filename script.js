@@ -837,3 +837,30 @@ autoFixCategory = function (item) {
 
 renderFilters();
 renderNews();
+var _prevGetAllNews = getAllNews;
+getAllNews = function () {
+  return _prevGetAllNews().map(function (item) {
+    if (item && item.id && item.id < 2026122490) return item;
+    var body = String((item && item.title) || "").replace(/^(?:[^:]{2,35}:\s*)+/, "").trim();
+    if (!body) return item;
+    var cat = item.category || "జాతీయం";
+    var catEn = BADGE_EN_MAP[cat] || cat;
+    var src = String(item.summary || "").replace(/^(మూలం|Source):\s*/i, "").trim();
+    var isEn = appLang === "en";
+
+    var qText = isEn
+      ? ("[" + catEn + "] Which key development was reported regarding: \"" + body + "\"?")
+      : ("[" + cat + "] ఇటీవల వార్తల్లో నిలిచిన \"" + body + "\" అంశంలోని ప్రధాన పరీక్షా బిట్ ఏమిటి?");
+    var aText = isEn
+      ? (body + (src ? " (Source: " + src + ")" : ""))
+      : (body + (src ? " (మూలం: " + src + ")" : ""));
+
+    return Object.assign({}, item, {
+      examQ: qText,
+      examA: aText
+    });
+  });
+};
+
+renderNews();
+if (activeTab === "quiz" && typeof renderQuiz === "function") renderQuiz();
