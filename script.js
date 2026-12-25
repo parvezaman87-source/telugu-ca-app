@@ -758,3 +758,36 @@ if (pdfBtn) {
 }
 
 if (activeTab === "quiz") renderAutoQuiz();
+buildAutoMcqList = function () {
+  var items = getAllNews().slice(0, 10);
+  var allAnswers = items.map(function (it) {
+    return String(it.examA || it.category || "").trim();
+  }).filter(Boolean);
+
+  return items.map(function (item, idx) {
+    var correctAns = String(item.examA || item.category || "").trim();
+    var uniqueOthers = [];
+    allAnswers.forEach(function (ans) {
+      if (ans !== correctAns && uniqueOthers.indexOf(ans) === -1) {
+        uniqueOthers.push(ans);
+      }
+    });
+    var distractors = [];
+    for (var i = 0; i < 3; i++) {
+      if (uniqueOthers.length > 0) {
+        distractors.push(uniqueOthers[(idx + i) % uniqueOthers.length]);
+      }
+    }
+    var options = [correctAns].concat(distractors);
+    var shift = idx % options.length;
+    var rotated = options.slice(shift).concat(options.slice(0, shift));
+    return {
+      q: item.examQ || item.title,
+      options: rotated,
+      answer: rotated.indexOf(correctAns),
+      explanation: correctAns
+    };
+  });
+};
+
+if (activeTab === "quiz") renderAutoQuiz();
