@@ -1057,3 +1057,128 @@ document.addEventListener("click", function (ev) {
 }, true);
 
 setThemeDirect(isDark);
+function getGuaranteedQuizItems() {
+  var isEn = appLang === "en";
+  var pool = [];
+  if (Array.isArray(window.LOCAL_DAILY_NEWS)) pool = pool.concat(window.LOCAL_DAILY_NEWS);
+  if (typeof customNews !== "undefined" && Array.isArray(customNews)) pool = pool.concat(customNews);
+  if (typeof EXAM_QA_ONLY !== "undefined" && Array.isArray(EXAM_QA_ONLY)) pool = pool.concat(EXAM_QA_ONLY);
+
+  var seen = {};
+  var items = pool.filter(function (it) {
+    if (!it || !it.title) return false;
+    var k = String(it.title).trim();
+    if (seen[k]) return false;
+    seen[k] = true;
+    return true;
+  }).slice(0, 10);
+
+  if (items.length === 0 && Array.isArray(window.LOCAL_DAILY_QUIZ)) {
+    return window.LOCAL_DAILY_QUIZ.slice(0, 10).map(function (qObj, idx) {
+      var cats = ["తెలంగాణ", "ఆంధ్రప్రదేశ్", "జాతీయం", "ఆర్థికం"];
+      var ans = String(qObj.answer || qObj.category || "జాతీయం");
+      var opts = [ans].concat(cats.filter(function (c) { return c !== ans; }).slice(0, 3));
+      var shift = idx % opts.length;
+      var rot = opts.slice(shift).concat(opts.slice(0, shift));
+      return {
+        q: String(qObj.q || ""),
+        options: rot,
+        answer: rot.indexOf(ans),
+        explanation: ans
+      };
+    });
+  }
+
+  var allAnswers = items.map(function (it) {
+    return String(it.examA || it.category || "జాతీయం").trim();
+  });
+
+  return items.map(function (it, idx) {
+    var body = String(it.title || "").replace(/^(?:[^:]{2,35}:\s*)+/, "").trim();
+    var correct = String(it.examA || it.category || "జాతీయం").trim();
+    var others = [];
+    allAnswers.forEach(function (a) {
+      if (a && a !== correct && others.indexOf(a) === -1) others.push(a);
+    });
+    ["తెలంగాణ", "ఆంధ్రప్రదేశ్", "జాతీయం", "ఆర్థికం"].forEach(function (fallback) {
+      if (fallback !== correct && others.indexOf(fallback) === -1) others.push(fallback);
+    });
+    var opts = [correct, others[idx % others.length], others[(idx + 1) % others.length], others[(idx + 2) % others.length]];
+    var shift = idx % opts.length;
+    var rot = opts.slice(shift).concat(opts.slice(0, shift));
+    return {
+      q: it.examQ || (isEn ? ("Key exam point from: " + body) : ("పరీక్షా బిట్: " + body)),
+      options: rot,
+      answer: rot.indexOf(correct),
+      explanation: correct
+    };
+  });
+}
+
+function renderGuaranteedQuiz() {
+  var box = document.getElementById("quiz-list") || (typeof quizList !== "undefined" ? quizList : null);
+  if (!box) {
+    var host = document.getElementById("quiz-section") || document.querySelector("main") || document.body;
+    box = document.createElement("div");
+    box.id = "quiz-list";
+    host.appendChild(box);
+  }
+  quizList = box;
+  box.hidden = false;
+  box.classList.remove("hidden");
+  box.style.setProperty("display", "block", "important");
+
+  var isEn = appLang === "en";
+  var list = getGuaranteedQuizItems();
+  answered = {};
+  score = 0;
+  var sEl = document.getElementById("score");
+  var tEl = document.getElementById("total-q");
+  if (sEl) sEl.textContent = "0";
+  if (tEl) tEl.textContent = String(list.length);
+
+  box.innerHTML = "";
+  list.forEach(function (qItem, qi) {
+    var card = document.createElement("div");
+    card.className = "card";
+    card.style.marginBottom = "12px";
+
+    var h3 = document.createElement("h3");
+    h3.textContent = (qi + 1) + ". " + qItem.q;
+    card.appendChild(h3);
+
+    var exp = document.createElement("p");
+    exp.style.cssText = "display:none;margin-top:8px;font-weight:700;";
+    exp.textContent = (isEn ? "Answer: " : "జవాబు: ") + qItem.explanation;
+
+    qItem.options.forEach(function (optText, oi) {
+      var ob = document.createElement("button");
+      ob.type = "button";
+      ob.className = "option-btn";
+      ob.style.cssText = "display:block;width:100%;text-align:left;margin-top:6px;padding:9px 12px;border-radius:8px;border:1px solid #cbd5e1;cursor:pointer;";
+      ob.textContent = optText;
+      ob.onclick = function () {
+        if (answered[qi]) return;
+        answered[qi] = true;
+        if (oi === qItem.answer) {
+          score++;
+          ob.style.background = "#dcfce7";
+          ob.style.borderColor = "#16a34a";
+        } else {
+          ob.style.background = "#fee2e2";
+          ob.style.borderColor = "#dc2626";
+        }
+        if (sEl) sEl.textContent = String(score);
+        exp.style.display = "block";
+      };
+      card.appendChild(ob);
+    });
+
+    card.appendChild(exp);
+    box.appendChild(card);
+  });
+}
+
+renderQuiz = renderGuaranteedQuiz;
+renderAutoQuiz = renderGuaranteedQuiz;
+if (activeTab === "quiz") renderGuaranteedQuiz();
