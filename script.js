@@ -948,3 +948,37 @@ updateLangUI = function () {
 
   updateSplitLangButtons();
 })();
+function syncBookmarksWithAvailable() {
+  var allIds = EXAM_QA_ONLY.concat(customNews).map(function (it) { return it && it.id; });
+  var valid = bookmarks.filter(function (id) { return allIds.indexOf(id) >= 0; });
+  if (valid.length !== bookmarks.length) {
+    bookmarks = valid;
+    saveBookmarks();
+    if (typeof updateLangUI === "function") updateLangUI();
+  }
+}
+
+var _origRenderNewsForBm = renderNews;
+renderNews = function () {
+  if (activeTab === "bookmarks") {
+    syncBookmarksWithAvailable();
+    if (!newsList) return;
+    var savedItems = EXAM_QA_ONLY.concat(customNews).filter(function (it) {
+      return it && bookmarks.indexOf(it.id) >= 0;
+    });
+    if (savedItems.length > 0) {
+      var prevLang = appLang;
+      var savedLang = savedItems[0].lang;
+      if (savedLang && savedLang !== appLang) {
+        appLang = savedLang;
+        _origRenderNewsForBm();
+        appLang = prevLang;
+        return;
+      }
+    }
+  }
+  _origRenderNewsForBm();
+};
+
+syncBookmarksWithAvailable();
+if (activeTab === "bookmarks") renderNews();
