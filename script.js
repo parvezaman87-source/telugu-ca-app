@@ -890,3 +890,61 @@ document.addEventListener("click", function (ev) {
 });
 
 switchAppTab(activeTab || "news");
+function setAppLanguage(lang) {
+  appLang = lang === "en" ? "en" : "te";
+  try { localStorage.setItem("te_ca_lang", appLang); } catch (e) {}
+  updateLangUI();
+  renderFilters();
+  renderNews();
+  if (activeTab === "quiz" && typeof renderQuiz === "function") renderQuiz();
+}
+
+function updateSplitLangButtons() {
+  var teBtn = document.getElementById("btn-lang-te");
+  var enBtn = document.getElementById("btn-lang-en");
+  if (!teBtn || !enBtn) return;
+
+  var activeStyle = "background:#ffffff;color:#1d4ed8;font-weight:700;border:2px solid #ffffff;";
+  var idleStyle = "background:rgba(255,255,255,0.16);color:#ffffff;font-weight:600;border:1px solid rgba(255,255,255,0.55);";
+
+  teBtn.style.cssText = appLang === "te" ? activeStyle : idleStyle;
+  enBtn.style.cssText = appLang === "en" ? activeStyle : idleStyle;
+}
+
+var _prevUpdateLangUI = updateLangUI;
+updateLangUI = function () {
+  _prevUpdateLangUI();
+  var singleBtn = document.getElementById("lang-toggle-btn");
+  if (singleBtn) singleBtn.style.display = "none";
+  updateSplitLangButtons();
+};
+
+(function mountSplitLangButtons() {
+  var controls = document.querySelector(".header-controls");
+  if (!controls) return;
+  var singleBtn = document.getElementById("lang-toggle-btn");
+  if (singleBtn) singleBtn.style.display = "none";
+
+  if (!document.getElementById("btn-lang-te")) {
+    var teBtn = document.createElement("button");
+    teBtn.type = "button";
+    teBtn.id = "btn-lang-te";
+    teBtn.className = "ctrl-btn";
+    teBtn.textContent = "తెలుగు";
+    teBtn.onclick = function () { setAppLanguage("te"); };
+    controls.insertBefore(teBtn, controls.firstChild);
+  }
+
+  if (!document.getElementById("btn-lang-en")) {
+    var enBtn = document.createElement("button");
+    enBtn.type = "button";
+    enBtn.id = "btn-lang-en";
+    enBtn.className = "ctrl-btn";
+    enBtn.textContent = "English";
+    enBtn.onclick = function () { setAppLanguage("en"); };
+    var teRef = document.getElementById("btn-lang-te");
+    controls.insertBefore(enBtn, teRef ? teRef.nextSibling : controls.firstChild);
+  }
+
+  updateSplitLangButtons();
+})();
