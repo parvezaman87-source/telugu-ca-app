@@ -1,16 +1,17 @@
+
 {
-  "name": "Daily Current Affairs",
-  "short_name": "Daily Current Affairs",
+  "name": "Daily Current Affairs (Telugu / English)",
+  "short_name": "Current Affairs",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#021819",
-  "theme_color": "#021819",
+  "background_color": "#0891b2",
+  "theme_color": "#0891b2",
   "icons": [
     {
-      "src": "./icon.png?v=11",
+      "src": "./icon.png?v=13",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }
