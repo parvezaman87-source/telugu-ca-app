@@ -800,3 +800,19 @@ if (pdfBtn) {
 }
 
 if (activeTab === "quiz") renderAutoQuiz();
+BADGE_EN_MAP["విద్య & ఉద్యోగాలు"] = "Education & Jobs";
+if (VALID_CATS.indexOf("విద్య & ఉద్యోగాలు") === -1) {
+  VALID_CATS.push("విద్య & ఉద్యోగాలు");
+}
+
+var _origAutoFixCat = autoFixCategory;
+autoFixCategory = function (item) {
+  var t = ((item && item.title) || "") + " " + ((item && item.summary) || "");
+  if (/నోటిఫికేషన్|డీఎస్సీ|టెట్|ఉద్యోగ|పోస్టుల|భర్తీ|dsc|tet|notification|recruitment|vacancy|exam date|hall ticket/i.test(t)) {
+    return "విద్య & ఉద్యోగాలు";
+  }
+  return _origAutoFixCat(item);
+};
+
+renderFilters();
+renderNews();
