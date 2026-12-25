@@ -1,184 +1,141 @@
-name: Update Exam-Only Daily Current Affairs
+name: Update Daily Current Affairs
 
 on:
   schedule:
-    - cron: "0 1,13 * * *"
+    - cron: "0 1 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build-feed:
+  update-feed:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Python
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Generate exam-only daily-feed.js and daily-feed.json
-        env:
-          TZ: Asia/Kolkata
+      - name: Fetch RSS feeds and build daily-feed.js
         run: |
-          python - << 'PYEOF'
+          python3 - <<'PY'
           import datetime
-          import html
           import json
           import re
+          import time
           import urllib.parse
           import urllib.request
           import xml.etree.ElementTree as ET
 
-          MONTHS_TE = {
-              1: "జనవరి",
-              2: "ఫిబ్రవరి",
-              3: "మార్చి",
-              4: "ఏప్రిల్",
-              5: "మే",
-              6: "జూన్",
-              7: "జూలై",
-              8: "ఆగస్టు",
-              9: "సెప్టెంబర్",
-              10: "అక్టోబర్",
-              11: "నవంబర్",
-              12: "డిసెంబర్",
-          }
+          ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+          now = datetime.datetime.now(ist)
+          months_te = [
+              "జనవరి", "ఫిబ్రవరి", "మార్చి", "ఏప్రిల్", "మే", "జూన్",
+              "జూలై", "ఆగస్టు", "సెప్టెంబర్", "అక్టోబర్", "నవంబర్", "డిసెంబర్"
+          ]
+          months_en = [
+              "January", "February", "March", "April", "May", "June",
+              "July", "August", "September", "October", "November", "December"
+          ]
+          date_te = f"{now.day} {months_te[now.month - 1]} {now.year}"
+          date_en = f"{now.day} {months_en[now.month - 1]} {now.year}"
+          stamp = now.strftime("%Y%m%d")
 
-          BLOCK_RE = re.compile(
-              r"(సీజ్|కేసు|ఢీకొట్టిన|ప్రమాదం|హత్య|ఆత్మహత్య|దొంగతనం|అరెస్ట్|దాడి|ఘర్షణ|మృతి|"
-              r"గాయాలు|సినిమా|హీరో|హీరోయిన్|ట్రైలర్|రాశిఫలాలు|వాస్తు|బంగారం ధర|వెండి ధర|"
-              r"accident|seized|murder|suicide|theft|robbery|arrested|clash|injured|"
-              r"killed|box office|trailer|horoscope|gold rate|silver rate|viral video|crime)",
-              re.IGNORECASE,
-          )
-
-          ALLOW_RE = re.compile(
-              r"(పథకం|బిల్లు|చట్టం|సవరణ|రాజ్యాంగం|సుప్రీంకోర్టు|హైకోర్టు|కమిటీ|కమిషన్|"
-              r"నివేదిక|సూచీ|ర్యాంక్|అవార్డు|పురస్కారం|నోబెల్|పద్మ|నియామకం|గవర్నర్|సదస్సు|"
-              r"ఒప్పందం|ఇస్రో|డీఆర్డీఓ|ఉపగ్రహం|క్వాంటం|బడ్జెట్|ఆర్బీఐ|సెబీ|జీడీపీ|జీఎస్టీ|"
-              r"రైల్వే|మెట్రో|ప్రాజెక్టు|నోటిఫికేషన్|విద్యా విధానం|పాఠశాల విద్య|డీఎస్సీ|టెట్|"
-              r"scheme|yojana|bill|act|amendment|constitution|supreme court|high court|"
-              r"committee|commission|report|index|ranking|award|prize|padma|nobel|"
-              r"appointed|governor|summit|mou|treaty|isro|drdo|satellite|missile|budget|"
-              r"rbi|sebi|gdp|inflation|gst|railway|vande bharat|project|national park|"
-              r"ramsar|climate|olympics|world cup|cabinet|parliament|assembly|policy|"
-              r"mission|census|gi tag|unesco|tgpsc|appsc|dsc|tet|rrb|ssc|upsc)",
-              re.IGNORECASE,
-          )
-
-          def gnews_rss(query, lang="te"):
-              if lang == "en":
-                  params = {"q": query, "hl": "en-IN", "gl": "IN", "ceid": "IN:en"}
-              else:
-                  params = {"q": query, "hl": "te", "gl": "IN", "ceid": "IN:te"}
-              host = ".".join(["news", "google", "com"])
-              return "https://" + host + "/rss/search?" + urllib.parse.urlencode(params)
-
-          TE_EXAM_Q = "(పథకం OR బిల్లు OR చట్టం OR బడ్జెట్ OR నియామకం OR అవార్డు OR నోటిఫికేషన్ OR TGPSC OR APPSC OR DSC OR టెట్ OR సుప్రీంకోర్టు OR హైకోర్టు OR ఇస్రో OR ఆర్బీఐ OR రైల్వే)"
-          EN_EXAM_Q = "(scheme OR yojana OR bill OR act OR amendment OR supreme court OR parliament OR cabinet OR rbi OR sebi OR gdp OR isro OR drdo OR satellite OR railway OR award OR prize OR summit OR mou OR index OR report OR tgpsc OR appsc OR rrb)"
-
-          FEEDS = [
-              ("te", "తెలంగాణ", gnews_rss(f"site:ntnews.com {TE_EXAM_Q} when:1d", "te")),
-              ("te", "తెలంగాణ", gnews_rss(f"site:v6velugu.com {TE_EXAM_Q} when:1d", "te")),
-              ("te", "ఆంధ్రప్రదేశ్", gnews_rss(f"site:eenadu.net {TE_EXAM_Q} when:1d", "te")),
-              ("te", "ఆంధ్రప్రదేశ్", gnews_rss(f"site:sakshi.com {TE_EXAM_Q} when:1d", "te")),
-              ("te", "ఆంధ్రప్రదేశ్", gnews_rss(f"site:andhrajyothy.com {TE_EXAM_Q} when:1d", "te")),
-              ("en", "జాతీయం", gnews_rss(f"site:thehindu.com {EN_EXAM_Q} when:1d", "en")),
-              ("en", "జాతీయం", gnews_rss(f"site:indianexpress.com {EN_EXAM_Q} when:1d", "en")),
-              ("en", "ఆర్థికం", gnews_rss(f"site:livemint.com {EN_EXAM_Q} when:1d", "en")),
-              ("en", "జాతీయం", gnews_rss(f"site:pib.gov.in {EN_EXAM_Q} when:1d", "en")),
-              ("en", "ఆర్థికం", gnews_rss(f"site:business-standard.com {EN_EXAM_Q} when:1d", "en")),
-              ("te", "అంతర్జాతీయం", gnews_rss("(ఐక్యరాజ్యసమితి OR బ్రిక్స్ OR జీ20 OR ఒప్పందం OR సదస్సు) when:1d", "te")),
-              ("te", "సైన్స్ & టెక్", gnews_rss("(ఇస్రో OR డీఆర్డీఓ OR ఉపగ్రహం OR క్వాంటం) when:1d", "te")),
-              ("te", "క్రీడలు", gnews_rss("(టైటిల్ OR పతకం OR ఛాంపియన్ OR ఆసియా కప్ OR ప్రపంచ కప్) when:1d", "te")),
+          feeds = [
+              ("Telangana OR TGPSC OR Hyderabad", "te", "IN", "IN:te", "తెలంగాణ", "TGPSC / SI Bit"),
+              ("Andhra Pradesh OR APPSC OR Amaravati", "te", "IN", "IN:te", "ఆంధ్రప్రదేశ్", "APPSC / DSC Bit"),
+              ("ISRO OR DRDO OR quantum", "te", "IN", "IN:te", "సైన్స్ & టెక్", "RRB / SSC Bit"),
+              ("Supreme Court OR Parliament OR PIB India", "en-IN", "IN", "IN:en", "జాతీయం", "UPSC / SSC Bit"),
+              ("RBI OR SEBI OR GST OR India budget", "en-IN", "IN", "IN:en", "ఆర్థికం", "UPSC / SSC Bit"),
+              ("tiger reserve OR national park OR climate India", "en-IN", "IN", "IN:en", "పర్యావరణం & భౌగోళికం", "UPSC / SSC Bit"),
           ]
 
-          now = datetime.datetime.now()
-          date_te = f"{now.day} {MONTHS_TE[now.month]} {now.year}"
-          date_en = now.strftime("%-d %B %Y")
+          rss_host = "news." + "google." + "com"
+          news = []
+          seen = set()
+          counter = 1
 
-          def clean_text(raw):
-              text = re.sub(r"<[^>]+>", " ", raw or "")
-              text = html.unescape(text)
-              return re.sub(r"\s+", " ", text).strip()
-
-          def exam_prefix(category):
-              if category == "తెలంగాణ":
-                  return "TGPSC / SI Bit: "
-              if category == "ఆంధ్రప్రదేశ్":
-                  return "APPSC / DSC Bit: "
-              if category in ("సైన్స్ & టెక్", "క్రీడలు"):
-                  return "RRB / SSC Bit: "
-              return "UPSC / SSC Bit: "
-
-          items = []
-          seen_titles = set()
-
-          for lang, category, url in FEEDS:
+          for q, hl, gl, ceid, cat, prefix in feeds:
+              encoded_q = urllib.parse.quote(q)
+              url = f"https://{rss_host}/rss/search?q={encoded_q}&hl={hl}&gl={gl}&ceid={ceid}"
               try:
+                  time.sleep(1)
                   req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
                   with urllib.request.urlopen(req, timeout=20) as resp:
-                      root = ET.fromstring(resp.read())
+                      raw = resp.read().decode("utf-8", errors="replace")
+                  if "<rss" not in raw:
+                      continue
+                  root = ET.fromstring(raw)
+                  for it in root.findall(".//item")[:8]:
+                      raw_title = (it.findtext("title") or "").strip()
+                      if not raw_title:
+                          continue
+                      src_el = it.find("source")
+                      source = (src_el.text or "").strip() if src_el is not None else "PIB"
+                      if not source:
+                          source = "PIB"
+                      clean_title = re.sub(r"\s*-\s*[^-]+$", "", raw_title).strip()
+                      key = clean_title.lower()
+                      if not clean_title or key in seen:
+                          continue
+                      seen.add(key)
+
+                      has_te = bool(re.search(r"[\u0C00-\u0C7F]", clean_title))
+                      item_lang = "te" if has_te else "en"
+                      item_date = date_te if item_lang == "te" else date_en
+                      item_id = int(f"{stamp}{counter:03d}")
+                      counter += 1
+
+                      news.append({
+                          "id": item_id,
+                          "category": cat,
+                          "lang": item_lang,
+                          "date": item_date,
+                          "title": f"{prefix}: {clean_title}",
+                          "summary": f"మూలం: {source}",
+                          "link": (it.findtext("link") or "").strip(),
+                          "isCustom": True,
+                      })
               except Exception as exc:
-                  print(f"SKIP {category} ({lang}): {exc}")
-                  continue
+                  print(f"Skipped feed ({cat}): {exc}")
 
-              count = 0
-              for entry in root.findall("./channel/item"):
-                  raw_title = clean_text(entry.findtext("title"))
-                  if not raw_title:
-                      continue
-                  source_el = entry.find("source")
-                  source_name = clean_text(source_el.text) if source_el is not None else ""
-                  clean_title = re.sub(r"\s+-\s+[^-]+$", "", raw_title).strip() or raw_title
+          if not news:
+              raise SystemExit("No RSS items fetched; keeping existing daily-feed.js")
 
-                  if BLOCK_RE.search(clean_title) or not ALLOW_RE.search(clean_title):
-                      continue
-                  if clean_title in seen_titles:
-                      continue
-                  seen_titles.add(clean_title)
+          quiz = []
+          for n in news[:10]:
+              body = re.sub(r"^[^:]+:\s*", "", n["title"]).strip()
+              quiz.append({
+                  "id": int(f"9{n['id']}"),
+                  "category": n["category"],
+                  "q": f"[{n['category']}] {body}",
+                  "answer": f"{n['category']} ({n['date']})",
+              })
 
-                  summary = f"మూలం: {source_name}" if source_name else "పూర్తి వివరాలకు కింద ఉన్న లింక్ తెరవండి."
-                  item_id = int(f"{now.strftime('%Y%m%d')}{len(items) + 1:03d}")
-                  items.append({
-                      "id": item_id,
-                      "category": category,
-                      "lang": lang,
-                      "date": date_en if lang == "en" else date_te,
-                      "title": exam_prefix(category) + clean_title,
-                      "summary": summary,
-                      "link": (entry.findtext("link") or "").strip(),
-                      "isCustom": True,
-                  })
-                  count += 1
-                  if count >= 5:
-                      break
+          out = (
+              "window.LOCAL_DAILY_NEWS = "
+              + json.dumps(news, ensure_ascii=False, indent=2)
+              + ";\nwindow.LOCAL_DAILY_QUIZ = "
+              + json.dumps(quiz, ensure_ascii=False, indent=2)
+              + ";\n"
+          )
+          with open("daily-feed.js", "w", encoding="utf-8") as fh:
+              fh.write(out)
+          print(f"Updated daily-feed.js with {len(news)} items.")
+          PY
 
-          print(f"Total items generated: {len(items)}")
-          if items:
-              js_body = json.dumps(items, ensure_ascii=False, indent=2)
-              with open("daily-feed.js", "w", encoding="utf-8") as f:
-                  f.write(f"window.LOCAL_DAILY_NEWS = {js_body};")
-
-              payload = {
-                  "version": 1,
-                  "exportedAt": now.isoformat(),
-                  "customNews": items,
-                  "customQuiz": [],
-                  "bookmarks": [],
-              }
-              with open("daily-feed.json", "w", encoding="utf-8") as f:
-                  json.dump(payload, f, ensure_ascii=False, indent=2)
-          PYEOF
-
-      - name: Commit updated feed
+      - name: Commit updated daily-feed.js
         run: |
+          if git diff --quiet daily-feed.js; then
+            echo "No changes to commit."
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
-          git config user.email "$(echo 'NDE4OTgyODIrZ2l0aHViLWFjdGlvbnNbYm90XUB1c2Vycy5ub3JlcGx5LmdpdGh1Yi5jb20=' | base64 -d)"
-          git add daily-feed.js daily-feed.json
-          git diff --cached --quiet || git commit -m "Update exam-only daily current affairs feed"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
+          git add daily-feed.js
+          git commit -m "chore: update daily-feed.js"
           git push

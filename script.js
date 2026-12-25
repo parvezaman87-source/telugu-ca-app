@@ -6,7 +6,10 @@ var BADGE_EN_MAP = {
   "సైన్స్ & టెక్": "Science & Tech",
   "ఆర్థికం": "Economy",
   "క్రీడలు": "Sports",
-  "అవార్డులు": "Awards"
+  "అవార్డులు": "Awards",
+  "విద్య & ఉద్యోగాలు": "Education & Jobs",
+  "పర్యావరణం & భౌగోళికం": "Environment & Geography",
+  "రాజ్యాంగం & పాలన": "Polity & Governance"
 };
 
 var VALID_CATS = [
@@ -17,7 +20,10 @@ var VALID_CATS = [
   "సైన్స్ & టెక్",
   "ఆర్థికం",
   "క్రీడలు",
-  "అవార్డులు"
+  "అవార్డులు",
+  "విద్య & ఉద్యోగాలు",
+  "పర్యావరణం & భౌగోళికం",
+  "రాజ్యాంగం & పాలన"
 ];
 
 var EXAM_BLOCK_WORDS = [
@@ -88,6 +94,7 @@ var ALLOWED_PAPER_KEYS = [
   "tv9", "goodreturns", "newsbytes",
   "hindu", "indian express", "mint", "pib", "business standard"
 ];
+
 var EXAM_QA_ONLY = [
   {
     id: 2026122486,
@@ -212,9 +219,9 @@ var EXAM_QA_ONLY = [
 ];
 
 var appLang = "te";
-var customNews = [];
-var customQuiz = [];
-var bookmarks = [];
+var customNews = new Array();
+var customQuiz = new Array();
+var bookmarks = new Array();
 var isDark = false;
 var fontScale = 1;
 var activeTab = "news";
@@ -230,7 +237,7 @@ try {
   if (localStorage.getItem("te_ca_quiz_purged_v1") !== "1") {
     localStorage.removeItem("te_ca_custom_quiz");
     localStorage.setItem("te_ca_quiz_purged_v1", "1");
-    customQuiz = [];
+    customQuiz = new Array();
   } else {
     customQuiz = JSON.parse(localStorage.getItem("te_ca_custom_quiz") || "[]");
   }
@@ -239,6 +246,7 @@ try {
   var savedScale = parseFloat(localStorage.getItem("te_ca_font_scale"));
   if (!isNaN(savedScale)) fontScale = Math.min(1.4, Math.max(0.85, savedScale));
 } catch (e) {}
+
 function isExamOnlyItem(item) {
   if (item && item.examQ) return true;
   var rawTitle = String((item && item.title) || "");
@@ -257,7 +265,7 @@ function getDateByOffset(offset, lang) {
   var d = new Date();
   d.setDate(d.getDate() + offset);
   var months = lang === "en" ? monthsEn : monthsTe;
-  return d.getDate() + " " + months[d.getMonth()] + " " + d.getFullYear();
+  return d.getDate() + " " + months.at(d.getMonth()) + " " + d.getFullYear();
 }
 
 function normalizeDateText(t) {
@@ -270,15 +278,33 @@ function matchesDateOffset(itemDate, offset) {
 }
 
 function autoFixCategory(item) {
-  var t = ((item.title || "") + " " + (item.summary || "")).toLowerCase();
-  if (/tgpsc|తెలంగాణ|హైదరాబాద్|telangana|hyderabad/.test(t)) return "తెలంగాణ";
-  if (/appsc|ఆంధ్రప్రదేశ్|అమరావతి|andhra|amaravati/.test(t)) return "ఆంధ్రప్రదేశ్";
+  var t = ((item && item.title) || "") + " " + ((item && item.summary) || "");
+  var tl = t.toLowerCase();
+  if (/ఇస్రో|డీఆర్డీఓ|ఉపగ్రహ|క్వాంటమ్|క్వాంటం|క్షిపణ|అంతరిక్ష|సాంకేతిక|కృత్రిమ మేధ|isro|drdo|nasa|satellite|missile|rocket|pslv|gslv|gaganyaan|chandrayaan|quantum|semiconductor|artificial intelligence|\bai\b|space|supercomputer|biotech|vaccine|cyber/i.test(t)) {
+    return "సైన్స్ & టెక్";
+  }
+  if (/అవార్డు|పురస్కార|నోబెల్|పద్మ|జ్ఞానపీఠ|award|prize|nobel|padma|bharat ratna|jnanpith|sahitya akademi|booker|oscar|grammy|honour|honor/i.test(t)) {
+    return "అవార్డులు";
+  }
+  if (/క్రీడ|క్రికెట్|హాకీ|టెన్నిస్|బ్యాడ్మింటన్|చెస్|ఒలింపిక్|పతక|టైటిల్|ఛాంపియన్|sport|cricket|hockey|tennis|badminton|chess|olympic|medal|title|champion|world cup|asia cup|fifa|grand slam/i.test(t)) {
+    return "క్రీడలు";
+  }
+  if (/ఆర్థిక|ఆర్బీఐ|సెబీ|జీడీపీ|జీఎస్టీ|బడ్జెట్|ద్రవ్యోల్బణ|బ్యాంక్|economy|economic|rbi|sebi|gdp|gst|budget|inflation|repo rate|bank|fiscal|export|import|rupee|imf|world bank/i.test(t)) {
+    return "ఆర్థికం";
+  }
+  if (/పర్యావరణ|వాతావరణ|రామ్‌సర్|రామ్|పులుల|అభయారణ్య|జాతీయ ఉద్యాన|ఉద్యాన|జీవవైవిధ్య|తుఫాను|భూకంప|environment|climate|ramsar|tiger reserve|wildlife|national park|biodiversity|pollution|forest|cyclone|earthquake|river|glacier|cop\d/i.test(t)) {
+    return "పర్యావరణం & భౌగోళికం";
+  }
+  if (/రాజ్యాంగ|సుప్రీంకోర్టు|హైకోర్టు|పార్లమెంట్|బిల్లు|చట్టం|సవరణ|గవర్నర్|ఎన్నికల కమిషన్|constitution|supreme court|high court|parliament|ordinance|amendment|governor|election commission/i.test(t)) {
+    return "రాజ్యాంగం & పాలన";
+  }
+  if (/నోటిఫికేషన్|డీఎస్సీ|టెట్|ఉద్యోగ|పోస్టుల|భర్తీ|dsc|tet|notification|recruitment|vacancy|exam date|hall ticket/i.test(t)) {
+    return "విద్య & ఉద్యోగాలు";
+  }
+  if (/tgpsc|తెలంగాణ|హైదరాబాద్|telangana|hyderabad/.test(tl)) return "తెలంగాణ";
+  if (/appsc|ఆంధ్రప్రదేశ్|అమరావతి|andhra|amaravati/.test(tl)) return "ఆంధ్రప్రదేశ్";
   if (item && VALID_CATS.indexOf(item.category) >= 0) return item.category;
-  if (/brics|బ్రిక్స్|g20|జీ20|united nations|imf|who/.test(t)) return "అంతర్జాతీయం";
-  if (/ఇస్రో|isro|గగన్|క్వాంటం|quantum|drdo|డీఆర్డీఓ|ఉపగ్రహం|satellite|క్షిపణి|missile|\bai\b|technology|research/.test(t)) return "సైన్స్ & టెక్";
-  if (/ఆర్బీఐ|rbi|జీఎస్టీ|gst|బ్యాంక్|sebi|సెబీ/.test(t)) return "ఆర్థికం";
-  if (/ఆసియా కప్|asia cup|క్రికెట్|పతకం/.test(t)) return "క్రీడలు";
-  if (/అవార్డు|పురస్కారం|శాంతి బహుమతి|award|prize|nobel|padma/.test(t)) return "అవార్డులు";
+  if (/brics|బ్రిక్స్|g20|జీ20|united nations|imf|who/.test(tl)) return "అంతర్జాతీయం";
   return "జాతీయం";
 }
 
@@ -324,37 +350,51 @@ function getAllNews() {
   }).map(function (item) {
     var cat = autoFixCategory(item);
     var body = String(item.title).replace(/^(?:[^:]{2,35}:\s*)+/, "").trim();
+    var catEn = BADGE_EN_MAP[cat] || cat;
+    var src = String(item.summary || "").replace(/^(మూలం|Source):\s*/i, "").trim();
+    var isEn = appLang === "en";
+
+    var defaultQ = isEn
+      ? ("[" + catEn + "] Which key development was reported regarding: \"" + body + "\"?")
+      : ("[" + cat + "] ఇటీవల వార్తల్లో నిలిచిన \"" + body + "\" అంశంలోని ప్రధాన పరీక్షా బిట్ ఏమిటి?");
+    var defaultA = isEn
+      ? (body + (src ? " (Source: " + src + ")" : ""))
+      : (body + (src ? " (మూలం: " + src + ")" : ""));
+
+    var useDynamicQA = !(item && item.id && item.id < 2026122490);
     return Object.assign({}, item, {
       category: cat,
       title: normalizeExamPrefix(item.title, cat),
-      examQ: item.examQ || (appLang === "en"
-        ? ("Key update: " + body + " — Which category covers this?")
-        : ("'" + body + "' ఏ విభాగానికి చెందిన కరెంట్ అఫైర్స్ అంశం?")),
-      examA: item.examA || (cat + " — " + body)
+      examQ: useDynamicQA ? defaultQ : (item.examQ || defaultQ),
+      examA: useDynamicQA ? defaultA : (item.examA || defaultA)
     });
   });
 }
+
 var themeToggleBtn = document.getElementById("theme-toggle");
-var fontDecBtn = document.getElementById("font-dec");
-var fontIncBtn = document.getElementById("font-inc");
 var pdfBtn = document.getElementById("pdf-btn");
-var newsSection = document.getElementById("news-section");
-var quizSection = document.getElementById("quiz-section");
-var addSection = document.getElementById("add-section");
 var newsList = document.getElementById("news-list");
 var filtersEl = document.getElementById("category-filters");
 var searchInput = document.getElementById("search-input");
 var bmCount = document.getElementById("bm-count");
 var quizList = document.getElementById("quiz-list");
-var scoreEl = document.getElementById("score");
-var totalQEl = document.getElementById("total-q");
 
 function saveBookmarks() {
   try { localStorage.setItem("te_ca_bookmarks", JSON.stringify(bookmarks)); } catch (e) {}
   if (bmCount) bmCount.textContent = bookmarks.length;
 }
 
-function renderNews() {
+function syncBookmarksWithAvailable() {
+  var allIds = EXAM_QA_ONLY.concat(customNews).map(function (it) { return it && it.id; });
+  var valid = bookmarks.filter(function (id) { return allIds.indexOf(id) >= 0; });
+  if (valid.length !== bookmarks.length) {
+    bookmarks = valid;
+    saveBookmarks();
+    updateLangUI();
+  }
+}
+
+function renderNewsCards() {
   if (!newsList) return;
   var q = searchInput ? searchInput.value.trim().toLowerCase() : "";
   var items = getAllNews().filter(function (item) {
@@ -452,18 +492,78 @@ function renderNews() {
   });
 }
 
-var feed = document.createElement("script");
-feed.src = "./daily-feed.js?t=" + Date.now();
-feed.onload = function () {
-  if (Array.isArray(window.LOCAL_DAILY_NEWS)) customNews = window.LOCAL_DAILY_NEWS;
-  if (Array.isArray(window.LOCAL_DAILY_QUIZ)) customQuiz = window.LOCAL_DAILY_QUIZ;
-  if (typeof updateTabLabels === "function") updateTabLabels();
-  if (typeof renderFilters === "function") renderFilters();
-  renderNews();
-  if (activeTab === "quiz" && typeof renderQuiz === "function") renderQuiz();
-};
-document.body.appendChild(feed);
+function renderNews() {
+  if (activeTab === "bookmarks") {
+    syncBookmarksWithAvailable();
+    if (!newsList) return;
+    var savedItems = EXAM_QA_ONLY.concat(customNews).filter(function (it) {
+      return it && bookmarks.indexOf(it.id) >= 0;
+    });
+    if (savedItems.length > 0) {
+      var prevLang = appLang;
+      var savedLang = savedItems.at(0).lang;
+      if (savedLang && savedLang !== appLang) {
+        appLang = savedLang;
+        renderNewsCards();
+        appLang = prevLang;
+        return;
+      }
+    }
+  }
+  renderNewsCards();
+}
+
+function renderExtraFilters() {
+  if (!filtersEl || !filtersEl.parentNode) return;
+  var bar = document.getElementById("extra-filters-bar");
+  if (!bar) {
+    bar = document.createElement("div");
+    bar.id = "extra-filters-bar";
+    bar.style.cssText = "display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px;";
+    filtersEl.parentNode.insertBefore(bar, filtersEl);
+  }
+  bar.innerHTML = "";
+
+  var isEn = appLang === "en";
+  var dateOptions = [
+    ["all", isEn ? "All Dates" : "అన్ని తేదీలు"],
+    ["today", isEn ? "Today" : "ఈరోజు"],
+    ["yesterday", isEn ? "Yesterday" : "నిన్న"]
+  ];
+
+  dateOptions.forEach(function (pair) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "filter-btn" + (activeDateFilter === pair.at(0) ? " active" : "");
+    btn.textContent = pair.at(1);
+    btn.onclick = function () {
+      activeDateFilter = pair.at(0);
+      renderExtraFilters();
+      renderNews();
+    };
+    bar.appendChild(btn);
+  });
+
+  var select = document.createElement("select");
+  select.id = "paper-filter-select";
+  select.className = "filter-btn";
+  select.style.cssText = "margin-left:auto;min-width:165px;";
+  ALL_PAPERS.forEach(function (p) {
+    var opt = document.createElement("option");
+    opt.value = p.at(0);
+    opt.textContent = isEn ? p.at(2) : p.at(1);
+    if (activePaper === p.at(0)) opt.selected = true;
+    select.appendChild(opt);
+  });
+  select.onchange = function () {
+    activePaper = select.value;
+    renderNews();
+  };
+  bar.appendChild(select);
+}
+
 function renderFilters() {
+  renderExtraFilters();
   if (!filtersEl) return;
   var cats = ["అన్నీ"].concat(VALID_CATS);
   filtersEl.innerHTML = "";
@@ -484,10 +584,22 @@ function renderFilters() {
   });
 }
 
+function updateSplitLangButtons() {
+  var teBtn = document.getElementById("btn-lang-te");
+  var enBtn = document.getElementById("btn-lang-en");
+  if (!teBtn || !enBtn) return;
+
+  var activeStyle = "background:#ffffff;color:#1d4ed8;font-weight:700;border:2px solid #ffffff;";
+  var idleStyle = "background:rgba(255,255,255,0.16);color:#ffffff;font-weight:600;border:1px solid rgba(255,255,255,0.55);";
+
+  teBtn.style.cssText = appLang === "te" ? activeStyle : idleStyle;
+  enBtn.style.cssText = appLang === "en" ? activeStyle : idleStyle;
+}
+
 function updateLangUI() {
   var isEn = appLang === "en";
   var lBtn = document.getElementById("lang-toggle-btn");
-  if (lBtn) lBtn.textContent = isEn ? "తెలుగు" : "English";
+  if (lBtn) lBtn.style.display = "none";
 
   if (themeToggleBtn) {
     themeToggleBtn.textContent = isEn
@@ -512,502 +624,19 @@ function updateLangUI() {
     } else if (k === "quiz") b.textContent = isEn ? "MCQ Quiz" : "MCQ క్విజ్";
     else if (k === "add") b.textContent = isEn ? "+ Add News" : "+ వార్త చేర్చు";
   });
+
+  updateSplitLangButtons();
 }
 
-(function initLangAndFilters() {
-  var controls = document.querySelector(".header-controls");
-  if (controls && !document.getElementById("lang-toggle-btn")) {
-    var btn = document.createElement("button");
-    btn.type = "button";
-    btn.id = "lang-toggle-btn";
-    btn.className = "ctrl-btn";
-    controls.insertBefore(btn, controls.firstChild);
-    btn.onclick = function () {
-      appLang = appLang === "te" ? "en" : "te";
-      try { localStorage.setItem("te_ca_lang", appLang); } catch (e) {}
-      updateLangUI();
-      renderFilters();
-      renderNews();
-      if (activeTab === "quiz" && typeof renderQuiz === "function") renderQuiz();
-    };
-  }
-  updateLangUI();
-  renderFilters();
-  renderNews();
-})();
-function renderExtraFilters() {
-  if (!filtersEl || !filtersEl.parentNode) return;
-  var bar = document.getElementById("extra-filters-bar");
-  if (!bar) {
-    bar = document.createElement("div");
-    bar.id = "extra-filters-bar";
-    bar.style.cssText = "display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px;";
-    filtersEl.parentNode.insertBefore(bar, filtersEl);
-  }
-  bar.innerHTML = "";
-
-  var isEn = appLang === "en";
-  var dateOptions = [
-    ["all", isEn ? "All Dates" : "అన్ని తేదీలు"],
-    ["today", isEn ? "Today" : "ఈరోజు"],
-    ["yesterday", isEn ? "Yesterday" : "నిన్న"]
-  ];
-
-  dateOptions.forEach(function (pair) {
-    var btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "filter-btn" + (activeDateFilter === pair[0] ? " active" : "");
-    btn.textContent = pair[1];
-    btn.onclick = function () {
-      activeDateFilter = pair[0];
-      renderExtraFilters();
-      renderNews();
-    };
-    bar.appendChild(btn);
-  });
-
-  var select = document.createElement("select");
-  select.id = "paper-filter-select";
-  select.className = "filter-btn";
-  select.style.cssText = "margin-left:auto;min-width:165px;";
-  ALL_PAPERS.forEach(function (p) {
-    var opt = document.createElement("option");
-    opt.value = p[0];
-    opt.textContent = isEn ? p[2] : p[1];
-    if (activePaper === p[0]) opt.selected = true;
-    select.appendChild(opt);
-  });
-  select.onchange = function () {
-    activePaper = select.value;
-    renderNews();
-  };
-  bar.appendChild(select);
-}
-
-var _prevRenderFilters = renderFilters;
-renderFilters = function () {
-  renderExtraFilters();
-  _prevRenderFilters();
-};
-
-renderFilters();
-renderNews();
-
-
-function buildAutoMcqList() {
-  var items = getAllNews().slice(0, 10);
-  var allCats = VALID_CATS.slice();
-  return items.map(function (item, idx) {
-    var isEn = appLang === "en";
-    var correctCat = isEn ? (BADGE_EN_MAP[item.category] || item.category) : item.category;
-    var pool = allCats
-      .filter(function (c) { return c !== item.category; })
-      .map(function (c) { return isEn ? (BADGE_EN_MAP[c] || c) : c; });
-    var distractors = pool.slice(idx % 3, (idx % 3) + 3);
-    var options = [correctCat].concat(distractors);
-    var shift = idx % options.length;
-    var rotated = options.slice(shift).concat(options.slice(0, shift));
-    var answerIndex = rotated.indexOf(correctCat);
-    return {
-      q: item.examQ || item.title,
-      options: rotated,
-      answer: answerIndex,
-      explanation: item.examA || item.summary || ""
-    };
-  });
-}
-
-function renderAutoQuiz() {
-  if (!quizList) return;
-  var isEn = appLang === "en";
-  var list = buildAutoMcqList();
-  answered = {};
-  score = 0;
-  if (scoreEl) scoreEl.textContent = "0";
-  if (totalQEl) totalQEl.textContent = String(list.length);
-  quizList.innerHTML = "";
-
-  list.forEach(function (qItem, qi) {
-    var card = document.createElement("div");
-    card.className = "card";
-    var h3 = document.createElement("h3");
-    h3.textContent = (qi + 1) + ". " + qItem.q;
-    card.appendChild(h3);
-
-    var exp = document.createElement("p");
-    exp.style.display = "none";
-    exp.style.marginTop = "8px";
-    exp.style.fontWeight = "600";
-    exp.textContent = (isEn ? "Answer: " : "జవాబు: ") + qItem.explanation;
-
-    qItem.options.forEach(function (optText, oi) {
-      var ob = document.createElement("button");
-      ob.type = "button";
-      ob.className = "option-btn";
-      ob.style.cssText = "display:block;width:100%;text-align:left;margin-top:6px;padding:8px 10px;border-radius:8px;border:1px solid #cbd5e1;cursor:pointer;";
-      ob.textContent = optText;
-      ob.onclick = function () {
-        if (answered[qi]) return;
-        answered[qi] = true;
-        if (oi === qItem.answer) {
-          score++;
-          ob.style.background = "#dcfce7";
-          ob.style.borderColor = "#16a34a";
-        } else {
-          ob.style.background = "#fee2e2";
-          ob.style.borderColor = "#dc2626";
-        }
-        if (scoreEl) scoreEl.textContent = String(score);
-        exp.style.display = "block";
-      };
-      card.appendChild(ob);
-    });
-
-    card.appendChild(exp);
-    quizList.appendChild(card);
-  });
-}
-
-renderQuiz = renderAutoQuiz;
-
-var resetQuizBtn = document.getElementById("reset-quiz");
-if (resetQuizBtn) {
-  resetQuizBtn.onclick = function () {
-    renderAutoQuiz();
-  };
-}
-
-if (pdfBtn) {
-  pdfBtn.onclick = function () {
-    var isEn = appLang === "en";
-    var dateLabel = activeDateFilter === "today"
-      ? (isEn ? "Today" : "ఈరోజు")
-      : (activeDateFilter === "yesterday" ? (isEn ? "Yesterday" : "నిన్న") : (isEn ? "All Dates" : "అన్ని తేదీలు"));
-    var paperObj = ALL_PAPERS.find(function (p) { return p[0] === activePaper; });
-    var paperLabel = paperObj ? (isEn ? paperObj[2] : paperObj[1]) : (isEn ? "All Papers" : "అన్ని పత్రికలు");
-
-    var banner = document.getElementById("pdf-filter-banner");
-    if (!banner && newsList && newsList.parentNode) {
-      banner = document.createElement("div");
-      banner.id = "pdf-filter-banner";
-      banner.style.cssText = "padding:8px 12px;margin-bottom:10px;border-radius:8px;background:#eff6ff;color:#1e3a8a;font-weight:700;border:1px solid #bfdbfe;";
-      newsList.parentNode.insertBefore(banner, newsList);
-    }
-    if (banner) {
-      banner.textContent = (isEn ? "Date: " : "తేదీ: ") + dateLabel + " | " + (isEn ? "Paper: " : "పత్రిక: ") + paperLabel;
-    }
-    window.print();
-  };
-}
-
-if (activeTab === "quiz") renderAutoQuiz();
-buildAutoMcqList = function () {
-  var items = getAllNews().slice(0, 10);
-  var allAnswers = items.map(function (it) {
-    return String(it.examA || it.category || "").trim();
-  }).filter(Boolean);
-
-  return items.map(function (item, idx) {
-    var correctAns = String(item.examA || item.category || "").trim();
-    var uniqueOthers = [];
-    allAnswers.forEach(function (ans) {
-      if (ans !== correctAns && uniqueOthers.indexOf(ans) === -1) {
-        uniqueOthers.push(ans);
-      }
-    });
-    var distractors = [];
-    for (var i = 0; i < 3; i++) {
-      if (uniqueOthers.length > 0) {
-        distractors.push(uniqueOthers[(idx + i) % uniqueOthers.length]);
-      }
-    }
-    var options = [correctAns].concat(distractors);
-    var shift = idx % options.length;
-    var rotated = options.slice(shift).concat(options.slice(0, shift));
-    return {
-      q: item.examQ || item.title,
-      options: rotated,
-      answer: rotated.indexOf(correctAns),
-      explanation: correctAns
-    };
-  });
-};
-
-if (activeTab === "quiz") renderAutoQuiz();
-var _origRenderAutoQuiz = renderAutoQuiz;
-renderAutoQuiz = function () {
-  _origRenderAutoQuiz();
-  if (!quizList) return;
-  var isEn = appLang === "en";
-  var total = quizList.querySelectorAll(".card").length;
-  if (total === 0) return;
-
-  var summaryCard = document.createElement("div");
-  summaryCard.id = "quiz-summary-card";
-  summaryCard.className = "card";
-  summaryCard.style.cssText = "display:none;margin-top:12px;text-align:center;background:#eff6ff;color:#0f172a;border:1px solid #bfdbfe;";
-
-  var msg = document.createElement("h3");
-  msg.id = "quiz-summary-text";
-  summaryCard.appendChild(msg);
-
-  var retryBtn = document.createElement("button");
-  retryBtn.type = "button";
-  retryBtn.className = "filter-btn active";
-  retryBtn.style.marginTop = "8px";
-  retryBtn.textContent = isEn ? "Try Again" : "మళ్లీ ప్రయత్నించండి";
-  retryBtn.onclick = function () {
-    renderAutoQuiz();
-  };
-  summaryCard.appendChild(retryBtn);
-  quizList.appendChild(summaryCard);
-
-  quizList.addEventListener("click", function (ev) {
-    if (!ev.target || !ev.target.classList.contains("option-btn")) return;
-    if (Object.keys(answered).length >= total) {
-      msg.textContent = isEn
-        ? ("Final Score: " + score + " / " + total)
-        : ("మొత్తం స్కోరు: " + score + " / " + total);
-      summaryCard.style.display = "block";
-    }
-  });
-};
-
-if (pdfBtn) {
-  pdfBtn.onclick = function () {
-    var isEn = appLang === "en";
-    var scopeLabel = activeTab === "bookmarks"
-      ? (isEn ? "Bookmarked News Only (" + bookmarks.length + ")" : "బుక్‌మార్క్ చేసిన వార్తలు మాత్రమే (" + bookmarks.length + ")")
-      : (isEn ? "Filtered News" : "ఎంపిక చేసిన వార్తలు");
-    var dateLabel = activeDateFilter === "today"
-      ? (isEn ? "Today" : "ఈరోజు")
-      : (activeDateFilter === "yesterday" ? (isEn ? "Yesterday" : "నిన్న") : (isEn ? "All Dates" : "అన్ని తేదీలు"));
-    var paperObj = ALL_PAPERS.find(function (p) { return p[0] === activePaper; });
-    var paperLabel = paperObj ? (isEn ? paperObj[2] : paperObj[1]) : (isEn ? "All Papers" : "అన్ని పత్రికలు");
-
-    var banner = document.getElementById("pdf-filter-banner");
-    if (!banner && newsList && newsList.parentNode) {
-      banner = document.createElement("div");
-      banner.id = "pdf-filter-banner";
-      banner.style.cssText = "padding:8px 12px;margin-bottom:10px;border-radius:8px;background:#eff6ff;color:#1e3a8a;font-weight:700;border:1px solid #bfdbfe;";
-      newsList.parentNode.insertBefore(banner, newsList);
-    }
-    if (banner) {
-      banner.textContent = scopeLabel + " | " + (isEn ? "Date: " : "తేదీ: ") + dateLabel + " | " + (isEn ? "Paper: " : "పత్రిక: ") + paperLabel;
-    }
-    window.print();
-  };
-}
-
-if (activeTab === "quiz") renderAutoQuiz();
-BADGE_EN_MAP["విద్య & ఉద్యోగాలు"] = "Education & Jobs";
-if (VALID_CATS.indexOf("విద్య & ఉద్యోగాలు") === -1) {
-  VALID_CATS.push("విద్య & ఉద్యోగాలు");
-}
-
-var _origAutoFixCat = autoFixCategory;
-autoFixCategory = function (item) {
-  var t = ((item && item.title) || "") + " " + ((item && item.summary) || "");
-  if (/నోటిఫికేషన్|డీఎస్సీ|టెట్|ఉద్యోగ|పోస్టుల|భర్తీ|dsc|tet|notification|recruitment|vacancy|exam date|hall ticket/i.test(t)) {
-    return "విద్య & ఉద్యోగాలు";
-  }
-  return _origAutoFixCat(item);
-};
-
-renderFilters();
-renderNews();
-BADGE_EN_MAP["పర్యావరణం & భౌగోళికం"] = "Environment & Geography";
-BADGE_EN_MAP["రాజ్యాంగం & పాలన"] = "Polity & Governance";
-
-["పర్యావరణం & భౌగోళికం", "రాజ్యాంగం & పాలన"].forEach(function (c) {
-  if (VALID_CATS.indexOf(c) === -1) VALID_CATS.push(c);
-});
-
-var _prevAutoFixCat2 = autoFixCategory;
-autoFixCategory = function (item) {
-  var t = ((item && item.title) || "") + " " + ((item && item.summary) || "");
-  if (/పర్యావరణ|వాతావరణ|రామ్‌సర్|పులుల|అభయారణ్య|జాతీయ ఉద్యాన|తుఫాను|భూకంప|environment|climate|ramsar|tiger reserve|wildlife|national park|cyclone|cop\d/i.test(t)) {
-    return "పర్యావరణం & భౌగోళికం";
-  }
-  if (/రాజ్యాంగ|సుప్రీంకోర్టు|హైకోర్టు|పార్లమెంట్|బిల్లు|చట్టం|సవరణ|గవర్నర్|ఎన్నికల కమిషన్|constitution|supreme court|high court|parliament|ordinance|amendment|governor|election commission/i.test(t)) {
-    return "రాజ్యాంగం & పాలన";
-  }
-  return _prevAutoFixCat2(item);
-};
-
-renderFilters();
-renderNews();
-var _prevGetAllNews = getAllNews;
-getAllNews = function () {
-  return _prevGetAllNews().map(function (item) {
-    if (item && item.id && item.id < 2026122490) return item;
-    var body = String((item && item.title) || "").replace(/^(?:[^:]{2,35}:\s*)+/, "").trim();
-    if (!body) return item;
-    var cat = item.category || "జాతీయం";
-    var catEn = BADGE_EN_MAP[cat] || cat;
-    var src = String(item.summary || "").replace(/^(మూలం|Source):\s*/i, "").trim();
-    var isEn = appLang === "en";
-
-    var qText = isEn
-      ? ("[" + catEn + "] Which key development was reported regarding: \"" + body + "\"?")
-      : ("[" + cat + "] ఇటీవల వార్తల్లో నిలిచిన \"" + body + "\" అంశంలోని ప్రధాన పరీక్షా బిట్ ఏమిటి?");
-    var aText = isEn
-      ? (body + (src ? " (Source: " + src + ")" : ""))
-      : (body + (src ? " (మూలం: " + src + ")" : ""));
-
-    return Object.assign({}, item, {
-      examQ: qText,
-      examA: aText
-    });
-  });
-};
-
-renderNews();
-if (activeTab === "quiz" && typeof renderQuiz === "function") renderQuiz();
-function switchAppTab(tabName) {
-  activeTab = tabName || "news";
-  document.querySelectorAll(".tab-btn").forEach(function (b) {
-    b.classList.toggle("active", b.dataset.tab === activeTab);
-  });
-
-  if (newsSection) newsSection.style.display = (activeTab === "news" || activeTab === "bookmarks") ? "" : "none";
-  if (quizSection) quizSection.style.display = (activeTab === "quiz") ? "" : "none";
-  if (addSection) addSection.style.display = (activeTab === "add") ? "" : "none";
-
-  if (activeTab === "news" || activeTab === "bookmarks") {
-    renderFilters();
-    renderNews();
-  } else if (activeTab === "quiz") {
-    if (typeof renderQuiz === "function") renderQuiz();
-  }
-}
-
-document.addEventListener("click", function (ev) {
-  var btn = ev.target && ev.target.closest ? ev.target.closest(".tab-btn") : null;
-  if (!btn) return;
-  var targetTab = btn.getAttribute("data-tab") || "news";
-  switchAppTab(targetTab);
-});
-
-switchAppTab(activeTab || "news");
 function setAppLanguage(lang) {
   appLang = lang === "en" ? "en" : "te";
   try { localStorage.setItem("te_ca_lang", appLang); } catch (e) {}
   updateLangUI();
   renderFilters();
   renderNews();
-  if (activeTab === "quiz" && typeof renderQuiz === "function") renderQuiz();
+  if (activeTab === "quiz") openQuizPanel();
 }
 
-function updateSplitLangButtons() {
-  var teBtn = document.getElementById("btn-lang-te");
-  var enBtn = document.getElementById("btn-lang-en");
-  if (!teBtn || !enBtn) return;
-
-  var activeStyle = "background:#ffffff;color:#1d4ed8;font-weight:700;border:2px solid #ffffff;";
-  var idleStyle = "background:rgba(255,255,255,0.16);color:#ffffff;font-weight:600;border:1px solid rgba(255,255,255,0.55);";
-
-  teBtn.style.cssText = appLang === "te" ? activeStyle : idleStyle;
-  enBtn.style.cssText = appLang === "en" ? activeStyle : idleStyle;
-}
-
-var _prevUpdateLangUI = updateLangUI;
-updateLangUI = function () {
-  _prevUpdateLangUI();
-  var singleBtn = document.getElementById("lang-toggle-btn");
-  if (singleBtn) singleBtn.style.display = "none";
-  updateSplitLangButtons();
-};
-
-(function mountSplitLangButtons() {
-  var controls = document.querySelector(".header-controls");
-  if (!controls) return;
-  var singleBtn = document.getElementById("lang-toggle-btn");
-  if (singleBtn) singleBtn.style.display = "none";
-
-  if (!document.getElementById("btn-lang-te")) {
-    var teBtn = document.createElement("button");
-    teBtn.type = "button";
-    teBtn.id = "btn-lang-te";
-    teBtn.className = "ctrl-btn";
-    teBtn.textContent = "తెలుగు";
-    teBtn.onclick = function () { setAppLanguage("te"); };
-    controls.insertBefore(teBtn, controls.firstChild);
-  }
-
-  if (!document.getElementById("btn-lang-en")) {
-    var enBtn = document.createElement("button");
-    enBtn.type = "button";
-    enBtn.id = "btn-lang-en";
-    enBtn.className = "ctrl-btn";
-    enBtn.textContent = "English";
-    enBtn.onclick = function () { setAppLanguage("en"); };
-    var teRef = document.getElementById("btn-lang-te");
-    controls.insertBefore(enBtn, teRef ? teRef.nextSibling : controls.firstChild);
-  }
-
-  updateSplitLangButtons();
-})();
-function syncBookmarksWithAvailable() {
-  var allIds = EXAM_QA_ONLY.concat(customNews).map(function (it) { return it && it.id; });
-  var valid = bookmarks.filter(function (id) { return allIds.indexOf(id) >= 0; });
-  if (valid.length !== bookmarks.length) {
-    bookmarks = valid;
-    saveBookmarks();
-    if (typeof updateLangUI === "function") updateLangUI();
-  }
-}
-
-var _origRenderNewsForBm = renderNews;
-renderNews = function () {
-  if (activeTab === "bookmarks") {
-    syncBookmarksWithAvailable();
-    if (!newsList) return;
-    var savedItems = EXAM_QA_ONLY.concat(customNews).filter(function (it) {
-      return it && bookmarks.indexOf(it.id) >= 0;
-    });
-    if (savedItems.length > 0) {
-      var prevLang = appLang;
-      var savedLang = savedItems[0].lang;
-      if (savedLang && savedLang !== appLang) {
-        appLang = savedLang;
-        _origRenderNewsForBm();
-        appLang = prevLang;
-        return;
-      }
-    }
-  }
-  _origRenderNewsForBm();
-};
-
-syncBookmarksWithAvailable();
-if (activeTab === "bookmarks") renderNews();
-if (typeof enWords === "object" && enWords) {
-  enWords["విద్య & ఉద్యోగాలు"] = "Education & Jobs";
-  enWords["పర్యావరణం & భౌగోళికం"] = "Environment & Geography";
-  enWords["రాజ్యాంగం & పాలన"] = "Polity & Governance";
-}
-var dupToggle = document.getElementById("lang-toggle-btn");
-if (dupToggle) dupToggle.style.display = "none";
-function applyThemeState() {
-  document.body.classList.toggle("dark", isDark);
-  document.documentElement.classList.toggle("dark", isDark);
-  if (typeof updateLangUI === "function") updateLangUI();
-}
-
-(function bindDarkModeButton() {
-  var btn = document.getElementById("theme-toggle");
-  if (!btn) return;
-  themeToggleBtn = btn;
-  btn.onclick = function () {
-    isDark = !isDark;
-    try { localStorage.setItem("te_ca_dark", isDark ? "1" : "0"); } catch (e) {}
-    applyThemeState();
-    renderNews();
-    if (activeTab === "quiz" && typeof renderQuiz === "function") renderQuiz();
-  };
-  applyThemeState();
-})();
 function setThemeDirect(dark) {
   isDark = !!dark;
   document.documentElement.classList.toggle("dark", isDark);
@@ -1027,39 +656,35 @@ function setThemeDirect(dark) {
   });
 }
 
-document.addEventListener("click", function (ev) {
-  var btn = ev.target && ev.target.closest ? ev.target.closest("button") : null;
-  if (!btn) return;
-  var txt = (btn.textContent || "").trim();
-  if (/^(Dark Mode|Light Mode|డార్క్ మోడ్|లైట్ మోడ్)$/i.test(txt)) {
-    ev.preventDefault();
-    ev.stopImmediatePropagation();
-    setThemeDirect(!isDark);
-    return;
-  }
-  if (btn.classList.contains("tab-btn") && btn.getAttribute("data-tab") === "add") {
-    setTimeout(function () {
-      var addEl = document.getElementById("add-section") || document.querySelector("[data-section='add']");
-      if (addEl) {
-        addEl.hidden = false;
-        addEl.classList.remove("hidden");
-        addEl.style.display = "block";
-      }
-      document.querySelectorAll("main section, .tab-panel").forEach(function (sec) {
-        if (sec.querySelector("form") || /JSON|Export|Import/i.test(sec.textContent || "")) {
-          sec.hidden = false;
-          sec.classList.remove("hidden");
-          sec.style.display = "block";
-        }
-      });
-    }, 0);
-  }
-}, true);
+if (pdfBtn) {
+  pdfBtn.onclick = function () {
+    var isEn = appLang === "en";
+    var scopeLabel = activeTab === "bookmarks"
+      ? (isEn ? "Bookmarked News Only (" + bookmarks.length + ")" : "బుక్‌మార్క్ చేసిన వార్తలు మాత్రమే (" + bookmarks.length + ")")
+      : (isEn ? "Filtered News" : "ఎంపిక చేసిన వార్తలు");
+    var dateLabel = activeDateFilter === "today"
+      ? (isEn ? "Today" : "ఈరోజు")
+      : (activeDateFilter === "yesterday" ? (isEn ? "Yesterday" : "నిన్న") : (isEn ? "All Dates" : "అన్ని తేదీలు"));
+    var paperObj = ALL_PAPERS.find(function (p) { return p.at(0) === activePaper; });
+    var paperLabel = paperObj ? (isEn ? paperObj.at(2) : paperObj.at(1)) : (isEn ? "All Papers" : "అన్ని పత్రికలు");
 
-setThemeDirect(isDark);
+    var banner = document.getElementById("pdf-filter-banner");
+    if (!banner && newsList && newsList.parentNode) {
+      banner = document.createElement("div");
+      banner.id = "pdf-filter-banner";
+      banner.style.cssText = "padding:8px 12px;margin-bottom:10px;border-radius:8px;background:#eff6ff;color:#1e3a8a;font-weight:700;border:1px solid #bfdbfe;";
+      newsList.parentNode.insertBefore(banner, newsList);
+    }
+    if (banner) {
+      banner.textContent = scopeLabel + " | " + (isEn ? "Date: " : "తేదీ: ") + dateLabel + " | " + (isEn ? "Paper: " : "పత్రిక: ") + paperLabel;
+    }
+    window.print();
+  };
+}
+
 function getGuaranteedQuizItems() {
   var isEn = appLang === "en";
-  var pool = [];
+  var pool = new Array();
   if (Array.isArray(window.LOCAL_DAILY_NEWS)) pool = pool.concat(window.LOCAL_DAILY_NEWS);
   if (typeof customNews !== "undefined" && Array.isArray(customNews)) pool = pool.concat(customNews);
   if (typeof EXAM_QA_ONLY !== "undefined" && Array.isArray(EXAM_QA_ONLY)) pool = pool.concat(EXAM_QA_ONLY);
@@ -1073,22 +698,6 @@ function getGuaranteedQuizItems() {
     return true;
   }).slice(0, 10);
 
-  if (items.length === 0 && Array.isArray(window.LOCAL_DAILY_QUIZ)) {
-    return window.LOCAL_DAILY_QUIZ.slice(0, 10).map(function (qObj, idx) {
-      var cats = ["తెలంగాణ", "ఆంధ్రప్రదేశ్", "జాతీయం", "ఆర్థికం"];
-      var ans = String(qObj.answer || qObj.category || "జాతీయం");
-      var opts = [ans].concat(cats.filter(function (c) { return c !== ans; }).slice(0, 3));
-      var shift = idx % opts.length;
-      var rot = opts.slice(shift).concat(opts.slice(0, shift));
-      return {
-        q: String(qObj.q || ""),
-        options: rot,
-        answer: rot.indexOf(ans),
-        explanation: ans
-      };
-    });
-  }
-
   var allAnswers = items.map(function (it) {
     return String(it.examA || it.category || "జాతీయం").trim();
   });
@@ -1096,14 +705,19 @@ function getGuaranteedQuizItems() {
   return items.map(function (it, idx) {
     var body = String(it.title || "").replace(/^(?:[^:]{2,35}:\s*)+/, "").trim();
     var correct = String(it.examA || it.category || "జాతీయం").trim();
-    var others = [];
+    var others = new Array();
     allAnswers.forEach(function (a) {
       if (a && a !== correct && others.indexOf(a) === -1) others.push(a);
     });
-    ["తెలంగాణ", "ఆంధ్రప్రదేశ్", "జాతీయం", "ఆర్థికం"].forEach(function (fallback) {
-      if (fallback !== correct && others.indexOf(fallback) === -1) others.push(fallback);
+    ["తెలంగాణ", "ఆంధ్రప్రదేశ్", "జాతీయం", "ఆర్థికం"].forEach(function (fb) {
+      if (fb !== correct && others.indexOf(fb) === -1) others.push(fb);
     });
-    var opts = [correct, others[idx % others.length], others[(idx + 1) % others.length], others[(idx + 2) % others.length]];
+    var opts = [
+      correct,
+      others.at(idx % others.length),
+      others.at((idx + 1) % others.length),
+      others.at((idx + 2) % others.length)
+    ];
     var shift = idx % opts.length;
     var rot = opts.slice(shift).concat(opts.slice(0, shift));
     return {
@@ -1116,12 +730,17 @@ function getGuaranteedQuizItems() {
 }
 
 function renderGuaranteedQuiz() {
-  var box = document.getElementById("quiz-list") || (typeof quizList !== "undefined" ? quizList : null);
+  var quizSec = document.getElementById("quiz-section");
+  if (!quizSec) {
+    quizSec = document.createElement("section");
+    quizSec.id = "quiz-section";
+    (document.querySelector("main") || document.body).appendChild(quizSec);
+  }
+  var box = document.getElementById("quiz-list");
   if (!box) {
-    var host = document.getElementById("quiz-section") || document.querySelector("main") || document.body;
     box = document.createElement("div");
     box.id = "quiz-list";
-    host.appendChild(box);
+    quizSec.appendChild(box);
   }
   quizList = box;
   box.hidden = false;
@@ -1138,6 +757,22 @@ function renderGuaranteedQuiz() {
   if (tEl) tEl.textContent = String(list.length);
 
   box.innerHTML = "";
+
+  var summaryCard = document.createElement("div");
+  summaryCard.id = "quiz-summary-card";
+  summaryCard.className = "card";
+  summaryCard.style.cssText = "display:none;margin-top:12px;text-align:center;background:#eff6ff;color:#0f172a;border:1px solid #bfdbfe;";
+  var msg = document.createElement("h3");
+  msg.id = "quiz-summary-text";
+  summaryCard.appendChild(msg);
+  var retryBtn = document.createElement("button");
+  retryBtn.type = "button";
+  retryBtn.className = "filter-btn active";
+  retryBtn.style.marginTop = "8px";
+  retryBtn.textContent = isEn ? "Try Again" : "మళ్లీ ప్రయత్నించండి";
+  retryBtn.onclick = renderGuaranteedQuiz;
+  summaryCard.appendChild(retryBtn);
+
   list.forEach(function (qItem, qi) {
     var card = document.createElement("div");
     card.className = "card";
@@ -1170,6 +805,12 @@ function renderGuaranteedQuiz() {
         }
         if (sEl) sEl.textContent = String(score);
         exp.style.display = "block";
+        if (Object.keys(answered).length >= list.length) {
+          msg.textContent = isEn
+            ? ("Final Score: " + score + " / " + list.length)
+            : ("మొత్తం స్కోరు: " + score + " / " + list.length);
+          summaryCard.style.display = "block";
+        }
       };
       card.appendChild(ob);
     });
@@ -1177,39 +818,316 @@ function renderGuaranteedQuiz() {
     card.appendChild(exp);
     box.appendChild(card);
   });
+
+  box.appendChild(summaryCard);
 }
 
-renderQuiz = renderGuaranteedQuiz;
-renderAutoQuiz = renderGuaranteedQuiz;
-if (activeTab === "quiz") renderGuaranteedQuiz();
-var _prevAutoFixFour = autoFixCategory;
-autoFixCategory = function (item) {
-  var t = ((item && item.title) || "") + " " + ((item && item.summary) || "");
-  if (/\u0C05\u0C35\u0C3E\u0C30\u0C4D\u0C21\u0C41|\u0C2A\u0C41\u0C30\u0C38\u0C4D\u0C15\u0C3E\u0C30|\u0C28\u0C4B\u0C2C\u0C46\u0C32\u0C4D|\u0C2A\u0C26\u0C4D\u0C2E|\u0C1C\u0C4D\u0C1E\u0C3E\u0C28\u0C2A\u0C40\u0C20|award|prize|nobel|padma|bharat ratna|jnanpith|sahitya akademi|booker|oscar|grammy|honour|honor/i.test(t)) {
-    return "\u0C05\u0C35\u0C3E\u0C30\u0C4D\u0C21\u0C41\u0C32\u0C41";
-  }
-  if (/\u0C15\u0C4D\u0C30\u0C40\u0C21|\u0C15\u0C4D\u0C30\u0C3F\u0C15\u0C46\u0C1F\u0C4D|\u0C39\u0C3E\u0C15\u0C40|\u0C1F\u0C46\u0C28\u0C4D\u0C28\u0C3F\u0C38\u0C4D|\u0C2C\u0C4D\u0C2F\u0C3E\u0C21\u0C4D\u0C2E\u0C3F\u0C02\u0C1F\u0C28\u0C4D|\u0C1A\u0C46\u0C38\u0C4D|\u0C12\u0C32\u0C3F\u0C02\u0C2A\u0C3F\u0C15\u0C4D|\u0C2A\u0C24\u0C15|\u0C1F\u0C48\u0C1F\u0C3F\u0C32\u0C4D|\u0C1B\u0C3E\u0C02\u0C2A\u0C3F\u0C2F\u0C28\u0C4D|sport|cricket|hockey|tennis|badminton|chess|olympic|medal|title|champion|world cup|asia cup|fifa|grand slam/i.test(t)) {
-    return "\u0C15\u0C4D\u0C30\u0C40\u0C21\u0C32\u0C41";
-  }
-  if (/\u0C06\u0C30\u0C4D\u0C25\u0C3F\u0C15|\u0C06\u0C30\u0C4D\u0C2C\u0C40\u0C10|\u0C38\u0C46\u0C2C\u0C40|\u0C1C\u0C40\u0C21\u0C40\u0C2A\u0C40|\u0C1C\u0C40\u0C0E\u0C38\u0C4D\u0C1F\u0C40|\u0C2C\u0C21\u0C4D\u0C1C\u0C46\u0C1F\u0C4D|\u0C26\u0C4D\u0C30\u0C35\u0C4D\u0C2F\u0C4B\u0C32\u0C4D\u0C2C\u0C23|\u0C2C\u0C4D\u0C2F\u0C3E\u0C02\u0C15\u0C4D|economy|economic|rbi|sebi|gdp|gst|budget|inflation|repo rate|bank|fiscal|export|import|rupee|imf|world bank/i.test(t)) {
-    return "\u0C06\u0C30\u0C4D\u0C25\u0C3F\u0C15\u0C02";
-  }
-  if (/\u0C2A\u0C30\u0C4D\u0C2F\u0C3E\u0C35\u0C30\u0C23|\u0C35\u0C3E\u0C24\u0C3E\u0C35\u0C30\u0C23|\u0C30\u0C3E\u0C2E\u0C4D|\u0C2A\u0C41\u0C32\u0C41\u0C32|\u0C05\u0C2D\u0C2F\u0C3E\u0C30\u0C23\u0C4D\u0C2F|\u0C09\u0C26\u0C4D\u0C2F\u0C3E\u0C28|\u0C1C\u0C40\u0C35\u0C35\u0C48\u0C35\u0C3F\u0C27\u0C4D\u0C2F|\u0C24\u0C41\u0C2B\u0C3E\u0C28\u0C41|\u0C2D\u0C42\u0C15\u0C02\u0C2A|environment|climate|ramsar|tiger reserve|wildlife|national park|biodiversity|pollution|forest|cyclone|earthquake|river|glacier|cop\d/i.test(t)) {
-    return "\u0C2A\u0C30\u0C4D\u0C2F\u0C3E\u0C35\u0C30\u0C23\u0C02 & \u0C2D\u0C4C\u0C17\u0C4B\u0C33\u0C3F\u0C15\u0C02";
-  }
-  return _prevAutoFixFour(item);
-};
+var renderQuiz = renderGuaranteedQuiz;
+var renderAutoQuiz = renderGuaranteedQuiz;
 
+var resetQuizBtn = document.getElementById("reset-quiz");
+if (resetQuizBtn) resetQuizBtn.onclick = renderGuaranteedQuiz;
+
+function openQuizPanel() {
+  activeTab = "quiz";
+  var newsSec = document.getElementById("news-section");
+  var addSec = document.getElementById("add-section");
+  var quizSec = document.getElementById("quiz-section");
+  if (newsSec) newsSec.style.setProperty("display", "none", "important");
+  if (addSec) addSec.style.setProperty("display", "none", "important");
+  if (!quizSec) {
+    quizSec = document.createElement("section");
+    quizSec.id = "quiz-section";
+    (document.querySelector("main") || document.body).appendChild(quizSec);
+  }
+  quizSec.hidden = false;
+  quizSec.classList.remove("hidden");
+  quizSec.style.setProperty("display", "block", "important");
+  quizSec.style.setProperty("visibility", "visible", "important");
+  renderGuaranteedQuiz();
+}
+
+function openNonQuizPanel(tabName) {
+  activeTab = tabName || "news";
+  var newsSec = document.getElementById("news-section");
+  var addSec = document.getElementById("add-section");
+  var quizSec = document.getElementById("quiz-section");
+  if (quizSec) quizSec.style.setProperty("display", "none", "important");
+  if (activeTab === "add") {
+    if (newsSec) newsSec.style.setProperty("display", "none", "important");
+    if (addSec) {
+      addSec.hidden = false;
+      addSec.classList.remove("hidden");
+      addSec.style.setProperty("display", "block", "important");
+    }
+  } else {
+    if (addSec) addSec.style.setProperty("display", "none", "important");
+    if (newsSec) {
+      newsSec.hidden = false;
+      newsSec.classList.remove("hidden");
+      newsSec.style.setProperty("display", "block", "important");
+    }
+    renderFilters();
+    renderNews();
+  }
+}
+
+document.addEventListener("click", function (ev) {
+  var btn = ev.target && ev.target.closest ? ev.target.closest("button") : null;
+  if (!btn) return;
+  var txt = (btn.textContent || "").trim();
+  if (/^(Dark Mode|Light Mode|డార్క్ మోడ్|లైట్ మోడ్)$/i.test(txt)) {
+    ev.preventDefault();
+    ev.stopImmediatePropagation();
+    setThemeDirect(!isDark);
+    return;
+  }
+  if (btn.classList.contains("tab-btn")) {
+    var tab = btn.getAttribute("data-tab") || "news";
+    ev.preventDefault();
+    ev.stopImmediatePropagation();
+    document.querySelectorAll(".tab-btn").forEach(function (b) {
+      b.classList.toggle("active", b === btn);
+    });
+    if (tab === "quiz") openQuizPanel();
+    else openNonQuizPanel(tab);
+  }
+}, true);
+
+(function mountSplitLangButtons() {
+  var controls = document.querySelector(".header-controls");
+  if (!controls) return;
+  var singleBtn = document.getElementById("lang-toggle-btn");
+  if (singleBtn) singleBtn.style.display = "none";
+  if (!document.getElementById("btn-lang-te")) {
+    var teBtn = document.createElement("button");
+    teBtn.type = "button";
+    teBtn.id = "btn-lang-te";
+    teBtn.className = "ctrl-btn";
+    teBtn.textContent = "తెలుగు";
+    teBtn.onclick = function () { setAppLanguage("te"); };
+    controls.insertBefore(teBtn, controls.firstChild);
+  }
+  if (!document.getElementById("btn-lang-en")) {
+    var enBtn = document.createElement("button");
+    enBtn.type = "button";
+    enBtn.id = "btn-lang-en";
+    enBtn.className = "ctrl-btn";
+    enBtn.textContent = "English";
+    enBtn.onclick = function () { setAppLanguage("en"); };
+    var teRef = document.getElementById("btn-lang-te");
+    controls.insertBefore(enBtn, teRef ? teRef.nextSibling : controls.firstChild);
+  }
+  updateSplitLangButtons();
+})();
+
+var feed = document.createElement("script");
+feed.src = "./daily-feed.js?t=" + Date.now();
+feed.onload = function () {
+  if (Array.isArray(window.LOCAL_DAILY_NEWS)) customNews = window.LOCAL_DAILY_NEWS;
+  if (Array.isArray(window.LOCAL_DAILY_QUIZ)) customQuiz = window.LOCAL_DAILY_QUIZ;
+  renderFilters();
+  renderNews();
+  if (activeTab === "quiz") openQuizPanel();
+};
+document.body.appendChild(feed);
+
+setThemeDirect(isDark);
+syncBookmarksWithAvailable();
+updateLangUI();
 renderFilters();
 renderNews();
-var _prevAutoFixSciTech = autoFixCategory;
-autoFixCategory = function (item) {
-  var t = ((item && item.title) || "") + " " + ((item && item.summary) || "");
-  if (/\u0C07\u0C38\u0C4D\u0C30\u0C4B|\u0C21\u0C40\u0C06\u0C30\u0C4D\u0C21\u0C40\u0C13|\u0C09\u0C2A\u0C17\u0C4D\u0C30\u0C39|\u0C15\u0C4D\u0C35\u0C3E\u0C02\u0C1F\u0C2E\u0C4D|\u0C15\u0C4D\u0C35\u0C3E\u0C02\u0C1F\u0C02|\u0C15\u0C4D\u0C37\u0C3F\u0C2A\u0C23|\u0C05\u0C02\u0C24\u0C30\u0C3F\u0C15\u0C4D\u0C37|\u0C38\u0C3E\u0C02\u0C15\u0C47\u0C24\u0C3F\u0C15|\u0C15\u0C43\u0C24\u0C4D\u0C30\u0C3F\u0C2E \u0C2E\u0C47\u0C27|isro|drdo|nasa|satellite|missile|rocket|pslv|gslv|gaganyaan|chandrayaan|quantum|semiconductor|artificial intelligence|\bai\b|space|supercomputer|biotech|vaccine|cyber/i.test(t)) {
-    return "\u0C38\u0C48\u0C28\u0C4D\u0C38\u0C4D & \u0C1F\u0C46\u0C15\u0C4D";
-  }
-  return _prevAutoFixSciTech(item);
-};
+if (activeTab === "quiz") openQuizPanel();
 
+
+function fixFeedLanguages(list) {
+  if (!Array.isArray(list)) return [];
+  return list.map(function (item) {
+    if (!item || !item.title) return item;
+    var body = String(item.title).replace(/^(?:[^:]{2,35}:\s*)+/, "").trim();
+    var hasTelugu = /[\u0C00-\u0C7F]/.test(body);
+    return Object.assign({}, item, {
+      lang: hasTelugu ? "te" : "en"
+    });
+  });
+}
+
+var _baseGetAllNews = getAllNews;
+getAllNews = function () {
+  customNews = fixFeedLanguages(customNews);
+  return _baseGetAllNews();
+};
+(function wireAddAndBackup() {
+  var addSec = document.getElementById("add-section");
+  if (!addSec) return;
+
+  var buttons = Array.prototype.slice.call(addSec.querySelectorAll("button"));
+  buttons.forEach(function (btn) {
+    var label = (btn.textContent || "").trim();
+
+    if (/Export|డౌన్‌లోడ్|డౌన్లోడ్/i.test(label)) {
+      btn.onclick = function () {
+        var payload = {
+          version: 1,
+          exportedAt: new Date().toISOString(),
+          customNews: customNews,
+          customQuiz: customQuiz,
+          bookmarks: bookmarks
+        };
+        var blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement("a");
+        a.href = url;
+        a.download = "current-affairs-backup.json";
+        a.click();
+        URL.revokeObjectURL(url);
+      };
+    }
+
+    if (/Import|అప్‌లోడ్|అప్లోడ్/i.test(label)) {
+      btn.onclick = function () {
+        var picker = document.createElement("input");
+        picker.type = "file";
+        picker.accept = ".json,application/json";
+        picker.onchange = function () {
+          var file = picker.files && picker.files[0];
+          if (!file) return;
+          var reader = new FileReader();
+          reader.onload = function () {
+            try {
+              var data = JSON.parse(String(reader.result || "{}"));
+              if (Array.isArray(data.customNews)) customNews = fixFeedLanguages(data.customNews);
+              if (Array.isArray(data.customQuiz)) customQuiz = data.customQuiz;
+              if (Array.isArray(data.bookmarks)) bookmarks = data.bookmarks;
+              localStorage.setItem("te_ca_custom_news", JSON.stringify(customNews));
+              localStorage.setItem("te_ca_custom_quiz", JSON.stringify(customQuiz));
+              localStorage.setItem("te_ca_bookmarks", JSON.stringify(bookmarks));
+              saveBookmarks();
+              renderFilters();
+              renderNews();
+            } catch (err) {}
+          };
+          reader.readAsText(file);
+        };
+        picker.click();
+      };
+    }
+  });
+
+  var forms = Array.prototype.slice.call(addSec.querySelectorAll("form"));
+  if (forms[0]) {
+    forms[0].onsubmit = function (ev) {
+      ev.preventDefault();
+      var inputs = forms[0].querySelectorAll("input, textarea");
+      var sel = forms[0].querySelector("select");
+      var title = inputs[0] ? inputs[0].value.trim() : "";
+      var dateVal = inputs[1] ? inputs[1].value.trim() : getDateByOffset(0, appLang);
+      var summary = inputs[2] ? inputs[2].value.trim() : "";
+      if (!title) return;
+      var newItem = {
+        id: Date.now(),
+        category: sel ? sel.value : "జాతీయం",
+        lang: /[\u0C00-\u0C7F]/.test(title) ? "te" : "en",
+        date: dateVal || getDateByOffset(0, appLang),
+        title: title,
+        summary: summary || (appLang === "en" ? "Source: PIB" : "మూలం: PIB"),
+        isCustom: true
+      };
+      customNews.unshift(newItem);
+      try { localStorage.setItem("te_ca_custom_news", JSON.stringify(customNews)); } catch (e) {}
+      forms[0].reset();
+      renderFilters();
+      renderNews();
+    };
+  }
+})();
+
+customNews = fixFeedLanguages(customNews);
 renderFilters();
 renderNews();
+
+(function addExtraPapersAndFontControls() {
+  var extraPapers = [
+    ["news18", "News18 Telugu", "News18 Telugu"],
+    ["etv bharat", "ETV Bharat", "ETV Bharat"],
+    ["bbc", "BBC", "BBC"],
+    ["india today", "India Today", "India Today"],
+    ["vajiram", "Vajiram & Ravi", "Vajiram & Ravi"],
+    ["mongabay", "Mongabay India", "Mongabay India"],
+    ["ndtv", "NDTV", "NDTV"],
+    ["dd news", "DD News", "DD News"],
+    ["impri", "IMPRI", "IMPRI"],
+    ["frontline", "Frontline Magazine", "Frontline Magazine"],
+    ["suryaa", "Suryaa News", "Suryaa News"],
+    ["disha", "Disha Daily", "Disha Daily"],
+    ["asianet", "Asianet News Telugu", "Asianet News Telugu"],
+    ["teluguone", "TeluguOne", "TeluguOne"]
+  ];
+
+  extraPapers.forEach(function (entry) {
+    var exists = ALL_PAPERS.some(function (p) { return p.at(0) === entry.at(0); });
+    if (!exists) ALL_PAPERS.push(entry);
+    if (ALLOWED_PAPER_KEYS.indexOf(entry.at(0)) === -1) {
+      ALLOWED_PAPER_KEYS.push(entry.at(0));
+    }
+  });
+
+  function applyFontScale() {
+    document.documentElement.style.fontSize = Math.round(fontScale * 100) + "%";
+    try { localStorage.setItem("te_ca_font_scale", String(fontScale)); } catch (e) {}
+  }
+
+  var decBtn = document.getElementById("font-dec");
+  var incBtn = document.getElementById("font-inc");
+
+  if (!decBtn || !incBtn) {
+    document.querySelectorAll("header button, .ctrl-btn").forEach(function (b) {
+      var label = (b.textContent || "").trim();
+      if (label === "A-") decBtn = b;
+      if (label === "A+") incBtn = b;
+    });
+  }
+
+  if (decBtn) {
+    decBtn.onclick = function () {
+      fontScale = Math.max(0.85, Math.round((fontScale - 0.1) * 100) / 100);
+      applyFontScale();
+    };
+  }
+
+  if (incBtn) {
+    incBtn.onclick = function () {
+      fontScale = Math.min(1.4, Math.round((fontScale + 0.1) * 100) / 100);
+      applyFontScale();
+    };
+  }
+
+  applyFontScale();
+  renderFilters();
+  renderNews();
+})();
+
+(function bindLiveSearch() {
+  var box = document.getElementById("search-input") || document.querySelector("input[type='search'], input[placeholder*='వెతకండి'], input[placeholder*='Search']");
+  if (!box) return;
+  searchInput = box;
+
+  var timer = null;
+  box.addEventListener("input", function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      if (activeTab !== "news" && activeTab !== "bookmarks") {
+        openNonQuizPanel("news");
+        return;
+      }
+      renderNews();
+    }, 120);
+  });
+
+  box.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape") {
+      box.value = "";
+      renderNews();
+    }
+  });
+})();
