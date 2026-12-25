@@ -593,3 +593,61 @@ renderFilters = function () {
 renderFilters();
 renderNews();
 
+
+function renderExtraFilters() {
+  if (!filtersEl || !filtersEl.parentNode) return;
+  var bar = document.getElementById("extra-filters-bar");
+  if (!bar) {
+    bar = document.createElement("div");
+    bar.id = "extra-filters-bar";
+    bar.style.cssText = "display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px;";
+    filtersEl.parentNode.insertBefore(bar, filtersEl);
+  }
+  bar.innerHTML = "";
+
+  var isEn = appLang === "en";
+  var dateOptions = [
+    ["all", isEn ? "All Dates" : "అన్ని తేదీలు"],
+    ["today", isEn ? "Today" : "ఈరోజు"],
+    ["yesterday", isEn ? "Yesterday" : "నిన్న"]
+  ];
+
+  dateOptions.forEach(function (pair) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "filter-btn" + (activeDateFilter === pair[0] ? " active" : "");
+    btn.textContent = pair[1];
+    btn.onclick = function () {
+      activeDateFilter = pair[0];
+      renderExtraFilters();
+      renderNews();
+    };
+    bar.appendChild(btn);
+  });
+
+  var select = document.createElement("select");
+  select.id = "paper-filter-select";
+  select.className = "filter-btn";
+  select.style.cssText = "margin-left:auto;min-width:165px;";
+  ALL_PAPERS.forEach(function (p) {
+    var opt = document.createElement("option");
+    opt.value = p[0];
+    opt.textContent = isEn ? p[2] : p[1];
+    if (activePaper === p[0]) opt.selected = true;
+    select.appendChild(opt);
+  });
+  select.onchange = function () {
+    activePaper = select.value;
+    renderNews();
+  };
+  bar.appendChild(select);
+}
+
+var _prevRenderFilters = renderFilters;
+renderFilters = function () {
+  renderExtraFilters();
+  _prevRenderFilters();
+};
+
+renderFilters();
+renderNews();
