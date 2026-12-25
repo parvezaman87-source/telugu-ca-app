@@ -791,3 +791,69 @@ buildAutoMcqList = function () {
 };
 
 if (activeTab === "quiz") renderAutoQuiz();
+var _origRenderAutoQuiz = renderAutoQuiz;
+renderAutoQuiz = function () {
+  _origRenderAutoQuiz();
+  if (!quizList) return;
+  var isEn = appLang === "en";
+  var total = quizList.querySelectorAll(".card").length;
+  if (total === 0) return;
+
+  var summaryCard = document.createElement("div");
+  summaryCard.id = "quiz-summary-card";
+  summaryCard.className = "card";
+  summaryCard.style.cssText = "display:none;margin-top:12px;text-align:center;background:#eff6ff;color:#0f172a;border:1px solid #bfdbfe;";
+
+  var msg = document.createElement("h3");
+  msg.id = "quiz-summary-text";
+  summaryCard.appendChild(msg);
+
+  var retryBtn = document.createElement("button");
+  retryBtn.type = "button";
+  retryBtn.className = "filter-btn active";
+  retryBtn.style.marginTop = "8px";
+  retryBtn.textContent = isEn ? "Try Again" : "మళ్లీ ప్రయత్నించండి";
+  retryBtn.onclick = function () {
+    renderAutoQuiz();
+  };
+  summaryCard.appendChild(retryBtn);
+  quizList.appendChild(summaryCard);
+
+  quizList.addEventListener("click", function (ev) {
+    if (!ev.target || !ev.target.classList.contains("option-btn")) return;
+    if (Object.keys(answered).length >= total) {
+      msg.textContent = isEn
+        ? ("Final Score: " + score + " / " + total)
+        : ("మొత్తం స్కోరు: " + score + " / " + total);
+      summaryCard.style.display = "block";
+    }
+  });
+};
+
+if (pdfBtn) {
+  pdfBtn.onclick = function () {
+    var isEn = appLang === "en";
+    var scopeLabel = activeTab === "bookmarks"
+      ? (isEn ? "Bookmarked News Only (" + bookmarks.length + ")" : "బుక్‌మార్క్ చేసిన వార్తలు మాత్రమే (" + bookmarks.length + ")")
+      : (isEn ? "Filtered News" : "ఎంపిక చేసిన వార్తలు");
+    var dateLabel = activeDateFilter === "today"
+      ? (isEn ? "Today" : "ఈరోజు")
+      : (activeDateFilter === "yesterday" ? (isEn ? "Yesterday" : "నిన్న") : (isEn ? "All Dates" : "అన్ని తేదీలు"));
+    var paperObj = ALL_PAPERS.find(function (p) { return p[0] === activePaper; });
+    var paperLabel = paperObj ? (isEn ? paperObj[2] : paperObj[1]) : (isEn ? "All Papers" : "అన్ని పత్రికలు");
+
+    var banner = document.getElementById("pdf-filter-banner");
+    if (!banner && newsList && newsList.parentNode) {
+      banner = document.createElement("div");
+      banner.id = "pdf-filter-banner";
+      banner.style.cssText = "padding:8px 12px;margin-bottom:10px;border-radius:8px;background:#eff6ff;color:#1e3a8a;font-weight:700;border:1px solid #bfdbfe;";
+      newsList.parentNode.insertBefore(banner, newsList);
+    }
+    if (banner) {
+      banner.textContent = scopeLabel + " | " + (isEn ? "Date: " : "తేదీ: ") + dateLabel + " | " + (isEn ? "Paper: " : "పత్రిక: ") + paperLabel;
+    }
+    window.print();
+  };
+}
+
+if (activeTab === "quiz") renderAutoQuiz();
