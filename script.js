@@ -651,3 +651,110 @@ renderFilters = function () {
 
 renderFilters();
 renderNews();
+function buildAutoMcqList() {
+  var items = getAllNews().slice(0, 10);
+  var allCats = VALID_CATS.slice();
+  return items.map(function (item, idx) {
+    var isEn = appLang === "en";
+    var correctCat = isEn ? (BADGE_EN_MAP[item.category] || item.category) : item.category;
+    var pool = allCats
+      .filter(function (c) { return c !== item.category; })
+      .map(function (c) { return isEn ? (BADGE_EN_MAP[c] || c) : c; });
+    var distractors = pool.slice(idx % 3, (idx % 3) + 3);
+    var options = [correctCat].concat(distractors);
+    var shift = idx % options.length;
+    var rotated = options.slice(shift).concat(options.slice(0, shift));
+    var answerIndex = rotated.indexOf(correctCat);
+    return {
+      q: item.examQ || item.title,
+      options: rotated,
+      answer: answerIndex,
+      explanation: item.examA || item.summary || ""
+    };
+  });
+}
+
+function renderAutoQuiz() {
+  if (!quizList) return;
+  var isEn = appLang === "en";
+  var list = buildAutoMcqList();
+  answered = {};
+  score = 0;
+  if (scoreEl) scoreEl.textContent = "0";
+  if (totalQEl) totalQEl.textContent = String(list.length);
+  quizList.innerHTML = "";
+
+  list.forEach(function (qItem, qi) {
+    var card = document.createElement("div");
+    card.className = "card";
+    var h3 = document.createElement("h3");
+    h3.textContent = (qi + 1) + ". " + qItem.q;
+    card.appendChild(h3);
+
+    var exp = document.createElement("p");
+    exp.style.display = "none";
+    exp.style.marginTop = "8px";
+    exp.style.fontWeight = "600";
+    exp.textContent = (isEn ? "Answer: " : "జవాబు: ") + qItem.explanation;
+
+    qItem.options.forEach(function (optText, oi) {
+      var ob = document.createElement("button");
+      ob.type = "button";
+      ob.className = "option-btn";
+      ob.style.cssText = "display:block;width:100%;text-align:left;margin-top:6px;padding:8px 10px;border-radius:8px;border:1px solid #cbd5e1;cursor:pointer;";
+      ob.textContent = optText;
+      ob.onclick = function () {
+        if (answered[qi]) return;
+        answered[qi] = true;
+        if (oi === qItem.answer) {
+          score++;
+          ob.style.background = "#dcfce7";
+          ob.style.borderColor = "#16a34a";
+        } else {
+          ob.style.background = "#fee2e2";
+          ob.style.borderColor = "#dc2626";
+        }
+        if (scoreEl) scoreEl.textContent = String(score);
+        exp.style.display = "block";
+      };
+      card.appendChild(ob);
+    });
+
+    card.appendChild(exp);
+    quizList.appendChild(card);
+  });
+}
+
+renderQuiz = renderAutoQuiz;
+
+var resetQuizBtn = document.getElementById("reset-quiz");
+if (resetQuizBtn) {
+  resetQuizBtn.onclick = function () {
+    renderAutoQuiz();
+  };
+}
+
+if (pdfBtn) {
+  pdfBtn.onclick = function () {
+    var isEn = appLang === "en";
+    var dateLabel = activeDateFilter === "today"
+      ? (isEn ? "Today" : "ఈరోజు")
+      : (activeDateFilter === "yesterday" ? (isEn ? "Yesterday" : "నిన్న") : (isEn ? "All Dates" : "అన్ని తేదీలు"));
+    var paperObj = ALL_PAPERS.find(function (p) { return p[0] === activePaper; });
+    var paperLabel = paperObj ? (isEn ? paperObj[2] : paperObj[1]) : (isEn ? "All Papers" : "అన్ని పత్రికలు");
+
+    var banner = document.getElementById("pdf-filter-banner");
+    if (!banner && newsList && newsList.parentNode) {
+      banner = document.createElement("div");
+      banner.id = "pdf-filter-banner";
+      banner.style.cssText = "padding:8px 12px;margin-bottom:10px;border-radius:8px;background:#eff6ff;color:#1e3a8a;font-weight:700;border:1px solid #bfdbfe;";
+      newsList.parentNode.insertBefore(banner, newsList);
+    }
+    if (banner) {
+      banner.textContent = (isEn ? "Date: " : "తేదీ: ") + dateLabel + " | " + (isEn ? "Paper: " : "పత్రిక: ") + paperLabel;
+    }
+    window.print();
+  };
+}
+
+if (activeTab === "quiz") renderAutoQuiz();
