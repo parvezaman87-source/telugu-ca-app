@@ -1156,3 +1156,65 @@ EXAM_QA_ONLY.push(
 
 renderFilters();
 renderNews();
+getGuaranteedQuizItems = function () {
+  var isEn = appLang === "en";
+  var extraBlock = /అగ్నిప్రమాదం|అగ్ని ప్రమాదం|లోయలోకి|మంటలు|వాహనం బోల్తా|fire accident|fell into gorge|bus accident/i;
+  var pool = new Array();
+  if (Array.isArray(window.LOCAL_DAILY_NEWS)) pool = pool.concat(window.LOCAL_DAILY_NEWS);
+  if (typeof customNews !== "undefined" && Array.isArray(customNews)) pool = pool.concat(customNews);
+  if (typeof EXAM_QA_ONLY !== "undefined" && Array.isArray(EXAM_QA_ONLY)) pool = pool.concat(EXAM_QA_ONLY);
+
+  var seen = {};
+  var filtered = pool.filter(function (it) {
+    if (!it || !it.title) return false;
+    var raw = String(it.title).trim();
+    if (extraBlock.test(raw) || !isExamOnlyItem(it)) return false;
+    var body = raw.replace(/^(?:[^:]{2,35}:\s*)+/, "").trim();
+    var hasTe = /[\u0C00-\u0C7F]/.test(body);
+    if (isEn ? hasTe : !hasTe) return false;
+    if (seen[body]) return false;
+    seen[body] = true;
+    return true;
+  }).slice(0, 10);
+
+  var fallbackCats = isEn
+    ? ["Telangana", "Andhra Pradesh", "National", "Economy"]
+    : ["తెలంగాణ", "ఆంధ్రప్రదేశ్", "జాతీయం", "ఆర్థికం"];
+
+  function labelCat(c) {
+    return isEn ? (BADGE_EN_MAP[c] || c) : c;
+  }
+
+  var allAnswers = filtered.map(function (it) {
+    return String(it.examA || labelCat(autoFixCategory(it))).trim();
+  });
+
+  return filtered.map(function (it, idx) {
+    var body = String(it.title || "").replace(/^(?:[^:]{2,35}:\s*)+/, "").trim();
+    var cat = autoFixCategory(it);
+    var correct = String(it.examA || labelCat(cat)).trim();
+    var others = new Array();
+    allAnswers.forEach(function (a) {
+      if (a && a !== correct && others.indexOf(a) === -1) others.push(a);
+    });
+    fallbackCats.forEach(function (fb) {
+      if (fb !== correct && others.indexOf(fb) === -1) others.push(fb);
+    });
+    var opts = [
+      correct,
+      others.at(idx % others.length),
+      others.at((idx + 1) % others.length),
+      others.at((idx + 2) % others.length)
+    ];
+    var shift = idx % opts.length;
+    var rot = opts.slice(shift).concat(opts.slice(0, shift));
+    return {
+      q: it.examQ || (isEn ? ("Which category matches: " + body) : ("ఈ పరీక్షా అంశం ఏ విభాగానికి చెందినది: " + body)),
+      options: rot,
+      answer: rot.indexOf(correct),
+      explanation: correct
+    };
+  });
+};
+
+if (activeTab === "quiz") openQuizPanel();
