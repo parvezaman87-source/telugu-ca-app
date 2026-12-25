@@ -1217,7 +1217,7 @@ getGuaranteedQuizItems = function () {
   });
 };
 
-if (activeTab === "quiz") openQuizPanel();
+if (activeTab === "quiz") openQuizPanel();var 
 var _origAutoFixTribunal = autoFixCategory;
 autoFixCategory = function (item) {
   var t = ((item && item.title) || "") + " " + ((item && item.summary) || "");
@@ -1245,3 +1245,160 @@ updateLangUI = function () {
 updateLangUI();
 if (activeTab === "quiz") openQuizPanel();
 
+var COMPETITIVE_MCQS_EN = [
+  {
+    q: "Which river originates in the Western Ghats at Mahabaleshwar and flows through Telangana and Andhra Pradesh?",
+    options: ["Godavari", "Krishna", "Mahanadi", "Kaveri"],
+    answer: 1,
+    explanation: "The Krishna River rises at Mahabaleshwar in Maharashtra and drains into the Bay of Bengal at Hamsaladeevi."
+  },
+  {
+    q: "Which Constitutional Amendment lowered the voting age in India from 21 years to 18 years?",
+    options: ["42nd Amendment", "44th Amendment", "61st Amendment", "73rd Amendment"],
+    answer: 2,
+    explanation: "The 61st Constitutional Amendment Act, 1988 amended Article 326 to reduce the voting age to 18."
+  },
+  {
+    q: "Ramappa Temple (Rudreshwara Temple), a UNESCO World Heritage Site, is located in which district of Telangana?",
+    options: ["Mulugu", "Warangal", "Karimnagar", "Siddipet"],
+    answer: 0,
+    explanation: "Built during the Kakatiya period at Palampet in Mulugu district, it received UNESCO status in 2021."
+  },
+  {
+    q: "Which organ of the United Nations is headquartered at The Hague in the Netherlands?",
+    options: ["Security Council", "General Assembly", "Trusteeship Council", "International Court of Justice"],
+    answer: 3,
+    explanation: "The International Court of Justice (ICJ) sits at the Peace Palace in The Hague."
+  },
+  {
+    q: "Which gas is primarily responsible for the depletion of the stratospheric ozone layer?",
+    options: ["Methane", "Chlorofluorocarbons", "Argon", "Nitrous oxide"],
+    answer: 1,
+    explanation: "Chlorofluorocarbons (CFCs) release chlorine atoms under UV light that break down ozone molecules."
+  },
+  {
+    q: "In India, who acts as the ex-officio Chairperson of the NITI Aayog?",
+    options: ["President of India", "Union Finance Minister", "Prime Minister of India", "Cabinet Secretary"],
+    answer: 2,
+    explanation: "Formed on 1 January 2015, NITI Aayog is chaired ex-officio by the Prime Minister."
+  },
+  {
+    q: "Papikonda National Park is situated along which major river in Andhra Pradesh?",
+    options: ["Godavari", "Pennar", "Tungabhadra", "Nagavali"],
+    answer: 0,
+    explanation: "Papikonda National Park spans the Eastern Ghats along the Godavari river basin."
+  },
+  {
+    q: "What is the SI unit of electrical resistance?",
+    options: ["Volt", "Ampere", "Watt", "Ohm"],
+    answer: 3,
+    explanation: "Electrical resistance is measured in Ohms (ratio of potential difference to current)."
+  },
+  {
+    q: "Which Five-Year Plan in India was based on the Mahalanobis model focusing on heavy industries?",
+    options: ["First Plan", "Second Plan", "Third Plan", "Fifth Plan"],
+    answer: 1,
+    explanation: "The Second Five-Year Plan (1956–1961) adopted P. C. Mahalanobis's heavy-industry strategy."
+  },
+  {
+    q: "Under which Article of the Constitution is a Money Bill defined in Parliament?",
+    options: ["Article 108", "Article 112", "Article 110", "Article 123"],
+    answer: 2,
+    explanation: "Article 110 defines a Money Bill, and the Speaker of the Lok Sabha certifies it."
+  }
+];
+
+var COMPETITIVE_MCQS_TE = [
+  {
+    q: "మహారాష్ట్రలోని మహాబలేశ్వరం వద్ద జన్మించి తెలంగాణ, ఆంధ్రప్రదేశ్ గుండా ప్రవహించే నది ఏది?",
+    options: ["గోదావరి", "కృష్ణా", "మహానది", "కావేరి"],
+    answer: 1,
+    explanation: "కృష్ణా నది మహాబలేశ్వరంలో పుట్టి హంసలదీవి వద్ద బంగాళాఖాతంలో కలుస్తుంది."
+  },
+  {
+    q: "భారతదేశంలో ఓటు హక్కు వయస్సును 21 ఏళ్ల నుంచి 18 ఏళ్లకు తగ్గించిన రాజ్యాంగ సవరణ ఏది?",
+    options: ["42వ సవరణ", "44వ సవరణ", "61వ సవరణ", "73వ సవరణ"],
+    answer: 2,
+    explanation: "1988 నాటి 61వ రాజ్యాంగ సవరణ ఆర్టికల్ 326ను సవరించి ఓటు వయస్సును 18 ఏళ్లకు తగ్గించింది."
+  },
+  {
+    q: "యునెస్కో ప్రపంచ వారసత్వ ప్రదేశమైన రామప్ప (రుద్రేశ్వర) ఆలయం తెలంగాణలోని ఏ జిల్లాలో ఉంది?",
+    options: ["ములుగు", "వరంగల్", "కరీంనగర్", "సిద్దిపేట"],
+    answer: 0,
+    explanation: "కాకతీయుల కాలంలో ములుగు జిల్లా పాలంపేటలో నిర్మించిన ఈ ఆలయానికి 2021లో యునెస్కో గుర్తింపు లభించింది."
+  },
+  {
+    q: "నెదర్లాండ్స్‌లోని ది హేగ్‌లో ప్రధాన కార్యాలయం కలిగిన ఐక్యరాజ్యసమితి అంగం ఏది?",
+    options: ["భద్రతా మండలి", "సాధారణ సభ", "ధర్మకర్తృత్వ మండలి", "అంతర్జాతీయ న్యాయస్థానం"],
+    answer: 3,
+    explanation: "అంతర్జాతీయ న్యాయస్థానం (ICJ) ది హేగ్‌లోని పీస్ ప్యాలెస్‌లో ఉంది."
+  },
+  {
+    q: "స్ట్రాటోస్పియర్‌లోని ఓజోన్ పొర క్షీణతకు ప్రధాన కారణమయ్యే వాయువు ఏది?",
+    options: ["మీథేన్", "క్లోరోఫ్లోరో కార్బన్లు", "ఆర్గాన్", "నైట్రస్ ఆక్సైడ్"],
+    answer: 1,
+    explanation: "క్లోరోఫ్లోరో కార్బన్లు (CFCs) అతినీలలోహిత కిరణాల వల్ల క్లోరిన్ విడుదల చేసి ఓజోన్‌ను విచ్ఛిన్నం చేస్తాయి."
+  },
+  {
+    q: "భారతదేశంలో నీతి ఆయోగ్ (NITI Aayog) ఎక్స్-అఫీషియో చైర్‌పర్సన్‌గా ఎవరు వ్యవహరిస్తారు?",
+    options: ["రాష్ట్రపతి", "కేంద్ర ఆర్థిక మంత్రి", "ప్రధానమంత్రి", "కేబినెట్ కార్యదర్శి"],
+    answer: 2,
+    explanation: "2015 జనవరి 1న ఏర్పాటైన నీతి ఆయోగ్‌కు ప్రధానమంత్రి ఎక్స్-అఫీషియో అధ్యక్షుడిగా ఉంటారు."
+  },
+  {
+    q: "ఆంధ్రప్రదేశ్‌లోని పాపికొండలు జాతీయ ఉద్యానవనం ఏ ప్రధాన నది పరివాహక ప్రాంతంలో ఉంది?",
+    options: ["గోదావరి", "పెన్నా", "తుంగభద్ర", "నాగావళి"],
+    answer: 0,
+    explanation: "పాపికొండలు జాతీయ ఉద్యానవనం తూర్పు కనుమల్లో గోదావరి నది వెంట విస్తరించి ఉంది."
+  },
+  {
+    q: "విద్యుత్ నిరోధం (Electrical Resistance) యొక్క SI ప్రమాణం ఏమిటి?",
+    options: ["వోల్ట్", "ఆంపియర్", "వాట్", "ఓమ్"],
+    answer: 3,
+    explanation: "విద్యుత్ నిరోధాన్ని ఓమ్ (Ohm) ప్రమాణంలో కొలుస్తారు."
+  },
+  {
+    q: "భారీ పరిశ్రమలపై దృష్టి సారించిన మహలనోబిస్ నమూనా ఆధారంగా రూపొందించిన పంచవర్ష ప్రణాళిక ఏది?",
+    options: ["మొదటి ప్రణాళిక", "రెండో ప్రణాళిక", "మూడో ప్రణాళిక", "ఐదో ప్రణాళిక"],
+    answer: 1,
+    explanation: "రెండో పంచవర్ష ప్రణాళిక (1956–1961) పి.సి. మహలనోబిస్ భారీ పరిశ్రమల నమూనాను అనుసరించింది."
+  },
+  {
+    q: "పార్లమెంట్‌లో ద్రవ్య బిల్లు (Money Bill)ను నిర్వచించే రాజ్యాంగ ఆర్టికల్ ఏది?",
+    options: ["ఆర్టికల్ 108", "ఆర్టికల్ 112", "ఆర్టికల్ 110", "ఆర్టికల్ 123"],
+    answer: 2,
+    explanation: "ఆర్టికల్ 110 ద్రవ్య బిల్లును నిర్వచిస్తుంది; దీనిపై లోక్‌సభ స్పీకర్ నిర్ణయం తుదిది."
+  }
+];
+
+function shuffleExamItem(item) {
+  var order = new Array(0, 1, 2, 3);
+  for (var i = order.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var tmp = order.at(i);
+    order.splice(i, 1, order.at(j));
+    order.splice(j, 1, tmp);
+  }
+  var opts = order.map(function (idx) { return item.options.at(idx); });
+  var ansIdx = order.indexOf(item.answer);
+  return {
+    q: item.q,
+    options: opts,
+    answer: ansIdx,
+    explanation: opts.at(ansIdx) + " — " + item.explanation
+  };
+}
+
+getGuaranteedQuizItems = function () {
+  var bank = appLang === "en" ? COMPETITIVE_MCQS_EN : COMPETITIVE_MCQS_TE;
+  var copy = bank.slice();
+  for (var i = copy.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var t = copy.at(i);
+    copy.splice(i, 1, copy.at(j));
+    copy.splice(j, 1, t);
+  }
+  return copy.map(shuffleExamItem);
+};
+
+if (activeTab === "quiz") openQuizPanel();
