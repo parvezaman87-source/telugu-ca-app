@@ -816,3 +816,24 @@ autoFixCategory = function (item) {
 
 renderFilters();
 renderNews();
+BADGE_EN_MAP["పర్యావరణం & భౌగోళికం"] = "Environment & Geography";
+BADGE_EN_MAP["రాజ్యాంగం & పాలన"] = "Polity & Governance";
+
+["పర్యావరణం & భౌగోళికం", "రాజ్యాంగం & పాలన"].forEach(function (c) {
+  if (VALID_CATS.indexOf(c) === -1) VALID_CATS.push(c);
+});
+
+var _prevAutoFixCat2 = autoFixCategory;
+autoFixCategory = function (item) {
+  var t = ((item && item.title) || "") + " " + ((item && item.summary) || "");
+  if (/పర్యావరణ|వాతావరణ|రామ్‌సర్|పులుల|అభయారణ్య|జాతీయ ఉద్యాన|తుఫాను|భూకంప|environment|climate|ramsar|tiger reserve|wildlife|national park|cyclone|cop\d/i.test(t)) {
+    return "పర్యావరణం & భౌగోళికం";
+  }
+  if (/రాజ్యాంగ|సుప్రీంకోర్టు|హైకోర్టు|పార్లమెంట్|బిల్లు|చట్టం|సవరణ|గవర్నర్|ఎన్నికల కమిషన్|constitution|supreme court|high court|parliament|ordinance|amendment|governor|election commission/i.test(t)) {
+    return "రాజ్యాంగం & పాలన";
+  }
+  return _prevAutoFixCat2(item);
+};
+
+renderFilters();
+renderNews();
