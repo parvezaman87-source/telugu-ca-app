@@ -864,3 +864,29 @@ getAllNews = function () {
 
 renderNews();
 if (activeTab === "quiz" && typeof renderQuiz === "function") renderQuiz();
+function switchAppTab(tabName) {
+  activeTab = tabName || "news";
+  document.querySelectorAll(".tab-btn").forEach(function (b) {
+    b.classList.toggle("active", b.dataset.tab === activeTab);
+  });
+
+  if (newsSection) newsSection.style.display = (activeTab === "news" || activeTab === "bookmarks") ? "" : "none";
+  if (quizSection) quizSection.style.display = (activeTab === "quiz") ? "" : "none";
+  if (addSection) addSection.style.display = (activeTab === "add") ? "" : "none";
+
+  if (activeTab === "news" || activeTab === "bookmarks") {
+    renderFilters();
+    renderNews();
+  } else if (activeTab === "quiz") {
+    if (typeof renderQuiz === "function") renderQuiz();
+  }
+}
+
+document.addEventListener("click", function (ev) {
+  var btn = ev.target && ev.target.closest ? ev.target.closest(".tab-btn") : null;
+  if (!btn) return;
+  var targetTab = btn.getAttribute("data-tab") || "news";
+  switchAppTab(targetTab);
+});
+
+switchAppTab(activeTab || "news");
