@@ -1182,3 +1182,23 @@ function renderGuaranteedQuiz() {
 renderQuiz = renderGuaranteedQuiz;
 renderAutoQuiz = renderGuaranteedQuiz;
 if (activeTab === "quiz") renderGuaranteedQuiz();
+var _prevAutoFixFour = autoFixCategory;
+autoFixCategory = function (item) {
+  var t = ((item && item.title) || "") + " " + ((item && item.summary) || "");
+  if (/\u0C05\u0C35\u0C3E\u0C30\u0C4D\u0C21\u0C41|\u0C2A\u0C41\u0C30\u0C38\u0C4D\u0C15\u0C3E\u0C30|\u0C28\u0C4B\u0C2C\u0C46\u0C32\u0C4D|\u0C2A\u0C26\u0C4D\u0C2E|\u0C1C\u0C4D\u0C1E\u0C3E\u0C28\u0C2A\u0C40\u0C20|award|prize|nobel|padma|bharat ratna|jnanpith|sahitya akademi|booker|oscar|grammy|honour|honor/i.test(t)) {
+    return "\u0C05\u0C35\u0C3E\u0C30\u0C4D\u0C21\u0C41\u0C32\u0C41";
+  }
+  if (/\u0C15\u0C4D\u0C30\u0C40\u0C21|\u0C15\u0C4D\u0C30\u0C3F\u0C15\u0C46\u0C1F\u0C4D|\u0C39\u0C3E\u0C15\u0C40|\u0C1F\u0C46\u0C28\u0C4D\u0C28\u0C3F\u0C38\u0C4D|\u0C2C\u0C4D\u0C2F\u0C3E\u0C21\u0C4D\u0C2E\u0C3F\u0C02\u0C1F\u0C28\u0C4D|\u0C1A\u0C46\u0C38\u0C4D|\u0C12\u0C32\u0C3F\u0C02\u0C2A\u0C3F\u0C15\u0C4D|\u0C2A\u0C24\u0C15|\u0C1F\u0C48\u0C1F\u0C3F\u0C32\u0C4D|\u0C1B\u0C3E\u0C02\u0C2A\u0C3F\u0C2F\u0C28\u0C4D|sport|cricket|hockey|tennis|badminton|chess|olympic|medal|title|champion|world cup|asia cup|fifa|grand slam/i.test(t)) {
+    return "\u0C15\u0C4D\u0C30\u0C40\u0C21\u0C32\u0C41";
+  }
+  if (/\u0C06\u0C30\u0C4D\u0C25\u0C3F\u0C15|\u0C06\u0C30\u0C4D\u0C2C\u0C40\u0C10|\u0C38\u0C46\u0C2C\u0C40|\u0C1C\u0C40\u0C21\u0C40\u0C2A\u0C40|\u0C1C\u0C40\u0C0E\u0C38\u0C4D\u0C1F\u0C40|\u0C2C\u0C21\u0C4D\u0C1C\u0C46\u0C1F\u0C4D|\u0C26\u0C4D\u0C30\u0C35\u0C4D\u0C2F\u0C4B\u0C32\u0C4D\u0C2C\u0C23|\u0C2C\u0C4D\u0C2F\u0C3E\u0C02\u0C15\u0C4D|economy|economic|rbi|sebi|gdp|gst|budget|inflation|repo rate|bank|fiscal|export|import|rupee|imf|world bank/i.test(t)) {
+    return "\u0C06\u0C30\u0C4D\u0C25\u0C3F\u0C15\u0C02";
+  }
+  if (/\u0C2A\u0C30\u0C4D\u0C2F\u0C3E\u0C35\u0C30\u0C23|\u0C35\u0C3E\u0C24\u0C3E\u0C35\u0C30\u0C23|\u0C30\u0C3E\u0C2E\u0C4D|\u0C2A\u0C41\u0C32\u0C41\u0C32|\u0C05\u0C2D\u0C2F\u0C3E\u0C30\u0C23\u0C4D\u0C2F|\u0C09\u0C26\u0C4D\u0C2F\u0C3E\u0C28|\u0C1C\u0C40\u0C35\u0C35\u0C48\u0C35\u0C3F\u0C27\u0C4D\u0C2F|\u0C24\u0C41\u0C2B\u0C3E\u0C28\u0C41|\u0C2D\u0C42\u0C15\u0C02\u0C2A|environment|climate|ramsar|tiger reserve|wildlife|national park|biodiversity|pollution|forest|cyclone|earthquake|river|glacier|cop\d/i.test(t)) {
+    return "\u0C2A\u0C30\u0C4D\u0C2F\u0C3E\u0C35\u0C30\u0C23\u0C02 & \u0C2D\u0C4C\u0C17\u0C4B\u0C33\u0C3F\u0C15\u0C02";
+  }
+  return _prevAutoFixFour(item);
+};
+
+renderFilters();
+renderNews();
