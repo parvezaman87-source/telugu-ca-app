@@ -139,3 +139,16 @@ jobs:
           git add daily-feed.js
           git commit -m "chore: update daily-feed.js"
           git push
+          feeds = [
+              ("Telangana OR TGPSC OR Hyderabad", "te", "IN", "IN:te", "తెలంగాణ", "TGPSC / SI Bit"),
+              ("Andhra Pradesh OR APPSC OR Amaravati", "te", "IN", "IN:te", "ఆంధ్రప్రదేశ్", "APPSC / DSC Bit"),
+              ("ISRO OR DRDO OR quantum", "te", "IN", "IN:te", "సైన్స్ & టెక్", "RRB / SSC Bit"),
+              ("Supreme Court OR Parliament OR PIB India", "en-IN", "IN", "IN:en", "జాతీయం", "UPSC / SSC Bit"),
+              ("Constitution OR Supreme Court verdict OR Parliament bill OR Election Commission India", "en-IN", "IN", "IN:en", "రాజ్యాంగం & పాలన", "UPSC / SSC Bit"),
+              ("RBI OR SEBI OR GST OR India budget", "en-IN", "IN", "IN:en", "ఆర్థికం", "UPSC / SSC Bit"),
+              ("tiger reserve OR national park OR climate India", "en-IN", "IN", "IN:en", "పర్యావరణం & భౌగోళికం", "UPSC / SSC Bit"),
+              ("TGPSC OR APPSC OR DSC OR SSC OR UPSC notification", "te", "IN", "IN:te", "విద్య & ఉద్యోగాలు", "TGPSC / APPSC Bit"),
+              ("India cricket OR Olympics OR Asian Games OR chess title", "en-IN", "IN", "IN:en", "క్రీడలు", "RRB / SSC Bit"),
+              ("Padma OR Nobel OR Indira Gandhi Prize OR Sahitya Akademi award India", "en-IN", "IN", "IN:en", "అవార్డులు", "UPSC / SSC Bit"),
+              ("BRICS OR G20 OR United Nations OR India summit treaty", "en-IN", "IN", "IN:en", "అంతర్జాతీయం", "UPSC / SSC Bit"),
+          ]
