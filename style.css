@@ -676,3 +676,25 @@ body.dark .card-qa-box strong {
 body.dark .read-more-link {
   color: #60a5fa !important;
 }
+main,
+main > section,
+.tab-content,
+.tab-panel,
+[id$="-section"],
+[id$="-tab"],
+[id$="-view"],
+#news-list,
+#quiz-list {
+  width: 100% !important;
+  max-width: 960px !important;
+  min-width: 0 !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  box-sizing: border-box !important;
+  overflow-x: visible !important;
+}
+
+main {
+  display: block !important;
+  padding: 12px 16px !important;
+}
