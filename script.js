@@ -1218,3 +1218,30 @@ getGuaranteedQuizItems = function () {
 };
 
 if (activeTab === "quiz") openQuizPanel();
+var _origAutoFixTribunal = autoFixCategory;
+autoFixCategory = function (item) {
+  var t = ((item && item.title) || "") + " " + ((item && item.summary) || "");
+  if (/tribunal|ట్రిబ్యునల్|judgment|judgement|ruling|తీర్పు|electoral|ఎన్నికల|writ|రిట్/i.test(t)) {
+    return "రాజ్యాంగం & పాలన";
+  }
+  return _origAutoFixTribunal(item);
+};
+
+var _origUpdateLangQuizBar = updateLangUI;
+updateLangUI = function () {
+  _origUpdateLangQuizBar();
+  var isEn = appLang === "en";
+  var resetBtn = document.getElementById("reset-quiz");
+  if (resetBtn) resetBtn.textContent = isEn ? "Retry Quiz" : "మళ్లీ రాయండి";
+  var sEl = document.getElementById("score");
+  if (sEl && sEl.parentElement) {
+    var html = sEl.parentElement.innerHTML;
+    sEl.parentElement.innerHTML = isEn
+      ? html.replace(/స్కోర్\s*:/g, "Score:")
+      : html.replace(/Score\s*:/g, "స్కోర్:");
+  }
+};
+
+updateLangUI();
+if (activeTab === "quiz") openQuizPanel();
+
