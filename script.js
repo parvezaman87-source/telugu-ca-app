@@ -989,3 +989,22 @@ if (typeof enWords === "object" && enWords) {
 }
 var dupToggle = document.getElementById("lang-toggle-btn");
 if (dupToggle) dupToggle.style.display = "none";
+function applyThemeState() {
+  document.body.classList.toggle("dark", isDark);
+  document.documentElement.classList.toggle("dark", isDark);
+  if (typeof updateLangUI === "function") updateLangUI();
+}
+
+(function bindDarkModeButton() {
+  var btn = document.getElementById("theme-toggle");
+  if (!btn) return;
+  themeToggleBtn = btn;
+  btn.onclick = function () {
+    isDark = !isDark;
+    try { localStorage.setItem("te_ca_dark", isDark ? "1" : "0"); } catch (e) {}
+    applyThemeState();
+    renderNews();
+    if (activeTab === "quiz" && typeof renderQuiz === "function") renderQuiz();
+  };
+  applyThemeState();
+})();
