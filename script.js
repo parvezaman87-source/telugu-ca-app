@@ -463,3 +463,76 @@ feed.onload = function () {
   if (activeTab === "quiz" && typeof renderQuiz === "function") renderQuiz();
 };
 document.body.appendChild(feed);
+function renderFilters() {
+  if (!filtersEl) return;
+  var cats = ["అన్నీ"].concat(VALID_CATS);
+  filtersEl.innerHTML = "";
+  cats.forEach(function (cat) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "filter-btn" + (activeCategory === cat ? " active" : "");
+    var label = cat === "అన్నీ"
+      ? (appLang === "en" ? "All" : "అన్నీ")
+      : (appLang === "en" ? (BADGE_EN_MAP[cat] || cat) : cat);
+    btn.textContent = label;
+    btn.onclick = function () {
+      activeCategory = cat;
+      renderFilters();
+      renderNews();
+    };
+    filtersEl.appendChild(btn);
+  });
+}
+
+function updateLangUI() {
+  var isEn = appLang === "en";
+  var lBtn = document.getElementById("lang-toggle-btn");
+  if (lBtn) lBtn.textContent = isEn ? "తెలుగు" : "English";
+
+  if (themeToggleBtn) {
+    themeToggleBtn.textContent = isEn
+      ? (isDark ? "Light Mode" : "Dark Mode")
+      : (isDark ? "లైట్ మోడ్" : "డార్క్ మోడ్");
+  }
+  if (pdfBtn) pdfBtn.textContent = isEn ? "Save PDF" : "PDF సేవ్";
+  if (searchInput) {
+    searchInput.placeholder = isEn
+      ? "Search by topic or keyword..."
+      : "అంశం లేదా కీవర్డ్‌తో వెతకండి...";
+  }
+
+  document.querySelectorAll(".tab-btn").forEach(function (b) {
+    var k = b.dataset.tab;
+    if (k === "news") b.textContent = isEn ? "News" : "వార్తలు";
+    else if (k === "bookmarks") {
+      b.innerHTML = isEn
+        ? 'Bookmarks (<span id="bm-count">' + bookmarks.length + "</span>)"
+        : 'బుక్‌మార్క్స్ (<span id="bm-count">' + bookmarks.length + "</span>)";
+      bmCount = document.getElementById("bm-count");
+    } else if (k === "quiz") b.textContent = isEn ? "MCQ Quiz" : "MCQ క్విజ్";
+    else if (k === "add") b.textContent = isEn ? "+ Add News" : "+ వార్త చేర్చు";
+  });
+}
+
+(function initLangAndFilters() {
+  var controls = document.querySelector(".header-controls");
+  if (controls && !document.getElementById("lang-toggle-btn")) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.id = "lang-toggle-btn";
+    btn.className = "ctrl-btn";
+    controls.insertBefore(btn, controls.firstChild);
+    btn.onclick = function () {
+      appLang = appLang === "te" ? "en" : "te";
+      try { localStorage.setItem("te_ca_lang", appLang); } catch (e) {}
+      updateLangUI();
+      renderFilters();
+      renderNews();
+      if (activeTab === "quiz" && typeof renderQuiz === "function") renderQuiz();
+    };
+  }
+  updateLangUI();
+  renderFilters();
+  renderNews();
+})();
+
