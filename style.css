@@ -595,3 +595,36 @@ body.dark .card-qa-box strong {
     border: 1px solid #cbd5e1 !important;
   }
 }
+@media (max-width: 640px) {
+  body {
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  .header-controls,
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .ctrl-btn,
+  .tab-btn,
+  .filter-btn {
+    padding: 8px 10px;
+    font-size: 0.85rem;
+  }
+  #extra-filters-bar {
+    gap: 6px !important;
+  }
+  #paper-filter-select {
+    margin-left: 0 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+  .card {
+    padding: 12px;
+  }
+  .card h3 {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+}
