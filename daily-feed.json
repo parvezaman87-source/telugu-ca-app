@@ -3,6 +3,86 @@
     "exportedAt":  "2026-12-25T12:47:03.547635",
     "customNews":  [
                        {
+                           "id":  20261225808,
+                           "category":  "పర్యావరణం \u0026 భౌగోళికం",
+                           "lang":  "en",
+                           "date":  "25 December 2026",
+                           "title":  "2 tigers found dead at Bihar\u0027s Valmiki Reserve, territorial fight suspected",
+                           "summary":  "మూలం: India Today",
+                           "link":  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWXdCdWZOQm5Uak9TVHdRU2gyWldXNXowWkpqR1NjYVl3RndLa1pORkdBVlZoMTFPZEF3ODhnTFVLT2VPTlZhUG4xRnpRU21QUGhyclBQN1pleUdyZHhlSWs1LWlVSF9uSlVzLTFjVm81cS0ybzhEUVIwSFJkblZEQ3hXOTdjSDhPZnRIYnhGRFhKZVlZb2tkYjBtYjJUTzFCbGJ0MW5vQ1BzQXVPSjduOTZoYXAzUQ?oc=5",
+                           "isCustom":  true
+                       },
+                       {
+                           "id":  20261225807,
+                           "category":  "పర్యావరణం \u0026 భౌగోళికం",
+                           "lang":  "en",
+                           "date":  "25 December 2026",
+                           "title":  "National Board for Wildlife (NBWL), Structure, Functions, Latest News",
+                           "summary":  "మూలం: Vajiram \u0026 Ravi",
+                           "link":  "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMmM1NFNZdjlGV2oxN2R2ak1ZekVoTVU5VG9ub1BFaG5CUmV2LUNiQWdlRjdrRzZqRzFrZVh6bkZOaTRwbEZBS25zNGdycFN6VnNwbnJ1SlV4Z20wUmhKN3NBbzNjZEU0c3JhcFQ5ZV93RkNZVGV5bGNaWm1DVUcwek9n?oc=5",
+                           "isCustom":  true
+                       },
+                       {
+                           "id":  20261225806,
+                           "category":  "పర్యావరణం \u0026 భౌగోళికం",
+                           "lang":  "en",
+                           "date":  "25 December 2026",
+                           "title":  "Translating environmental negotiations to action on the ground [Commentary]",
+                           "summary":  "మూలం: Mongabay India",
+                           "link":  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1lONEtsOVJlQ3U1WUF5WWo2WDlqSDJLWElZalp5QVZQcDg5SVNURTNNN3FqWlBQTUk1VUZKSTZwSjFlN3RZNHpsWUY4djFOWE9FQVNmaVpYR0o2LWxJcThWckZWZ3ZaM2Q0c3NxRTRvQUhYT1pnTDFaeElMWDRIbGUtdXh4dnU1cE5CSU5Wc0hFQkJaMG9xZndvN3IwLXN4T2owaDNWbDFPdVRaX2c?oc=5",
+                           "isCustom":  true
+                       },
+                       {
+                           "id":  20261225805,
+                           "category":  "పర్యావరణం \u0026 భౌగోళికం",
+                           "lang":  "en",
+                           "date":  "25 December 2026",
+                           "title":  "President Murmu Meets Nallamala Forest Chenchus From Amrabad Tiger Reserve",
+                           "summary":  "మూలం: NDTV",
+                           "link":  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcFB0djg5WmxFYTljcjE2ZnpzTmZ6OTdSS2ZWNmpwTUZRaUduUklGMFFuTXh6Q2gtRUFwQ3FEd3FSQjFfdjE2NFJxaXBDTjVTUGozUVhFWV9uSGZ5b3czZTBCNi1SS2Z2T3pCMFAzejJQc3F2M2hRVU5RRnAtbi1FU3haMUpMMDhEbDRCU25hZlZ2aEo4cWw0Q05NYVJHZm0yN3Z3S2dTdExkcmpsZWJxdy1YUGhicGh0bVFKWkRmWFFDd9IBygFBVV95cUxNcXNqeU9XV2FxMTduRl9qN3BoNWJ3UDZGRUlTeW9feGF5X3doRU1kTEtzSGdSWVZ2YmRqeDhUeHJhaGNpS0EwUk95VG1EQ0dnOGU1OWMtVWRsREZmLUFLa2ZBSFBJbnNHbVY2SDl2QklPVmozZjk3eDlVNWExV2tzb1l4cmY4eXVzZVNYY1lZQlRxZDk0RHBOV3kyTUlTQ2FVU2hoT2lzV1o4VkZGR0JBWUs0cUZkTGJJUDZHdExSQ3djZ19vampETkt3?oc=5",
+                           "isCustom":  true
+                       },
+                       {
+                           "id":  20261225804,
+                           "category":  "పర్యావరణం \u0026 భౌగోళికం",
+                           "lang":  "en",
+                           "date":  "25 December 2026",
+                           "title":  "Gulf of Mannar Marine National Park one of best-managed protected areas in India",
+                           "summary":  "మూలం: The New Indian Express",
+                           "link":  "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYlNKRmxERkJRZ0ZBS1FDSHc0S3hTaWp6VFNMWEhkOTZBVlU1dUtSS2lGR3UtRmJVY2U3bjdZUHE2dHFGTDR0N1FLSkd4ekZNckJXbU1fYUswUThwU0xLTXQ2NENUZTNuSWZpeW1MU0FfYnR0M2g3eGNISFlIdkxCbGZZQ0hJY2dOa29nbjlmelZiWFBGQlNRN2NoSEVydV81UkZ2VTlIOTA3eVZMem1QZko2Ul9sNVNzUzdBTDJPRG1NRXJ1dFpIOVhLb9IB2AFBVV95cUxNaTdGUUFiUVUxQS1qRURkX3l5d3hXTXJLZnNlUW5QRzNhaDRvOXBOU3ZhYnp1VlNVRFFTN2pLMUhHNm1DX0xvMlREYzU5WnVwUTkyRFlSdmtKSE1DNTF4OW1EMnU1OG00QnUxbkJmWjJ2WHRIVWNVYXlGR0dLbm9rejBIQjlXYTZEaHpqNDhuX0d6UUJxNmdLY25BT2lXRHJxbk82a1MzdEliVnNDbFRiNFhFS2pkTjNQZWZEaWM1SWktdENNcmR1cVRDSndsc2loeDVwWnhpVWY?oc=5",
+                           "isCustom":  true
+                       },
+                       {
+                           "id":  20261225803,
+                           "category":  "పర్యావరణం \u0026 భౌగోళికం",
+                           "lang":  "en",
+                           "date":  "25 December 2026",
+                           "title":  "Veerangana Durgavati Tiger Reserve set to become third home for cheetahs in Madhya Pradesh",
+                           "summary":  "మూలం: DD News",
+                           "link":  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkZZSzItc24wc3otbVY2RUI2SFIzY3hXWXpzVFZDeEdmUVFMUlc1c0x1VWNBYlg2ZmxqYkI1RWUzMkdPLUctSHFwTlp4X3VOcU8zZlRVWjFGb2pIenQwelB6OS0xX2NjQXBicDdxbUVqWGtjTFJCYTF1czFTWGNWYlVfaFViMHVqZy16OEZGNFNOaFczX2I1TnI5aTNvTEhGcmxaVmRTbnlZMWdDYzQ4YUlIYWJIZWM?oc=5",
+                           "isCustom":  true
+                       },
+                       {
+                           "id":  20261225802,
+                           "category":  "పర్యావరణం \u0026 భౌగోళికం",
+                           "lang":  "en",
+                           "date":  "25 December 2026",
+                           "title":  "NZP Organises 26th Sunday Bird Walk to Promote Wildlife Conservation Awareness and Nature Education;",
+                           "summary":  "మూలం: Press Information Bureau",
+                           "link":  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PN1dreWZHdUVIS2hHSjRDU3dfN2tjV2hQelVXOU52cE1nNWp2TmU5VGdaWWhISE1vd1EwRnNnN3lReVVlSEpDOXNqYTlRNzJSbkhXcUpYNzM0eXZncEpUNzBmdWVGYUxz?oc=5",
+                           "isCustom":  true
+                       },
+                       {
+                           "id":  20261225801,
+                           "category":  "పర్యావరణం \u0026 భౌగోళికం",
+                           "lang":  "en",
+                           "date":  "25 December 2026",
+                           "title":  "India’s National Wildlife Action Plan (2017–2031): India’s Wildlife Conservation Strategy",
+                           "summary":  "మూలం: IMPRI Impact and Policy Research Institute",
+                           "link":  "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVndLMmZiZFRVX0JtZFVwbFA3YXJ3Um1JTm52a3JpLU1yb0JES3ppQzBGMVIwdl9nM1N5ZTJia0lVbTF1b3JMYjJMWUNPU1JmNS1wazVJR3Zxd1lzOTI5N3J6WWlDaEZRbjVqbFNHbkhzSktwX2w4SFBDdkhZX3NpX1RURnpCcV9SOHBvU1pibkQ?oc=5",
+                           "isCustom":  true
+                       },
+                       {
                            "id":  20261225001,
                            "category":  "తెలంగాణ",
                            "lang":  "te",
