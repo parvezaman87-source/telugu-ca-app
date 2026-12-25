@@ -1202,3 +1202,14 @@ autoFixCategory = function (item) {
 
 renderFilters();
 renderNews();
+var _prevAutoFixSciTech = autoFixCategory;
+autoFixCategory = function (item) {
+  var t = ((item && item.title) || "") + " " + ((item && item.summary) || "");
+  if (/\u0C07\u0C38\u0C4D\u0C30\u0C4B|\u0C21\u0C40\u0C06\u0C30\u0C4D\u0C21\u0C40\u0C13|\u0C09\u0C2A\u0C17\u0C4D\u0C30\u0C39|\u0C15\u0C4D\u0C35\u0C3E\u0C02\u0C1F\u0C2E\u0C4D|\u0C15\u0C4D\u0C35\u0C3E\u0C02\u0C1F\u0C02|\u0C15\u0C4D\u0C37\u0C3F\u0C2A\u0C23|\u0C05\u0C02\u0C24\u0C30\u0C3F\u0C15\u0C4D\u0C37|\u0C38\u0C3E\u0C02\u0C15\u0C47\u0C24\u0C3F\u0C15|\u0C15\u0C43\u0C24\u0C4D\u0C30\u0C3F\u0C2E \u0C2E\u0C47\u0C27|isro|drdo|nasa|satellite|missile|rocket|pslv|gslv|gaganyaan|chandrayaan|quantum|semiconductor|artificial intelligence|\bai\b|space|supercomputer|biotech|vaccine|cyber/i.test(t)) {
+    return "\u0C38\u0C48\u0C28\u0C4D\u0C38\u0C4D & \u0C1F\u0C46\u0C15\u0C4D";
+  }
+  return _prevAutoFixSciTech(item);
+};
+
+renderFilters();
+renderNews();
