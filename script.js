@@ -1225,15 +1225,25 @@ if (activeTab === 'quiz') openQuizPanel();
   });
 })();
 
-function syncHeaderLanguage() {
+var __headerLang = "te";
+function syncHeaderLanguage(forcedLang) {
+  if (forcedLang === "en" || forcedLang === "te") {
+    __headerLang = forcedLang;
+  } else {
+    var btns = document.querySelectorAll("button");
+    for (var i = 0; i < btns.length; i++) {
+      var txt = (btns[i].textContent || "").trim();
+      if (/^english$/i.test(txt)) {
+        var bg = window.getComputedStyle(btns[i]).backgroundColor || "";
+        if (bg.indexOf("255, 255, 255") >= 0) __headerLang = "en";
+        else __headerLang = "te";
+        break;
+      }
+    }
+  }
+  var isEn = __headerLang === "en";
   var h1 = document.querySelector("header h1, h1");
   var sub = document.querySelector("header p, h1 + p");
-  var isEn = (typeof currentLang !== "undefined" && currentLang === "en") ||
-             (typeof lang !== "undefined" && lang === "en");
-  if (!isEn) {
-    var activeBtn = document.querySelector("button.active, [aria-pressed='true']");
-    if (activeBtn && /english/i.test(activeBtn.textContent || "")) isEn = true;
-  }
   if (h1) {
     h1.textContent = isEn
       ? "Daily Current Affairs (English)"
@@ -1245,7 +1255,15 @@ function syncHeaderLanguage() {
       : "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB \u0C2A\u0C4D\u0C30\u0C3E\u0C15\u0C4D\u0C1F\u0C40\u0C38\u0C4D \u0C2F\u0C3E\u0C2A\u0C4D";
   }
 }
-document.addEventListener("click", function () {
-  setTimeout(syncHeaderLanguage, 20);
+document.addEventListener("click", function (e) {
+  var btn = e.target && e.target.closest ? e.target.closest("button") : null;
+  var label = btn ? (btn.textContent || "").trim() : "";
+  if (/^english$/i.test(label)) {
+    syncHeaderLanguage("en");
+  } else if (label === "\u0C24\u0C46\u0C32\u0C41\u0C17\u0C41") {
+    syncHeaderLanguage("te");
+  }
+}, true);
+document.addEventListener("DOMContentLoaded", function () {
+  setTimeout(function () { syncHeaderLanguage(); }, 50);
 });
-document.addEventListener("DOMContentLoaded", syncHeaderLanguage);
