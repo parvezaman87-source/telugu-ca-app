@@ -1225,21 +1225,24 @@ if (activeTab === 'quiz') openQuizPanel();
   });
 })();
 
-var __headerLang = "te";
+var __headerLang = (function () {
+  try { return localStorage.getItem("__caHeaderLang") || "te"; } catch (e) { return "te"; }
+})();
+
+function detectPageIsEnglish() {
+  var bodyTxt = (document.body && document.body.innerText) || "";
+  if (bodyTxt.indexOf("Filtered News |") >= 0 || bodyTxt.indexOf("Date: All Dates") >= 0) {
+    return true;
+  }
+  return __headerLang === "en";
+}
+
 function syncHeaderLanguage(forcedLang) {
   if (forcedLang === "en" || forcedLang === "te") {
     __headerLang = forcedLang;
+    try { localStorage.setItem("__caHeaderLang", forcedLang); } catch (e) {}
   } else {
-    var btns = document.querySelectorAll("button");
-    for (var i = 0; i < btns.length; i++) {
-      var txt = (btns[i].textContent || "").trim();
-      if (/^english$/i.test(txt)) {
-        var bg = window.getComputedStyle(btns[i]).backgroundColor || "";
-        if (bg.indexOf("255, 255, 255") >= 0) __headerLang = "en";
-        else __headerLang = "te";
-        break;
-      }
-    }
+    __headerLang = detectPageIsEnglish() ? "en" : "te";
   }
   var isEn = __headerLang === "en";
   var h1 = document.querySelector("header h1, h1");
@@ -1255,6 +1258,7 @@ function syncHeaderLanguage(forcedLang) {
       : "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB \u0C2A\u0C4D\u0C30\u0C3E\u0C15\u0C4D\u0C1F\u0C40\u0C38\u0C4D \u0C2F\u0C3E\u0C2A\u0C4D";
   }
 }
+
 document.addEventListener("click", function (e) {
   var btn = e.target && e.target.closest ? e.target.closest("button") : null;
   var label = btn ? (btn.textContent || "").trim() : "";
@@ -1264,6 +1268,8 @@ document.addEventListener("click", function (e) {
     syncHeaderLanguage("te");
   }
 }, true);
+
+window.addEventListener("beforeprint", function () { syncHeaderLanguage(); });
 document.addEventListener("DOMContentLoaded", function () {
   setTimeout(function () { syncHeaderLanguage(); }, 50);
 });
