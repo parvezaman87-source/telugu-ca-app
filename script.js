@@ -1224,3 +1224,28 @@ if (activeTab === 'quiz') openQuizPanel();
     }
   });
 })();
+
+function syncHeaderLanguage() {
+  var h1 = document.querySelector("header h1, h1");
+  var sub = document.querySelector("header p, h1 + p");
+  var isEn = (typeof currentLang !== "undefined" && currentLang === "en") ||
+             (typeof lang !== "undefined" && lang === "en");
+  if (!isEn) {
+    var activeBtn = document.querySelector("button.active, [aria-pressed='true']");
+    if (activeBtn && /english/i.test(activeBtn.textContent || "")) isEn = true;
+  }
+  if (h1) {
+    h1.textContent = isEn
+      ? "Daily Current Affairs (English)"
+      : "\u0C21\u0C48\u0C32\u0C40 \u0C15\u0C30\u0C46\u0C02\u0C1F\u0C4D \u0C05\u0C2B\u0C48\u0C30\u0C4D\u0C38\u0C4D (\u0C24\u0C46\u0C32\u0C41\u0C17\u0C41)";
+  }
+  if (sub) {
+    sub.textContent = isEn
+      ? "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB Practice App"
+      : "UPSC, TGPSC, APPSC, SI, DSC, SSC & RRB \u0C2A\u0C4D\u0C30\u0C3E\u0C15\u0C4D\u0C1F\u0C40\u0C38\u0C4D \u0C2F\u0C3E\u0C2A\u0C4D";
+  }
+}
+document.addEventListener("click", function () {
+  setTimeout(syncHeaderLanguage, 20);
+});
+document.addEventListener("DOMContentLoaded", syncHeaderLanguage);
