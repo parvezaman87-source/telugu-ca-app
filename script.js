@@ -1244,7 +1244,7 @@ function syncHeaderLanguage(forcedLang) {
   } else {
     __headerLang = detectPageIsEnglish() ? "en" : "te";
   }
-  var isEn = __headerLang === "en";
+  var isEn = __headerLang === "en"; replaceAllPrintHeaders(isEn);
   var h1 = document.querySelector("header h1, h1");
   var sub = document.querySelector("header p, h1 + p");
   if (h1) {
@@ -1273,3 +1273,17 @@ window.addEventListener("beforeprint", function () { syncHeaderLanguage(); });
 document.addEventListener("DOMContentLoaded", function () {
   setTimeout(function () { syncHeaderLanguage(); }, 50);
 });
+function replaceAllPrintHeaders(isEn) {
+  var targetTe = "\u0C21\u0C48\u0C32\u0C40 \u0C15\u0C30\u0C46\u0C02\u0C1F\u0C4D \u0C05\u0C2B\u0C48\u0C30\u0C4D\u0C38\u0C4D";
+  var all = document.querySelectorAll("h1, h2, h3, div, p, span");
+  for (var i = 0; i < all.length; i++) {
+    var el = all[i];
+    if (el.children.length > 0) continue;
+    var t = (el.textContent || "").trim();
+    if (t.indexOf(targetTe) === 0 || t.indexOf("Daily Current Affairs") === 0) {
+      el.textContent = isEn
+        ? "Daily Current Affairs (English)"
+        : targetTe + " (\u0C24\u0C46\u0C32\u0C41\u0C17\u0C41)";
+    }
+  }
+}
