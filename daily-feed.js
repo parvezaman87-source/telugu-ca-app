@@ -1,932 +1,1084 @@
 window.LOCAL_DAILY_NEWS = [
-    {
-        "id":  20261225001,
-        "category":  "సైన్స్ \u0026 టెక్",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "RRB / SSC Bit: Successful Development of Crew Module Up-righting System (CMUS) for Gaganyaan G1 mission",
-        "summary":  "మూలం: ISRO",
-        "link":  "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbG9DMDE4YWswd2ZYZDBTaGc4UmdOekJqejB1SnR3ZWFObE8zeWVHX3ZMNkdNdm1rYmZ2VDdobllhSlpLN1FmSVIybDZjTWtOQXBvZFZLMWlMbDhIeTZTSFhJTzNkWXhaenZMTDZvbWo2UmtIeEF0STlmaDhGNEZrVm1TQ2ZNcnM?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225002,
-        "category":  "సైన్స్ \u0026 టెక్",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "RRB / SSC Bit: Turkiye begins transfer of Russian S-400 missile systems",
-        "summary":  "మూలం: Al Jazeera",
-        "link":  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUDE3dzFfTHJYeGlOUC1jSnM0b3BRY09nVnVtTl9mWkhkLUNWaFc2cl81LVBZdEt1OVpTUnJmRGx3V1gtUXQyWm9LaTZSa053bFRpV3R3R2lFMmQ4OUNabDhKbGdsc0Nrd19zOGtMaTBJRnJGaVV3TnRNWk1tNE1DVHcwTTF6QTBheUtQRzhQei1RWGlhTlg1by1yYkpOTGPSAaQBQVVfeXFMTTRxb0JJa1BFT3BPMkQtS3h3Wk9vNThaLWRxUnVaeW5tNzl0bWFqUXhmVkZubWVhMDNQbW1tYjZwRFgzY1RRcldBeVFBT3g4b2dvZW9Jc0NDeUZnRGNUNEtrTlA2T2xZNmlOY09PRVRKMTNoWkcwYWI3Q3BuYm5KME1ER3l1WHZVOHp0S1dEeGdvLXlNVEZaaVNDRkdoV0RsLXNUWjU?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225003,
-        "category":  "సైన్స్ \u0026 టెక్",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "RRB / SSC Bit: GSLV-F18/NVS-03 MISSION",
-        "summary":  "మూలం: ISRO",
-        "link":  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDNkFYM2JwMG8xYURPRFpqQkNyVDNwYjZPdVpjb3ROVG5pc28xM3cyRlhFeDBTTHhxM2l0aFBwTGxkLW1PcV9YaUprMUtvOVJMUVVmNVltaw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225004,
-        "category":  "సైన్స్ \u0026 టెక్",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "RRB / SSC Bit: Chief Minister Shri Bhupendra Patel Launches Viksit Gujarat Semiconductor Policy 2.0",
-        "summary":  "మూలం: CMO Gujarat",
-        "link":  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRHVHM3lkOU4zaDc3eVY5ak01UFZVQ0JJbnJWbGRRQW83TktneFNfMVVvRVA4N083aGRZaVMwOTQwcW9zcGF6V0ZYT1pBS010NTEzWVZSOVhiRHpyc0p3eHJZaFJnbElwb1FJVDZkV0ViTHZKUTFvNktzODF0ZHVaYmV3alVUSnQtdG02UzhabFpzRncwWFpxUUdaekg1Q1NQekVPMmFRbWx6dG9oOXQ4SnFnY1hUc1RuNl9udjB4LU54dw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225005,
-        "category":  "సైన్స్ \u0026 టెక్",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "RRB / SSC Bit: A very entangled Christmas: how quantum physics could help Santa deliver the goods - projects.research-and-innovation.ec.europa.eu",
-        "summary":  "మూలం: projects.research-and-innovation.ec.europa.eu",
-        "link":  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTjh6bm1fVmwxT21sVWk0QW53T3JwcGJpT1VPODFlaThYTzVSODdCRDFGQUdfV0MydnVhNEVsR3VTQ0lhcW5FbDA1c1ZYQnN0c1NtSURNaEJFWW9NWDhnMWc4V2J6RWdUb2RwTHFVMzhfQ3JFQmh2amUyZW5GaHpDUEVWMFBram5Od2lrWHg3d1VxTEtFMXdRU1huSkZDbTQ0ckM4LS1OWDZxZnNrbjEyQ0ZCWHk1WFI1eVR2bkozTTM5Ry1tbFpmVFkxbUJIeDFqREs1b1hhcUFXdzB5MTBmbm02cw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225006,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: What\u0027s new in the World Development Indicators: December 2026 update: latest data on HIV/AIDS, school enrollment, GDP, and internet use",
-        "summary":  "మూలం: World Bank Blogs",
-        "link":  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbHBidWJHNkNPalJ4c19XQXB6Rm9pS3ZQMmJqMldEUDR4SG5NSEdRS2VETXlWOEs4dnFFYWZfRnBGc2pPUGc5Uk1MRkE3T0hMM2JVWkVmMFkwZEhJS0Q3LVdMa200V0dMTHBmV2FPZHVjaXdvS0FlQ3Vra0ZNTF8yemh1TzJDSUR5UVplRkU3RzJOajRoU1E4SkRXSFJPaHRHMnE3Rm1lNA?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225007,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: India rate panel favoured forceful hike to anchor inflation expectations, minutes show",
-        "summary":  "మూలం: Reuters",
-        "link":  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRzFxNXkwcExUcXRoVm9PQUozcEZQUnFFSjlweTF5QXJ1ZTV0SHExcFJOaDNyT2UycE5kN0xiMVltaVRkQWtCc09WOGFNMWNhSXZsU2hzTXVnSGcxRDFZejFXcFV1V3JRU1BCNUt0WE1KRU5SRjdReFZmWWVOeDhZQVV2SzV3Z0p2eUVCWTNvVlBpel94XzVScXh3X2tOQi1vZ2d2NUFtdWk3MmtHSGdwZTBqcVNNc1BfVWdvVS1BY213d2c?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225008,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Latest FD rates after RBI rate hike: Earn up to 8.25% interest | Public, private banks, SFB fixed deposit rates compared",
-        "summary":  "మూలం: Livemint",
-        "link":  "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRlVEUXRpSElOejFzOW43WTZoX09LME1tZ3pISVhZam9qS1kyM0syWktlSUJKWTNEbW43QUN4NmVZWVQwT0ttNGFNOW1LeUR3QUR6c09qcTZZOGlpZmhxOXpWVGxtRzRfWnBnM3FQaWowdFVOY0ZEX2dXcEtjSnBUemtYWTZibV9sSkgtQW55Ry1ZaTltYVlfOGJ5SnltQ2RtR3FEcDV0MjZBVldJZkJ4U05GdjFBZC04WXZpUV9fcUgzT3l4Z3lfM3RtUDc4QkE4MHplYzhGSm5XeWhsUEEwM1Z1OEFubDBxTkFLNlROLWE1YU90TTBmeFpVTTIxT1h1YmhoTmJNb0VyX2tYd2w40gGUAkFVX3lxTE5HNk9QWkRnakNOV200RVl4b0pzaW9ueWxGMDQtdHFkbFRDN3NyUkdsSDBsZTZtejE3aVR3ZXRGWVdmeDRnQ05QeUQwVS1GQ0g3QVNmZFk1STd5dHhZdE80U2d1S3pKdE1xV2MzcVRYeG5VczhNdjREcGFrSW5sdzBLTUo3WmZvUlg0Z1NEQzJ2MWpaQ1dXZEhqcGRQT2VLZG1uOEJISFVpcVpMaGZBSFBQT1B2QmlTUDF6SWxJMFlZSTMycEdZUWVieHNBREFhWE42WFRQUUl5TEs3UWRWemc3Q3BPSzh4SmotVnZaR19tQXd3OHVJckQxZVZVVG82dkJCcnhVYWJyb2xUTnAxZU1XbmEyag?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225009,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: World Bank Raises China’s 2026 GDP Growth Forecast to 4.5%",
-        "summary":  "మూలం: Equitypandit",
-        "link":  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYk15eWtXMWJYT0dRR1dYaGhvVE1DNjZKYklvRmFJNkRUaWJRTXJEdlZOUEJwdVVfd1dsaHRqVkpfdl8waHZLOUxINklWOEFkSXRRWWdnVVpWa0NFOTJxRWhqMEdLRHBtdGxPNFN3b2dlRU03Q0dBYjMwSi00T0ZtVWlUbGVRX04tNThUZ2ZNYw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225010,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: World Bank Raises China\u0027s 2026 GDP Growth Forecast to 4.5% on Strong Tech Exports",
-        "summary":  "మూలం: 一财全球Yicai Global",
-        "link":  "https://news.google.com/rss/articles/CBMisAFBVV95cUxORmtqM1hfOVdPakhudVdERDZFeVpITmpBdEUwajQ3NXM2U2hRYnpRdnVGbjE2Z2sxLTNxcktDM1NleXRxREJ3SWpKZ0ZRQ3g4RHB3LVRkZHhTeVdUZm9YNFRtY1ViSGxCRllmQ0gzLTRPNk1JV2JOd2dxTk5nZm42T0NEYnQzcGZhMFNlOGFRWno5ZWpBaE9XTFd3QW5feFVPczJRaW5XMGN3NG0tSGhiaQ?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225011,
-        "category":  "క్రీడలు",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "RRB / SSC Bit: India finalise core group of 20 players for 2027 ODI World Cup, says captain Shubman Gill",
-        "summary":  "మూలం: Telegraph India",
-        "link":  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNelh6ajcyRXNZOW1FWFV2eFF6NWppeWhuclhwZjBJemxqcUIwWGRYanJFdTJ2TXNKQWlwb2tibXBfa2hvYlNEU1Q5SThRTGpZQzM5TV84V2F4YXJMdlpBUTBpMkJEcENJUGNPNThXbmxHUm1FTlVWWXFUeFNqNEt3b0hSVGZnZWhsc0hzRVFQZ252cDNSNmJ0TkRCLVY5VUlpZV96eExhYmxoM05lRUd6NDZGRmlOWVpxemNURVJUOHB5LUFfM1JsS3dwamw5VWRQeng5akpGX3BneFXSAeABQVVfeXFMTlM4LW5BcnQ1MzFMdHdTVm5DQ1NjeTZfV1l0MVJvRl9sVVlEZlRkRTlLOGh5NmZlSGxIOURjUnZ3MDYwY05oU2tlV0M5OTRuaVFZOGFXTTJhcVZ1ZFFxQnNDNWdKc0N3WTRxVU1QcmliY0VmTG0yM2c2TDhVZnJuTUw3NUltVk1nYy1mLW1fWk5KX2pPVzJnVUJ3V01fY1JvQmVMUDBpUUpGWl93anZyNDNod2dZM2hlbG5yQlZjSHRXOWR0Y3ZPdThCalF1WmVtVXphenFPTGVlN0l5Mzh2Wk0?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225012,
-        "category":  "క్రీడలు",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "RRB / SSC Bit: All the squads at the ICC U19 Women\u0027s T20 World Cup 2027",
-        "summary":  "మూలం: ICC",
-        "link":  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVmtaeHBsRWRTdEJ3WmVaZm1VZzZGeUpNN3A4Y3hUNS1ydGxLR19PWkxSd19vS0ZqaERvZ2ZlWUwxMmVyMWRmeUo2ajU5NjhqaU94YTNpTW9kVW1FR09PVVVHNE5GMUYxTTEzeC1ReHNYYllzay03ZENPSWg0c0tYSlFhamwxdmNkSUprU3hzck16OGxsNUstWjFjaDdLSUdVaWx4WDM4MnExQkRrdnAzVDQ0U19LdlozMW5hMC1zUzdmenZodFd3N3NtREVOMFZNZEktYnQ0THo?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225013,
-        "category":  "క్రీడలు",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "RRB / SSC Bit: ICC U19 Women\u0027s T20 World Cup 2027 Officially Launched",
-        "summary":  "మూలం: ICC",
-        "link":  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObERrMXk1S0hVeXRYenpOQUpiRXVtWi1PQ3dpZDI2NUFua2EyMFFXVWltMk84YS16SW1PRVM2SVdyZlRSTzU4RllVU2hHcWUtcDItT2VjaFAyTzVra3A2VUJwWW43SmVNd1FucmFlVXlZLXBGSXJsTlRmRFR3VXBDcTROcFFVYi1PQnAteF9vNTRXd3U1Yi1HVFpYc283RFlvNE8yNWxORjliV2gtdkVFZnAtbEowSlItUnY5VnhqT1RGWG9xOHNmbW55a3hxRnlTTTZWTFlSZUc?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225014,
-        "category":  "క్రీడలు",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "RRB / SSC Bit: \u0027Only those 20 players\u0027: Shubman Gill reveals India\u0027s ODI World Cup plan",
-        "summary":  "మూలం: The Times of India",
-        "link":  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdTh5bW5ra1ZrTEU1OWdVVTlGaTEwajliMFZFWnFpZ05uWEs1c0stVU1WLUREdWl0Mm1hYTQ2dXhGVDZvajBrU3IwdUR0TU15SXF4OHNTMFNrcnk3TFZMSWpmRmJLZjdBbmxFdFFzYWhudm42bnJjcTVnRHdfTlZVRVRMTnVKZ2pLT2xhZXZEYWI3c1VrdWlpdGdydmx4aTdoaEZETzVQd0Q1QTVVSWNPWHl0UWd1WDN3QklYaVFBcnVRLVI2cDJTUC1RNWw0ZUU2ekRzQ25Oa1BNVVhwQjFKcWppQnVYaXdKMFpIWnhqZEowX2tMMFpR0gH8AUFVX3lxTE9DRjRmY3NadDZXZmlSVThUckRieXRmQkhPRE84bWdpTmxpVDVsTDVjMzVKeUhWU0h3S0JFNkdCVHZHSmlsb0NPQ2tacFgybHpBUnRvUnpHRWJoaHU4dktqUkVNenUxU1hiOXkyc2lfWklMMGdZU1NmUUtTUWRObFpkMldOczFtcE9qbHlheVBXNlBlLURQVW11LVlHQ2tLSjVySGg4YzhvOFZlbHFwX05xdEJsejc2LWZuV1N0U3JkTzNQcDJ2MmZDZWZJOXZ0RVBURnJTU0pIejlhbkFYX0w5Q0tzRk9zaENyVFdOcGw5el93ZXNUYjl4eE83Ng?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225015,
-        "category":  "క్రీడలు",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "RRB / SSC Bit: India lock in core group for 2027 ODI World Cup build-up",
-        "summary":  "మూలం: Rediff.com",
-        "link":  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS3dMREtpUHlXaUg4Nl9kUWVTay1oRmR3ZjgzUXJWRDVidi13Wmt5TXgxcGJoUGJ0TWVlQkVaV1phUTVOX0ZMRm5uSEFJaVZ6VmJ5ekdEczhMc3FiUXBEYjR5bUx1Q3hzcG1lejdjM3FNQkMtY1VQWmdCNWF0Vk94Uy04UkxUMkJKc1ZBdWlpNTlpdFFTTUQ5dHdONllSMXlZNHNkUlpZWGswLTJyak5OZWRsbmZhVlV30gG7AUFVX3lxTFBzd0tuVmFNSUV4SnVUVGRIa2lOU3J5cWprSGRuZFNGTHNGMXpaTW0yVnRUSW5HRkR1b3g5dndaT0N5Rl9sYlFvQnl0SGJnWGhwMkNTUS1JTzNzUW13LWNmSmRIdHRYUE16LUFBdnVMdEMwdER4YnpOXzdFZnd5YWVraEhXMnBPdzVsNEVJeEpUVEJDeWF5VTdPa2E5eko0enNxU05DUndrMEF0cUdWaW1oeVJEWVpJRVlXMTA?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225016,
-        "category":  "అవార్డులు",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Sahitya Akademi announces annual awards for 24 Indian languages",
-        "summary":  "మూలం: DD News",
-        "link":  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRF9ZTWRIaG9zUm9PMVBlZS1rLWxhaHQ2eXdwZkM1OV9rdms3V0Y0VEE1NTZURjlVNXJiVjhiTGh5Y3M3UXNVZ2VEdFVVT0VYQWZMaTR4c3NOQVlpdjNqWGhUUjZwcnRLOF9qSVpPX3VPQ3ZLUVlCQ19OYXcwRmFMRTJkX2RHTFpOb0s1X0EzMklzZDg?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225017,
-        "category":  "అవార్డులు",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: National Film Awards",
-        "summary":  "మూలం: Press Information Bureau",
-        "link":  "https://news.google.com/rss/articles/CBMid0FVX3lxTE01TGZ0NGlQd1R4RmpRSS1RSUswQk55aVJSemtFQkRtMU4zZ0p1elo2QkpvdjB5VVZPSXp1eFR4blBfdHRvclZfZlhlQmp6QWZ5a3hiQkxZMldpSHVJc0JDcTlxNmFEb2FublhCMHF2YmhRdjBveVhV?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225018,
-        "category":  "అవార్డులు",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Israel to honour Indian Captain Smit Machchhar with Presidential Award for Civilian Heroism",
-        "summary":  "మూలం: DD News",
-        "link":  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVFE1RElKYXRFaGZFYzZMTG92bzNvV2tqN3RKVkRpS3ZKRkE2bWc1OEdPM1QzbUp0bHVzS2Rwam5aSWl1a2hDMlVUVndnRzJqQkVqVTJNMWZEb2VfUVB0amdJb3g5dkNVdHN2bGZ4NjZGbUNLVS1nMUpVbVVJV2VHVkpiekE3QTdjQmZKZjhDSU16M3NDb0lIRDRDSVlxNVdmMGNhbk9uM0ducXlRZEp2WnR6MG9mTTFM?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225019,
-        "category":  "అవార్డులు",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: PRESIDENT OF INDIA PRESENTS LALIT KALA AKADEMI AWARDS TO SELECTED ARTISTS OF THE 65TH NATIONAL EXHIBITION OF ART",
-        "summary":  "మూలం: Press Information Bureau",
-        "link":  "https://news.google.com/rss/articles/CBMie0FVX3lxTE16Z1pjdE5wT0JBRHN1a0FpNm1KRS1SOFExVlcyUDhITWJtRGhEdEV6eElaUFNWdTZLbXN2UGtoRElmSFR6SHluRTRtSnlZekV1ODlNenJianptOU1lLW1yRGZUbjB3Tmc2X21maExzS1hubTlCLXFXWXpCRQ?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225020,
-        "category":  "అవార్డులు",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Harmanpreet Kaur honoured with Padma Shri for contributions to Indian cricket",
-        "summary":  "మూలం: DD News",
-        "link":  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNkNtQXk5Z2ZhMGktZXRzblRKV0xReVpXUE5Icy1MNG9ReS1nRGxzMFYyREtRdklxTVM1V1RNVXdpR3FxZmJrVWhqeU56MlhqWHZiRFhRbmRRbmpHZDAyb01Mbmp2aFUtbEZ4TEFURmczektZRmJob0U4bUhlYmtTalg0MHVhUzVWdEFpSTY1YW9oTGFSUW51Y19qaEFMWmE0dDcyb2R3?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225021,
-        "category":  "పర్యావరణం \u0026 భౌగోళికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: India’s National Wildlife Action Plan (2017–2031): India’s Wildlife Conservation Strategy",
-        "summary":  "మూలం: IMPRI Impact and Policy Research Institute",
-        "link":  "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVndLMmZiZFRVX0JtZFVwbFA3YXJ3Um1JTm52a3JpLU1yb0JES3ppQzBGMVIwdl9nM1N5ZTJia0lVbTF1b3JMYjJMWUNPU1JmNS1wazVJR3Zxd1lzOTI5N3J6WWlDaEZRbjVqbFNHbkhzSktwX2w4SFBDdkhZX3NpX1RURnpCcV9SOHBvU1pibkQ?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225022,
-        "category":  "పర్యావరణం \u0026 భౌగోళికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Union Environment Minister chairs 92nd Meeting of the Standing Committee of the National Board for Wildlife",
-        "summary":  "మూలం: Press Information Bureau",
-        "link":  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMmc2LWtMZ0JUYW56SGpxWldzXzJ2cVd2SUszcFNZTzNBeGhzODAzTGNmNE1ULW1XdGFHaUgwckZEVG1kN0JGNjVZZXpIU3h0dVhiRVk4M054amwxUmEtTi1jWm9RcFdzaVpJNUFGbmNFUFdkbXJuNGlpbmJxdzdiUGtR?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225023,
-        "category":  "పర్యావరణం \u0026 భౌగోళికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Tamil Nadu: Mekedatu’s surrounding landscape has recorded tiger presence: NTCA",
-        "summary":  "మూలం: The Hindu",
-        "link":  "https://news.google.com/rss/articles/CBMizwFBVV95cUxONzVkM2dCeUlhWlVGSjUtWUZtYVNrbFRrcGVaZG93bWhfNThROTRVVkhlOU9hTTdhaXhobUIxUW1aclJzM1p2LVcyLTk4M2ZkdEhrRkdMX3htdWZTWWFPMlFJUlNEY3Q1TWxicU83dFIxMk1mZ2lNUV9Ic3FNcGhEQmJpaW83bG1reXVxdmlLUVYyZFJobWlfRXFlYmRMYlJsLVQ5SVZtTG1aMkt2QVAxZXAzUjg2d21fTzVWdUNYVmQwTnBNZVdMaDlvM1FwenPSAdYBQVVfeXFMT3JtTTRzUlhQU2FqWEV4UUF4emlaMWZJVzh1Si1zbE50Y18xaGk0c01uRkZnTWV4V2tUYXVOTXhNYWlaS0N6akxxTlpnel9nbFhKUzhPLVRyV0pTR01aakJIQjFrQnQ4R0VWMjMwMXRhU2hkUy1vSzlhVDhVYTFVd19PTE1SbzdiM1dXaF9EalVCREVyVWlrVlVZNGhOc2VDOFBCSThoNkltb1RxWDdLMF8ydjNjVnhoajZVTFQ1Zi1qWDNrb3pvSkgza0l3QlVkbC1rUm9iZw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225024,
-        "category":  "పర్యావరణం \u0026 భౌగోళికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Ramsar Sites in Rajasthan, List of 5 Ramsar Sites, Location and Area",
-        "summary":  "మూలం: Vajiram \u0026 Ravi",
-        "link":  "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LbjZLWEVyMWdNVW9GMW9uM1pONTV1LWt2a1NEcWVBeDE2eFJnUkN6bDhSQXdNVGpZdGxYazRfZG5PaUNSQXRHMTd1cjZHR203UkIxWUJjdEEzdHB2Mlp0NzJ3QnU2N1UyWFR6ODlkSlp2WDhqYURvRw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225025,
-        "category":  "పర్యావరణం \u0026 భౌగోళికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: No approval yet for tiger sterilisation proposal in Tadoba reserve: Centre tells Parliament",
-        "summary":  "మూలం: The Tribune",
-        "link":  "https://news.google.com/rss/articles/CBMiywFBVV95cUxORXlRa3drbEUyd3RNWnM3RlVVVEVDU25LcFRxeHRWZU5EUzhjZXpaZ21XTi04RUJuZTI5dTlHcTBzSFFsOWdFMzhIUnRyd2dwd3FIZzlVbEdmMDB1OXQtSktBMmtaQnpOb0l5NWRFZms2RHJqMHNKVkZnZlVMdjVrQ1U2YkRhQ1VpSHh3YXEwM3NKNExoWXBXTDFUUEtGdHdIazdUUlQ4Qk9LUGphVVJUYURhR1BZNDQtTDFnZF9tNWJOZ0JHYVp3SHB4Z9IBzwFBVV95cUxNX2poQnAweWFhTXd2Tk5XQ21zTENsOWx5eEJfSHYwMVMzelc4dHd4WE1tanU4QXhsWWtXMExDZDZZYmxhSjhHN2NMWm1WWktNSkg4Q1JFRW9mVFV4UVh6ZVMtcjJVYmgxcnVibGs1dlIxamtfWW13a3R1cElMYnpMQmthb0U4TTlOLUY4NldITWY2Zmlua0dDM2NKNjJmTVMyWlZ6QW1RaTFPWU55UzBCUTJtSkg1dTU0VEtXOGZiUnZVUDByb0NGNHFFWThXOVU?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225026,
-        "category":  "రాజ్యాంగం \u0026 పాలన",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: నేడు అసెంబ్లీ ముందుకు ‘ఫైర్‌’సవరణ బిల్లు!",
-        "summary":  "మూలం: AndhraJyothy",
-        "link":  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSENTY3M2SEhXeG16bTRwNjhiQTZlSEl5Ymh0eTVxVDBaMHhuYlZSMWtyd3lJbUlGRXBRQ0U4QmRMVVRvLTV5d1UteUxGQUZXbjZXNEc1ZElmdjFEdlNXUHZMR0NTNkgzZlBzV2tZbF9ZOG5MemdyTDZkMWItbVRtZGtlYXpjUlJ3bEtmVnFYOTR4Q1ctWjV6dTdmZmtLZ2gyS1BlRjQtd3NRZWVhVEFtTWVEbzlaX19PZ1V2VzRqeV9LQ1pvQ28waQ?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225027,
-        "category":  "రాజ్యాంగం \u0026 పాలన",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: 3 జీఎస్టీ సవరణ బిల్లులకు లోక్‌సభ ఆమోదం |",
-        "summary":  "మూలం: Eenadu",
-        "link":  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaNlVqUE9JYUltQmtTV3VuNVl4T3JuRnZJbVdRN1diTU5jcWJfb3lnR0FoN1hlT3dUcmxfYzZpS3VqRzBUTUdXWUlYR3NqSzZvWmhxZGd6MFo3Zw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225028,
-        "category":  "రాజ్యాంగం \u0026 పాలన",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: పేదరికం వల్ల ఆస్పత్రి బిల్లు చెల్లించలేకపోవడంతో.. అప్పుడే పుట్టిన వీరి బిడ్డను ఆస్పత్రి నిర్వాహకులు అమ్మేశారు. ఝార్ఖండ్‌లోని చతరా జిల్లా, ప్రతాప్‌పూర్‌లోని అను నర్సింగ్ హోంలో ఈ ఘ",
-        "summary":  "మూలం: Instagram",
-        "link":  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wVWFZSkdnRm1sdENTVlZzNThOdTFPd2lkWmx3b21VMkFDSG9XdjFyWmxFSWhKSFEyWjBDaUhkVUlienZaQjdIRXVlRkVTUkhwQi13VjFn?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225029,
-        "category":  "రాజ్యాంగం \u0026 పాలన",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: Parliament: ఉభయ సభలు మధ్యాహ్నం 2 గంటల వరకు వాయిదా",
-        "summary":  "మూలం: Sakshi",
-        "link":  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTGxMeHBMODZVSlM5MTFTa2hVU0lBWkpWUThFUWNsVVVSbXVIS0JzZTZoWFYzZFZaSFYxS0dvV2N4SkZTZEZtZFpxVUIyVXVIS09nZ1NQeEN4aWF6T21uSGlQbVY5S0Z1d1R3Yld2QXFVVDNaSDVDaHhVbEhzVGRranhrNVEyOWlRN1lUeEJXOGtINkhoVFpHYUN2cS04dVRWajViS2xwdWhMUHhhSEhKT3U5a2VxSUVRS09R?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225030,
-        "category":  "రాజ్యాంగం \u0026 పాలన",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: జాతీయ డోపింగ్‌ నిరోధక బిల్లుకు రాజ్యసభ ఆమోదం",
-        "summary":  "మూలం: Eenadu",
-        "link":  "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSU1KSkYwUlBKN0dZb2ttWEM3aFhuNWtxNnF0YWhVRFFDNmMzdEFIaEZtWFNJdUFGRXB6NGszcVp5LWllTFRRYlNjWDFYOGtqYWdZODhyNWU5SzNzYjJZcEJDVTF0a1RBVjZOeUQ1VmdWZ9IBckFVX3lxTFBSSU1KSkYwUlBKN0dZb2ttWEM3aFhuNWtxNnF0YWhVRFFDNmMzdEFIaEZtWFNJdUFGRXB6NGszcVp5LWllTFRRYlNjWDFYOGtqYWdZODhyNWU5SzNzYjJZcEJDVTF0a1RBVjZOeUQ1VmdWZw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225031,
-        "category":  "విద్య \u0026 ఉద్యోగాలు",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్‌ విడుదల |",
-        "summary":  "మూలం: Eenadu",
-        "link":  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3dUpGWUk0WHBoV3VZTUVfRmg3cXdRZGZteEdOYzFWQXF3b1U4TkNVNndMZDhOMUxRZTF2SU84UldhQnJoaDFOYkYtN3Y3c0IzNU9na2FsZC1VZw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225032,
-        "category":  "విద్య \u0026 ఉద్యోగాలు",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: 235 టెక్నికల్‌ పోస్టులు.. TGPSC నోటిఫికేషన్‌ విడుదల",
-        "summary":  "మూలం: NewsMeter Telugu",
-        "link":  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWEFxLWI1UU0zYk02QlhNb1BneEh2N3YxQVJtUExVVFRlMGNwOWNGN0w0UXh4d3hVeWZfX21NdlV5ZFR6YS1RMzBqajhIaGMtY2ZuYXNHOW10Nzhtcm5ydTlRdGV2cWFKR3FMRkhPa0hxMzA5VTBERGFicXA3Y2hWNFhxM1Bzc0lDcDZoaXNfVXdScjRUcXhHa2YzWnVweTJzUHh6OFVMN0pWSHd3RjZ0d0lrTWk5SHozenVWc2RJaEM?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225033,
-        "category":  "విద్య \u0026 ఉద్యోగాలు",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: TG TET 2027: తెలంగాణ టెట్ పరీక్షల పూర్తి షెడ్యూల్ విడుదల.. ఏ రోజు ఏ పరీక్షంటే?",
-        "summary":  "మూలం: Asianet News Telugu",
-        "link":  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlhSMUpJR2kzcU41SEpzYUtuVGVSdG9HckowaXhwODdwQjgtZDU5bTZzMXNiRC1vT2VwblJzTWdpOWdTOHpCM0NBb1JLbHhsdXVRb21VZUNCSzNfZ1I2cFB1aVlJZE4xX2ZzdDE5TFptRlhNWTJPQnFrTGVYcTg3MXVTLVZTcXJGcmRWb1ljU29kQWo2dnlqYm9YZFBYYWh2WjdwblZqT1VUc2VTcEtZR1RyRVR0VGlPMU9v0gHAAUFVX3lxTE1jYzZuQzlTcjZRYk1JLXZBeFdYUmhkWEFCcG53MjYwS3k4RjhFUHc5bmw1X2V3TTVDZ2x2a0tuNzkwMU9qdnpfSE41N25wYW80N1k1dlVUaXFZby1LZk5ZSVVldGM2SGd1V0FGR1F0X2ROSXhrMG5GVXE4cDhZM2lsZTJJTENIWEZ3cEJRRGM1Z2hXd1JQa0QyR285WkFPUWN5OFNvT2hjY3ZHVjF0Yld1M2dpWXJQSXZNMGIwVE1uZg?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225034,
-        "category":  "విద్య \u0026 ఉద్యోగాలు",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్‌ విడుదల - 235 ఉద్యోగ ఖాళీలు, పూర్తి వివరాలివే | Hindustan Times Telugu",
-        "summary":  "మూలం: Hindustan Times",
-        "link":  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2NpMHpnSU5JNlg4U2ZuZ3h2RFk2aElpY05CcGFwbXZtbGxtbU1lRHZNX0xFQzFLLWUzVUU0QXUwNTNjMDVNcURJM2Z5VTFzVklUdXRNTnlDUTNrMHRVNnR4eGdaZElLSVhCQVozSEJBLWxCTnVyM2JWVjh3VXNHbVVteUMxOE1RaFdvUDhYVUx4dXRDbFhRbmV6R3NFZDFrQlB1WElkZ3U3YVZDWndGWUZPaEEtUExBRmViWVlHX1JKNVVMcDY2SEdyYWRvTzU1WWtMak43RV9VYTZPenfSAeMBQVVfeXFMT1lmY2xhZW1uOVJBcE9oSkUxYTc2ZnVpd1RjeGw2X3d3WEVjYllCd1NnOUotaUpsVDVYN3puVFhXTUZySGQ2RjlPNjZEQkJUYnNaSGZHdTh5UWh0MnotZFhnRTJXRmJUQmJlLUxZYzRsaGRNSkl3WXNRR1FCNmRBWnNxV2JXdndMdG9yTE1qbkZNSXlTMkdMeXA0bTJTUlI2YTJITXVVeTZPYkpMQnRUTGZwN3RSUkNnR2x2bzBZNTVPQnEzdUVYVXhmVjhUdGJOai1pUGJWV2ZCT3EtaTFPQl92ODA?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225035,
-        "category":  "విద్య \u0026 ఉద్యోగాలు",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: AP DSC 2026 అభ్యర్థులకు గుడ్‌న్యూస్‌.. హాల్‌ టికెట్లు వచ్చేశాయ్‌!",
-        "summary":  "మూలం: TV9 Telugu",
-        "link":  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeG9qcXBZVWU3NTdmX1NYdkRCdEtvYXNtVG13RXItSHp4QWEyLThRWWltM18xbncycUl1VlhMRXQ4Q1NhWGJ0ZllkbDFwaVVESnNhSnNLYkR3NnZjWnNVVEZkVmdHeklvTG1yVzJBWE1SQ0pYSVpWZnEzRlFjeWhreDQxRXplcnJpNmZlT3lQYi1Ra04tNlpBdmsxSGNadTB6UFIxcXFYbXpNZ9IBrwFBVV95cUxQTGtPVUxZcGY2S281aWtBWHlpRkRCZ3JBS3VLRncwN3BJM1F6UFhZNUdrVzRTU19EdVh2MFpBYVN5YXdYQ3M4WUcwMmctelJwMEQ2OFZsc2JNQUhvRGZOZXdtYWs3N0hwVWgyT3VIRVc4X0pydTZPWThDS3dlNmpfVlF0bW4tMVJXR3A4dUlxVmY5RHY3ZkFHLUE1VDBjQVJDQ3ZUbURQT29RNU9fVVgw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225036,
-        "category":  "తెలంగాణ",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "TGPSC / SI Bit: AP Electiopns | 2024 ఏపీ ఎన్నికల్లో రిగ్గింగ్‌!.. ఎన్నికల సంఘం అంతర్గత నివేదికల్లో వెల్లడి",
-        "summary":  "మూలం: Namasthe Telangana",
-        "link":  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jamxqTVpVRkJyY2J5TnIzZUM4bUh5NWFKV1QwTS1sWEpVemY3akV0U3dHN09UajZGeWdTWEg5WW1YSDkxaVJxRkFaOWdiSTFhU3hvczNVR3RxZkI4Z0JqN2xhTDZhanpYSF92VkRfVEluV2FhQUtEcUR6b2s?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225037,
-        "category":  "తెలంగాణ",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "TGPSC / SI Bit: Mahesh Kumar Goud | రాహుల్ గాంధీ ఇంటర్వ్యూ చేసినంకనే వర్కింగ్ ప్రెసిడెంట్ల నియామకం.. మహేశ్ కుమార్ గౌడ్",
-        "summary":  "మూలం: Namasthe Telangana",
-        "link":  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWUdaUDNTZ2RLVzIzbWZjdC1QVXJ3TnFxNDFTb21hVTBhcnlEbkpVX3V6cjNNX1BfN3F1SHdFcUl6X2pZYVBTeUstX2pxV3VrdTJhZVUyOHdiRDBiekV5MlBHSGVBZlBzWXdvbmRPX3Q2UjBiRldsZEI3clpKdUZnV1VyMWVKbFFHZHZfX1JON0JjdE1ELWxkZUFtQ0tVb00tOTA4VGlUaEpjMmIwTXA1TjA0UU5vbGEzWkRURG9hSDF3QXdGTGcwaw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225038,
-        "category":  "తెలంగాణ",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "TGPSC / SI Bit: Kacheguda Railway Station | వైభవంగా కాచిగూడ రైల్వేస్టేషన్‌ 110 వసంతాల వేడుకలు",
-        "summary":  "మూలం: Namasthe Telangana",
-        "link":  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOG04Z0FYUmxZRDhYeV9yTDlyeEVadzFDTmdETFhCdXNCYklMWkl4TDNSbmxva2wtWkVDX0FoWnFUbmxhYTlTSUFxOE5XdnRMb3NkaTJLbU5VRTFRbFdVWjdHc05Rb1E1Mjl0U3JUNnQycThCbFdPVFUtMmxaWi1oQXNXQkFaZ1pReHRuRHZBZ0VKUENKWVBOLW5IXzZwMVdMR0cwZWhBYU9fbjhF?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225039,
-        "category":  "తెలంగాణ",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "TGPSC / SI Bit: MPO Shashikumar | ఆదివాసీ హక్కుల పరిరక్షణకు పెసా చట్టం కీలకం: ఎంపీవో శశికుమార్",
-        "summary":  "మూలం: Namasthe Telangana",
-        "link":  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSXJ2UlhnWENiUG5FTzBnak1RZklab0pUNXY3UlZNeEVxcld4NGpXZUxNSDhZcDVmMEUySU1zc0FPbTdDd3BXX1JEZHFOWFhZTXpwcXJ5ZTlBZ2tKb1JFY2sydnJHVWdPakthX0Z5VE5RTmZxSkwzeTdJNEsyTk14NHF0MGhZaHJtYjhHTElldHVkdTIxbU9WWjBHcHV3UlRCcWNrYmN5Vno?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225040,
-        "category":  "తెలంగాణ",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "TGPSC / SI Bit: Onkar Sugar Factory | మ‌ద్ద‌తు ధర చెప్పకుండానే షుగ‌ర్ ఫ్యాక్టరీ పునఃప్రారంభం.. రైతుల్లో అనుమానాలు..!",
-        "summary":  "మూలం: Namasthe Telangana",
-        "link":  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWFZoRWVDYjNFdkNteVZpdWpRemN5alRTTzlabURMYjJyRnYyYWlTNDU5TWlRWTVkcUt3OWNCeGRfZzQ1Q3IwaGotSTFoSXZJZXp0dHoyUU1EUXk2Mjh5Z3diRzloMk1BZkxiRUdWUlJfbmZYYjk0Tkx1Qkl1LUZCNWd2cEVINW82dmMtYXFwQnBoNVJEMDBNSzFVYW4wYlA5eW01QmpSSFBmQ0t3dEw3VW4yLXZsLXlvVnh2UWhwN0ZTdw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225041,
-        "category":  "తెలంగాణ",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "TGPSC / SI Bit: మెట్రో, బస్సుల కనెక్టివిటీ ఉంటే కార్లలో ఎందుకొస్తాం : హైదరాబాద్ ట్రాఫిక్ సర్వేపై ఉద్యోగుల వాయిస్ ఇదే..!",
-        "summary":  "మూలం: V6 Velugu",
-        "link":  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZzUwNWlkajFrUlBaSWtNeWRlemlaTEZqWDIycnlxRTlfcXc0TTliN1Q5NFJ0UkVDY3o0bkJ6LVB3RFlaYTYyUTQxR2I0NVpGeWc3Z3ZWZDBsejVic2pRVU5VREJkTXFhUTh3WGI3STh0VG40ZTNGM1NtTFpSUlZLcUFyT3h4VlRSenBtT2ZuaGVGQm8xcEtLSUNQcTBlc2s?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225042,
-        "category":  "తెలంగాణ",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "TGPSC / SI Bit: కస్టమర్ల జేబుకు చిల్లు, రెస్టారెంట్ల నుంచి కమిషన్లు మోత.. స్విగ్గీ, జొమాటోపై పార్లమెంటులో రచ్చ",
-        "summary":  "మూలం: V6 Velugu",
-        "link":  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSThTLU5BMXlKb0xVWThyZDlkVk1Ic3FGNHNTWWhIaFlUbzZIcE5LNmJGMVBfQkRnOTBFS29VUU9hUVZPWWIyVFVJQWQ5UGlnS0htVFoxLWk2OFJtdGYxbVJjNWg1OG13SlV2SFdxZkkyYV9XRDhRMGVlSTFnUXR4XzJLYjBKR1hFbE9sc1poSUdGT3FpVHVtOTVLOHJnNVB2Y0JzQldPb0tKcUs2Q2RlcEZlTQ?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225043,
-        "category":  "తెలంగాణ",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "TGPSC / SI Bit: 2027లో సామాన్యుల బడ్జెట్ తలకిందులు.. జనవరి నుంచి భారీగా పెరిగే వస్తువులు ఇవే!",
-        "summary":  "మూలం: V6 Velugu",
-        "link":  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ1dpY0dkMElBREpTR0pHYU52aEFsRkxnbU01WkNzT1RXeEVWZ0l5Y3UwR0ZiYmJyUFRJVU9yeFE1ZkZzb3lTMWFNajRNaHdfM2o3bnczcnJRZHIxLUFZUE1Vd2pxZE9HUUl0Z1o4akxIdFFlSlhjZlk4QUNfT3RYRXZoTDB5R2s3TmNrMmVOOVhGekhjdEVIMzRSMFhKaVFlZWpJeTVNaU5HR3dQSDV1Z0d3?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225044,
-        "category":  "తెలంగాణ",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "TGPSC / SI Bit: అయ్యప్ప భక్తులకు బిగ్ బ్రేకింగ్ : కేరళ హైకోర్టు సంచలన ఆదేశాలు",
-        "summary":  "మూలం: V6 Velugu",
-        "link":  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRlpGV1NuZW9DZG5fLTFTQlVseXBkMkRrMXB5Z1hMbkI2MUhmaE15c0ZVdjZBVC1lTUNySEtLbFRtc0p0aUU2X3EwU1RWZkNVRkpfMnpVNzJiRlpwVHZzZnVCWFQxclJRbFdZRm5vUTUtTi1FRGs3R3N6Y1kwd1JSTmFrUDlOU0JlNE5pZWhPTjJ5TTJTLVEzMnFRRjR3Z1ZLYi00TnZCaXI?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225045,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: భూమి ఇవ్వకపోవడంతోనే హైదరాబాద్‌-వరంగల్‌ పారిశ్రామిక కారిడార్‌ ప్రాజెక్టు రద్దు",
-        "summary":  "మూలం: Eenadu",
-        "link":  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mLWlNdEhFTGM1ZTEzQS0xdkt4NUdBQkNFT2JGS2phM1VOU2twQ25zWmpVTXBvdjhjdlU1bFd4amk5Wjlmc2ZzanBQa0tfSFY4MmNuUXpoczY3R2Ntanc0ekV3SjF0bzVWX3NBRGt3a0t4UjdBNVHSAXZBVV95cUxOZi1pTXRIRUxjNWUxM0EtMXZLeDVHQUJDRU9iRktqYTNVTlNrcENuc1pqVU1wb3Y4Y3ZVNWxXeGppOVo5ZnNmc2pwUGtLX0hWODJjblF6aHM2N0djbWp3NHpFd0oxdG81Vl9zQURrd2tLeFI3QTVR?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225046,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: TG HIGH COURT: ఆరేళ్లలో డిశ్ఛార్జి పిటిషన్లయినా పరిష్కరించలేదు",
-        "summary":  "మూలం: Eenadu",
-        "link":  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd1F1UERkajBOcDNrZnVLaE5Wa1h6YUFJX3BGRTdVdURIcHVnT3A0ajlvVTFQSWxSMHZGaU1sZmZLdFVDeG5EaHNaVVhkTmp3WkREYzFmWklQVEQ1ZnFxbkpXTVQycXNmOUdYYmE2UXVwZW9xNVQ0X0MyUmh6OGtjOW9ieWtqRGtRMUx4aWE2SWtKNF9FSjZZVFloZHpzLWNOU3dWcUFKWHNrbjc5aW80UnBOYlZXaEc0MG9kZFlXeTRrajTSAcMBQVVfeXFMT3dRdVBEZGowTnAza2Z1S2hOVmtYemFBSV9wRkU3VXVESHB1Z09wNGo5b1UxUElsUjB2RmlNbGZmS3RVQ3huRGhzWlVYZE5qd1pERGMxZlpJUFRENWZxcW5KV01UMnFzZjlHWGJhNlF1cGVvcTVUNF9DMlJoejhrYzlvYnlrakRrUTFMeGlhNklrSjRfRUo2WVRZaGR6cy1jTlN3VnFBSlhza243OWlvNFJwTmJWV2hHNDBvZGRZV3k0a2o0?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225047,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: Kadiyam Kavya: లోక్‌సభలో మూడు ప్రైవేటు బిల్లులను ప్రవేశపెట్టిన ఎంపీ కడియం కావ్య",
-        "summary":  "మూలం: Eenadu",
-        "link":  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcWJnNlFZVjVpVTgtR1Nwa29sNjRLMFZQRWl3TGZTbFZyTV9WbDZLZHBheElGbEcwa3YtU0xYRExTUWRYbGVpZ2pYTVRwbjVCaURiOGNIQ1QzS21oeGhaREctN0w1Slp1RmtCakZoWGFFZzhMbmZaQ1BlLW1ISGhZU2U5RG8xOE9IYWs1VUJ3N2lhUTMyVVJPenFlM3FNSUdWTFhsdzVOYkRzbXlueEI5cVdCUVFFSGVPbjd0YdIBvAFBVV95cUxPcWJnNlFZVjVpVTgtR1Nwa29sNjRLMFZQRWl3TGZTbFZyTV9WbDZLZHBheElGbEcwa3YtU0xYRExTUWRYbGVpZ2pYTVRwbjVCaURiOGNIQ1QzS21oeGhaREctN0w1Slp1RmtCakZoWGFFZzhMbmZaQ1BlLW1ISGhZU2U5RG8xOE9IYWs1VUJ3N2lhUTMyVVJPenFlM3FNSUdWTFhsdzVOYkRzbXlueEI5cVdCUVFFSGVPbjd0YQ?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225048,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: DK Aruna: కృష్ణ రైల్వేస్టేషన్‌లో వందేభారత్‌ రైలుకు స్టాప్‌ కల్పించాలి: డీకే ఆరుణ",
-        "summary":  "మూలం: Eenadu",
-        "link":  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQVd5YjA0LXc0bEhSZEdxc1RLN3Z1bU4xeWhraWpaSXNSVWFHb1BGMko3MUlScEVFU3JER2ZSUllNSmUwUzF1MDRINm04UjJ0X29xQkpLdVVBbGNiQnJLZjMyVEdELVBwSl9SUk9YZm5oSlZpNUtYUldteFJ2c3FmM3hfMVRsamlXeWRpM1pzNkpUQ05lelRySkM1X1UtYWZNTV9zVFpKWFFaQW5VTTdPdDF4dFVkb2tEMnZibFNWUHBXMDRtUU9XVFBnYXZUZ1d6T21admE3U2w5ZVlu0gHcAUFVX3lxTE1BV3liMDQtdzRsSFJkR3FzVEs3dnVtTjF5aGtpalpJc1JVYUdvUEYySjcxSVJwRUVTckRHZlJSWU1KZTBTMXUwNEg2bThSMnRfb3FCSkt1VUFsY2JCcktmMzJUR0QtUHBKX1JST1hmbmhKVmk1S1hSV214UnZzcWYzeF8xVGxqaVd5ZGkzWnM2SlRDTmV6VHJKQzVfVS1hZk1NX3NUWkpYUVpBblVNN090MXh0VWRva0QydmJsU1ZQcFcwNG1RT1dUUGdhdlRnV3pPbVp2YTdTbDllWW4?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225049,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: Zepto Report: జెప్టోలో పాల కోసం 44 కోట్ల ఆర్డర్లు.. పెట్రోల్‌ కోసమూ వెతికారు",
-        "summary":  "మూలం: Eenadu",
-        "link":  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTBGTXV3ZWVOVElFVTlkbVB0WVlMaWI4N1RoVUYxRXFudk5lQUhoMC1rLUV4WnQtWi00T3pVa2hfMXkyb3BWZWg0T1NmTGNuMjZETHVnWnVYa090a1NmNmRUcmZNd2RDM1JUZjhvZExpeUN2blhfLU1ORUV4eUk2VDA3cGxzVS1WeXh6eHp6MGN1eE5CQzEtVVk0SGVrVmhiRmdFR3lQajloeTDSAasBQVVfeXFMT2EwRk11d2VlTlRJRVU5ZG1QdFlZTGliODdUaFVGMUVxbnZOZUFIaDAtay1FeFp0LVotNE96VWtoXzF5Mm9wVmVoNE9TZkxjbjI2REx1Z1p1WGtPdGtTZjZkVHJmTXdkQzNSVGY4b2RMaXlDdm5YXy1NTkVFeHlJNlQwN3Bsc1UtVnl4enh6ejBjdXhOQkMxLVVZNEhla1ZoYkZnRUd5UGo5aHkw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225050,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: SSC Officer Course",
-        "summary":  "మూలం: Sakshi Education",
-        "link":  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NREE5WENNSENNQ09tdW1DX2NzWXFlcEhGZ1NSNzY4eHVkWEdnZjZDT2RMd0FLbzdkYlFZRTJSb3RwWW56RjNkVXU2NXFLOUQxNDJpS2dPcmlCclI5UkQtMTln?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225051,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: విపత్తు నిర్వహణలో ఇస్రోకు మూడు సెంటినెల్ ఆసియా అవార్డులు",
-        "summary":  "మూలం: Sakshi Education",
-        "link":  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY3RmLVZMWW52ai10a0FnYWJZU3NiZVFMMXRFUE1SM2ZYZkI5c1FRVDRvVTl1YjBFU0dKQ09BUmJ1dEVWaTdfN1R3ZndETDZSQmdoREpZbVdDUHdzRXFHMm5fVGdNeTVwcThLQ1VUVjNmd1JseG1tYVhqVFk5VWRueGRvb2hKOEg3djhDXzlEdUtfaVJIWERPSGF3U1cwNThoRi1QOHpvQ2xGTkRBakhnWTNqWkxsUTdXNVdidXk4SEZDUkdvSHJ2dGZUTzlsUGd3aTVEX2Jn?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225052,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: RailwayJobs2027",
-        "summary":  "మూలం: Sakshi Education",
-        "link":  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NbVltRllwWWtWUGtwQ3VuOXU4eUNUR1dRX0ZUSkdoSG5mNHlsUUtPMERseFdNVldYWWVtX1ZmXzVuc2tLS3RhZlMtNnRRMFlkY2JwZmpwRlVYNUhQeHc?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225053,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: RRC Western Railway Apprentice Recruitment 2026",
-        "summary":  "మూలం: Sakshi Education",
-        "link":  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSkYyaDZtZGVWMkFRWll4S1E5SGZpcDB3VFMzNDNFV0lLcGRnWXBucmo0TV9fUTRKQ1lDSGR1N1l3aURGVV82N3FvelJQLTJ0V3FmRnlmUW5USmtUSW9tcWtFMHVpRml6LXNUbEVxOEVqc3hNb1lsTDZSdGlzSWJXMGwxUExDMkRl?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225054,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: Western Railway Vacancy",
-        "summary":  "మూలం: Sakshi Education",
-        "link":  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ySC1uQnVRVWYwaFJheHNNUGZrM2t1bVVQWTVLd1p0aXZIQUxDQ0lWTG5PYkxIWS11Si1OYmpvNVY1Zm53bFFoSWFieG5zVVlvNmVWV2hRWUp2UlE3RzRuUnhnaURjV0pf?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225055,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: Delimitation bill Latest News in Telugu, Delimitation bill Top Headline, Photos, Videos Online",
-        "summary":  "మూలం: Andhrajyothy",
-        "link":  "https://news.google.com/rss/articles/CBMiakFVX3lxTE53MU9la0tKWDV1eklkb3BfclR1a3IwR2dFLUFFU0p2WmVabVJ2S0N0TVNwT1c5ejVobWRPZ0FrQkdQQVkwQ19zeFlGQkRvODVYcEtZOVRYWm9TS2hubGNsN2pOWGtidU9sSXc?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225056,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: Gaganyaan Mission Latest News in Telugu, Gaganyaan Mission Top Headline, Photos, Videos Online",
-        "summary":  "మూలం: Andhrajyothy",
-        "link":  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xYkIwaVhvX2NyM0NObjV1Z21FMWQ4RGhiWTVtSmlrZ1hyVWdpZW5vQ2kxa0llT1dvZURnckdCd0EtS1M3aElibndvckc3ejlOaXN6WDRXSFozbVpidkRobmlUa05XQm4t?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225057,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: ఏపీ లిక్కర్ స్కామ్ నిందితుడికి హైకోర్టు షాక్.. బెయిల్ పిటిషన్‌ కొట్టివేత",
-        "summary":  "మూలం: Andhrajyothy",
-        "link":  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTlkydUY1TE9WNXBSX21LS05NX1hZdjFIZVFvYmFkay1aWW4tVlcta3FvT3ZRQjZjVURiMF8tT0F5LUJ1QjRwUEdRcHo3WUk1SUxmVVgtVnNVWDVDODlpcnpRSW1uZER6YTRTMm5vWTVwVk9LdGVqOWlLMjcyS014djVibXdiV3RUd1NndzFPZ2FDRldMendsRmxpQjZYTjBRd2loUC1Qd2dTTG1icTVWWFJuYjRFN3prb3RpcTUzRQ?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225058,
-        "category":  "ఆంధ్రప్రదేశ్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "APPSC / DSC Bit: పోలవరం ప్రాజెక్టు మీదుగా.. అమరావతి-ఖరగ్‌పూర్‌ ఎకనామిక్‌ కారిడార్‌",
-        "summary":  "మూలం: Andhrajyothy",
-        "link":  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS1BuejdwZG1zYnJuQndtWHVadEt4OEhpTnBCbFJOY0htLWZwVld3cjlHZFlzSElwam1aM3AwR0lFM2ZxV1dNR1hHWE94OWU4cXM1bUdzMGRpUkFTZUN1a0ltNlZpQVY2Rk1zTlM0dHNQLXE4UURxZE1EQnU4YVdlTWJLX1drMjB2UXIzYjROaDJjLWxDYktSTThraTV3VTZwWDhPQkFsSzVaRVpHZEE1UzJGZUstVEFYREV1c3plOER2OEppS0Jva0ptZ1lSSXZvQkZRaGs5QVV5TmU1a29KRng2NW1wdw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225059,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Supreme Court invokes Article 142 powers to appoint Scheduled Caste woman as Delhi district judge",
-        "summary":  "మూలం: The Hindu",
-        "link":  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYnp0c1F4RTNRbUJ1SV80ZndoRlQtM0cxOVc1UWxPWjJaT2NQN3J1Q19yWnc4ZnVrNFc0Y01ibGV5MnE1YkNLdlBvdjU4YTMtRm9tdTQwQW1SNWRhMXR0QjZRQXphSWQ5cmUzb2VYcTQyTlQ1M0JPNnl4a2oyc1NibXRwRTJmZl9vWVNzZ3Q3Z2xFRzJVUkM3SnNqeklTaUlrLU9wQnVlOVVvT3FuRnNKM1dJN09nVkg5QmdKblUwanVERm5GWTQ3cXJqdG5WTENhbkRyYThRdDVheGs3cDFFQ29fSnVQd2h0WHI5WNIB8wFBVV95cUxQdlFoOXQxNHFfeHlRdkg0YWY4ZnQ3aXllQW9OOTNzaUJhR3l2NHJrSWRKd3ZSZXYxc0t4SlA0dk5OUzR6aHVCaE05b0lxMTZHdGlEN1R1WTVrUlM4WW8yWVRCUHMzY2NsYWNDQTNqSFpCeGp5VjBQWFhUazJZd253eVRnejRrdUJRY2dyZEs4ckFRVEZXU3hxbnhPV0xleEdIYU91VWljNzB5ZkxoRzFVazl3MWlGemt4YmlXX05uMnkwc1c0MWs2VGRjOHRZQWhJR3M3OHlja0JLc1RKeDZDVzRSRFNJMWxnOWJfam1ZazRGMXc?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225060,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: As Centre puts PESA onus on States, House panel urges Panchayati Raj Ministry to be proactive",
-        "summary":  "మూలం: The Hindu",
-        "link":  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSmNmZmQtWnBuUHg2UUg1U3hGbXBKdW9qWVFwODMwMnVsdHBYLUtneHhUV2Z5TEpMTWNHVHdSVUJiMUo0a0R3YnViNkxtNjZYQ2p5dnBaZ09MaEd0ME44WWZqalJycGlfV2FUaS1BSGdzMzdJbG15ekR5SUlNTml4Tm00OHBxYzJCQ3RkT1dMbW40ZkpMUUZzbGFYRHdIS3lqZ1JpSXJzRE5GOUpZa0dtM2k2MlJ0eGNGeXVCaHdZNjlMOXRaRjhYVEFneE1lVGlGTDV6cFpac0lBM3VJLXgtU0gxTGlrUdIB7AFBVV95cUxQUEU3dEExbmZ0QXpnMllNWVFnY3NaQ29EY0NDRjZsWFNiVk5FUlZhcDU5VjZha2w1dG1qWnJCd0Z5QnYzcnZIMEVEZW9wWjctbV9KQTFSTXFxb3lZUzJXQ19YXzd4VFNUWDNkSHVsLVpJQlczSlpOZk51YnpCMDlCUUxkNEl3djRRWG5LY2VqU1IwWDQ5ZUJjTlVIdFFCNERXdGJsdWxuamxUWGh1NjdWZXBZZFQ1RHRzXzBURmd4ZlB3SndzcmtpQ2EzbU5TTkFfdlg0OTQ4R25Sa2NaLWs1ZWRWTE01U0ZDREtEYw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225061,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Trump’s G20 Summit and the Retreat of Global Multilateralism",
-        "summary":  "మూలం: Frontline Magazine",
-        "link":  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN1VlbTVyeEpScVdEN2U4b0llZ2RlbEIxcFFVMWRqQXZJXzJnTzlqdkpPUHZGUlV2N05jVVJoRUVLM21vQ3d5NHpLeHhIR2M2Q3pqVl81VUd4VXBCV3l5ekNrTy04TmRZb3kxeGpXaHh1STFkWG50NVA4YWlxUUc5NE41Yk0xZDg5TjlhVFppTnhiWHFjZ3EtNENR0gGgAUFVX3lxTFBBeTJmZkMxOE1XT1RJaFF3MmVNaFo5UGtQbWtxLXZtZWEzZmNhdUpCd0RQTjZkcnJBMFJYTXQxRzdIX0JpQjlhTHNTdXZIdFh6YUhZYzlXdTJSQXZKb0RxZ1E1ckpKYUEzT3Y3VjV4NUdWVG03dVZINDA5ZThSX0VoZ3FiajJBaHJzU2lSa3gxd2ZuSEJfOFNjZF9PTFg5Ulg?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225062,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Bengal CM launches scheme for financial aid to farmers, ₹1,610 cr to be transferred to 33 lakh",
-        "summary":  "మూలం: The Hindu",
-        "link":  "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSVFxTmNtUmp2OFQwcEpfdUZKT2djdE92c0xoZkNWSGExaEF6TGFsXzhrNXJjX3AwX19qUlcwOUM0RXZHLUZnb2NfcGgxNVNIaDJsMFpIajh5bWtfU2RkaGJXbDBwVDFjNEd6MkxBemxwOGtWcGJfZEVqQWdaR3p4WVBLX3VIb3BtUDMwOVEzeFEtYnRCakdwU2d5WGswVlp1Q2xWSDI1MGtnTEhKVklsaWhjRU1oN0kzd1FtbW05WGVqa01fcG11RVpad0k3ajVtRUF6WU5ETG5VaTVHN2dYREU2aDZaSDROQ1E4MG51VGFYU0Y30gH7AUFVX3lxTE9aMFZvWnNGN1h4TEV4c2RaYkcxM1RXTDQtODdCWDRVWDlXWW05MGlnTk1RZ2VCR0FCWkRNc1RSeE5OR1RjbzUtM0tPSnhvN0lJSC01emFCZTFsbEVMNTc2Qlc2T1BoNjZOemh5aDNodmJDV002aEkxai1DQ3Y2RlF5Vjl3V05KQmlTNl9BU09oNWRhZVJjWFlwY1pfVW1FRXpxTmxEZmxMTnVXMVZXdzJuYVlpUy0zdVdKRHZSZFltUG1YdUd0TC14VkYxTE9ncTNGRW9BRml4UHVKclJtbkNQRUVXV01qSmgycVBQQ3otMm9rbnlZVHNJMTVB?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225063,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
-        "summary":  "మూలం: The Hindu",
-        "link":  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc01iN0R6QTlySDdmS1RjOU9mVWxhc1VyS3F1dDllVjRuSUtXVmNlT2JVdFFwNEc3a21rWEZJRTNySmhtX3lMTXpkeFBNTzluUElOS2wxMWJCdzg5YVFYNmNfazdjRlRYNkwzMHVsZzZmdkVteUt3SG5FbFpWM3QzNW5JdDhhVWEtZHNrN0FOTUNobXdUZUMyRHpDdjhETXBZOERxY2ZzTE1QazFSaDdxM3ZXay0zVzZ4eHBVR05FelNVd29vX2ZJUDNRUU1PSUNTV0lHbDZDME9sZWZnb1gzU3pzM2V5UdIB7AFBVV95cUxOeTlhQ3RQZElBMmVIcjV0VG5ObkhlTjJLRnVrMl9IazhGNV9tbGU5UG1tOVhtTGZPdE14NEF3cXNaV05YR2dQRkFLbVV5X0VLOHoycE96Y093U3loVkp0bmg1TklPa2E5MVJvbUlua1NxVTZ1MU5Sdk96RjFqRkRLRWNkSFAza0FwdWVlbzhmZzZKVlZJODBYSjRTbVloaFR2bl9fc2ZScW9wNDRGN2UzdUE0UEtTUVFBQ1dTX09CX2xTX25Pa3p1N2gtRGFIVV9Iay1VUnFmNTI3ZTJrSmhfVDFpUkdrUzl2czEwRw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225064,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Medha Shankar parties with Samay Raina amid dating rumours; Tanmay Bhat calls her ‘queen of quips’",
-        "summary":  "మూలం: The Indian Express",
-        "link":  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTVNIUTVFY2x1eDcxVDRBdTlaTDd0LU9JMFB4LXFrOXBGWlRBU2xVOEpweTlBZGJrWG1WLXZCT3lSRlZvMExxLVhIejlvTmJ1ek5TYUZUSmhnM3pJQjlGUXFFTlZXX3haeGlSZUxnZWRBWm5FU09kaXJsQ1IyZ1JlQXozaUV3bUZZN3BkLVoyMjBiWWp3OHJnOXh3eEg4WEVRLXEtSTAtaDIyc0dqZFQycURWWHBfdmwtRkhVOXVPSFk3NzlYQTZGVmMtcG43OGFfdlRLbTdzY2hVRnpLX3hsWjR6TkpSaFNBbS12OVZwbi1jN1pRZGpV0gH-AUFVX3lxTE1iOVoyaXpHaWlORGNja0N1QXE2c3cwbUtEblVMWGdMTnItMFBWQ3BJamFoQTMxRUFGaFVUdGxGYUtQNXZmeXAyVENFZWhNU0lUVU5adHk5d1ltd2dFVktwU2k2ekR0STN0eFN4dFI3TWozSTlQQzlibmdGOTJneTJhRzN1X0JfY0trX214TVFDRkdfME0wQjRwX2ZHajZTNm0yTWVHdTNaVkRTQTFKV0F0QzJlbGJmSDhjSUpfdTAwRXN6Ti1TSzNCVjhtbGVaY3UtbXNnN1JoRnhXekd5NUI3QWZBUXZPam4yc01MZ3FuRjc2RE9yS0s5cUNaRkN3?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225065,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: ‘Can’t live without him’: Pune police stop teen before Delhi flight to meet Instagram contact",
-        "summary":  "మూలం: The Indian Express",
-        "link":  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVWhrRjJMejNDMkZkUWV2cUNaM0N1SV9NN3VHVmlqYTg5NHhBbVN0VG5JX1pzek9mMVpuSldlbjBVNl9NUmMyWXJxZ1ZvdzJlRlJaeGJYbHgyUkxrNEJXN3ZEVFlJUmN6UmxWcnZCSUpTNHk1eG84N0JFUDFxVDZFbElOTkJsYmpRTnVaeXlRWUlVWEExcnBMWUxtMWdKWjd1Z25rcnVHVHpaLVAzanNPbUt0R0xfVmcwVElvVdIBwwFBVV95cUxNWnRwVlhUZklpQmk1eVFrdUJ5alU3SkVvbEduN3M1ak02Sk1lVkxBTDUzN2YzT1l0OTN1UjNsLW5RX1plU1NGQTlqUzcyTEc3c2JBMU96RUxGbUNiSHNnS2FhYl9ENG5ZQzE4WmJ5MWE0OTU3eklIMlZWWlRKWHZMMHZ2aTd4S01HN3BiNy1UZ0pRNUkxenMyOEEyTjk3QkRkS0ZKTF9DQUF0QWxUZFVBblZ4VTFJSk9lVldwUGtqWnpwZTg?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225066,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: ‘I am here despite collegium’: Delhi High Court judge Girish Kathpalia’s scathing farewell address",
-        "summary":  "మూలం: The Indian Express",
-        "link":  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGVTN1ZuYVFOdGxCTURtVy1JRlpSS1RQUVhwOVF5cmRxZUY1RzF0ZU1oZmotOEFwam1KRzJxUHc5LXdNVGtxOENHMXdsQzgtS3ZaZ1RmLUZOM21mdGgzU0R4b1VCZWVlVk5Gdlo2NnlCMWFhaURxOGJnbFFhZEp1WS1hMkNyQzNXVDNPY3U3TGpRRGdBX1Myd0FObXlnVVFndFBKem4zb2NodW9fMkJacHpIMl_SAbsBQVVfeXFMT0c2eUpMb015eTdqcS1NSGEwM3ZkWW5EZFpJOExwQUpVM2lreE1kY252YUpjQ3F4NWo0TFFmekNySnRucmVwSXNQVmlMZW82NkRmLV9nSnVMd09nTFc4M2RxbUNhWDQ4Vi1nMFVaN3U5a1Z6M1RxWEpqNGtBT2MxNkxvN252MVhMclVGaVpvbEpsRHItOU9yVEJBR2FlYUlhbzloSWhhR0Y0clpUZGJvN1pYS21VeHZpb1cwYw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225067,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Actor Kalidas Jayaram on feeling unable to match wife Tarini’s love: ‘I can’t compete’",
-        "summary":  "మూలం: The Indian Express",
-        "link":  "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdjVGUHVpclhCVUZCekxTMjNfVzVXNXQtejlFSWpXSnBteWxsRk5KNGdwVk5EenpwcjJQUFczR2hwOUc4eDZ2R29na0lxTjBONE5sS1MyeWdEVkVnOS04aUVmME1FM2hOS1Z3bm52Tm9keTN4VFNyY2RfZm5HblEySWxhODBhYXlSS0xfMDFSdGdsV3JoWXlEaGZESURrN0U2aHpveWNVMzAtY0lKeXZkMGk5SkRVX2xjVkk3M1hGT3RBbFQwX2d1Tm10ZUdhbXfSAdYBQVVfeXFMT2hUV3E0aGZoTkk5MGxYOEdKcGl3amdqcDBPQXFaYVF1OHZKQTlOdkc5NEk1aGdxV0hBVnJwUEI5TG9nZXRUVi1UZ2U0dEZGLUk5cWFoc1p5cnBhX3l2dVBVOUVPdm9mQkVTMGNiaFZLdVN0d19tZGs1N1p5b210M2s2Ym5nbm5wTFo1SWo3U251NVNQVDMyNS1lUG4xX2FZVkhNQnl1MnpxUmlqYkVrdUE5WW8xS01pTFIzLTNNQVZ2dmhFWnRCdGNVMUVHUnVmTVdPODh4UQ?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225068,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Hosting Olympics needs venues \u0026 money… winning needs a 10-year-old being coached well today",
-        "summary":  "మూలం: The Indian Express",
-        "link":  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM2swU3RpZTFzZThsMS1GQVZkeEJpa3BlNzJ4b1FSUEszSVRfdGpHWTRQVVdvdzVaNEx0WktyT0lRSGVHdDRNQmFDMW1wMkxhaGlIM29DUmhsN1NMR2NXYzhJNUlKMU1IYTZZYmZQR2ZIVW5td3NEYVpaZXdwaXIxT01STFBQYkFHdEZibE53VFRRbHN2c0FvczR2bW9IZHl5UXUxOFFkRmMwc29PUTZZTlpCeW9OQdIBvAFBVV95cUxQT29XUmdSZGdLbW01MW9VM2RxZC1LWjdHZC0yUXZHS2p4bzdFSWcwdW5KSndNc0tHbXBRNFIwX2Rha3A5YkZyRElEY3ZnQU5zMU9vSjhpYlN6TGllTXJWWDRxODg3Q1d5Zk54WE81T01DRHFxWTdVT2ZqcTRzYzZZQW5fdnlTN3ZzWmF4UjQxZExjOU1yV1pnaDA4T2lIbXBTa3NJdGc5ZEFSQ2RJTml2UnJ4Y3JCWmVQbGtSaA?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225069,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Oracle weighs cutting over 41,000 jobs to shrink workforce below 100,000 amid $95 billion AI bet: Report",
-        "summary":  "మూలం: Livemint",
-        "link":  "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUTJyWXJCTkdTcVhxU3JoMkt1WmpDeXVJVGZ2aE9CVU1tS25xdmJvR2l0cllQT0oySlRmVXVnNzhGaWlSeUlSb2daY2ZfMF80akU4cjRTczRBQjJFN0l6RTNZZnF0RC1wTEM4Q29MM0ZzZGE5aFdlSWlNMWZGdEZQb2V1QTd2NmdvZkFUamNTXzdJTGdzUWRLMEdsTHdORWp2ZzdPc1RCVFlmZ3R4NVhUdy1xN0lOejRrSzQ4Y1RjeDlwS2l2X1Z5LVFhYkpPQ09FWENvRlRZRkEzUXMyY0UwcGRXZUI3ajhKNWNkRng3eE9LMERU0gH6AUFVX3lxTE5HMVlqcGVOOGZxcmVOaWRoRzZsaDF5U3k4Vm5LR2U4Z3c3Wl9YMEN3U0d1VmtoTmRJVHZSdzVMRUF5TmktUGZ6RlZ4c1VnOVU5eURmeGp1SHQyUHdCcEZRNHA3WG1tczBFb0ZBUmpTd1FISUU2ZGhuZDgwMTM3aXg0cGFpaG5GanVHRFhHb3ZITEhmdXZ3WWFhWG5BUFlQY1RuY251eHZBYXl3bTRIUTlqWGtkbnBjcGR5NVpLOFlVZHpHY3BaM0FBcnZFQU52cE9IcVpuODVfNnVWMmdaMm9kVzBXSm1XYjZKN2EyR1ZkMkcwTVBPS0dpZ2c?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225070,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Failed UPI transactions to earn customers ₹100 per day: RBI makes automatic compensation mandatory",
-        "summary":  "మూలం: Livemint",
-        "link":  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdkJCTDR2RjhmYllMZ2F4WnhoSHlWbngxaFJBM2FENXBUUTJuSUkxZmt3ZndOSUFUOVFEQkltWHB4Zmo3NzFzWVk4SEJKdDVDVFVtdjlzVXU4R0xXclhnaEZFUTJ5eUhUb0xWaEd6OXZ5YXlVekpfMVc2YU0ydGpTOURVU0F0T3IyTzRsOEFFdTV6dFNGR191V2FMam1FY25BTWNQbFNVQmotYVh2eElwNGxGZzNnSUx3WXRBTUNaZDIzV1ZmWGM4NFBxaVdIYkpBVjN6QzZvdTJYTHVEaG4zTdIB5gFBVV95cUxQclJNRE1jRy1kNDhvUV9zR09WOVBwVWl5QmhYU1NFblZPb0hpVUJwbWszWjVjaUFwalNlS1VQZHBTaUh1VTRzX3dKNVpzZkh2MU4yb1NrU0xjQnFQRWpKS3NrakY4X1dYcE4zempZMjlteTVWMDRoejE2bHBEQnlyTlVRRk5vVmFBTnBMb1NVQkFDV2FKU2htQjk3TGxWQ1B5cHdxUndpY1BGclVBNThhSlJTbUVISGxqekRyT1haX3dGcXprdURoY1VUNjdXUkNfeUFaMTEtUm9vWlBSbXZGQXNmLVNaUQ?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225071,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Fiscal divide: 11 of 20 major states rely on Centre to meet expenses for salary and pension payments, finds report",
-        "summary":  "మూలం: Livemint",
-        "link":  "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQemdtNmk1M2hiVVVZV1ZBTVIzRW9rdGctblpsZWlLaEdPMzJrZnY0ZzY5NUIzVTNvTTQtNkFuajNDMFJ0ZHBONVRSbWJESWp6X1NOVkwzenB4S3E5Q1czWDdmN1NqNG81TVhaNk5YSFFwdFVDeGd5UlZLWDBvUGd4STU4TGVteWd1NUY5d0pCSkgwMkFUWkF1SlJXQWN0RzZTWGFMLVROV0VoelRQUzBHM2hFd1VRMVZqSUhhQ3JKc21WaXFIRi1kWWRQUVM4Y0JYZU04RVBEakgxX0c2S25nVWVvdF9ZUzExZzEzSy1nQVBTVFBFbFHSAfsBQVVfeXFMT3RoZks1Ym5Pd2h5dEc0ckpiNW9nb0FwWUVlTE1WYmVqLTJVelYycHZreTNwb0tNbHJyRWQ1aGtsOG1VQUlJWmNCNEVHRERQVl9Rb1FBRTZya0VSVnRiYlhMaHk0N2daMm4zVGgyUXJwVlBjOFhUVGlHWTh3RWlkUWF0ZFlNN2RidUMxbDdFNjFKSE9QQnFtcDZyRWZqbUJjT3oxejlOX3ZsbE5CZjNyemhILWNTdzBGanBMemNMOEVnN0RiUjRQcWVjazZ4N3dyTjBHdGpFM1htbFgtcEZDSWZza2hMWGFDSnoyQ1E0b3p3MGxyMmFBSGtlcnc?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225072,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Bank of India cyber incident: What should you do if your account is hit by cyberattack? Know RBI\u0027s rules on refunds",
-        "summary":  "మూలం: Livemint",
-        "link":  "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTElIb3JmbDBDaGZsLVdyY3dqYi1feWdTbWJfZFhRYkpoVnZGcG41R0p2b3c3SnBsU282ZllwMEZSanpmcWhFeWV0SUo5Yl9UZHl0TVlrWTJzOWc3S18zS1VfZTJ0eFFjVFFCaEk5TkZhTHgwUDlsQXI2cjhBVlVvZVVmUDZaczgwZ0dFUGdRdnIxSGxHVTFGdkRnWklRUU9YVFBEcENRVmhYQXB0QkRON01fYjh0RGI0MUdTdUZYMVVqZEhvNHpKNmkxcWY4cnJoRU1LWU5pYTdxNFJiS0JzU3ZNeU1VanBMVG9vTzN3Yk9IQ2RkMC1FMG00cFZCMWtickh4SXhJc1FxRVBv0gGSAkFVX3lxTFBPd2pZanczX2pqdUtFZ1QyUjNsSEc2TGNKNzBZUE1aRVRXYjJwY3pUMEEtTmdkaEVsUEtudHdqUDVtY0xBMDA3UDRESjc3dEpiT0tzQmJEMkhoYU1PSjQ5cmVhOEYzdTlzYTZBaTVlMy1keHplZ2k3eEpaNlV3N1NNcko1cU9aR1BUZXBhU1lJOWxoNm5JTU9SNGRESnB4Rk9zNks1d1BJbmwycEdGLU51dGI3SzQ0LW9Tc0I3NTBUWTFWcWUwMWJLa2ZwT3QteWZDTUQzWW5lbnVSaFpEWWxMeTNiN0VuT1d3WUZRaTdsUUcwUWhhei1GTzFIVVBHaHlzZGUtcldYdU5lTmVDSWY4MVE?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225073,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: US-China tech war escalates as Trump prepares to sign bill tightening AI chip exports to Beijing",
-        "summary":  "మూలం: Livemint",
-        "link":  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPLW5zamthR2c4ZjhLRUM0N1g5LTNrMFJzbzEtcXFubVUxSk9fZmJ4dWtxQnJ0Q1VuUkM5R2NmaVNKUVFSRFJuNW5fN2xQRUVxNEE3VkpJVXdJOU9fa2t1ajFvRDhEVUU5bXR6cHNSeGJYOWNaLWJWb0JCVVlySU9KQmZoMy1xekJyN0tTQjhrSjJJTlVSZ3p4ZlRGNlBjTkR2ZmlLTVp0NFp6c3lac3hmdFQ5V3Jfcmg4aDBHbGNLTGN6eWNwaW9hSlJsSnpOV3pwS3FPbzRxUUhFMlJ5Q0h1QTBKeHdfaHBP0gHuAUFVX3lxTE84QjJ6NUR6QkV5b1B2WW9EUjJGZHk0aldQWjNMOGJoUjlzdlhhbmVKdzBkbGkyQ3RROGp6NV9JTHk4Sy1ydm5veGtnQzlwaEJfUUdmTl9fc2cyQUtaWXR3OVVfTjduMElhR2JLaUVudXZ4eU1hUm5rd252bFd0Qzg4WnZqa2xsWEpIcmI1Um9CQk1UT0pMcHNMcTBHMWxrbVVnN1RhNEl5R2tWMF9fX3dHT3Rlb1U1VjdSZVlVQURkY0wtV0d5V3o2Vll4dUpQbmRJRzJHS0lQdm9JOVBER1BUeWdtZ0ZXUEVQNWhCSnc?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225074,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model), increasing the existing network of Indian Railways by about 163 km",
-        "summary":  "మూలం: Press Information Bureau",
-        "link":  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zeXQ2R253dVdhaThEeDExMzliZVM4YVpva19OY295Mm9ZZ3pTZ1gtc1l3cUF0U2ZNcnNjS09Zd3R1UWtXWTgyc0VGb25rblh0dTQ0RUR2dWdlYXFObDd0UHRTaU9MYjJMWENEQ0tUYWg4bGN3UGI4WDdUZGc?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225075,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana",
-        "summary":  "మూలం: Press Information Bureau",
-        "link":  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tTkQzb1p4ZmlsWHVGSWdjMWNvTHladTZFR19GaWNWNXdLdVBvd1FaZmJYM2UzcXZsTEJHQV91dHUxMlZCT3hRNENWdzRuaGtQRG9TcWR3cEZkejBSTzNNeDd0OFc3dnV6?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225076,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: TDB-DST announces 23 Projects under Second Cohort of RDI Scheme, Committing ₹1,214.33 Crore in Support",
-        "summary":  "మూలం: Press Information Bureau",
-        "link":  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiRUctNXJCRHRzbXRLUEcyMGtMVHpJcTNLX3c2dkhJU2xYUkUwZUplZC01MjFFdXJNVDBqWGZKczJlanlwRzdtYkh2N0ktbHB1bkNEcGxkOWZQLV9uRVlTNU56R0diWFBJYUlv?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225077,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Government Informs Parliament about Regulatory Safeguards to Curb Fake News, Misinformation and Unlawful Content",
-        "summary":  "మూలం: Press Information Bureau",
-        "link":  "https://news.google.com/rss/articles/CBMie0FVX3lxTE44QWhIYkttczhJSmNwSkNMRldla0hIVXduU0Rya3hiWS1reXZFT01aTHctNGEwR2VFenViUmZTVURSODlzVGpSWHFNcGdXWnhiblJ4U01CamlrQVRYaE5NT2hNNjlqc2JYLV9DZ0JGa0wwTkRXT2RXOTBBcw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225078,
-        "category":  "జాతీయం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: BioPharma SHAKTI Under Policy Formulation; ₹5,000 Crore PRIP Scheme to Strengthen Pharmaceutical Research, Innovation and Development",
-        "summary":  "మూలం: Press Information Bureau",
-        "link":  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1COXdvRUJLZG1KejVvX29KaFJFTldkNWo1U2ZqaFJ1cjRtOGZzRTRMRWN1Z3hDWmpmbm9lSHl5QW9zdVRTQUswRTR1YVp3Q0VwWUs2b1VkTnA2aXQwa3A5NHhPVVF3eFY2?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225079,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: WPI inflation of non-coking coal, power, paper high but prices lag base yr",
-        "summary":  "మూలం: Business Standard",
-        "link":  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRHhZSVYwWW9aSkpOLWdtRlEwWjZwRzRFdnZhNUltSWxQczc0QWlGdk1IS2U0ZmMwZUhkMHZSM0JfRDhzYk4tVmdrRkxXdUhfeEthaGQ2ZThEWExEZDRuT2FOcVdLb3Zyc283dk9CNE9EdHlVNGt4NXVYTGQ4LWZXSEJqNlp0ZzVQMTlKSDIwbUppbWxWZVVDNTJIcDZ2Y2VFWURXa3NIQ0MtQTY2Z0F3cEU0bFAwdnFSU3dva05lVE5nVUwwOF9aNUNUY0YxYV90cE5jNXl30gHbAUFVX3lxTE9aRVVZcjJFcjI1VFktNEdpMUlmbGlTalBBazBmNy1hT19vb25pS21WQzMwYkx6SC11Y1RVaElmYjFqcEpWbE95cGRMblNLcXZkMFgwbEN1Wm96NDFzby1YRTZHR0VvRlc4TW5tVVlwbEVybWpJazVvbS0zVVQzZUVTOERwTmhGbDBhcTZRUVVzR2hxcUNOOXNTWG9SWURSa0JRakVDVjF1Wjg1VHdFNVNkU1dOWjloVG5LR0x6OHF1d3BYeXpkaWNfX0xORThCbFJjM09sejcxVFl3OA?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225080,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: From SIR to euthanasia: Supreme Court rulings that shaped India in 2026",
-        "summary":  "మూలం: Business Standard",
-        "link":  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUVZFRUdZRlBTZTdGR2Z6aWZHNjlsbGZkdHJnNG03bGg1VExsSXR0RGw3YUUzOHQ5VEhsTTgwS005OHIwdmxMYXljSkNEM1RrNFI5aGstalBqZVpVaFp0UndvVks3NDdyZ0w0d3RmOW5nSHJFTlhNZlp5c3hSbjlzWVdUNk1nYnc4d183U01saFg2V0lxYW43TmQ4MTFkYU9DTkJhRXBmTGJEV1RpaWJHbU96SHF6VmIwMmc4OU5kZFVnVlJQM05mS1gzdzdrN09u0gHWAUFVX3lxTE9xV3pIMWduR3ZURGdLSWhvTk1ZalJLODBrMjdDRzZwT3lqOTlxbU9jTTZLWFF3WVQwdk1rQmFmX0ZTdi1RckFXREVjczZ6ZTlQdWVpZi1TcE8tb3k0T3V1N3p6MXFhdUMtczh6WVNrWnBCNmlyZ0ZOMkp2NW9Hbjd0T3Jnbl9LWXdjYW82STFsTk1mT2tjX280bE1QcVJLLU9tY1NCUmNqejVnRTc0SDFHNHJrR1UwVk53bFdQVW9XNU42aWVTUURSVWdPNEhSNmI5bDFDWEE?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225081,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Failed UPI, card payments? RBI mandates ₹100 daily compensation for delays",
-        "summary":  "మూలం: Business Standard",
-        "link":  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWDNESDk3N2Q1VXZQQ1VJMGdoNGE2Umd6VHVlaDU2ZVFjbjg0ak9nM0x1d3h1LTRVZ2lNd0ozZHpoVHVKeXRJb1JMNXcxXzhub1pmNGxpSnFBN1B6UmxKMDk5M1hMMkk4NjU3MHlFMjRkZGlOUFBHMnU3ZXFyaWVFeU53Y2pwai1yR09TMG9RbV9ZaDNndmdIR0ozOXVBU2FVZjdGcnV6UWdmVGY3Z2wzUGNJb2s1X1NsQUhwMUNhQXZ0Vk5YOWF2Zlk1cV9ZRU1jSE9z0gHYAUFVX3lxTFBkYTdxOTNnLXAtV2RDU3A1UzFOZEpUVkd2bDhGZncyQmlyUkdrTnVldHZZTEd5eXRydjhOb3Q1UUNabUxOMWpqdXlMZXNJN3JNQ0c2SlJwV0ZFOTRsbk5pZXVmMVhRaldFdDBpUkNwSkJNbXBpemlEbXV2R3Rxa0JPOVN3eHNrNlowUGlidlp3bHFZaTBTTEs0UncwZ0RuMl9kMmtCODE2bW1iTF80UHB1alNoWUZ6T1FMUmtZRlc3S0Z0ZnFaaG8takRZSy03ZTIyWFo2QTV6eA?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225082,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Trump says he\u0027ll sign Bill tightening China\u0027s access to advanced AI chips",
-        "summary":  "మూలం: Business Standard",
-        "link":  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQamQ2NTd0YXlQLTFUOHVJV3l4RkhNS2dwbG9YM3ZlUXpJdUpQZ3h2dUxObEltWFpyVlRjQkVvLXREdVFkdWZFakJRR3Q2SlZSUWlpYUFBWFdONGRaUFJRYkNWNFNIeGoxaS1RN1NCaktGVm5rM2dsX1FlM0pFbjY1N0ZlTjRiWWk0ek00RDRZNXNtTnV2U2tjTUQ2RWRIRU55OWF2a2s2SHBMOTBYVlNTRGJ5N3c5TS1aZGEyZ203YnBpdHZwN0Q2WHhIRU0tRWdnSW9SYdIB2gFBVV95cUxNNkY1bVd2Sk1jV2N0NGg5ampDdjhBSTVHcGhNeVhWajZJUURKZ1VFTlpqczlRQV9XQlBhZGlCUWdhRjdSVkR6V0wtSndLcGN5TmdqS1hadjVFSmRCTGNxS3NHSnRWcUcxU3NqaHluY3RFRm5rOFdCdWFEVHktN1VHczhhU3o0T0pvRDMyRHJQRTgzWjNNMWNpOGd3S1ZhSlNxZFFoM1FPSm1OeXlhcF9rOUhsSU1URDlTejJKWEVnNFY0Vl9JbzVYWG43NmF4cmZwRk9KT20wanc5dw?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225083,
-        "category":  "ఆర్థికం",
-        "lang":  "en",
-        "date":  "25 December 2026",
-        "title":  "UPSC / SSC Bit: Large real estate projects may soon transform Kolkata\u0027s city skyline",
-        "summary":  "మూలం: Business Standard",
-        "link":  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUG1LeGFtM01GQTZBdkhhQ3BPVmpzM0k3ZzRxSmFlV0dUenF2TzUzTmxMdTRWazhIdjZSZWVEVWMxa0o2X0t4Y21jdWFRMnhJRDh2VFMzWXUzUjJYU1R1alIzTTF4NThfTnZaUHRuNDlpUlJhWVlTTmZQYm1XcnpHWndfZmlaQUpuZ3VQX2JHYTlPYVdBdFhlU2RfTE11cjBGcU54UUNMWGhpSXYzbTZuWTgwZVlsbXhLNVQybVp0X3NIZ3ZhX19ta1dhLTdodllH0gHWAUFVX3lxTE80ODZ0U1RFa1haSGJVd3lPTVhmSDY4dlF0OHo3dWViVV9ucnlhZExZRC0yeEhrN1VfQVJuSW5nR09PbHZuUUdKWE1YSFZjZGFORkNqd2tNR3BLakdYSkxwMTMxeW5oZWJ5ZUxocEZBeDZIeEZPSUZRRXJBNG1FMlpYcDVDZjh0RU5jaW1qVERKc004Z1JJdjF4RGZqQkFpZnBnV2UyV09Nd1ZWa3FkcFhtWUxFbTZ0UGFVY19DdUJKdjV1RGJELWIwdGtCX1RoV25LZGxVQ0E?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225084,
-        "category":  "అంతర్జాతీయం",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: G20 Summit: జీ20 భిన్న ధ్రువాల భేటీ",
-        "summary":  "మూలం: Eenadu",
-        "link":  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbHNONnBiODN6Y096Y3Fielp4UkxnZHJhbDU3YlJ1ZE5KOTNCVmtQeWlRWW9lZlZ6X0RrR2pHWm96TnRnVkdMemhrU1FSZXVGbTQ2c2VZRk9aTFBWZzRxSEdqb2hPQmVGM1QtNDZOUXlSS2h1Nk5YWFgzdGtqSFBzNXQtM3kwU0ROdUVaOG5UZWt4X1JxWjI3RzRTVG1qSXhpM081YUFFX2JmN2_SAasBQVVfeXFMTWxzTjZwYjgzemNPemNxYnpaeFJMZ2RyYWw1N2JSdWROSjkzQlZrUHlpUVlvZWZWel9Ea0dqR1pvek50Z1ZHTHpoa1NRUmV1Rm00NnNlWUZPWkxQVmc0cUhHam9oT0JlRjNULTQ2TlF5UktodTZOWFhYM3RrakhQczV0LTN5MFNETnVFWjhuVGVreF9ScVoyN0c0U1Rtakl4aTNPNWFBRV9iZjdv?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225085,
-        "category":  "అంతర్జాతీయం",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: రేపే క్వాంటం లీప్ డే సదస్సు, అమరావతి క్వాంటం వ్యాలీ లోగో ఆవిష్కరణ... 24 సంస్థలతో కీలక ఒప్పందాలు...",
-        "summary":  "మూలం: Samayam Telugu",
-        "link":  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObm5yQWdjeDBzUGdzYVhScWlJWUdKQm5HbjlPSXhKVTBGWDJQWko4MVFBOFRVTWtNOFpHYlZjT3lXNU1PZDktaVkwRUw5bkhvOWZtOHNJTGZEY3IwR2xRVUQ5MHNKeTc2R3p1aHdNZkQ3SHRvTHczVmdDbnhzNG9TMkdQTkJXNmZVSzJrOXhwdE16b0d0eFJ2eHNvdW84SmdWOHhnanB2SlB2cnplQjBFUThsNnoxWmNSdm9OM19rVHVJUmlDWVFkTGwwNW42WWh6NEtJQ3NLdjVSVlHSAeABQVVfeXFMTktEOUJwelVQZVRQZnJxUkMyNWpUR2x0b0pXWGZ2MWpmeEd6eEx5OXFXWml5clBFVmxuLVFpSjU4UVB2Mk5EUUdhMjJ5aUxhS0Vwc3FLN2tkdU91MGY1OUJFRjZ1UmpkelB5RkdGVGZDdDlrUEFEX3AzU1FkMGRxNC04ajAtREFhNGZXOXpGNDRDSlFXQkZETXd2QURSclpiNE9kRmVqMERqR29hWGJYaWszUHplYUh2bGVCbklmeHhFVXU5UmFQOTFjRlBMcGNhT085eEkzb1hUd1JoTDRNR2E?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225086,
-        "category":  "అంతర్జాతీయం",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: India EU Trade Deal | ఒత్తిళ్లకు తలొగ్గని భారత్‌.. ఈయూతో చారిత్రాత్మక ఒప్పందం.. ట్రంప్‌నకు గట్టి సందేశం!",
-        "summary":  "మూలం: Namasthe Telangana",
-        "link":  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRlB2cmFxN3QzVWFFZ0lfUkZ4Rk9uQ1JSYU1hOWVCa0Q1VFJKcDhxcVN0MXE0VW9BRkk1UkhWcEF1ME05dHhESWQ2Z2JGaVVWaW5HR1BKRkI3UHlvN1J2ZnJ0Rmk0QjRqQ1FZYXlLVERNdDJ4VGJ0bXZfZk5oZHhqTkJxeENvWDI1Q2pSNHEzYmk1WlZRMjdDMEExQlVUOVd4QXpFVFVXc2gyQW02OFAxUXVQeDFVQVZ6RHdZbG9oNHg?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225087,
-        "category":  "అంతర్జాతీయం",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: అమెరికా వాణిజ్య ఒప్పందంతో 18 రంగాలకు నష్టాలు",
-        "summary":  "మూలం: Prajasakti",
-        "link":  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1Q2Y1FzR3hvRjdXVU10Wjh5Tlk3ZDVOSXF1ZTV0R3M2cmNaQlNvRzk0VEkzWnA4RGxwRXBGZUhFSm9OMkJfSjVEMjdGemJxb0NnNjRxTVYyTTYtUDFJU2FOYnJwQURVWGxmZndxc2ZUcHRQWTIxdDZWT280MEhtamY2SjdqX0JWdy0wakhISkQxTjF0bklEQzhMTzUzM0hpc19jNnRuTQ?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225088,
-        "category":  "అంతర్జాతీయం",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "UPSC / SSC Bit: పీఎస్ఎల్‌కు డేవిడ్ వార్నర్.. కొత్త ఫ్రాంచైజీతో ఒప్పందం!",
-        "summary":  "మూలం: Andhrajyothy",
-        "link":  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNTZYdWllQ1hNaXhmclpBNEFpWmRFbXd0T3lwMmN1czAzS3hudVdqLUF6VFZnR19rMk1CVEVEVWxuWm0yVDRUQzBMSXVscHkydE9ualkySFRNU0NCYXp6OFFMd0EzOGFlSzBiS2wtMmhnT0hxNVJvOGlfYmdBcmZaMjZIOWNJZFdPTEtIVmZibExDZFJBb0M0Nl94LUx0a1BSNC0yWW55a2ZXVDhjQ1lDa0hIcm81dWRtSk5BWHlR?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225089,
-        "category":  "సైన్స్ \u0026 టెక్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "RRB / SSC Bit: అమరావతి క్వాంటం వ్యాలీకి జాతీయ ప్రాజెక్టు హోదా కల్పించండి",
-        "summary":  "మూలం: TDP",
-        "link":  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWmhFQ0lNQXVfS1JTcko0ekdOM3AyRnJXeVNiLWJITmZlM1pvLWI5UWE4VjZER1lNVjJNSllndlQ1bzhwTndIQ19la1BEREJDTWc3MHo0ZS01M0VleXZKS3NmRkpMSUNyQXdIWV9CYWNQRTFGOE9xT3pvb2paMEl3S0JQbDJmNk1nazRqT2JRSQ?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225090,
-        "category":  "సైన్స్ \u0026 టెక్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "RRB / SSC Bit: Amaravati Quantum Products : క్వాంటం రంగంలో ఏపీ మరో సంచలనం.. తొలి విదేశీ ఎగుమతులకు చంద్రబాబు శ్రీకారం!",
-        "summary":  "మూలం: 10TV Telugu",
-        "link":  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEdBb254LWM1UVFDRmJzd2VOUWs0amM0ZE9CSlhBU045MndsVjdDS0p0WDJLNzd6NVozT3ZZS2l4d29YVnBBeDNLeHU1b1lDaWxueUFYeVZ0cEdHS0luQ1FRNWVlR3k2cHQ4SkNJS0p1R1d1ZzhvQlR2UXlMN1lVVGg1ZTJNY0NFaUZpQ0ZRR1dMMUNiNUFfOHo4dE9neEtlUkFCVE5VNkFFT1RHcHprOGdUUVd1NGtUcGkwUGlYbzlHQ1XSAcMBQVVfeXFMTThHQW9ueC1jNVFRQ0Zic3dlTlFrNGpjNGRPQkpYQVNOOTJ3bFY3Q0tKdFgySzc3ejVaM092WUtpeHdvWFZwQXgzS3h1NW9ZQ2lsbnlBWHlWdHBHR0tJbkNRUTVlZUd5NnB0OEpDSUtKdUdXdWc4b0JUdlF5TDdZVVRoNWUyTWNDRWlGaUNGUUdXTDFDYjVBXzh6OHRPZ3hLZVJBQlROVTZBRU9UR3B6azhnVFFXdTRrVHBpMFBpWG85R0NV?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225091,
-        "category":  "సైన్స్ \u0026 టెక్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "RRB / SSC Bit: క్వాంటం రంగంలో ఏపీ వేగంగా అడుగులు వేస్తోంది: ఐబీఎం రీసెర్చ్ ఇండియా డైరెక్టర్ అమిత్ సింగీ",
-        "summary":  "మూలం: AndhraJyothy",
-        "link":  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbHB6c1RiZ0x2aEtzX3lRTmlrWktOQnA3M0tmV1I4NnBkU3VKNnFPMUdoZDNFRmsxdHV6Z2U4MUxNOW1VNy1qUWNjUmFXRk9EVVIwcjZQR0RtV2s5alh3RGtCaVR6bVZsZ3M0dlNhRzA3NnlMNjRvWHUxNVkxYkZvb1ZVcE9KQzdLdENtb3lrTHdObXVndHZCX0xqdlhQZ2s2TmVHZVVPNXdWdE8wbDZ5bm9lY1BiMzVqZXo3N3dqWTlhSEJPZXpZRmVXVWZxdXJPTFFxbnhUdlR1UQ?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225092,
-        "category":  "సైన్స్ \u0026 టెక్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "RRB / SSC Bit: Amaravati Quantum Valley: అమరావతి దెబ్బకు అమెరికా, యూరప్ ఫిదా.. ఏపీ నుంచి క్వాంటం ఎగుమతులు",
-        "summary":  "మూలం: Asianet News Telugu",
-        "link":  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaW1HV3lUZks0Q1NET0pBYmx5a21rVFZFZ1IxNHFtWC0tTGVfbFNCUkVZRnhzMVFNYVJxcmdWYmNTYkdFcVo5U1BhMWxJTXJSMVlNbFpfM3JKbTdWME1rdFJ0OUlTbk5OVTRRUTFQVWxTQ1oyVXp4SDc0N3J3Z1hYaDJDRWVRcm1NVHByWWdlS2V6elFNLVBGUDM2WmRyUldkc3ppOVoxWGxwcDBRcHVNbnpTR2VCU2FxWnI1MTNiMEFjSW9xS3NsUFUzeVV2ZEFoa0l4TWk5NjZ3NVp3N0FvWmVUUEXSAeoBQVVfeXFMTlBuWlRlMXlYdjB1TmdzQ29kdUJ4NkJFS0JRSHZaemVCUUlqczdGeml2ZTBaTEIzNXFjZ1NFTXhTcFMwOVBnSGlscXpGd0ZaMmkwVUs2Z2RqTTg0RW5zZzlWNWlSOHJKbWhRV2M3RTJPUnc1aDBNaU9TalVoZ2xTZFFIZE5RR0VLY1hCSG5qYlRMQ01JNkhybUsyaDF6MzJOVmRFcWFnZlZyTGJZbnk5RXZXMXpkLTB5QmtPXzY4cUVFOUtWR0NXbElhZThvbUpEVS12UE42ejlONmxoMzFOaDkxZG5FcF9rQkF3?oc=5",
-        "isCustom":  true
-    },
-    {
-        "id":  20261225093,
-        "category":  "సైన్స్ \u0026 టెక్",
-        "lang":  "te",
-        "date":  "25 డిసెంబర్ 2026",
-        "title":  "RRB / SSC Bit: అమరావతిలో మరో అద్భుతం.. గ్లోబల్ క్వాంటం హబ్‌గా ఏపీ రాజధాని.. సీఎం చంద్రబాబు కీలక ప్రకటన!",
-        "summary":  "మూలం: TV9 Telugu",
-        "link":  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMnhaaFdwRk1XZ0Y4X1MwWVVWQVh4cHh0bTVkR1lpNGx5ZTdNVUlNNEdpc1lISnNoY3RxakVQakl2ckhyN2RYQ1pkV3NvUTVoM2RnTDE4YlE0SXZsRUFnczg3UF85U1Fzanhna2Z0OVktM2VEX1Y4QXBHMXV3SUw4elJLdUY4VUk3WWZ1dXI5bG5FTkFyamZFd0dIblRCNXJrU0FwVVZBWXVtWGRiOFN6UUpYc1ZFbnRqa19IblI2N2UwTzJWMkRjU1NyeldES2lId1VtTUVua2M2a1puVzZ1SXptYzc3U1HSAewBQVVfeXFMTW1TWnBCaDF3aG9XSHNQTWJNSllZbHVpY0hCdWQzM0FGUlNwOTZSazJ5WGdVMWFpVUc5dXBjYTE2S2ZFY0szVTB3akhJUURHekdIaEZLOTJaczFQaWlVWlYzSVZtQ0lsazRfWktUWUthYUN1UkJKYUN5YjcwWmQ2X1Q3NV9EdGRPNlZxZ2V1TTJJczdTb3hBOEVabWJpNk9yWTl4R0JjYnh4ZENhVXVoeHdaa2JLSGo5Vlp3TWd4VXljQkVyalJ0c2RXUmIyZWVjZEFnZXFvZHR2Tlk3TUJlMFFTV09vZGx1RDU3UEo?oc=5",
-        "isCustom":  true
-    }
+  {
+    "id": 20261226001,
+    "category": "తెలంగాణ",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / SI Bit: Telangana Government : తెలంగాణ సర్కార్ మరో కీలక నిర్ణయం.. చేనేత కార్మికులకు శుభవార్త.. ఆదాయం పెరిగేలా..!",
+    "summary": "మూలం: 10TV Telugu",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd1REUS1sV1FzSTFpNUNBb0ZHekdNYXp5OXNSNHpSdUlwU0pjVGVHNEJRRC1rRjBLTTVBMGRTZVpnZzZLTTFFTE5pTGVnNVlUS1EzSXhqeUpsTGw5T2RpTDE2Ml9EWWJ6TnBJa21va3FBUDhGbllMd1NEcHpyOXpuX0lXZnBwYWFVMl9GQ0ZyRWlHSF9yM0o4QWJ5WWZ3VGMwRDd5blRvWkR6dzQzMmMxTF92MDVodW9wTFFlamVGNmxyZk4wZkM4M28xZ0prQk9rV2hOM3dyZFFhRTNKVjZtN2sxaERESWV50gHoAUFVX3lxTE93VERRLWxXUXNJMWk1Q0FvRkd6R01henk5c1I0elJ1SXBTSmNUZUc0QlFELWtGMEtNNUEwZFNlWmdnNktNMUVMTmlMZWc1WVRLUTNJeGp5SmxMbDlPZGlMMTYyX0RZYnpOcElrbW9rcUFQOEZuWUx3U0RwenI5em5fSVdmcHBhYVUyX0ZDRnJFaUdIX3IzSjhBYnlZZndUYzBEN3luVG9aRHp3NDMyYzFMX3YwNWh1b3BMUWVqZUY2bHJmTjBmQzgzbzFnSmtCT2tXaE4zd3JkUWFFM0pWNm03azFoRERJZXk?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226002,
+    "category": "తెలంగాణ",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / SI Bit: సెలవు రోజుల్లో తగ్గిపోతున్న సిటీ సర్వీసులు!",
+    "summary": "మూలం: Andhrajyothy",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS3BFTkI0cElraXdpS3B0UEVMdjVPTmhmSjZFd1JnTURfdDlDV19TZVYzMEFBT0FKLVdXdXRvZ0lNdFhjVi1JN19XcWgtLUtwU1JRN2dmZC1qLXZTUmhkOG9UaFliUUJwOUs2YW1iQ0RNQnMtR3dOWmMxa0h3Yno5YU0zWkQ3RF9tWWp0S1ZqdXJDckNZM1lZV2F4aUswby1yclAzeVhnaFZmVk5DWm1GRA?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226003,
+    "category": "తెలంగాణ",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / SI Bit: Hyderabad: హైదరాబాద్ ప్రజలకు గుడ్ న్యూస్.. భారత్ ట్యాక్సీ సేవలు వచ్చేశాయ్.. తక్కువ ధరకే ప్రయాణం..",
+    "summary": "మూలం: TV9 Telugu",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTWRya1pZZExjY0NWVVl1Tl8tbHdBV204SjE3VW1nSXE4SWhNaDFEa016SHhKTXg1TDZybHd2WUtUS0VFei1KOEIyb2JnUW93VEdPaTlLajQtZFp3Rll5ZHVhRUdFY0xqOFhMZl9Pam45Mmo0eXMyNE1zd29SY0pvVURTYndDMWx3RFNuTDNVaFVoVnBYRXhLZ1VBQ0FzVGVVeFpGa29MNjlHZU1pWm5tOWszalY2ZnBFTG1GSEo3WDlMRHhnUG1DR3A5dDVxVmxWUFJYUndGcTl1aFRSWW5zRm5qQUE1c1N3ZlhXSdIB8gFBVV95cUxOVTVwczZHNkhOQTFxR1FPV3lqWFp3aHpwT0dBSmljT2V5MlBod2RCRG45alhsZGpEOGYzUGdtcG4xNWI4YnF5V2lNR1d3a1lnRlZZOFVFdjBKdGJfN3FrcWs3ZEQ4bWc4aXoxMlQ5Z0NsWjZ4am9FNlN2U2lFZ3VaXzlXRW9QemtPTjFhY0JfbHFZWmNlZldRZmEybERoWWZKVzBCMWxWVzBzektDR2RRSXlvdXFRblV2ZXh3OE9ZdTZZdmVyM2JuZC1FaDRmaHdUYWJrV2lJcG5tLUo1QnR1NnduZUZtaEswd0g4RExySllWQQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226004,
+    "category": "తెలంగాణ",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / SI Bit: Telangana Congress: రేవంత్‌రెడ్డి టీమ్‌లోకి కొత్తవారు? ముగ్గురు నేతలకు మంత్రి పదవులు దక్కేనా?",
+    "summary": "మూలం: News18 Telugu",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcG1zOTRWSWFjdXBtS3FQUnczcklvVVo4NWtsWE5obnZBaGN4QngxcnU0elNoTjB5YVJXcFdsWlE4VjBQT1pobGhPRnJySmRjYVB5SGNTT3BhcEtZdkJPd2kzN2NKZ0h1N0QxcmlPMEwwQ3BHblJ6T0lLVG9kZnRwTmg4Q1ZiSUxYbTU3akotVk12d1VLWjlxd3hoUGhBWmtFcHFUckJMWFAzalpEYXpxYy1Sb01nN2dTWTh6VEhGYXJjUHRUV3dmUkVjQ1Zhd2hLLVB1NmF3?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226005,
+    "category": "తెలంగాణ",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / SI Bit: రైతుల కోసం ఆ కేంద్రపథకం అమలులో తెలంగాణ భేష్.. దేశంలోనే అగ్రస్థానం!",
+    "summary": "మూలం: Oneindia Telugu",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQT1pQOGNkUmhpOTVGelBHUGVTd2xUVkF3N1JsMlVKMnZrQWtURFVtdnJFMldHY0ttc1M2SHk4OTBvT3F0VWE4cjRHZk01TkhUM1lXeTVlR3N4M3Z0WTF2b1k3UGRlTGJqcl9UUHM2RkE4OEM1b1BxUWRFTGJmTlBrMWlvdUZSeWJSc3lrbU9XNmVKQ1U0M1d4Y2N0Y1Q5UllQMThLaVNXdC1nQU91cVZzNDV3WXFoOHNCZ3kzMzNUVEREVkstZ0ROVlRQUXgtNDg4OUg5a3gwUkxoTGJfNUxweXBpM05VSm1f?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226006,
+    "category": "తెలంగాణ",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / SI Bit: Weather Update : డిసెంబర్ ఎండింగ్ లో వెదర్ చేంజ్.. ఎలా ఉండనుందంటే..",
+    "summary": "మూలం: Asianet News Telugu",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcm1XYWt2TmxMektBTUc2ZWlPdkFYSFNBWi1hZEtKT2Z1aEJkS21yc3NxN2JZZV9ZdHc2cUVaczlpSUJ0cGJvTjN2dEpaZlNBcmR2WE1idldIaEEzN1BUUWQxSkIweVVTVUtZRVhxZks5VnNIOXpLZ0F3WnZpN0o0RUUxc1hETzVoT0YzVFk2cUdfZVRxeE1kZzk1VTc2dVlPTC1GcmtSNkdVTG82U1dGU0h4a1ZyVzjSAbwBQVVfeXFMTTFabDhQU3F4LThDWFFvaWZ6SUxFeFZtQlUzVXJyWjQyQU9BSm5IS0dPN0N2QTlVWHZfS0hYWTVDNWtZLTRoRUdIVUtxVDgtSXNGN1hYZTh5ZGtjTEF6VkJmRkw2WVJLeW5sODM1ejZFRnNCNE5iY3lRSHZlS3ExTmtLQjRpZHEyZ2VsblVzRE45R09nRV9fNXJCYVRQN2VhdTJnUEk5ZlZZTWFGU2JXVU43eWktaV9VN3JhTnI?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226007,
+    "category": "తెలంగాణ",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / SI Bit: Hyderabad: కామినేని మెడికల్ కాలేజీలో AI కలకలం.. విద్యార్థినుల ఫొటోలు మార్ఫింగ్ చేసినట్లు ఆరోపణలు",
+    "summary": "మూలం: NTV Telugu",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQalU2UnNkWXY2SGVQSkdhWFZtX255UktZNHFQeXA4NGgzX2RKSi1WREtzTG8yZTNlWHpZSkV1V0JSVVFHaXJkcVF4YVg4TFh1dUZJZnVvN3kxNmp2NDJ2LVIzQWs5QjlBSXdIY3c1M2x5TVVfVUNYZV91LTE0Q3cwTG9rTnEzWVpCNVZvV0Foc2xJOXdXZGxCZUpxMU_SAaIBQVVfeXFMTmE4b19oaDZMbnQxYVg2T3JwWjhQMFRuSDJPRktMWUt3d0E0RklxWGxIWHd5ckxTZ0FuSGh3WTNGSnM1aW9EczZtNEd0NlFMWnpTU1NmMm02OGRvMW5NVWNtQ09xeXhUM0hwT29iRmhTWlYxMGRNb3oybzNyNEVUOWRPZlJaenJSb3AyS0VON2x3TUw0VjRGTTdvcFlMS19GYXhn?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226008,
+    "category": "తెలంగాణ",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / SI Bit: గోదావరి పుష్కరాలకు ప్లాన్‌ చేస్తున్నారా..? తెలంగాణ టూరిజం బంపర్ ఆఫర్!12 రోజులు, 7 ప్రత్యేక టూర్లు",
+    "summary": "మూలం: TV9 Telugu",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMXp3bXItQlY4S2JVUDR4RUJSYlBrMTFRRDVlOWd5YjVKb3VWMWRnYjlRZWN4SEx3MzdoYUFROXZQTFllVGxpdndDUnhZRmdLZkpjUlBEQm5VbDZnOW5Zcm5EUkkzeTFkcnJWY1dyN1FOVXRUZklpVFRfck11enR0VGRwR1FncmhxLVNnMW5NZTVqYk5yUVZSMXdzSzlUeHM1ZlVXWW9yVEdUMlowUUlYV2NJVC1UV2lFR2YwOV9BNjFSbVVQYS1KMjJuSdIB0AFBVV95cUxQVV9NdFE5ODFwREVaYkNiYWtiVjZMbm9td1pxeHo2UU5ZSWlzN2l4LWtYT0VWMlR3cDlVaV9SS2ItSy1xWDNoS3F3WkFCZHRwcGdPM1k1UFRMakZTS293U20taUlvZUdPRjRIbkpWVHZiS3hkUDMwMk51WWZPQ1hIdmdrZ0d2OXl6akxObVZjV3pQWlNPOVRyTVBSd3JQVU83cFJIcTlQWGRlSnVNemZScFFDZDBDcE9VWVY2OEtyeU9TMFNwdnRlT19XRXVuWFZV?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226009,
+    "category": "ఆంధ్రప్రదేశ్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "APPSC / DSC Bit: ఆంధ్రప్రదేశ్‌లో ఉపాధి హామీ కూలీలకు పండగే.. మరో 50 రోజు పనిదినాలు పెంచుతూ నిర్ణయం",
+    "summary": "మూలం: Samayam Telugu",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZjlSTS1zb1J4NVZ2T2RPbWJCZWdTUVowRlR3d2d3US1zSzdZdk5BUjd6MFpmaGVxNHFKeWltNnRCZzEwa1lyNTJJT3NGTU96ZU5EcS1DdWJPQjlNMkpITmlIcUtVaUptb3ZuU0Q3emE5aUlfcmN3d2ZUOC1acEk5ZWZ6eWhDTDJRWFl5NFdWbUxUZVZxMENkMnY1VlBKNzJMNkVxQ080WkRBOG5OOFBscC1BTTRLTE16c3JMQXhGUWpGb3BXUHBPRXpaekFZa043MHRCZUFqZDI0UXZ1eHlpaXJ6bm1JalJhQkwyTkdienNZUXFRaVNtbllqWkFTS2lpdjlz0gGIAkFVX3lxTFBCTVlESUQ1N0prZHo0T29tZlBxakdFaElQUDRwN19XcHp1dmVUUkJ0Y0RCZTBiOXA5T2J3NzBlb0dxNy0zNW8xLTUxMW91MW1qcDdPMm0wUGNPRUdTM1FPRG1Xc1BYZjloeHhLOUpQRXE5eHY1SmJubmduVklTRDQyQVl4ZENnb3Y2VUVuSW1ld25WOGdObFI0cjQ0aGgybXVuN2QweHg4NEtzRm5zbmg3Rm5BUUJGRVR4RnhIUTB3VHFCMDVWWXJXYlYybndxZnNPeHFYb0Y4QWsyVXZPQjBPZ1B5NXMyWVlNeXBvRFVCQjNleTgwaktZbENOemozMFBHU2tQZjNoYQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226010,
+    "category": "ఆంధ్రప్రదేశ్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "APPSC / DSC Bit: Andhra Pradesh : పేద కుటుంబాలకు రూ.20 వేల ఆర్థిక సాయం.. ఇలా దరఖాస్తు చేసుకోండి..?",
+    "summary": "మూలం: NewsMeter Telugu",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdWVUQ1BoZzdWcXJCOTNZcUVaR0hTMkpMNWxGZDVacXY1Q0hSVDVnR3Zia0ZjVW1NdDF1VlVHbU5MMS1ZTDAzUWd0NFk3Z0N3Y1RYb1Y2STE4Y0JCN1h6MEJob1E1dS1TZWYwYWxoM0IwV1ZRRmpIcVFud1oybWdoUlJQSWI5RkhFU1h2RE1CTW5tSkRvSEtCWDRuZXZwMkVXZ1RpOVloMHRmQ1ByM1E2aEl2S0t5eVZITF9CM3dscjkzOGVDUGRSbVBqOGN0aTZWdEZYN3JuZ1k2dFpweWxKUQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226011,
+    "category": "ఆంధ్రప్రదేశ్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "APPSC / DSC Bit: జనం మెప్పు పొందడమెలా?",
+    "summary": "మూలం: Andhrajyothy",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMFliMHJaWHpObGtySFZHZ3F3bFlQZHhIeXdxZmFLeS1za0ZKUjBDUFpseGduN01RWDJwckQ5ekVFclpEM0swdjh2NEdJWlV0XzUtVjIzUUlVZWlmWFVWTnRVaGthM0Q5anNPUGNKZjZzc3dtbktwODc2Sy1VbjRoTW9tc0dDczd1emQzQWpCWENmZ21NSDgyY3BXdWpmZFFpOEc2cFhKejhQbTU3ci1uV1hTSXNuRy1KNHhMWkRzS2dIcFdNLUJ4UURGVjZUOU9UakJ3MkFYRVMzZ1FSZ1c5Qjg0SS1GUy1YeG84?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226012,
+    "category": "ఆంధ్రప్రదేశ్",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "APPSC / DSC Bit: RTV Digital. . Eswarappa Homeo Clinic | Dr.Dandepu Baswanandam | Call : 94409 30317 | Hyderabad | AP | RTV",
+    "summary": "మూలం: Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSzB6TGpNVV9KdlZ2N2dDZjNnTjV0UUdMa1NVWUVLdGdsN1FONTNuWlM1UG10a1pnbzdHTnQ0NDJFQ2dzZTFwU1o5MjJaUW1XenZkSDZwbEd0SmZLTG16MnhQMXZTck5paW5QR01tS1RGQjUtRzJxUFpVTmxyLTZpYnNTZ1NVNnVSd09tOGRVSjNTcGR3N2E4N2kzZjVSZXAzY2VGZFBUeTUwSnRLTjRNOF9Ma0hHYW5KXzNyd0g5Ql80RHBfTTlkby16c2RHMWVSX3loXzhmcTQ0VDhCQXc?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226013,
+    "category": "ఆంధ్రప్రదేశ్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "APPSC / DSC Bit: Andhra Pradesh: పాల కోసం పశువుల పాకకు వెళ్లింది.. కాసేపటికే భర్త వెళ్లి చూడగా..",
+    "summary": "మూలం: TV9 Telugu",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc3pHX01UR205dUJfNDVES0M5WGdOTWgyaC02UGsxMy1mY0NKeHU2TG5Nb2g1UEJITWN1SnVULXg5Q0pCMHhvSmJ5MzZFVmRueHE4UnBNTktSVlZCWGI4aE04cnRWQktXc3dwUGZvbWFSbzNpcXhnVEYtVDNuUExzam1Ya19HZU5mN1dPLUI4UG51bUJlVVdUQVdycERRY1R5MmlvajNnMkNhaVpXMmlwSjBtUjhWUGpPdVVsa0kzSlZyLXFsSEdDbGd0bkwtQlBZVW5PdU5rYVlVZGppamdv0gHkAUFVX3lxTFAwVTBQLTBmaVdUdDNnOXRZdWxXYmZ5cExITE1jdUJiSTVJMnB2WUtVanRSRFp0bTJrYUZsajVnUFVKa2RkdVlMMVhqdFVldmhwS2p2bkEzdWV4NVFDTmVuSHVKaTJmS2tIX01FWk5mb19RNjRnUkN5eTQ2d240U3ozVVdjQjVIWXhTUklIZ3BlbkMzU1M4Ykt4WGNWTjBpZ1MtX0dndjVKLVJva0xMUDc3eE1BTW5UNEdDdy1BV0Y5WDF4R2pqbDBsQmFqUDZfUmE4UTlhdklFYjhxNS1wbU1wRlVPeA?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226014,
+    "category": "ఆంధ్రప్రదేశ్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "APPSC / DSC Bit: ఆలోచన నుంచి ఆచరణ దిశగా..!",
+    "summary": "మూలం: Andhrajyothy",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMlNobnd2c1hiQ3A4QUZYZ2NVRWFlS1lXVHlBa1pfRTduYVcwYzhoZFVCUFVPTUVBOWgyaWluSHkwTFI0d3ozTjRhLVc3OFFSbXpNTS1RNGFrcWtUczhOSTJOS2ZEZ1Z1UjZEQ2NFc2oxRko3THhhblZnUFdLUVRQT2NvZ3JiYnVJTXc5UEQycEZIV0pQMU0yYkktRmlUV1p4ZjhrY1FkcXR5MUY5cUdxNHFzZ0d0R0hJbExyNkU5SmJGRFdJZXRWaWRkYnJxR3RDd1U2VndLdWJoSVEydmQ4X2ExM1ZfM28?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226015,
+    "category": "ఆంధ్రప్రదేశ్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "APPSC / DSC Bit: RTV Digital. . ఆంధ్రప్రదేశ్ రవాణా శాఖలో డిజిటల్ విప్లవం.. ఇక పై ఇంట్లోనే రిజిస్ట్రేషన్!\n\n#AndhraPradesh #APTransport #digitalrevolution #VehicleRegistration #DigitalAP #RTO #OnlineServices #AndhraNews #TransportDepartmen",
+    "summary": "మూలం: Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi6wZBVV95cUxQeXZiemxzenVCT3lEZUpraGVfdjZfb2NGamtRTVdXdHlNdG9VTmpJTS1tZThlcU1UbDlwZ002em5BSFlWa1p3MFE2ekFfUUNJczhqSWV5cElTYXN3cERkYzFsSVpyR18yUkpKVXhxS3YzNm9xVlFQNGo3bkl6Wk5scWtiVEVCelF3d3RDQlpUeGh2WU5UazlaZkRoUUVDTDdIclZMazQyYnVkTFk4dWxRalZOVDg0ZU1aZ0VVcU5VYThzTlhKX1lLWFhoWF9DQnhkVTVKZ2NZZDNTTFhiNWtDcmp5RFNhSXFhOU13NFl2SVpRSGxUb2J1VmV1SUV4WXpwdDZpdVp5RFB6b0hrSlRFMjI0T3pFWmQyYzFmVDBzTjBUR3RqTUV3N1daZjBQTTFVSTJwUV9GQ2ozc3duS1JIOGJXTkRzZzdwSHZOQWdvTjVSc01jYXpkZ0wxTkk2enVQd3NScXo0RVE2RjlHT085MmJMeVZiWFA1dGJMQk0xM3pUc1cyZlBPWUZqSWFyUFJTcnRRWnliUV9NWDBTa2lIZzVUcm1BMWRYM3dQYVAxajRmeVM4SzRmYU1PSThiSXItM3dZSkRFZzl5RG4wcHdKVG1NUlFkYkJVdEwzQlZQMU1qcGNVZ04yckkzQWRWMzZlMkRWdHhpREl5N1FNS2QxNkhWWmtXZllaME9KOU81ZFpxd1JJXzRpNWlCUGl1bU9udDFTQUtHM1R3LU9EUXI0N3E0V2p4aTA0bUc5SlotN01wSFd3blpRTndyXzJkTUEtRnVMQ1ROVmV2RmphYnQ0dUo5V3ZPZmNvd2RkNmlrZ2RLNWkwWURWN1VVd0ktWW1LY0dmYmlMQXVPeU9HRU0tWEc4ZkctYkhVTUNyRVJjcWlEeU9PclRnVGludVRJbEpIQkVfMTVKREVqS1lreVNBRGI4dWE0czFHekd4RUpobk9PcVlFcXVKa1AyUUh1b3E3SDM5VzNibS1xTWQ4c0Z2RHJ3UjJZampXUUd2MEpNN3g3NHJrTTdLaVRva1lEaHgxVjJfX3RrUGpfd1d6V1lWc1BTZTFHNDZ3eF8xVkJKZnowcTZwVWwwRDBTbHVDWHAzOTNMZFFiVV91UnVReUljQ1pybG8zUkQ5UjZ6dnotTFZHdU13cjhnZFpYSQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226016,
+    "category": "ఆంధ్రప్రదేశ్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "APPSC / DSC Bit: ఏపీలో అరకు కాఫీ ఫ్రాంచైజీలు ఇస్తున్న ప్రభుత్వం.. వారికి 50శాతం రాయితీ, దరఖాస్తు చేసుకోండి",
+    "summary": "మూలం: Samayam Telugu",
+    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQWmFSV3JyZmxvcklseUZmQld6UXIyTll6a1JBMlpOYWhaUzNLeHpBUDl5QThiTVNzYUxfbWJ4VGVDa3BSS2FHeG9TZDl0QzVFY1hRcndWTHFTRGM5Q0F2RVlmSTBGSnBfTG1oQU9YTHZUWjNkZ1NrcE1VVEhDTVo2djFuX0p1VkNRV0pqc2J5Z0d5UEZvam5tSUJBOWRET2h2ZXNhTDV4MFBSOEltQU5rRE55aTlrcWVXMmVnMHVGWVc2cnFsRDRCVDNqbnZSUXBlZVN1c0hSWWtfeWI0c28wY2xtZW9abW9ZekNTNEhVZHhvT1Mxc211d2JCaUJjV1dvOWhlRjFqN21mWk1XTHRyT0gtbG5IaXFjUVlaNVdIZDFVQdIBpwJBVV95cUxOOGQ2bWZwWmdDb0RmNlFERmlEYTJqZEo3cmhibVlqcXY0UWtob1VzTWE2S20yc1ZqTFRhTFdnWkhwRmwwb0xYaUVDMWtLR3BWcmhvdk1qNHdwYXV0SVhDRE9YR0J3QktjcDZCS255VkFnZFJSbDlfUFB6MWxTU2VCd0VmeVhEQW42VWhnX05OVEFXV3hXWjhHeF9Dc25rczhFY284U2ltLVd0ZUROWUp2ODV6VmxidmlWcGpDdmRBWFRVMXZZamtncm91dG9NU093ZGIxb01NRUNxdkNpb3NGRGpvVVRPbFhPM3Z4cUpGUDhxNGJKanpDTG11dFBGZnppMUZNS3pmR0tuSXFhYi1GSE03VTVWa0NkR2JYNlR3ZzhSc20wMlVn?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226017,
+    "category": "సైన్స్ & టెక్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "RRB / SSC Bit: DRDO HEAUV: ఆత్మనిర్భర్ భారత్‌కు బలం.. సముద్ర గర్భంలో స్వదేశీ అటానమస్ అండర్‌వాటర్ వెహికల్ పరీక్షలు సక్సెస్",
+    "summary": "మూలం: NTV Telugu",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmlvSWtHdFBnTWd5Wl8wcUg1SXB2ZTVpSk1lT1N5ZzRSRzZocmt4WGpkSXlxc1ZTYjZZVlNTQmVZRWNQcXBtWnJBTnFuRXp1Ri1lM0p4LVRxbDhzSDhKejlPY05Iblo0RmRLUEhqcHhZZ2NnZUh0QWd4Z29lU1ZjUm94ZUlJdlRha3dOaGctMGRteFlMaGRkMGFLcmRoYXN1ajVLcl84OHd6NDN40gGyAUFVX3lxTFBEUlNfYUVsb3p5T2Fwd1lBLXV3WnJuRHZYY1laRnZ2VkI0OXdpQWp3WENlcUs2eUhfZlp0REltS3Nsbm9YYTJyZzRCWU9WMnNwcWlYT3pxX25QRE5GZklCRnZQMXJ6QUF2ME9keE5wTlNqNFkxal9jSWNEdnA2MlB2cm5lREhZcExYVkpUdVJ0VG1Oek5LWUhKN2s0eUFwSTNJRGlCS1ExY19adjQtOHU4TEE?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226018,
+    "category": "సైన్స్ & టెక్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "RRB / SSC Bit: DRDO ఘనత- అరేబియా సముద్రంలో HEAUV పరీక్షలు విజయవంతం",
+    "summary": "మూలం: ETV Bharat",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS2pRZ1VuRW1WVXZBNi12SFRoR1htSTRJMHZaUFJRZDJzWkd1UDJ0RmtCblROcDdjTE1DbFdoS3lXVjRaSmRGcWZRc2oxS0pFVEgxSTVqaTdzS3c1QkdtMG5zbWItQVN0MEZQUEFOM0dXczRUclhnRWIxU2hOYlZtVkw3YkRKMHZELVdKbWZsMWNOYU5tWWgxcmdkWEctV2VtaWNNMFp5aWZ2OFNHZldrREx6R3lyVlNBYVlNdllENmg1VFJfV20tMWN5N2dDTmlCemlfRXhRaGtJQjZK0gHiAUFVX3lxTE94MDFPZXdIVWdFNzN3VU1lVldadWhHNFRsbUdMdzVNZUI2Wl9Rbm9MMVlwalZHbVpCa08xVzF6VlV1ZjA4ZFRUa1dnR3Y3dGFKRVVleDZsSUQ2TmlvWmIxT0gteGNGTnprWmFRSDhOcGNBZUhnQnNZakdPVHEyamV0TGtxRHlOQS1GaGQzazNwSkktVTlRLUNUZ2YzZnlsbDVLWW5sZkMyOVk1SjBwZjRsVEJ4QzBhdERsT1NyU3N6TV9UaGdoVWFGVU9YYXpnLVFGVm95SmhieDJoa0hqQWhhUGc?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226019,
+    "category": "సైన్స్ & టెక్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "RRB / SSC Bit: సముద్ర గర్భంలో స్వదేశీ సత్తా",
+    "summary": "మూలం: Sakshi",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOblg5cUFCT3Z3X2JrVjFIOEtjQWxyak9Sc0d6bXJPczdWanctS1RWNUhraHJXM25WQ1VSa0RoeEtzS01sS1dFbHRPam1fcmE5RFRYSEpELTY2OU5zdy1XOEdPUG9YRl9sVUt4ZDQtVERqRHR6S3pRM3lFamVaSE1sXzhnbDRnNE9pUHFpdFpTY2RFV2wxb2dwOWZmVjJqNEplRW5pM1liYjROWWZlQm0yYQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226020,
+    "category": "సైన్స్ & టెక్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "RRB / SSC Bit: యువతే దేశ భవిష్యత్తు.. ఏపీని విజ్ఞానఖనిగా తీర్చిదిద్దాలి: సీఎం చంద్రబాబు",
+    "summary": "మూలం: Andhrajyothy",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY25DbWtRcjRYWnJXdkpQUHFfOEJvYUxxakp5MXVYdFJ5Y3VKb2RqX1R2VmVVOGpsLVppNnVTVUJXWl9ITUNpbXJ0S3NWUUFBVDNFdUFTNk03Uk5LSjRGMTdVOEJDMm1XX3pPTHJGLS1Ba0VhMi15Ymk4OHRkWXBWcFpHUE9MX3V3SlltUkUyLVQ0UW9XbC1YakFCR0Rudw?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226021,
+    "category": "సైన్స్ & టెక్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "RRB / SSC Bit: అమరావతి టు అమెరికా ఏపీలో క్వాంటమ్ విప్లవం దేశంలోనే తొలిసారిగా క్వాంటమ్ ఉత్పత్తుల ఎగుమతి",
+    "summary": "మూలం: TV9 Telugu",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd19sQ0FveFJTd19MOHRHcUVSVzlpWktwdUttYjQ5U1BXb1RZdG9DWS1fUDhKWEtQbTRBY0xCVEhXWFByT0U0QmtrUzBxNmZTN25VWnZjZFVBMExJWDhZV1JHOGN1M19NTnhfdnVtRkIyNG8yREcxY0FEZ1ZlaWFwMG1ocXh1NlVwREUzZGxIVEJfTG5iOThlNFRGWW5TNXhJODJnUGJRN1M5NUJ5NUVqckFMMDRqenk4azFSNDljMGdMekxGUzd3UEhxNzBGQ0pnUUFv0gHYAUFVX3lxTE5majlBZWdBeG56cHNISlE1X2x0V3hUd2w3U2ZvZkNIWUpGak5RLWJGT3VXMGxQRHVvamkwSVl3Y3F1cFJkYzZSMEtibWdoeUFmSlFyLWxQRERFZV9DQTRXcmVjQ05YM0NKSVd4N2RvM2pIZUpYU21IakUxdDVhWFFuRnJpWlplUXFhOGRRdlJ6bS1RclAzbVhWYzZJWE8yc3lmQTZZOVdlN1h2X0lvQTNyUlZMam1WMmpocF9uUFNINnJDRUt4RERSa2o3SVgxODRjSjBGa1RGcg?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226022,
+    "category": "సైన్స్ & టెక్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "RRB / SSC Bit: అమెరికాకు క్వాంటం టెక్నాలజీ ఎగుమతి చేసే స్థాయికి ఏపీ: సీఎం చంద్రబాబు",
+    "summary": "మూలం: Oneindia Telugu",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMWNmU29mWV9hQ0REelNwalJ4YzlCc2J1M1NRWmVBMkNvWGF6MVVJOHl3T3haMDFaT3hsOGRkUElLbUhJaEctQllpeEVjM0FuaUN5am95NDNLNTRUandrU0lGY1lRU2pyTUVHM3NoZ0NnZkhubjFhN1VVT2l0MEJNOWdqR0Jza3BuTHdhV0t4Wk5lSUdTYTZFWTJYcW5TSkNHVTlRNDFqLUJGQXd3SU5sU0NLNGlNOEtZdXVmMHR1ZWhuR3lXZE1LTVl3LVctUFI0R0RqQkFYbkk3YUpFc1hxd3FZZGFfeldQVFZ5VmF1LUQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226023,
+    "category": "సైన్స్ & టెక్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "RRB / SSC Bit: దళిత క్రైస్తవ, ముస్లింలకూ రిజర్వేషన్ హక్కు : ప్రొఫెసర్ గాలి వినోద్ కుమార్",
+    "summary": "మూలం: V6 Velugu",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzNfMW9BbU5tQ3JCcmZjX3I5Wnl6WnVLSEViWG1HT1NkMGhHdGdxdFAyXzdjRVZMSFkyeUQ2ZDM5TTFNMUxEc3J0dEJ5MHU4TGZPZFRyc2RsVW5Sd3k0XzlKY1BMYkJ1LWV5RnVwOUdMV2d3V0RNUnpUcU9QY0tvZTFaVEM4OWR3a0kzRThYT1N5THRISUhNQ3F2SUNDU0Z6c2Vzaw?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226024,
+    "category": "సైన్స్ & టెక్",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "RRB / SSC Bit: Amaravati Quantum Products : క్వాంటం రంగంలో ఏపీ మరో సంచలనం.. తొలి విదేశీ ఎగుమతులకు చంద్రబాబు శ్రీకారం!",
+    "summary": "మూలం: 10TV Telugu",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEdBb254LWM1UVFDRmJzd2VOUWs0amM0ZE9CSlhBU045MndsVjdDS0p0WDJLNzd6NVozT3ZZS2l4d29YVnBBeDNLeHU1b1lDaWxueUFYeVZ0cEdHS0luQ1FRNWVlR3k2cHQ4SkNJS0p1R1d1ZzhvQlR2UXlMN1lVVGg1ZTJNY0NFaUZpQ0ZRR1dMMUNiNUFfOHo4dE9neEtlUkFCVE5VNkFFT1RHcHprOGdUUVd1NGtUcGkwUGlYbzlHQ1XSAcMBQVVfeXFMTThHQW9ueC1jNVFRQ0Zic3dlTlFrNGpjNGRPQkpYQVNOOTJ3bFY3Q0tKdFgySzc3ejVaM092WUtpeHdvWFZwQXgzS3h1NW9ZQ2lsbnlBWHlWdHBHR0tJbkNRUTVlZUd5NnB0OEpDSUtKdUdXdWc4b0JUdlF5TDdZVVRoNWUyTWNDRWlGaUNGUUdXTDFDYjVBXzh6OHRPZ3hLZVJBQlROVTZBRU9UR3B6azhnVFFXdTRrVHBpMFBpWG85R0NV?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226025,
+    "category": "జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Reforming India’s Tribunal System",
+    "summary": "మూలం: Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZQUk0amh2Mjh2VElaZTVSXzFJZWJEczA1cGpkcC1oSzc5Ml9wODhGaXdpN1ZEOE9mRUQ5dE9IWkpHVmF6RW5hdXF0eUdSZjk3TW5WVDFaUlNqRkxQNXFFckUzSVJhUWhQRHp3RFdta2tTcFlIclk4?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226026,
+    "category": "జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Year-ender 2026 | SIR, passive euthanasia, menstrual hygiene: Supreme Court's biggest rulings",
+    "summary": "మూలం: Mathrubhumi English",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcjRoenpWTkNWN1pVaVVycGw5RFJkTXZibTZ5TnJ5NnR2ZW5HcW41eklMLTljTG82cnVWUXd1VTZyZ3NEYVh1MzVXVkxCYWU5dkhlTUFOcnM2eFdXM2JpczVvc1lyMUtBMm94X3ZxTExodFpSa0J4Ylh2bmo3Y3JJZWRmVkNrQ3B4SkJrVVIzZkMySncyaUxvTmI1bk9BWjlZRWh5RE5OOHBXVS16OWt5QUVwUUh5MENzLWJTZU1odmd1MEJ6T0VhQkd4UkJjQkFPZWZMYmRB0gHbAUFVX3lxTFBWb2R1THpfbnYtczJYTzBSMDVOM3IxM0dqUTFycWFqZlNQRWFtOGxWMmtoVUwtNElmbnk4Y1VfSDg4SWx4TlNVamh1YUtoNElubXNNamhUNlZXdWM2bGc1SWs3RTFVN2t4OUVvSTJmUXNNeURqaDBJbzBrQlpJV204bEJ1QVZabDlaaGJRZk1FX0dQd0NheG1FZThIc1JRR2hEbGd2UXlYeTRrSkJ5bzBFVnluR01HNC1KLWlDRnkzUmpaUG5GZ2VkbjgxOEFfSjB3RGE2VlpkWmZnWQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226027,
+    "category": "జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Know Thy Judge | Justice Sanjeev Sachdeva: career, education and notable judgments of the Supreme Court judge",
+    "summary": "మూలం: SCC Online",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLXRYcFVibjFqMTAwZGExYXd3UEZJN3ZJUE1udzA0VVBYVXJRV0w0TUJ2SDh5eFhSUDNPV3VNb3pld0dOSDZNa0tmb1pLZFhpeDVMQUxUN3Z6aHRrY1pxZms5ejY4VmJ0bW5IOGdMWnJPYWhfTkp5TUlpODJxc3dNc3Bjam5QSDRJSU9xVDhVNC1iNXZTUGl0dE1hOGtBNlRaaWRjcEE1bHMyMnBHREpXZHJNVDduVkVqWkxVcXNaUXJxblprV2c?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226028,
+    "category": "జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Supreme Court invokes Article 142 powers to appoint Scheduled Caste woman as Delhi district judge",
+    "summary": "మూలం: The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYnp0c1F4RTNRbUJ1SV80ZndoRlQtM0cxOVc1UWxPWjJaT2NQN3J1Q19yWnc4ZnVrNFc0Y01ibGV5MnE1YkNLdlBvdjU4YTMtRm9tdTQwQW1SNWRhMXR0QjZRQXphSWQ5cmUzb2VYcTQyTlQ1M0JPNnl4a2oyc1NibXRwRTJmZl9vWVNzZ3Q3Z2xFRzJVUkM3SnNqeklTaUlrLU9wQnVlOVVvT3FuRnNKM1dJN09nVkg5QmdKblUwanVERm5GWTQ3cXJqdG5WTENhbkRyYThRdDVheGs3cDFFQ29fSnVQd2h0WHI5WNIB8wFBVV95cUxQdlFoOXQxNHFfeHlRdkg0YWY4ZnQ3aXllQW9OOTNzaUJhR3l2NHJrSWRKd3ZSZXYxc0t4SlA0dk5OUzR6aHVCaE05b0lxMTZHdGlEN1R1WTVrUlM4WW8yWVRCUHMzY2NsYWNDQTNqSFpCeGp5VjBQWFhUazJZd253eVRnejRrdUJRY2dyZEs4ckFRVEZXU3hxbnhPV0xleEdIYU91VWljNzB5ZkxoRzFVazl3MWlGemt4YmlXX05uMnkwc1c0MWs2VGRjOHRZQWhJR3M3OHlja0JLc1RKeDZDVzRSRFNJMWxnOWJfam1ZazRGMXc?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226029,
+    "category": "జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Ashwani Kumar Mishra",
+    "summary": "మూలం: Supreme Court Observer",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Iam85T2FfUTItU2Vjc1dzUzQ1NGUtb3BVUkh4TWc1MXVpaUIyYWtWcTZtRWo1WW40OEhfTFR4bV9tazl0UjJMV1ZQck5GU0QyNklRdU94dzFyQUdkTmRJWlJqQng?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226030,
+    "category": "జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: From SIR to euthanasia: Supreme Court rulings that shaped India in 2026",
+    "summary": "మూలం: Business Standard",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUVZFRUdZRlBTZTdGR2Z6aWZHNjlsbGZkdHJnNG03bGg1VExsSXR0RGw3YUUzOHQ5VEhsTTgwS005OHIwdmxMYXljSkNEM1RrNFI5aGstalBqZVpVaFp0UndvVks3NDdyZ0w0d3RmOW5nSHJFTlhNZlp5c3hSbjlzWVdUNk1nYnc4d183U01saFg2V0lxYW43TmQ4MTFkYU9DTkJhRXBmTGJEV1RpaWJHbU96SHF6VmIwMmc4OU5kZFVnVlJQM05mS1gzdzdrN09u0gHWAUFVX3lxTE9xV3pIMWduR3ZURGdLSWhvTk1ZalJLODBrMjdDRzZwT3lqOTlxbU9jTTZLWFF3WVQwdk1rQmFmX0ZTdi1RckFXREVjczZ6ZTlQdWVpZi1TcE8tb3k0T3V1N3p6MXFhdUMtczh6WVNrWnBCNmlyZ0ZOMkp2NW9Hbjd0T3Jnbl9LWXdjYW82STFsTk1mT2tjX280bE1QcVJLLU9tY1NCUmNqejVnRTc0SDFHNHJrR1UwVk53bFdQVW9XNU42aWVTUURSVWdPNEhSNmI5bDFDWEE?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226031,
+    "category": "జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Supreme Court Dismisses GST Writ Petitions Following Safari Retreats Judgment",
+    "summary": "మూలం: TaxGuru",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd1ZSQW9HdVFOVHR6Q3BzV3FOdVBTWkhoRFQ2MUpkZVJHRUxOaEVWUDlHVlJNeFlaN3gxU3h5Rk5LQ3lYNng5V191bWN4MHZILXhwV0FETDI4S0RSOF9MbUJwSl9uSjFnRWhCWnFMcm5DVzFZQkxFMFFGalU5eXhTMEVOdWJuSWNURC01STlFYTY2TUY3VTNZNG1OYlRtTGcxTkR4MUNSSi1VV2tmNk01UjBfUQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226032,
+    "category": "జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: CJI Surya Kant Tirupati Visit: Supreme Court Denies Reports Of Religious Guru, Chief Minister...",
+    "summary": "మూలం: LawBeat",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ28zTDdTY1dmWW5qcEtmVl9oR3o0bEJaUWppWE1nMmhxTjN1VVpfSDhkeV9rSEZoSE41RlJITDhtTTJYQVdvMEZsQmpJSFVtS25YQ19MMUxLT2tTckRGelQwX3NNWDEzN2VSQzI4R1BrRVJTc0lub3g3Y1ZKM2JUODE5NmF4cVhlcjdSenF5Y0dkMDl0cnZfWG9KbmdNNktmYVRYWmxBM1NZWmtQWGZaY21zQWNLOHV2bXNNbXlzSGJ4N3hLQVhWWS1iaGx6UVlXcTFmQnUtZndkV3VpTnItQ9IB5gFBVV95cUxQcFpWWlFsMUhaTk9vYzBMNkVlaXNudHUxU3NsOVptQUNkQWdYejNjU1d3WVlRZjEzX184T0NVSE8wQ1k2d1pFTDRYcHRjUHRaenlteE9pdXozRlFiMElodGI3bEdGQWVYTGhwU2ZGTC0ya3h5aUdpWGl6R0laYkxhVURndjdxWmFGcENFbEJwS3pPOGU3ZkhBeklGR3pYYk5aaGRoYmlYNU1tRE5sUUFqeElaVENxQldLOFNWcHg4b3RhdmFRM0hPMGxyNWhEVTREaGV5bGFTWmVVcUs2TXpEWTZJR1JNZw?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226033,
+    "category": "రాజ్యాంగం & పాలన",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Judicial review of delimitation: the law and the limits",
+    "summary": "మూలం: Supreme Court Observer",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUk5KU0o2M2UyTXZNaEZualpwa18tNVRweDFpd2hmTDNxbFJNUk1hRjNJMmFMMEhGTm1GY2pTNVR5cjB2OEZueF92cGZIa1RzbUVMTHNlOGpsMjNyT0lKeFBSb21weW90bEZmZmpaOWlxaTctZHFXUG15SDNQMERscC1lRDNWanRJa0JJWkFVYm15dFU?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226034,
+    "category": "రాజ్యాంగం & పాలన",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Can the Supreme Court Strike Down Gerrymandered Seats?",
+    "summary": "మూలం: Frontline Magazine",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSjhlTW9JTGFDTlNuTjVocDRLYlZuVGQ5X0t4djZSNXRha0psanB4eEVHazU1ZkFkbjZFbHJNbFdqM1J3d3FaNlVndEl5ZktjVjNRYWZwbjVTNHFUdlRmU3dQVkZtSnQ5TjRPZzdONG81YmZRRC05ZkpEdmIzaDFUTlJhX0s3Y0dWSHAySVVfb0NNV3BZTzFxU040ai1WaXdFQi1EWWtnS1VIcUI0d3Izd2plN1FTUm9DYkxlX2xUd3BfUWlRN2FfS0NWUWZqNzTSAdYBQVVfeXFMTy0tRWJ4SmtKWldQaUJGQ1prR0otR1RRVEg4dHRrZnRRM0dOTWxlNHU4UjV4M1JuSlAzR1FlM3B4MlZxa0pWNU9OTmJCa0FnU05Zc2pBYVJzSVRMZ3B4REdBSjdrQzliN2dobXpJaFZFdEoxZHNkSnl5anBfaVlvSnRKb2ZnbEJIXzczVlZZVklsNlBKeDRrdjY2RWUtMU5yaXJqT3RWZFNqUVd0dEhfbzkxMjlOUHNMdHA1ZE41aE5UcnZfUElNVXFSemxEVHlwVU81NjNTQQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226035,
+    "category": "రాజ్యాంగం & పాలన",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: India delimitation: Who wins or loses with a bigger parliament?",
+    "summary": "మూలం: BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oOFpqQ2U5Rkg5S003MU9rMzZtTUFLS3ZLWm5WOXA5U0VPZDlSeEpaRklOTy1vcV9OYVdlS3NvTXYxbVFhbG5QcTlsbGtBYnNuc0FlNldEOEtDbjA?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226036,
+    "category": "రాజ్యాంగం & పాలన",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Delimitation and Women Reservation",
+    "summary": "మూలం: Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43ckg2WVpsOXdZQTZiTjJUQURPZU1SWHRqdW9TRVBRWkdibTZYbUQzRWxFRUtfeFZ1TDNiTjgzbGk3UEgxcU1QUVFSWWtJb21FcHVHR0ZBNHYzYTdRY0dDNGhPeHo0NjQzREVhV3AwengxeDJUclpwdEpJSQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226037,
+    "category": "రాజ్యాంగం & పాలన",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Supreme Court Sets Up Five-Judge Constitution Bench Headed By Justice MM Sundresh To Test Election...",
+    "summary": "మూలం: LawBeat",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXZpelk2OEV0YWVCN0Fpb0pQMXJxRG5VSmJTQkNqbGpYcnJyUUxoQ3Q5U2hoY01FeFVUbVNteTlJWkdKcV9vMUFEZ0xYNE82YWtCQ09xbXJ6REtjOGVXdmVBZHhPQXlXaTBHWW41TlRMMWVlSWdiRTduN21vX2pvVUFyQTB5MnFtRVplel8wMlFKblYyaVRhQXFYMGpvNWc2YXkwRXN3SlM0am52bWNzRnBOdkVfbC1rN09jaEFvdWQyeGFpNjQxZlJmRlh2bHVIeVo4NnA1TkFYWmhzcGZuMzZ3UVBZeVZKS1hR0gHwAUFVX3lxTE15UE5QZE12NTVnMlVtdlQtXzNYY3RQT2JwSk1UNDRneU81YWNwUm5DaElfRUFIYU0yRlREUjVQUnB1UjVJTC1jNDBKM1N6SU55ZTRjb0RBbzB5OVotaXFfcGlUdUxCWm94NG16WmR1YmNnVzdqTGJwNVRnZG1naExkcDdRQ1RYUWhwQWxKbnZySnhwM0w2OS1VVndKcFZBYVZtVWFuQ2hQRlhXZXNEWW1kVENEMGdxZVNlUUxjMS1DdDEwSFBfLUdHZ05CNHNGRVladkZRbjZ1UHRzdl9EYm5mYlhyckRaZVh0cWd2OXU2TQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226038,
+    "category": "రాజ్యాంగం & పాలన",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Centre introduces three key bills on delimitation and Union Territories laws in Lok Sabha amid opposition protests",
+    "summary": "మూలం: News On AIR",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONjFqWXF3a1ExSWRYdVA5Z0JhVFNZNkNPZlB3TXJudkNWRVJQb3hGT1BUZWYwc25zYmxSQkFMNDRsZHZQek5sN21hdGI5WVFpZU1PUXZCZUs4cjFpcnppRm11Tm9Ed0RsZXhSNVZoV3h4SDF3cU1HMDdqbnBrYUVTNFRIbmVGMWV0VGg0SlEzc1lQZ21BQThvSXJwaTFwTU5TVW1yQm92VHlEWXhnSnE4ZlZGRDRFbWVJaU1YY2RpNGFfT2g5WnE3cG1UTFhRak5yb2c?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226039,
+    "category": "రాజ్యాంగం & పాలన",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: India to increase Lok Sabha seats by 50%: What will be its implications?",
+    "summary": "మూలం: Al Jazeera",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVkNGOVB6MEk4cDdRenZOd29pTko0dXRBRFR5R3FPSy14V016M0NZU1hacDQ5X0x4QlpaeGhQZlU5RHdRMlg5ZnpQaDNDemhxQWVQZmR0QkUzQ0VXaVJTbHJPLTVUUXlmbHQtUjFjbG1OWDJFNFdwR1gtdF9wMEhGa1Atdnd3ZXNjdWJCWnJaQ3pTbl9wUnJoRkxLTHdYS1dXdzJrS2RUc2R0WlY2WGlfVG1CSUtyd9IBuwFBVV95cUxPNkdreTdvX3dwZzJwQ25pM3FKVzhPdmVTUjhEQVlKbVdXVWpzTUZfaFRjeFhMT3ZJZm44d0RXZG9oU1dJdUNYeWhrQkNWMXNiX3Q2cjFSR2dCeHFLel9YSGhZWDhrd3VOUGprblhJcUhSeWxxWERKejR4YVNhTU9Tc2NXLXZWdTNZTThwaldoUDJpUTF6dEpudmU2RVBDYm1BNnpQXzNNOE9QMTJhdWwxU0E3alRIN3J1NjBZ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226040,
+    "category": "ఆర్థికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: RBI board clears 2026–27 budget, approves Utkarsh 3.0 strategy framework",
+    "summary": "మూలం: DD News",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRW9oOXlZd3B2OERyYmcwc2VmM0M1YlVxVzdXRWkyTGh1Y0JEMGdXUnlKUlo2QjVPMThjd2p3ekNGbU9hd01fQ2R4dThXUmM1LWlSaE1rN21rZ1FYb25mczhsdDFQb0dwNDZGYWx6VG1UY1pqR2E4WFpzcm5yZlRlYWhyTnRnVE5kZzZyMUlIcW1JSEp1WjNzQzVpMTQxUQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226041,
+    "category": "ఆర్థికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Budget FY28: Government likely to adhere to fiscal consolidation",
+    "summary": "మూలం: EY",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdm00SHVudDdyNjFZVzVQYmI3b0E3ZHBhanRaLTF5OEcyQ3c0SWJYazREQXNScTZnLXlNU2dpb19CZUc0c1ZGUGJ6NHFMMzloZVdMUUxTQ0FRVHowcEFtaWRKYkRfSjNDX2JzUFFNN1J4dTI4eHhFMUtISWNZX1dveVRKMDdIN1VIcTlyUDFRaDlZRS1oajgydG4xeVpITFRVd2RZcW4ySmwtcTc5WWFIUGF5OExPQQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226042,
+    "category": "ఆర్థికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: India Union Budget 2027-28",
+    "summary": "మూలం: kpmg.com",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6ZXl4Y3pSVWo4ZlRtN0l6eGJtV0g5ak0wdzVma2JUdDdxempuaVZONXRaTElHQmo3VklfWGhFTUpkU19Kai01WXo5b1dpQk50YWZWV1JYUHM2aFZNUGtWNkhpS285WXdydElrLTZxMGRhM0t0YWc?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226043,
+    "category": "ఆర్థికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Budget 2027: Will Cigarettes, Alcohol Cost More? What's Next For Sin Taxes",
+    "summary": "మూలం: NDTV Profit",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWW8tME9zRnpuZnE2dTlBZTVjVFJTX2dkS1RXQVhaVzkycGRIUFJYMlY3dnZaQUhKMEpkUlg3MDl1bTRscFl0UE5vMzczZ2lxZ2ZYVUVDOVRHbDNONGt3VlpiMkJ2OXpUQndmQ0JSQVFYTHV5VDdjTkJGb3B5Ymg2NzQ4SkU3UkVvYUdNSnBJODNzYk4zU3EtbGNaM2ZRSDNrVXoydDBFMTVXbXotQUdMUHJJRlJBUdIBvgFBVV95cUxNTGp5ZVBiYzBwUm5PYmN3UDJCSzZ0NmFnV0tOZ3RpRk10aDR0c2hqOFV0bWhwWnllcmVUVkRiVjJpWVJBTGRHOUFkRVFRRmRQdjZPWGQwSEJROENEZU1vQmVkeUNlWEdiTFllYVNoaHY0ZnczbFIzeDRvV0hqSEtFQ3hWTWU0eWl1bkw1MHFiQUtJVHNUeG9MdFNLQVV5MzJIaGZ3YjZNeWtUbmpKbTVSUXhScjVsYjNrMm42bVd3?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226044,
+    "category": "ఆర్థికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Ahead of budget, finance minister calls for self reliance",
+    "summary": "మూలం: The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLXlaYjY0QWV3YURmX0hyTEhWWnpsQ01jbFUya1E2cU5SMzBsVmgxY05rQndYN243SmdPaGVPamlrY29oUkdBbHFZTGJKRFg4eXhST1hIa3FhTWdKcVc0NmpCYVNBdEU4U1dGNVNiblhlVFNfYUdRSWkyTW0yaUV2YXU4MlJEdWJSdUhZZnNxMHcyMHd6LUZDU3NDNU5JNEhDMUx2Sm5MM0pEcld0b2RId3JuWFZqRjdhNG8xZHBqS3BZOGE0RWZTOEU2U2Q4SXcwZ1M1TklPekk1d9IB3wFBVV95cUxOZlJZT1V0T3pOR2RvODFubmF4VUt6aGJqQVptNVdHdXFlalNvVzdBYlV3cW5jRmRkelhOQXJ0dXFtNWlSOU10ckhqVm4zNFc4NUw4LURHVXNDTG1uSUtvWnBMazJ6OGcxZ01tTWl5ZElIWEZBZk5IQ0VBMWktZXREampFd2FTbEdZTTlrMzN4VEh6LUJFamxlSjEzeFEtWHZodk1DUzRzdkstcVdmcEltbXF5bzlvTlVkdmZnQnlXVFFUMmVwNnRXRDl5ZkxKSVlIT3ptcC1vWTRpbG9QLTFR?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226045,
+    "category": "ఆర్థికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Budget 2027: 10 expectations for the Indian economy and capital markets",
+    "summary": "మూలం: The Economic Times",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQldKV3ZqSVN2ZXFCQzhsWlhZQVZjVnBpTXo4MkdRSXhrQlFwX0c2bHVVd1ZKaElxVUlwaDVPekZwY2lWTVA5elAxWkdIb2MzTjJyOXZHVU1xUGdfQ1dSY1dFMUN2TmpvY3NuM3J2QVJidlB4RG85bjVoZXFjWXY2RnhUc1ZkakpKTU16RjhCNl83S1N2TkZsYnRIczRpVFUtckZWX1pGLVlWY3NSYVVwalVqZnB5R1RwenMxOXVxUzNsejVsUk1HTW5nT1R6SHB6TEREbWE5NF9TbHZL0gHiAUFVX3lxTE85VjlnOTI0c2ZvWURCUG9MRGR4Q2RCb2VyV2NpeTQwLXpWTmJhWlVhcmdvdmZYNzZfV3JlUk13S3VlNk9rWlVvVTNqcUN4ckRwaFdXa05oQ3RTZHB1X1lnTjZJQUVYa3RUQmN1ZXJhNzYzZV9GZGV6MnctdEhpLThXNTlYcWtSNGo4OHFQS29hZlBtajZvRmhFYVhaLVNMOW5sNUhQNlMtVC0tMVgwY05LNk9KNXptTHgwRlFTdHktbDJKYzJFTmd1UHFndW9WcUpyV1N4a0VhZnRra1dzOHZVOXc?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226046,
+    "category": "ఆర్థికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Fertiliser subsidy crosses budget limit: India spends Rs 1.79 lakh crore by 22nd December",
+    "summary": "మూలం: The Pamphlet",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSkhpQ055VUllMW5xY01lc3FCRmNjbjEwbjNHdHZ2TDg1cXgzT3duZWU2ODM1WlM2OVFNRE9nU21obUxzTVRhNExQRmZRZlNKa0p6a2ZoYjk2WU16Q0g4QVFwX1VZNW9nSTlCRjgxWThTRk9zU0dfSUNZbjlHVFItRllxV2RCUDNCSTFzSU9wYTAxMFBFd3lyVHViRFJOV1N0dzdVS2R2R2VCT01JeGw5ZzlR?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226047,
+    "category": "ఆర్థికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Fiscal Consolidation and India’s Union Budget 2027–28",
+    "summary": "మూలం: INSIGHTS IAS",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSnNsTmZxVlJRRkJwOXU1d2tnSnlheUp5bm9fYnBrV3paNGxfbWtqVGhnNDRaNnNUS1NmTWE1V2VyTmdsWm8tUzB0NTNRam5faTFsV0k0ak1wTUtYZnNzMHNSS1d1UTVhQTJiaXFiWEJHMGtHSmZidVFoX01FOU5xVElVUTRMekNqQmthREE0c1Y4Y3pVS2FOUFhQbXo?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226048,
+    "category": "పర్యావరణం & భౌగోళికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Nod to 4G towers at Kanha tiger park; to boost anti-Naxal ops",
+    "summary": "మూలం: The Tribune",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeWgzUjJfWGFDQTd4X0VwZTRMZXFCbnpkaUhyUW0xbmYwTjZDTXd1ME1PcHVvVS16eVQyOUNKYWZRWm8ydnAwaXdsX29kVDRGaHhaRDVudnI1Q0I5RW5VMEFIbHRTRV9GMC1LejlPaUJ0WUVkMzVMeDdvVXg5OGZYNmZMbWlWMzN1RGJacGFPYVlBT0ZHTm8zTWQ5Tm1HamcydzR30gGnAUFVX3lxTE40TnFvdnpfaGdqZnlDUVdYdEk0S1REbGZmSk1sZ0plbUx3ZzVKQzZSb1JMU3Z1eFJyaEpkakM2dy0tQ05ubHE0UDBFOVY3ZVc0TGhabUJpcjVsR0JuVllPWkdWVWhxbjB6QlJOZ2I3emJwamZqMkVQNkIxdFhxTTJ2bjdXa1VNdmFRNDVZNWNtcXhBUTRyeFpqTExwWXRBV1FvNGZUTnc4?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226049,
+    "category": "పర్యావరణం & భౌగోళికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Over 30 youths trained as nature guides in Manas National Park",
+    "summary": "మూలం: EastMojo",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQnFsZ3FNcUVRdENxRlhoeDZialAwcnpLaWRnWG5qZ0I5RjRqR2lHUjRTOVh4S1F2VFZSWjZYV2VYWmRPaU1aMWJoaURqcjlMT3dFbEpSbWdZakM4cDJ0TGl1ckpvS0gzcXBoWGQwLWxla2J2LWJJSHdLNXhUYXZDVVhVb3BPY3NLU3dwaTJxZjF1cDU3M2ZYaXBGR2FCVzV3c0NZ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226050,
+    "category": "పర్యావరణం & భౌగోళికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: New study finds Kailadevi Wildlife Sanctuary as a key stronghold for tiger recovery and wildlif",
+    "summary": "మూలం: WWF India",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ3lDcmZ6MXZRYjBJYzFqMTk5SU96cHU4bHYwQ1lfRzE2NUpPNXF1WkFFTExnSmZWM3JtblpkNGJGSUxpNUxZQ2tYUEp6Mmp5cTZ1dWgzQjRUVlFjWFdQcHB4dVBqMVM5dTdScGZiazVGYVp1OTVzY2JTLUxzSVJ2cTdyVjQwYXZVdm9zOWxoR090M0JlaU5HaXNuN09SaTFwVHk4TlIxVWVWblJ5QWZtdnM4ZHpuQQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226051,
+    "category": "పర్యావరణం & భౌగోళికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Lessons from translocating a tiger for population recovery [Commentary]",
+    "summary": "మూలం: Mongabay India",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWtyZnpJOElxVG9ma2Jud1RjdXVtM3NmdHlvTm5JY0Z3Sms5ZFVFTlhMQTJXTDhfV2JqalU2ZEhvY2dSMDE0T3pFVTdudGNpekRmcURNWmFOTWtlQzdQTy1rck1LeV81MENvT2NzOTQtTFdZay1tdGJyRDNpOGRFb3Fxa3J6WFZNazhiaEYxSWtDdWYxZ0Z4SGVyTkpEOUs3R3l2VjZWc0M?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226052,
+    "category": "పర్యావరణం & భౌగోళికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Valmiki Tiger Reserve, Location, Vegetation, Flora, Fauna, Latest News",
+    "summary": "మూలం: Vajiram & Ravi",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53UTBkY0pSTE1UNVZ1clUwT3FEVXU2OWotbVd4SGFPekhVMXByeUFmdTdLTTB1LUhGMzlmaTNycm9ZOHh3c0ZpY2kzMlYzY2tiQnpDbFIzelhBeHBkek54TThyOE9ZTnp2UFMtYVBLbXYwSjhXZFptXw?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226053,
+    "category": "పర్యావరణం & భౌగోళికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Union Environment Minister launches Inception Workshop for 6th Cycle of Management Effectiveness Evaluation of Tiger Reserves in India; Technical Manual for MEE-TR 2026 released",
+    "summary": "మూలం: Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81M1VMRDdreUZDQVBPWFU3dUd1RVhVNWczblJ6QldwUEVjQW9OV1VDWTd6c0FiREJrQ1pfTGRHR0lPUmNoTzE2RERoR2Y5emk3UXEzOTd6RnJqcTFmcUhiLTBEZFE2WDAxdUpFNmg2UENFRXpiTE1MWnVGRQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226054,
+    "category": "పర్యావరణం & భౌగోళికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: How Valmiki Tiger Reserve Is Protecting Wildlife Corridors in India and Nepal",
+    "summary": "మూలం: The Better India",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmNZTktPOEpDLVZINzFkUGdITWxoek85QURIT0FmM0lFM1ROc0szelRnaThMYU9zck9wX0VYYXBzTWNsTElIaFNTMkNUel9ZM3NFeEZ3ZFZpVXlUN01KOXAxZTU4UG1qWjVmcmZtSU1FdkowMWhfbV9oM2YybnZGQ1dkMXJqTWxBTFdBV3BiY3J4T0FnYU5SUTdMU2tFVFJIQmlTRmNMLUFjQlZuc3fSAbMBQVVfeXFMTkVlSWpsMWRpV0RoaVNETzhBQVZ3cEw2ZC1zVFA1SVc3SGhMQzFFSV90MlEySUxmVERxdUIyeEpWZWxFN0lqczNVanREOWpXS2NTTGRRYVh2aUJ3ejk4RHFtaE5lcDY1ZlVVcUNKOXZCR3dRUGJIaUdUTW9xRlFicnJwTWZZVVoxakZjbFYxN0RpSW8tS05oRjNkakhYLWw5YjhfUlVRVS1xMUhwWUgxSzRVbzQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226055,
+    "category": "పర్యావరణం & భౌగోళికం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Madhav National Park Welcomes 2 Tigers After The Loss Of Its Resident Tigers In 1970’s",
+    "summary": "మూలం: Curly Tales",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaEtORHo1SkUzT2l5dlYtYV9PdjQxTTF0aEVOLUE0S0JmMEZobk1ZMk94dUZ5SDFKOUFhQnQzaVZyaUV1c0hFdEMzZTlxaHNwb2JRbjRlSTRKdlhSeENvVG03cmJwVFhXRTg2YzFwNW5kRzFZci1uV3ZCM3pDaGczdldxQ2lockpveHUwalBFQ0tMVW1qUXhaZEMxa2JPVGdUc1NJRmEzS2pzRUFvMm9Ha1gwdkxKdGPSAbwBQVVfeXFMTWptdzZ1WXd5OVZ6VGtELUkzUlZwRzdxaUd2cE5vODNHZHk5QjNEUGlTSXdKeFBHcW9OVEZpV3VXWFdlbzlFYjhFajBKNlJHa3NTVHN3a1hqakxuS2I2SU9Zem1kdjE0eFZBNXE4MDZ3WWlTSnpVbDVkWEpjQ3h3RmRXQkFhMGZISG5HSC1zOFBfbmlNb2o1Z19rcVVQZ2k3ckF1bTh3LUVzeDVTS2Z5LXZob0d1QVcyYXBlcU0?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226056,
+    "category": "విద్య & ఉద్యోగాలు",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / APPSC Bit: 235 టెక్నికల్‌ పోస్టులు.. TGPSC నోటిఫికేషన్‌ విడుదల",
+    "summary": "మూలం: NewsMeter Telugu",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWEFxLWI1UU0zYk02QlhNb1BneEh2N3YxQVJtUExVVFRlMGNwOWNGN0w0UXh4d3hVeWZfX21NdlV5ZFR6YS1RMzBqajhIaGMtY2ZuYXNHOW10Nzhtcm5ydTlRdGV2cWFKR3FMRkhPa0hxMzA5VTBERGFicXA3Y2hWNFhxM1Bzc0lDcDZoaXNfVXdScjRUcXhHa2YzWnVweTJzUHh6OFVMN0pWSHd3RjZ0d0lrTWk5SHozenVWc2RJaEM?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226057,
+    "category": "విద్య & ఉద్యోగాలు",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / APPSC Bit: TGPSC Recruitment 2026:235 టెక్నికల్ పోస్టులకు నోటిఫికేషన్ విడుదల.... పూర్తి వివరాలు ఇవే!",
+    "summary": "మూలం: Sakshi Education",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdTVKYWR4Y0dvYm1KTnhacGMtNEVVNGhETXBTOEwxR1NfU1ZBalZ2VkJWOW02QXZiYXdZS0ZDVG9YQzFzLU5OY2RQTTlSVk5ZUzdlcUprd1A3X25fODdSTS1YZWJPdS0yM2RhYXlhbklHc2NUQ1FjYjJVczh2eXFEZEw3NjlNeXJ1cmRpME16T0F0SVhVY3FabGpNMmFLMjJncXVMRjlsMWlwVUJzalpMNVFTZDVNQi1zeERlcEh3ZVR1WVRCc29YcWNPYUtTMmZWbXlhMkN5bDg3MjBYUXFZY3RJaUhSdw?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226058,
+    "category": "విద్య & ఉద్యోగాలు",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / APPSC Bit: APPSC మైన్స్ అండ్ జియాలజీ సర్వీస్‌లో ఉద్యోగాలకు నోటిఫికేషన్.. నెలకు రూ.1.30 లక్షల జీతం",
+    "summary": "మూలం: TV9 Telugu",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUGoybVZzWGNJR2otN0tiV0ZUM0R6aW9XUFZlNDBkaFQ0ZE9JZUpVa1ZsMlZHeWd0a1l6NTZqLXZVUVdjM1ZidFpQRUhob3Q5ZFlYemlBbmZYRFdPa19UZEJidy1XTXFlUzdIZHhMRm9xU19Kd2pmS3FXaDFaZG5Db05fd19yUllzemgzVXg1Mm1Md1RJWFN5S2VSYk8tZW9CTld4T3ZiRF9HeFlYVl9OR21OTlUxOWd1MGFQUFY2WkFwcVFTRTd6dWFxaDFzejI2aXI4RWZvc3k4QXg4ckhwa1R2anBuZ9IB6wFBVV95cUxNVzgyN1hGNEVSUERhZDVHTnRfN3E0eU5FMVRJZGlUTHpZWU5yN2luX0RWY0ljTkpRMGZwdXdpWm9JSGVaS0hYeW0xUDNYZ3BZT05JR180MVUxWFFSTThQQ0FMaGRRYV9mRGVaLWdFUVI2ekRZZ3prZ0pwd2IwcWtHUVd1RnhHWlVzaW56dnlYa2QtV0MwRGVPX2h1aDl4UzdvZ2RIcWxkQmhIOUplZHdsbksxSjU4ZGZkdVVjYm1kdkdzRWI1SnVmd1BCaHI5SUlkX3o5dWU3UHd2YVNSZ0otMXlvYUdvdGF1VURJ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226059,
+    "category": "విద్య & ఉద్యోగాలు",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / APPSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్‌ విడుదల - 235 ఉద్యోగ ఖాళీలు, పూర్తి వివరాలివే | Hindustan Times Telugu",
+    "summary": "మూలం: Hindustan Times",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2NpMHpnSU5JNlg4U2ZuZ3h2RFk2aElpY05CcGFwbXZtbGxtbU1lRHZNX0xFQzFLLWUzVUU0QXUwNTNjMDVNcURJM2Z5VTFzVklUdXRNTnlDUTNrMHRVNnR4eGdaZElLSVhCQVozSEJBLWxCTnVyM2JWVjh3VXNHbVVteUMxOE1RaFdvUDhYVUx4dXRDbFhRbmV6R3NFZDFrQlB1WElkZ3U3YVZDWndGWUZPaEEtUExBRmViWVlHX1JKNVVMcDY2SEdyYWRvTzU1WWtMak43RV9VYTZPenfSAeMBQVVfeXFMT1lmY2xhZW1uOVJBcE9oSkUxYTc2ZnVpd1RjeGw2X3d3WEVjYllCd1NnOUotaUpsVDVYN3puVFhXTUZySGQ2RjlPNjZEQkJUYnNaSGZHdTh5UWh0MnotZFhnRTJXRmJUQmJlLUxZYzRsaGRNSkl3WXNRR1FCNmRBWnNxV2JXdndMdG9yTE1qbkZNSXlTMkdMeXA0bTJTUlI2YTJITXVVeTZPYkpMQnRUTGZwN3RSUkNnR2x2bzBZNTVPQnEzdUVYVXhmVjhUdGJOai1pUGJWV2ZCT3EtaTFPQl92ODA?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226060,
+    "category": "విద్య & ఉద్యోగాలు",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / APPSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్‌ విడుదల |",
+    "summary": "మూలం: Eenadu",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3dUpGWUk0WHBoV3VZTUVfRmg3cXdRZGZteEdOYzFWQXF3b1U4TkNVNndMZDhOMUxRZTF2SU84UldhQnJoaDFOYkYtN3Y3c0IzNU9na2FsZC1VZw?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226061,
+    "category": "విద్య & ఉద్యోగాలు",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / APPSC Bit: 235 టెక్నికల్‌ పోస్టులకు నోటిఫికేషన్‌",
+    "summary": "మూలం: AndhraJyothy",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOFlJN3FZbnVwMFFpYmw4MmU5ZktqcnNUbUplN05aUmk2TzBNa0ZnRk5Vc0pxZDJNMEhERDEzVTUtZl9mWU1Sa2VjRHZNQ28yUGR2QjlWODY4Wk1aSUFhb2N5NHhXekpCb0dyZU9NTWxKQWlWVXVaOEZwMl94bDdFLTJSQ09XaHJUaV9TcjhEZWc4cGVBbDcyNkxhZ1I2Q2c3eEVqd3BWTVpzRXltRk1rS3d5M01NQnNCMHVnTWtlaHpLYTlXS2dCQzNBYXo?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226062,
+    "category": "విద్య & ఉద్యోగాలు",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / APPSC Bit: APPSC Lecturers Notification: ఏపీలో 160 లెక్చరర్ ఉద్యోగాల నోటిఫికేషన్ విడుదల!",
+    "summary": "మూలం: Vaartha Telugu",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeFlTeUcxTXRJbVNLc1hnRmhYUWloMnJLZ0xPWVdRUTVFTkJSbnBxY3ZTckxVWGpmbk5LSXRaWTl2MEpqVVFac3h6emp3MENLVW5XNl81TWZBVmhTNXNIMUNfSnhoX19OeURxLXVlQzFoWWVEamZTZEpKVWpPb0RZb0lvRHR2TDRCZHc3eFpQV3JWWVJKbGZHc0RfVdIBlgFBVV95cUxNR19rQXRaYWFtNjZrT0tDVmZlQzYwNElNY2d6UEtXcjhTNVlQQXNJZDZkbXFvQmtDb2NZT19vemxFaVduMk9IWWxMQlNDV0lvTHYyejk2dnVFdWQzNjNUM3NmQjhZNzVpaHhBbnk2ZXA3QzBwbmx6V2NxbnU5MHloUkN1cl9QeG1zOWlSeXBwRVhpTDRFM0E?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226063,
+    "category": "విద్య & ఉద్యోగాలు",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "TGPSC / APPSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్... 235 టెక్నికల్ పోస్టులు..",
+    "summary": "మూలం: V6 Velugu",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY1FTMG92d2dCNUVPUEE0UDZsWUU2Q1VQbjJtRVY4anJEaVpXbXZXYkhSb2lnVXlNQ05NYXpCY1pJaUxVcHM0Qkt2OVBUZ01pa0pHUF9uUlBlTFo0ZHNGUEJrUEV1dHVRV2NlX0VQcE9mVTdhR1VvVzlQclpjX0ZhN093?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226064,
+    "category": "క్రీడలు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "RRB / SSC Bit: Asian Games 2026: India Men’s Squash Team Settle for Bronze After Semifinal Loss to Malaysia",
+    "summary": "మూలం: DD News",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOREFqLXFVYktlTkl1elczbHExRW9DVHhuUUF0SGVTNnY4cTJhV2QtZFFrb1lSWjN5bm1odkk2RE1RU1lGQ2dGS19XQzgzUmd0LWZtLXkxNnMzRHhjWGVVQnJpN183MDJTTTA4N3JOczQ5QzV0S1dfZ0JTWWxieVNyZktHWTVLUWhVNFhjNS1fTU5kZ0NLeTZKal85cFI5dDd5ZUphVmgydXltQl8tcjRvUjdZZmoxWlk?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226065,
+    "category": "క్రీడలు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "RRB / SSC Bit: India women’s cricket 2026 review: Smriti Mandhana’s unbeaten start and landmark victories",
+    "summary": "మూలం: Telangana Today",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMHVZQ0tRcldjdmVwZVdiT2lYNm5QSTBsVE1mUC1kVl91b1dON2F1NmxfbFc2ajNYZWtOeF9BVGQ1M0hDYk10ekhJWEJOS0ZBbFh3NjZESWNmS2lzQi1oSG1neG5NM0JnYWpVbFV5VDlkbkJIVVc0MHNRYTd6amlNd2h0d01IOHdqa25zWmd1aG1faUdkQ0JZUVFtTW1heERRUjJ4MzUzRmtpaXRyaDVjVElVWks?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226066,
+    "category": "క్రీడలు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "RRB / SSC Bit: Asian Youth Archery Championships 2026: Ganesh Mani Ratnam retains compound title as India claim 19 medals - winners list",
+    "summary": "మూలం: Olympics",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHZhZ0dmSGZKNDA1NDVpSTN4ay1Fcm1BMlFjR2FyelkwdEJPaVlnVmY5dy0xeVVHNUo0WG9jRlFyUlVUbm9sSGVXUEhocDZFRWNPcjUxeUwwcmZoU25NZkxNWkx0cG9LbFZyUk9MOTY0c1pYN0N3eXczeWVIb0dXd0Q1ckF6eUNOdm5JNXpudjhvUGJIMEE?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226067,
+    "category": "క్రీడలు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "RRB / SSC Bit: India Sports Year-Ender 2026 Quiz: 10 Questions and Answers on Major Sporting Achievements",
+    "summary": "మూలం: Jagran Josh",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTDZUZGNVdEd0akt6STZidHpqM2lSX2pqRkl6bTlJcC05UVJNb2J1VWwtbzYwWmFDRXVyRzNXSUNPcU12X184Z1JDdUdFQ25LY3pEX0oxZWVJMHAwZmZGdWQ3U0lnQ0JPM2hLU0d0TmFNNE1TMUpyU0QzMlZXcFlkQlREVUZNclZIa200VTRRRndzSUdDenfSAZwBQVVfeXFMTnpNOGItX290S1FIQ29tYTI2c0hvTWpXeW1tc0pCOXhBZ2REZXpSZnRkc01LajJqQUh4d2FNZHJ5Vm9jcFdRVzMtYnZFQ3ZxbjE1YjZlMUxEaUZJc1pFSGlvSHB3VnVjcHB2c3FvektJbGZ2VjAxSFF1TmdpOXZVd1EwMTRrOVlmOFd2Z2VvazVldURPb1dhdEF2cHNL?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226068,
+    "category": "క్రీడలు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "RRB / SSC Bit: Asian Games 2026: India signs off with 85 medals after Gold rush in cricket, hockey and kabaddi",
+    "summary": "మూలం: DD News",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYzcyV1NDejVqM1JEZTRSRzQ1am9oRl95dlZ2b1ZWMEpnWFNobjNVeks5OEJSenlsMDMzd2Q0aGtxX1l1Nmk0azZ6TUx2QUtSTHBDdnhTVlRZem01SWhqX19JT1cyMFBybVExSzJZRHVjV2QzUmsyX3hHbU1WeF9LakMxVlprUmlNSktTS1pEck50MXViTTI0QW5tN0d0Vjd2NTE2RFl0dm85MHFiOGNrRVBsNWptWnpiRnBB?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226069,
+    "category": "క్రీడలు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "RRB / SSC Bit: India in Tennis 2026: Davis Cup upset, Asiad heartbreak, Maaya’s historic titles",
+    "summary": "మూలం: The Siasat Daily",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMURIMFhiaWR2Ml9wWkQxSGpmdnB5eHBxUXh3Nmd4X3hoVzB2cEpFNXktR2xwTXZ6Q0NpVEQxTU8yUnRiaUxHRXZNTkhLMW1vbUhFY3ltRzhBMDVUb3ZBREwxSzZSRUozOXR1SjRMU1c4ellLWElpN0poYkRMNkNCYUJWdnlvVDVObWxac3QweV9zbFp2QVFneXVoaVlBMkdMMEdtTjlncXBHOFZH0gGyAUFVX3lxTE8wSDZIMms2SF80T0M5a0J6Uk12LXFoZXZxVjYtZk02Tk9kczVaQ1hkNmdTYmM5cGRIcWt3WUx3aXJiYmEydHdqSXl4NGkzdktIUmpwakJleHNZMno2cnRTbWlmNXhpMlVCQjl2Y21Nc0RSclc1SERsb0tCcEZxT2kwUk8tYjJsSVpTcll6azhTcE1rYkR4MXBhbF9Pb1Y2N050QmM0QU9CMXMteXJVdDdOSEE?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226070,
+    "category": "క్రీడలు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "RRB / SSC Bit: Asian Games gold, World Cup fifth-place finish, record Asian Champions Trophy title: Indian womens hockey team scales new heights in 2026",
+    "summary": "మూలం: The Tribune",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNOEJaSm5uaE5OckdFc1YyZ2N6bTZUVFZ0WGF6aUYyTEFFNmMtRlFBSUh2SUhmZGY5empIQUh4MUtlN0I1SG9nNmNndm1maUV4Z1FCUWFTNjZwOWxoVmRWS1JPcUpRZnZOdGI2SlpFcTh1bUFiVUFHVEJMMWpqbEE4THdDQ2ZjOGNZWFZRSTY3SlNuTVhvb2Frdzczald6ZTZBS0xGRFlVR01BUFhaQ0JRcnJiRGpabGhjdjQwMnR3M3N4YkM3NmZ3WV9rMjlsN0l3eU9RVXROLXdCZlhMMjI1c2xfUVZBalE0c0xXaHdvRlB2NGgwLXBRVmZUcXU2LWJtN2NGcDJrMNIBiwJBVV95cUxQa2dmdk1LV0QzSnZHaXV3aDJUYkJZejZzc1pJZEJVVk9JTklfNmsyamNCSlRRYUN2MXhqTkNaQ1B2NUZtc2VuYVZYcU90TXJ1TnRzdVVyeTZnMDBxVDJxUVhhNkxYbWRidmpUc1drMUtNVmdMbFdEcmdCNm1ramN1TmR4YklYZ2xFR3ZhTm5pbVlXbTFlelFEb3NrNzNzakxlUkJoSTBzdUpILVNMaG52NVVUN0lqdWRUZC1OTTUtd0JUTW1JbVlCdFRMNG8yMFVQODNSRVctUmZWeXJuTDdqMGpIS1dLWGs3c0hSVjVFUVVEWWg0cG95aFhmWEtZNUs3STB6YVkxRnJYMVE?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226071,
+    "category": "క్రీడలు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "RRB / SSC Bit: Meet Your Captains: World and Asian Games champions to lead PWL teams in Season 6",
+    "summary": "మూలం: The New Indian Express",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWWR3eWNKLWVELTFtcHk0dVYyZy15Y1hBV3gtSXlLOGdVY2gyMHQ1VU5DdktqWDJPbjZzQ1paTEw1eVJuZFBDaEJfR2pQTDNNWmNZck9mQ3ZPeTgzb3ZzOFFXYU14ZzRodGxLZG44S3oxeUh0MHUxN2JjazhNNkIzM1dZWkFORDN6MVVQTjRFa1ktdFJEZE10Yl9COFRQRnY0Vlgydjk2dFcxbkVvTTNRQ0FEU3lER2lwT2kxVUdGWjRUWlctNnE1OWl3aGFBUlBueDdyd2RQckl1NWPSAegBQVVfeXFMT19FWkZ1ekFMUXFvOE9jbXJNYTllM1Z6M1NpX2dnVnN2UnJXWXhKTHhCX0lKX0NTdlhYazg0ajRfMjdMejZ2VG1zeWQwOUJsWGRWOVdjbENpRGx0QURzYmlOSHJxYkNKN0FIdWR5Nmc0aDVhMERqVVJxc2lzVjVEOWRzWHpxMEtjaFNMTmgwdU9DSEd6U2VwZFFGal9UVmROMmxKMnQ2Y2NSRFNZYUxqOG9xeDdPeHRCV3pMckdHUGR2STU5dURGRlAxbWlzOVlLeEwwaHRPaVpwQnJYMnBnQVB5bkFCU3BQaQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226072,
+    "category": "అవార్డులు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Did you know? Mahatma Gandhi was nominated for Nobel Peace Prize 5 times - Here’s why he never won",
+    "summary": "మూలం: Livemint",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOY0FLZ0xELWJIdVNfY3kxakFWOHpiNXJMQzI0WEJsS0RmRk9BM0NmRU5rZEQtSWkyMmlrN2lpa01KRTFkTWVLQWlJUFRLYmxhTzNweXFHcHo5cFJRYWZtUFVRcUlvcjBoakxQVFJpMkJ1QTN5bHRyelFkMkpPRTZUMmlzUUd0ejczOXhhMFlBYlZSbS1EcjBpRHl0YmZYVkh4cGdtZE5OMHF5cnYtNTV1UEFBbDdQTWVDLXVodTBLenU1TGUzQUtlNFRIQTRGSXpDeHlESFk4aDV3OURySmhKQ3JycXNQaVJjWC14VU43enVNeFnSAfgBQVVfeXFMTWlld0FlVl9ockZHQTFCeURNcDI1QlMyQ0RaZlFFZEVZc0F4VHc0WmdBWmo5RVVobnRhdHY3ZXhPaVFYMzg5UGljUlN5Mk0wbm14LUFEVWZZbjNMMTczX3dhNnNDSk8tdTZ6dzlpOUNQZ250ZXlnWFFYeFltaC1IbHNVZU1aczF1Z0hUVWFyNWFlOVJfMlpCXzRpMi1lX1BYUy1DNzhqcHZ5bnhzWm1sSl83SHlaMDZmaGd5NDNPdEhlUldNY0dVY1VySV96cVlTUFlnNDctLXZmNjY4Y1hhUlI2dHBDcVhLMHRnQUtGUlNYSWl1dmltME8?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226073,
+    "category": "అవార్డులు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Kashmiri IFS officer wins five IGNFA awards",
+    "summary": "మూలం: Rising Kashmir",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlNfYnc4dVlVaWN5X2sxa1lHYU5QMHdFaFlfdl8xcVVvUDZkSGJqNG9vNXRwV1VGdml6MmZySTBXQ0hxZW1NVDZmTlRLeGY3RUdXQXh2WTFrVWlxRjh1ZUpMakxkN1hHS2o1a3MwaUNCZXN2Y2RacnJQaUxJa0R2TDRPdllQRXNVN1FldWZiVHpfVVdzczFWSjltQWc1bElJZDR6aHZuUEFoeWFBalE?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226074,
+    "category": "అవార్డులు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Pandavani Folk Legend Teejan Bai Dies at 69",
+    "summary": "మూలం: That Eric Alper",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN1Y2Qlpkcmh0ZVFtblI4TlltRGNTRndJajlsZHBRRFNpa3hkNGR3d0VqWVY1MW50WEt0S3V1WjJpcUtyOHNKZnZfRWZCS1dPZUd1LWNTaTRKQVViTFh0VmYwQmdwZ2ZBcDNqYkVETU5sZmZUZ3p6QjJZaWgwbmJBN042c1ctWDNyeXJqdnVR?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226075,
+    "category": "అవార్డులు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: India’s Nobel Prize paradox: A long gap for laureates and why Mahatma Gandhi remains the most famous non-winner",
+    "summary": "మూలం: The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQXlua2UxSW1nVVdhWU55QVF0RlUwT0JDc2pDQlRGbzRMLXdmWi1YU3g2S1pBYi0xblBwY3RHT2luc2JtYTBab0NYLUxGTVJLN0ljRVRmZGJIN3pzWmhkV3Zib0NaMlRvY0hBdU5ucTBMX3JJakZTcGRVQ19DOEdUNDhzM08xZS16enZxcS0zWDBqbThES1BWWGRhX3dkUEZveVp1QjRNM1N6dUNUbVFHZTFVc1RVcDVNNzRyOTYzSjUySHBoYzd3ay10QjZVZnl1aXdSYVlqMGpwQTdrb01La0p2YXUxQ0phNV8wbkZackFHNnVfd3A2cHFOM3E1NEhnY1NOWFAyWG4?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226076,
+    "category": "అవార్డులు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Major National Awards and Honors in India",
+    "summary": "మూలం: GK Today",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRTEI4UzgzSDh6eWEzOS1LbzM1WHZDMjhmamJtb3AxUEJVaDliNkM3TlptV05hNE5PdWd6cVVYNElzUlpsZ1cxd3E0elFmWnFmQ1NYLTFCUGhDWVlxc1c5MEdhM25Iamg4bVFEN21oaEpZa0E?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226077,
+    "category": "అవార్డులు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Rahul awed by Kerala's 98-year-old writer who still wakes up at 3 am",
+    "summary": "మూలం: The New Indian Express",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMDNYVE51dmMtTkVlWG9WdHVScGNIVmtNSzNKclliUUl5dU16SFNoNm9TbERGTFpBNmpnTnpmUUkwODR3Vkt2eUgzcFYwWmUxYlhNZlpFQ1RubjBMSEgzYkR1cW1IUWFPaGJKamcxb1R1eTc5Vk0xMk15UW92d2dEZk9yejN4c0JzQTRxTzJSb2Fxa0Z1a0d5d0RWQl9nbWZVUmZlZFdXcGVlMTdmTkZuTlJtOGUyWVZUNnRBd3U3R2ZNM29u0gHSAUFVX3lxTE1qLWUzWVU0MHRjQUh2elFXY3Zxd2FEOVZHTWlsU1hUZlZBRV8xNTVIbEk4TThtTlZwR1k4TzA1cmJOd1dqTXlVVm5Rb3ZUcW5SV2h4TXhLcDhOMWZnZ3BYSjZ4WmVvRkV5YlJVeXZGV0g0MzVEM3ZhMVFvQVNIQ3JMUXpFMHVrWm9BZ3B0UFJnblppTmNpcnR5LVFPN0JEbU0tMWRwUC1rdlRGZW1fRS1PN2MyalpqV3pjWVNfX3JVaUNWNlVRQUVqdFQ4T1RQTTdNQQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226078,
+    "category": "అవార్డులు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: 108th Birth Anniversary of Indira Gandhi",
+    "summary": "మూలం: Drishti IAS",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXJQUnR6bUNwQlRGcWF3YnJVOTh4TVNwaVZaeWlfbzJscHV5SVltNmpaSlZJMkIyOVlhekRmTWdaOVZmLXdjZDNuTzhLaTVONDllSXVJdE45T2JiNjkyNmU0dEN5VFhpeWJJR3oyRFJnMEJRZjF0dGgyaUI0Nk54TzF3czZ5MFZUa0FnRFp3djJRaUdEYkZGMFRoZXMtZk5Lem1j?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226079,
+    "category": "అవార్డులు",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Indias tryst with Nobel Prize",
+    "summary": "మూలం: Daily Excelsior",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRLVpsOHNaS2dReGdrQkNlVzNidVdoMHdEZTNZYlpCaUNxTjFxd184NGdrM1lxNnZ0ZUNsODBpNlBzMTNWQU5BMm1VUk5YLUlLcWJXQi1mVnVkZWNhNVZYXzgzZk9mckhhVXduNDdR0gFyQVVfeXFMUDhDX09ON0hxWWlBUmtMbE1QcGRsUGhienJ3YkV2S0s2a0pCYUJxNDg4N0FXbUtjSENXNTBfOGhnc2N4SGNrTzRYeFNyWWsxM3h1ZFRrQXotQy1nWHBOT2NxaU5Fbl9KQUpmWWtPa0hoZmZB?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226080,
+    "category": "అంతర్జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: International Environmental Negotiations Agenda",
+    "summary": "మూలం: Geneva Environment Network",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxtZEVqNEFNQ281Wkl2MFNLbC1zMWdiZ2dVWFRjejRneW5lTkZoTGdoaGMyby1ZLWNzMDVtZEI1VTdTeXZ4T1NZaVIzM2pVeWVadUlVV2dLdUFfZnVSWGZMc0dQYmxocE81c3FCTjRkd3lRaUVoek5UZmVYTlZFcnhsVDZvNUR4V1hoNU04Tkg2UzlZbTVRTURLSHlkNjNhdmVSdS1KUTlyV0k?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226081,
+    "category": "అంతర్జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: COP31 to take place 9-20 November 2026 in Antalya, Türkiye",
+    "summary": "మూలం: Welcome to the United Nations",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JaHNjckVTV3k3dlE2YnRMcEVvQW5VVFNuNjlvUEt1a3h4WkowRlVyaEUxeU9sT2FNYmN5WUFUc3JkaUN5UHNMSFZxY21pcFlkSkxJ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226082,
+    "category": "అంతర్జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Paris Agreement",
+    "summary": "మూలం: Britannica",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DbUZ6d3hpWC1ZZThndTk3elFlX01HRmtYcFJrS0FHZWZ1T2lGMUJiWnoxdDFzNWJ0X3dReGJRSk9XMF9zUlg3WHlmQjBGRVlTR2paVE5WbExLbEZ1aWlESC1IWQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226083,
+    "category": "అంతర్జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: ASEAN, About, Principles, Origin, 2025 Summit, ASEAN-India Relations",
+    "summary": "మూలం: Vajiram & Ravi",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51ZnhCU2lIZ1lyUjFTVHdyUjh4Z0IwNVUxUjNHOHp6dDFaMzAwMWhtUUhQc09TZ3ZTMDhGSndFTXRFQ05mSm1KdlRGU1hhaFNoYlZsZzJ3?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226084,
+    "category": "అంతర్జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: U.N. Officials Hold Press Conference on the Prohibition of Nuclear Weapons Treaty - C",
+    "summary": "మూలం: C-SPAN",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNamdSNEwxelhqY01YNWlCQkxPU1hPSTlDMUplMGVBTkI3ek1nQW8xUDRmdGpRQmF5RE52bk9YNnUweGEtV0o5VHpKeFBrOWFFaXVQYTZldnF3Wm9WV0RTd0ZWeWdpcFNTT3FuZmNXcW45X2J0ZFZ1dVBaUUVNYkRwWnlsZy0xNHBNNnBvcDV6SmtqbW9XTmZOTVlHTEwwRzFrMFotVEtENDVQc3Q0Q1pFWE9kYjBuLXNRLVZQX1V1Rk5WNnk1emRUR3F4ZTc?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226085,
+    "category": "అంతర్జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: Why the World’s Climate Talks Broke Down—and What Happens Now",
+    "summary": "మూలం: Time Magazine",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkk2YjJKUW9kUlZpZnVxdGp0QnVGTDZhWTBjQkJ3Qzg3UE9JV2tRbThWVjFTdDAxaVZaN1hlaXBJRkJlMzU4SDcxZ3BTWkJ1eVc5UGRxenduSFVLM2dzb1ZuaUNKYWdLNktENkJiNHhUUzZhY0lFNzg5bmRRWk1pam1R?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226086,
+    "category": "అంతర్జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: BRICS Summit 2026 in India: Trade, Investment & GIFT City Opportunities Explained",
+    "summary": "మూలం: India Briefing",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLVJWR0IyVFltQWIxc3JLNnNVVm9GVUJOelQ2MnA3TzBtblI0Z1pGOUpmLTJSTW1rcHNhc2RlVGF6WDJmRERJZWNjVUQ4NnFsQ0VHdUxEeGExNnplcFBvMVppR2YycURIdmcwWEo4TWJ3eVd4aTlFOElaOGhrdUpCZ0RHdkFQYlNucXlScUVmSVJ2d3hOWmk2Ql9kNHFGUQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226087,
+    "category": "అంతర్జాతీయం",
+    "lang": "en",
+    "date": "26 December 2026",
+    "title": "UPSC / SSC Bit: COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’",
+    "summary": "మూలం: UN News",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vSW11ME9oTzNhclBhcnhSYUc1Um9lYnpDWDFKdjVtcno1R21ZLUYwY01UMjl1TGxVeGNWQzVQUktxOEF0QjZGLTBGWnNlQW53VC1xalU2SQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226088,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: నేడు, రేపు (డిసెంబర్ 26,27) చీఫ్ సెక్రటరీల నేషనల్ కాన్ఫరెన్స్..ప్రధాని మోదీ అధ్యక్షతన సదస్సు",
+    "summary": "మూలం: V6 Velugu",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNXg4LTFsdThLcHcyODNBOFhkX3FxbmZXUExPWnNnempRUURNSE5UZkVmMHBtOXhxVXdmMlBoWGQtUFptQm4zZlU5dGU3TTU4QlNxOC1jd084T29pWWhZWXdURnJyRzVCSU1DRWMzRGVSUG9iSjlwUjFtcFBNanZaeWkyR0Z0LVJCX1p1Tno3QW82WnE0VW41bTV5REhMZHRUUVgycU9mODhHOW5jVExZZHpPenhncDZhQzR4YWozQjJzQk8wbHZZbHFB?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226089,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: నషా ముక్త్ భారత్ అభియాన్‌పై ఆర్మూర్‌లో రేపు అవగాహన కార్యక్రమం",
+    "summary": "మూలం: Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BOHl3MGl5NkROXzdZYU0xUGZPd2pCQnZ1MXphLWZwbnVJN2REd05xZFpwYm9TQTdFMUE2TDRCT1I5dno3V0FoTXhVcEpIME1GZ0haVjlsRklteENXRVZWVVR3VFZld1hnamdtdWFLYm5EVTRPeU5OdGVmQWdwZw?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226090,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: అభివృద్ధికి ఉమ్మడి అజెండా",
+    "summary": "మూలం: Eenadu",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QRzVCaGJxMFRoTFpyX25xZmxmRHc4Q0libHZxOUJMRDFxT2NhbUJ6M0lseEc2VGJHMnNKVVQyeFpLazlmazFSbGswUXlkQkJ5ajZrM1IxOXp6X2tSWkwyd0IxZ3RSWWRkZV9VYWNGTFrSAXBBVV95cUxNUEc1QmhicTBUaExacl9ucWZsZkR3OENJYmx2cTlCTEQxcU9jYW1CejNJbHhHNlRiRzJzSlVUMnhaS2s5ZmsxUmxrMFF5ZEJCeWo2azNSMTl6el9rUlpMMndCMWd0UllkZGVfVWFjRkxa?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226091,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: డిసెంబర్ 26, 27 తేదీల్లో ఢిల్లీలో సీఎస్‌ల 6వ జాతీయ సదస్సు",
+    "summary": "మూలం: Suryaa News",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHhhNkVRaDB0NXo2LVU1aFoxbzVXRWM0NHF1MzJNaFFGakF1NXhVQmtMQjJmY2ROOHMzZ3V4NVZCY1E1amFjZW1KT1p5MXhtUjJOSFdFUGh4aVhxWlVCdkZDeUFzOFhmMjFRSGdIRnA2X003ajJTRlY1XzZmWlFoMTdKTjlVeGZvTnpaS0NHaWp0MHByRjhSb1RBZVZIcW1OMlVwcHJfS21vQdIBnwFBVV95cUxOYUdJTHJpRGd4bUM2RzRpeEZfRU9kV3ZlSE9Eb3pseS1HS2xlRDdrNlFxdUdJdHl2TXZ5Y040UGViWjdxUHdGaDlVWjkwUzJsR0RVNXo4QXJTYmxRZm56ZXMyNTNieFhxeW92Y3lTbFRyMUpIcC04M09mWnlDcS0wNmlRU1BwM3BsSkJCRlVzS0kxMkdDUzBncWJCNW1jY0E?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226092,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: ఐటీ ఉద్యోగాలపై కేంద్రం కీలక ప్రకటన.. కొత్తగా వచ్చినవి ఎన్ని? ఏఐ వల్ల పోయినవి ఎన్ని?",
+    "summary": "మూలం: BigTvLive",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3VqWVlMUnprY2xuOXZuV0VVdFRfa0dOdU12N1B4Ykd0Ym04WU1pOWRGbkY5QjdrNS1oTmgzY21oRHpuVXI3VjZ6SFU5ejZYZzM5OUFtR0ZwQ2RzWnRCbDJzUTdLREVfa0RkVzFNVHFlUTJ0SzNQampDVWJtcEx4aHEzdFN5aG9KYlZza0VGcFdHM3lsRW85YWFiaXlWdnp6b1FpYjlqLVQzN0I4SWk3TnhJTGZKU3Q4X2E3NVc2UElENFlTX2lBdGRNVDJGTVJJdlFXcXNnMDBmb3AyUWRSS2lXU3R1Nk0?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226093,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: జాబిల్లి చుట్టూ మానవ యానం",
+    "summary": "మూలం: Eenadu",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DXzQyeS1lUEJqOElPcGNYRllCU3BwM0tOS0FDRTBlX25WVUtEQUhoYzBYdV8wWi1BQzVPNmk3aE8zNlZFUzdmMjVYaG14VmpNdXp3akRKNDJINU5EUG9pZF85SGlrbUJJcXdsMTh4cVl5NVZ1UVBETVhR0gF6QVVfeXFMTkNfNDJ5LWVQQmo4SU9wY1hGWUJTcHAzS05LQUNFMGVfblZVS0RBSGhjMFh1XzBaLUFDNU82aTdoTzM2VkVTN2YyNVhobXhWak11endqREo0Mkg1TkRQb2lkXzlIaWttQklxd2wxOHhxWXk1VnVRUERNWFE?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226094,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: ఏఐ వల్ల జూనియర్ ఐటీ ఉద్యోగాలకు ముప్పు: కేంద్రం",
+    "summary": "మూలం: Suryaa News",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUFJYUnI5bkZ2MVp2eWdDOWxrVUxGVDhpOVRLZnZLTGV6NGt4Y2ZkcDh6bEphNmJCUUVQaklBQl9NbHhMWUVSV0ZzbHM2ekNycTlzeVhNcmwxOTNudndtX2NuTGY1WlNIazNyYVRieHY2MjA1a3FXRGNmdGZQWDUtam1EMTUtZXJGbmdQVHNDQndhUDExdURtUFpaaHJIeC05R0dz0gGYAUFVX3lxTE5jblNyNEJFUW9ZUmMwbWREWER4T1JoaC02dlJDX09CcHN1RG05OUJKblZEWEh4RW9TVHhDX2RyRmZqdmIwRndwa3Z6LVRHLUYzdEhtN19SRWVfQTlvNktVT1NYSEh3XzhjUDBIbkpDazE2Q21rUENxcUZiRFhpaEx0UXNZLUtmazBtUlRJV01qNHNhNmtJZ0tD?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226095,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: Traffic Challan: ట్రాఫిక్‌ నిబంధనలు పదే పదే ఉల్లంఘిస్తే.. డ్రైవింగ్‌ లైసెన్స్‌ రద్దే",
+    "summary": "మూలం: Eenadu",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZGFYa2tRSmx2VUhhT04xcnRWbGpDUzA2bGhLTU1ZMzZ0c3hlT0lqdnJxeGRSY2kteHltTl9JejExU1NqenFvMnNHVWFRQ1pNNy1nRHpoMlQ0V3RnM1loeHd3eVRYbE01MzdOUjQ0c2tYZjlsbnhqUzIwZ1RNLVIxYUNzSVlBRGtZejd6U3M5SU5HRFI2WUlpYXhIcndoTE83OExYemFBdEJobHp1cUhRQUtrZHpRS2lQRkd1VC1STFRudXJXR3ROMWt3NU04LWlYWDBxbnF4RDJ4OWhIc3ZYd3ZwZXIwZGZrSjkw?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226096,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: ‘జవహర్‌’ ఎత్తిపోతల పనుల్లో వేగం పెంచండి",
+    "summary": "మూలం: Eenadu",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hUFBSMFhBOTJjMWpmS3RQQjRlREdSV3hhYnBwRGE1dFkwTjJ3QTdCV2lWUzVNb0R6emxkVGZZVlcxZ29UQnlHN2tuWVp1Y0cyTHZkU3FzZ2EyUmVuZjBtZVFwMHVUTnN6bUpPMFBKNTNqNzJ0UlHSAXZBVV95cUxPYVBQUjBYQTkyYzFqZkt0UEI0ZURHUld4YWJwcERhNXRZME4yd0E3QldpVlM1TW9EenpsZFRmWVZXMWdvVEJ5RzdrblladWNHMkx2ZFNxc2dhMlJlbmYwbWVRcDB1VE5zem1KTzBQSjUzajcydFJR?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226097,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: కరవులో.. తీపి కబురు",
+    "summary": "మూలం: Eenadu",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JTjZYM0wxaHFHWTQ1WHlvZHo2a3R4ZEV5SlVZYWpiV0U0TTlESjJKcXlMei0zVExBTm1vV2Q5YWlCeVVUWFhBNy1SaVY4LXpZUnlLSW54Y1V5b0NhdjJ5a19pQ3JtejFPMHowOVN5eWR4czRXMHJ1bVFwV1dlUQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226098,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: ఆపరేషన్‌ సిందూర్‌.. భయపడుతున్న పాక్‌ |",
+    "summary": "మూలం: Eenadu",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhbnJiVDJLY2V3WmNaeng1SXNWRG5XVnYyUU9CaklicEVmNEZpdGE5dmNSSnlsQWx1eUZpWXdTdDBOdlNzNWVhRnByRU1PTVpEQk1pWE1nY2k0UQ?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226099,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: త్వరలో జాతీయ రహదారి విస్తరణ పనులు చేపడతాం: మంత్రి కోమటిరెడ్డి",
+    "summary": "మూలం: Eenadu",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qYnlhZmpHYU5hcWp3OVlqblZfdWJkcFh1OHh1ZzlJdVpyd3lETmtlM1VjYnNUMGNhLU4yQzFtaEJMT3FNR2tPQlUxNUVjSFg4SENMSW8tMGlIUlNLSVMtYzBoOGYyNUxGQnZKN3VqRndJWGdoS0VIalRUeTY?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226100,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: భూముల రీసర్వేకు సవాళ్లు..!",
+    "summary": "మూలం: Eenadu",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxY3M5MnY2aTdsaUdXa0UySXRJYlBXRzhvc1A1eTFFT2FjTTZLM05nZ1Y4Sm4tRE5CZXk5bUltRm0xbWNxQUUxbHZXQjhtVUZoMS1WT0Z1cTAzREo1RTJ5RGZ1QWxJVWppQmdzcE1FUXBBcUs0Z3RIUnJvZnA?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226101,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: భారాస అవినీతిపై సీబీఐ విచారణెందుకు జరపడం లేదు?: మంత్రి అడ్లూరి",
+    "summary": "మూలం: Eenadu",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RMnRCZzdzM29TR3VlOWR5NUswZU5HaTRTVnpXMzZZVlNkbHlQNWNzbDY5eG5oeERhMGQxUW54dWdhcWtOdVNwU19tdnJoVWJKZzJ4TldhWHRaNHVfODlfMFN5b2xDV2JGOF9GbER4eGdGYnJNbkHSAXZBVV95cUxPUTJ0Qmc3czNvU0d1ZTlkeTVLMGVOR2k0U1Z6VzM2WVZTZGx5UDVjc2w2OXhuaHhEYTBkMVFueHVnYXFrTnVTcFNfbXZyaFViSmcyeE5XYVh0WjR1Xzg5XzBTeW9sQ1diRjhfRmxEeHhnRmJyTW5B?oc=5",
+    "isCustom": true
+  },
+  {
+    "id": 20261226102,
+    "category": "జాతీయం",
+    "lang": "te",
+    "date": "26 డిసెంబర్ 2026",
+    "title": "UPSC / SSC Bit: స్వచ్ఛత.. ఏదీ మన ఘనత?",
+    "summary": "మూలం: Eenadu",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lS3Z4OFp1NGNPdWxiQmtGRW1jZjBfVXprZGhaZ19EOFVOeW9DcV9mdWpJNmtJX0xhOUdkWWF6VGlBN1RxUGNLbXl5UUE3MnVRc0NNRWpIRTB6d0JSdi1pT0lueUVqbHY4SzN1SG1MQVpGVGFJNE16S0NIYndxUQ?oc=5",
+    "isCustom": true
+  }
+];
+window.LOCAL_DAILY_QUIZ = [
+  {
+    "id": 920261226001,
+    "category": "తెలంగాణ",
+    "q": "[తెలంగాణ] Telangana Government : తెలంగాణ సర్కార్ మరో కీలక నిర్ణయం.. చేనేత కార్మికులకు శుభవార్త.. ఆదాయం పెరిగేలా..!",
+    "answer": "తెలంగాణ (26 డిసెంబర్ 2026)"
+  },
+  {
+    "id": 920261226002,
+    "category": "తెలంగాణ",
+    "q": "[తెలంగాణ] సెలవు రోజుల్లో తగ్గిపోతున్న సిటీ సర్వీసులు!",
+    "answer": "తెలంగాణ (26 డిసెంబర్ 2026)"
+  },
+  {
+    "id": 920261226003,
+    "category": "తెలంగాణ",
+    "q": "[తెలంగాణ] Hyderabad: హైదరాబాద్ ప్రజలకు గుడ్ న్యూస్.. భారత్ ట్యాక్సీ సేవలు వచ్చేశాయ్.. తక్కువ ధరకే ప్రయాణం..",
+    "answer": "తెలంగాణ (26 డిసెంబర్ 2026)"
+  },
+  {
+    "id": 920261226004,
+    "category": "తెలంగాణ",
+    "q": "[తెలంగాణ] Telangana Congress: రేవంత్‌రెడ్డి టీమ్‌లోకి కొత్తవారు? ముగ్గురు నేతలకు మంత్రి పదవులు దక్కేనా?",
+    "answer": "తెలంగాణ (26 డిసెంబర్ 2026)"
+  },
+  {
+    "id": 920261226005,
+    "category": "తెలంగాణ",
+    "q": "[తెలంగాణ] రైతుల కోసం ఆ కేంద్రపథకం అమలులో తెలంగాణ భేష్.. దేశంలోనే అగ్రస్థానం!",
+    "answer": "తెలంగాణ (26 డిసెంబర్ 2026)"
+  },
+  {
+    "id": 920261226006,
+    "category": "తెలంగాణ",
+    "q": "[తెలంగాణ] Weather Update : డిసెంబర్ ఎండింగ్ లో వెదర్ చేంజ్.. ఎలా ఉండనుందంటే..",
+    "answer": "తెలంగాణ (26 డిసెంబర్ 2026)"
+  },
+  {
+    "id": 920261226007,
+    "category": "తెలంగాణ",
+    "q": "[తెలంగాణ] Hyderabad: కామినేని మెడికల్ కాలేజీలో AI కలకలం.. విద్యార్థినుల ఫొటోలు మార్ఫింగ్ చేసినట్లు ఆరోపణలు",
+    "answer": "తెలంగాణ (26 డిసెంబర్ 2026)"
+  },
+  {
+    "id": 920261226008,
+    "category": "తెలంగాణ",
+    "q": "[తెలంగాణ] గోదావరి పుష్కరాలకు ప్లాన్‌ చేస్తున్నారా..? తెలంగాణ టూరిజం బంపర్ ఆఫర్!12 రోజులు, 7 ప్రత్యేక టూర్లు",
+    "answer": "తెలంగాణ (26 డిసెంబర్ 2026)"
+  },
+  {
+    "id": 920261226009,
+    "category": "ఆంధ్రప్రదేశ్",
+    "q": "[ఆంధ్రప్రదేశ్] ఆంధ్రప్రదేశ్‌లో ఉపాధి హామీ కూలీలకు పండగే.. మరో 50 రోజు పనిదినాలు పెంచుతూ నిర్ణయం",
+    "answer": "ఆంధ్రప్రదేశ్ (26 డిసెంబర్ 2026)"
+  },
+  {
+    "id": 920261226010,
+    "category": "ఆంధ్రప్రదేశ్",
+    "q": "[ఆంధ్రప్రదేశ్] Andhra Pradesh : పేద కుటుంబాలకు రూ.20 వేల ఆర్థిక సాయం.. ఇలా దరఖాస్తు చేసుకోండి..?",
+    "answer": "ఆంధ్రప్రదేశ్ (26 డిసెంబర్ 2026)"
+  }
 ];
