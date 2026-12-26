@@ -1274,6 +1274,17 @@ document.addEventListener("DOMContentLoaded", function () {
   setTimeout(function () { syncHeaderLanguage(); }, 50);
 });
 function replaceAllPrintHeaders(isEn) {
+  var srcPrefixTe = "\u0C2E\u0C42\u0C32\u0C02: ";
+  for (var j = 0; j < all.length; j++) {
+    var sEl = all[j];
+    if (sEl.children.length > 0) continue;
+    var st = (sEl.textContent || "").trim();
+    if (isEn && st.indexOf(srcPrefixTe) === 0) {
+      sEl.textContent = "Source: " + st.slice(srcPrefixTe.length);
+    } else if (!isEn && st.indexOf("Source: ") === 0) {
+      sEl.textContent = srcPrefixTe + st.slice(8);
+    }
+  }
   var targetTe = "\u0C21\u0C48\u0C32\u0C40 \u0C15\u0C30\u0C46\u0C02\u0C1F\u0C4D \u0C05\u0C2B\u0C48\u0C30\u0C4D\u0C38\u0C4D";
   var all = document.querySelectorAll("h1, h2, h3, div, p, span");
   for (var i = 0; i < all.length; i++) {
