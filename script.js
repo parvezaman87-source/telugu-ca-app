@@ -354,19 +354,25 @@ function getAllNews() {
     var src = String(item.summary || "").replace(/^(మూలం|Source):\s*/i, "").trim();
     var isEn = appLang === "en";
 
-    var defaultQ = isEn
-      ? ("[" + catEn + "] Which key development was reported regarding: \"" + body + "\"?")
-      : ("[" + cat + "] ఇటీవల వార్తల్లో నిలిచిన \"" + body + "\" అంశంలోని ప్రధాన పరీక్షా బిట్ ఏమిటి?");
-    var defaultA = isEn
-      ? (body + (src ? " (Source: " + src + ")" : ""))
-      : (body + (src ? " (మూలం: " + src + ")" : ""));
+    var numOrDate = body.match(/(\d+(?:[.,\u2013-]\d+)*\s*(?:\u0C15\u0C4B\u0C1F\u0C4D\u0C32|\u0C32\u0C15\u0C4D\u0C37\u0C32|\u0C36\u0C3E\u0C24\u0C02|%|\u0C21\u0C3F\u0C38\u0C46\u0C02\u0C2C\u0C30\u0C4D|\u0C1C\u0C28\u0C35\u0C30\u0C3F|\u0C2B\u0C3F\u0C2C\u0C4D\u0C30\u0C35\u0C30\u0C3F|\u0C2E\u0C3E\u0C30\u0C4D\u0C1A\u0C3F|\u0C0F\u0C2A\u0C4D\u0C30\u0C3F\u0C32\u0C4D|\u0C2E\u0C47|\u0C1C\u0C42\u0C28\u0C4D|\u0C1C\u0C42\u0C32\u0C48|\u0C06\u0C17\u0C38\u0C4D\u0C1F\u0C41|\u0C38\u0C46\u0C2A\u0C4D\u0C1F\u0C46\u0C02\u0C2C\u0C30\u0C4D|\u0C05\u0C15\u0C4D\u0C1F\u0C4B\u0C2C\u0C30\u0C4D|\u0C28\u0C35\u0C02\u0C2C\u0C30\u0C4D|crore|lakh|percent|December|January|February|March|April|May|June|July|August|September|October|November)?)/i);
+    var maskedBody = numOrDate ? body.replace(numOrDate[0], "____") : body;
+    var defaultQ = numOrDate
+      ? (isEn
+          ? ("[" + catEn + "] Fill in the blank from current affairs: \"" + maskedBody + "\"")
+          : ("[" + cat + "] \u0C15\u0C30\u0C46\u0C02\u0C1F\u0C4D \u0C05\u0C2B\u0C48\u0C30\u0C4D\u0C38\u0C4D \u0C2C\u0C3F\u0C1F\u0C4D \u2014 \u0C16\u0C3E\u0C33\u0C40\u0C28\u0C3F \u0C2A\u0C42\u0C30\u0C3F\u0C02\u0C1A\u0C02\u0C21\u0C3F: \"" + maskedBody + "\""))
+      : (isEn
+          ? ("[" + catEn + "] Identify the key exam fact related to: \"" + body + "\"")
+          : ("[" + cat + "] \u0C15\u0C3F\u0C02\u0C26\u0C3F \u0C05\u0C02\u0C36\u0C3E\u0C28\u0C3F\u0C15\u0C3F \u0C38\u0C02\u0C2C\u0C02\u0C27\u0C3F\u0C02\u0C1A\u0C3F\u0C28 \u0C2E\u0C41\u0C16\u0C4D\u0C2F \u0C2A\u0C30\u0C40\u0C15\u0C4D\u0C37\u0C3E \u0C35\u0C3E\u0C38\u0C4D\u0C24\u0C35\u0C3E\u0C28\u0C4D\u0C28\u0C3F \u0C17\u0C41\u0C30\u0C4D\u0C24\u0C3F\u0C02\u0C1A\u0C02\u0C21\u0C3F: \"" + body + "\""));
+    var defaultA = numOrDate
+      ? (numOrDate[0].trim() + (src ? " (" + (isEn ? "Source: " : "\u0C2E\u0C42\u0C32\u0C02: ") + src + ")" : ""))
+      : (body + (src ? " (" + (isEn ? "Source: " : "\u0C2E\u0C42\u0C32\u0C02: ") + src + ")" : ""));
 
-    var useDynamicQA = !(item && item.id && item.id < 2026122490);
+    var hasExplicitQA = Boolean(item && item.examQ && item.examA);
     return Object.assign({}, item, {
       category: cat,
       title: normalizeExamPrefix(item.title, cat),
-      examQ: useDynamicQA ? defaultQ : (item.examQ || defaultQ),
-      examA: useDynamicQA ? defaultA : (item.examA || defaultA)
+      examQ: hasExplicitQA ? item.examQ : defaultQ,
+      examA: hasExplicitQA ? item.examA : defaultA
     });
   });
 }
