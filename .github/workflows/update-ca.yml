@@ -57,6 +57,8 @@ jobs:
               ("India cricket OR Olympics OR Asian Games OR chess title", "en-IN", "IN", "IN:en", "క్రీడలు", "RRB / SSC Bit"),
               ("Padma OR Nobel OR Indira Gandhi Prize OR Sahitya Akademi award India", "en-IN", "IN", "IN:en", "అవార్డులు", "UPSC / SSC Bit"),
               ("BRICS OR G20 OR United Nations OR India summit treaty", "en-IN", "IN", "IN:en", "అంతర్జాతీయం", "UPSC / SSC Bit"),
+              ("(భారత్ OR కేంద్ర ప్రభుత్వం OR కేంద్ర కేబినెట్ OR ప్రధాని OR రాష్ట్రపతి OR నీతి ఆయోగ్) when:1d", "te", "IN", "IN:te", "జాతీయం", "UPSC / SSC Bit"),
+              ("site:eenadu.net (భారత్ OR కేంద్ర OR జాతీయ OR పథకం) when:1d", "te", "IN", "IN:te", "జాతీయం", "UPSC / SSC Bit"),
           ]
 
 
