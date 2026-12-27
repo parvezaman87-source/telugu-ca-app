@@ -14,7 +14,7 @@ STRICT_BLOCK = [
     "ముహూర్తం", "విస్తరణ", "ఔట్", "చోటు", "ఎవరు", "ధర్నా", "మహాధర్నా", "నిరసన",
     "ఆందోళన", "సభ", "ర్యాలీ", "వ్యాఖ్యలు", "విమర్శలు", "కౌంటర్", "సవాల్",
     "రాజకీయ", "కాంగ్రెస్", "బీఆర్ఎస్", "బిఆర్ఎస్", "బీజేపీ", "టీడీపీ", "వైసీపీ", "జనసేన",
-    "revanth", "kcr", "ktr", "chandrababu", "jagan", "pawan", "modi slams",
+    "revanth", "kcr", "ktr", "chandrababu", "jagan", "pawan", "రేవంత్", "కేసీఆర్", "కేటీఆర్", "చంద్రబాబు", "జగన్", "పవన్", "భార్య", "కుమారుడు", "కుమార్తె", "రిట్ పిటిషన్", "డిస్మిస్", "బెయిల్", "సమన్లు", "ఈడీ", "ఏసీబీ", "bail", "summons", "writ petition", "wife", "son", "modi slams",
     "congress", "bjp", "brs", "tdp", "ysrcp", "politics", "cabinet expansion",
     "reshuffle", "protest", "dharna", "rally", "slams", "hits out", "rumour",
     "న్యూ ఇయర్", "పార్టీ", "ఈవెంట్", "జూపార్క్", "సందర్శకుల", "ట్రాఫిక్",
@@ -171,5 +171,6 @@ def update_daily_feed():
 
 if __name__ == "__main__":
     update_daily_feed()
+
 
 
