@@ -88,6 +88,8 @@ RSS_FEEDS = [
     {"source": "The Hindu", "category": "క్రీడలు", "lang": "en", "url": gnews_rss("India wins title OR gold medal OR World Cup OR Asian Games", "en")},
     {"source": "PIB", "category": "అవార్డులు", "lang": "en", "url": gnews_rss("Padma award OR Nobel Prize OR Rashtriya Bal Puraskar India", "en")},
     {"source": "PIB", "category": "పర్యావరణం & భౌగోళికం", "lang": "en", "url": gnews_rss("Ramsar site OR tiger reserve OR national park India", "en")},
+    {"source": "PIB", "category": "విద్య & ఉద్యోగాలు", "lang": "en", "url": gnews_rss("UPSC OR SSC OR RRB OR TGPSC OR APPSC notification recruitment India", "en")},
+    {"source": "PIB", "category": "రాజ్యాంగం & పాలన", "lang": "en", "url": gnews_rss("Supreme Court constitution bench OR amendment OR ordinance OR bill India", "en")},
 ]
 
 def load_existing() -> list:
@@ -169,4 +171,5 @@ def update_daily_feed():
 
 if __name__ == "__main__":
     update_daily_feed()
+
 

@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = "te-current-affairs-v58";
+﻿const CACHE_NAME = "te-current-affairs-v59";
 
 const APP_FILES = [
   "./",
@@ -41,6 +41,7 @@ self.addEventListener("fetch", event => {
       .catch(() => caches.match(event.request))
   );
 });
+
 
 
 
