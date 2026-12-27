@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "customNews": [
+    {
+      "id": 2026122401,
+      "lang": "te",
+      "category": "తెలంగాణ",
+      "date": "26 డిసెంబర్ 2026",
+      "title": "TGPSC / SI Bit: హైదరాబాద్–విజయవాడ NH-65 ఆరు వరుసల విస్తరణకు ₹10,287 కోట్ల ఆమోదం",
+      "summary": "మూలం: PIB",
+      "examQ": "డిసెంబర్ 2026లో ₹10,287 కోట్ల అంచనా వ్యయంతో ఆరు వరుసల విస్తరణకు కేంద్ర క్యాబినెట్ ఆమోదం పొందిన జాతీయ రహదారి ఏది?",
+      "examA": "NH-65 (హైదరాబాద్–విజయవాడ)"
+    },
+    {
+      "id": 2026122402,
+      "lang": "en",
+      "category": "తెలంగాణ",
+      "date": "26 December 2026",
+      "title": "TGPSC / SI Bit: Union Cabinet approves ₹10,287 crore six-laning of Hyderabad–Vijayawada NH-65",
+      "summary": "Source: PIB",
+      "examQ": "Which National Highway received Union Cabinet approval for ₹10,287 crore six-laning in December 2026?",
+      "examA": "NH-65 (Hyderabad–Vijayawada)"
+    },
+    {
+      "id": 2026122403,
+      "lang": "te",
+      "category": "ఆంధ్రప్రదేశ్",
+      "date": "26 డిసెంబర్ 2026",
+      "title": "APPSC Bit: ఆంధ్రప్రదేశ్ అరుదైన భూమి మూలకాల కార్పొరేషన్ (APREDC) ఏర్పాటు",
+      "summary": "మూలం: Eenadu",
+      "examQ": "తీరప్రాంత ఇసుకలోని మోనజైట్ నిక్షేపాల నుండి శాశ్వత అయస్కాంతాల తయారీ వరకు ఏపీ ప్రభుత్వం ఏర్పాటు చేసిన సంస్థ ఏది?",
+      "examA": "ఆంధ్రప్రదేశ్ అరుదైన భూమి మూలకాల కార్పొరేషన్ (APREDC)"
+    },
+    {
+      "id": 2026122404,
+      "lang": "en",
+      "category": "ఆంధ్రప్రదేశ్",
+      "date": "26 December 2026",
+      "title": "APPSC Bit: Andhra Pradesh sets up Rare Earth Development Corporation (APREDC)",
+      "summary": "Source: The Hindu",
+      "examQ": "Which entity did Andhra Pradesh form under APMDC to build a beach sand monazite to permanent magnets chain?",
+      "examA": "Andhra Pradesh Rare Earth Development Corporation (APREDC)"
+    },
+    {
+      "id": 2026122405,
+      "lang": "te",
+      "category": "జాతీయం",
+      "date": "26 డిసెంబర్ 2026",
+      "title": "UPSC / SSC Bit: NITI Aayog తొలి IRTS నివేదికలో IIT-బాంబే, IISc బెంగళూరు అగ్రస్థానం",
+      "summary": "మూలం: PIB",
+      "examQ": "NITI Aayog విడుదల చేసిన తొలి Institutional Research Translation Score (IRTS) నివేదికలో అగ్రస్థానంలో నిలిచిన సంస్థలు ఏవి?",
+      "examA": "IIT-బాంబే మరియు IISc బెంగళూరు"
+    },
+    {
+      "id": 2026122406,
+      "lang": "en",
+      "category": "జాతీయం",
+      "date": "26 December 2026",
+      "title": "UPSC / SSC Bit: IIT-Bombay and IISc Bengaluru top NITI Aayog inaugural IRTS report",
+      "summary": "Source: PIB",
+      "examQ": "Which two institutions topped NITI Aayog's inaugural Institutional Research Translation Score (IRTS) Report?",
+      "examA": "IIT-Bombay and IISc Bengaluru"
+    },
+    {
+      "id": 2026122407,
+      "lang": "te",
+      "category": "అంతర్జాతీయం",
+      "date": "26 డిసెంబర్ 2026",
+      "title": "UPSC / SSC Bit: 42 రోజుల తర్వాత కెన్యాలో ఎబోలా బుండిబుగ్యో వ్యాప్తి ముగింపు ప్రకటన",
+      "summary": "మూలం: The Hindu",
+      "examQ": "డిసెంబర్ 2026లో 42 రోజుల పాటు కొత్త కేసులు లేకపోవడంతో ఎబోలా బుండిబుగ్యో వ్యాప్తి ముగిసినట్లు ప్రకటించిన దేశం ఏది?",
+      "examA": "కెన్యా (Kenya)"
+    },
+    {
+      "id": 2026122408,
+      "lang": "en",
+      "category": "అంతర్జాతీయం",
+      "date": "26 December 2026",
+      "title": "UPSC / SSC Bit: Kenya declares end of Ebola Bundibugyo outbreak after 42 days",
+      "summary": "Source: The Hindu",
+      "examQ": "Which country declared the end of its Ebola Bundibugyo outbreak after 42 case-free days in December 2026?",
+      "examA": "Kenya"
+    },
+    {
+      "id": 2026122409,
+      "lang": "te",
+      "category": "సైన్స్ & టెక్",
+      "date": "26 డిసెంబర్ 2026",
+      "title": "ISRO / RRB Bit: అమరావతిలో తొలి స్వదేశీ 10-క్యూబిట్ క్వాంటం ప్రాసెసర్ ఆవిష్కరణ",
+      "summary": "మూలం: Eenadu",
+      "examQ": "డిసెంబర్ 2026లో తొలి స్వదేశీ 10-క్యూబిట్ క్వాంటం ప్రాసెసర్ మరియు క్వాంటం వ్యాలీ లోగోను ఆవిష్కరించిన రాష్ట్రం ఏది?",
+      "examA": "ఆంధ్రప్రదేశ్"
+    },
+    {
+      "id": 2026122410,
+      "lang": "te",
+      "category": "ఆర్థికం",
+      "date": "26 డిసెంబర్ 2026",
+      "title": "UPSC / SSC Bit: అణు విద్యుత్ లైసెన్సుల కోసం SHANTI చట్టం 2025 అమల్లోకి",
+      "summary": "మూలం: Business Standard",
+      "examQ": "అణుశక్తి చట్టం 1962 స్థానంలో భారతీయ ప్రైవేట్ సంస్థలకు అణు విద్యుత్ లైసెన్సులకు వీలు కల్పిస్తూ అమల్లోకి వచ్చిన చట్టం ఏది?",
+      "examA": "SHANTI Act, 2025"
+    },
+    {
+      "id": 2026122411,
+      "lang": "te",
+      "category": "క్రీడలు",
+      "date": "26 డిసెంబర్ 2026",
+      "title": "UPSC / SSC Bit: హైదరాబాద్ 8వ ఖేలో ఇండియా యూత్ గేమ్స్‌లో మహారాష్ట్ర ఓవరాల్ ట్రోఫీ",
+      "summary": "మూలం: PIB",
+      "examQ": "హైదరాబాద్‌లో జరిగిన 8వ ఖేలో ఇండియా యూత్ గేమ్స్‌లో వరుసగా నాలుగోసారి ఓవరాల్ ట్రోఫీ గెలుచుకున్న రాష్ట్రం ఏది?",
+      "examA": "మహారాష్ట్ర (హర్యానా రన్నరప్)"
+    },
+    {
+      "id": 2026122412,
+      "lang": "te",
+      "category": "అవార్డులు",
+      "date": "26 డిసెంబర్ 2026",
+      "title": "UPSC / SSC Bit: వీర్ బాల్ దివస్ సందర్భంగా 22 మంది చిన్నారులకు ప్రధానమంత్రి రాష్ట్రీయ బాల్ పురస్కార్ 2026",
+      "summary": "మూలం: PIB",
+      "examQ": "డిసెంబర్ 26, 2026న రాష్ట్రపతి ద్రౌపది ముర్ము ఎంత మంది చిన్నారులకు ప్రధానమంత్రి రాష్ట్రీయ బాల్ పురస్కార్ ప్రదానం చేస్తున్నారు?",
+      "examA": "16 రాష్ట్రాలు/UTల నుండి 22 మంది చిన్నారులకు (6 విభాగాల్లో)"
+    },
+    {
+      "id": 2026122413,
+      "lang": "te",
+      "category": "విద్య & ఉద్యోగాలు",
+      "date": "26 డిసెంబర్ 2026",
+      "title": "UPSC / SSC Bit: రైల్వేలో మాజీ అగ్నివీరులకు Level-1లో 10%, Level-2+లో 5% రిజర్వేషన్",
+      "summary": "మూలం: PIB",
+      "examQ": "2026 భారతీయ రైల్వే విధానం ప్రకారం మాజీ అగ్నివీరులకు Level-1 మరియు Level-2+ పోస్టుల్లో రిజర్వేషన్ శాతం ఎంత?",
+      "examA": "Level-1లో 10%, Level-2 ఆపై పోస్టుల్లో 5%"
+    },
+    {
+      "id": 2026122414,
+      "lang": "te",
+      "category": "పర్యావరణం & భౌగోళికం",
+      "date": "26 డిసెంబర్ 2026",
+      "title": "UPSC / SSC Bit: భారత్‌లో 103కి చేరిన రామ్సర్ చిత్తడి నేలల సంఖ్య (2026లో 7 కొత్త సైట్లు)",
+      "summary": "మూలం: PIB",
+      "examQ": "MoEFCC 2026 వార్షిక సమీక్ష ప్రకారం 7 కొత్త సైట్ల చేరికతో భారత్‌లో మొత్తం రామ్సర్ చిత్తడి నేలల సంఖ్య ఎంత?",
+      "examA": "103 రామ్సర్ సైట్లు (సుమారు 1.39 మిలియన్ హెక్టార్లు)"
+    },
+    {
+      "id": 2026122415,
+      "lang": "te",
+      "category": "రాజ్యాంగం & పాలన",
+      "date": "26 డిసెంబర్ 2026",
+      "title": "UPSC / SSC Bit: 18 రాష్ట్రాలు/UTలలో 87 కొత్త MY Bharat జిల్లా కార్యాలయాలు ప్రారంభం",
+      "summary": "మూలం: PIB",
+      "examQ": "డిసెంబర్ 2026లో 163 కొత్త కార్యాలయాల ప్రణాళికలో తొలి దశగా ఎన్ని MY Bharat జిల్లా కార్యాలయాలు ప్రారంభమయ్యాయి?",
+      "examA": "87 జిల్లా కార్యాలయాలు (18 రాష్ట్రాలు/UTలలో)"
+    }
+  ],
+  "customQuiz": [],
+  "bookmarks": []
+}

@@ -1,4 +1,4 @@
-name: Update Daily Current Affairs
+﻿name: Update Daily Current Affairs
 
 on:
   schedule:
@@ -58,7 +58,7 @@ jobs:
               ("Padma OR Nobel OR Indira Gandhi Prize OR Sahitya Akademi award India", "en-IN", "IN", "IN:en", "అవార్డులు", "UPSC / SSC Bit"),
               ("BRICS OR G20 OR United Nations OR India summit treaty", "en-IN", "IN", "IN:en", "అంతర్జాతీయం", "UPSC / SSC Bit"),
               ("(భారత్ OR కేంద్ర ప్రభుత్వం OR కేంద్ర కేబినెట్ OR ప్రధాని OR రాష్ట్రపతి OR నీతి ఆయోగ్) when:1d", "te", "IN", "IN:te", "జాతీయం", "UPSC / SSC Bit"),
-              ("site:eenadu.net (భారత్ OR కేంద్ర OR జాతీయ OR పథకం) when:1d", "te", "IN", "IN:te", "జాతీయం", "UPSC / SSC Bit"),
+              ("ఆంధ్రప్రదేశ్ ప్రభుత్వం OR APPSC OR కేబినెట్ OR పథకం", "te", "IN", "IN:te", "జాతీయం", "UPSC / SSC Bit"),
           ]
 
 
