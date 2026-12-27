@@ -9,40 +9,52 @@ import feedparser
 FEED_FILE = Path(r"C:\Users\Aman\OneDrive\Desktop\telugu-ca-app\daily-feed.js")
 TE_RE = re.compile(r"[\u0C00-\u0C7F]")
 
-BLOCK_WORDS = [
+STRICT_BLOCK = [
+    "#", "rtv", "youtube", "shorts", "reels", "viral", "breaking", "exclusive",
+    "ముహూర్తం", "విస్తరణ", "ఔట్", "చోటు", "ఎవరు", "ధర్నా", "మహాధర్నా", "నిరసన",
+    "ఆందోళన", "సభ", "ర్యాలీ", "వ్యాఖ్యలు", "విమర్శలు", "కౌంటర్", "సవాల్",
+    "రాజకీయ", "కాంగ్రెస్", "బీఆర్ఎస్", "బిఆర్ఎస్", "బీజేపీ", "టీడీపీ", "వైసీపీ", "జనసేన",
+    "revanth", "kcr", "ktr", "chandrababu", "jagan", "pawan", "modi slams",
+    "congress", "bjp", "brs", "tdp", "ysrcp", "politics", "cabinet expansion",
+    "reshuffle", "protest", "dharna", "rally", "slams", "hits out", "rumour",
     "న్యూ ఇయర్", "పార్టీ", "ఈవెంట్", "జూపార్క్", "సందర్శకుల", "ట్రాఫిక్",
     "సినిమా", "హీరో", "హీరోయిన్", "ట్రైలర్", "రాశిఫలాలు", "వాస్తు",
     "ప్రమాదం", "హత్య", "ఆత్మహత్య", "దొంగతనం", "అరెస్ట్", "కేసు", "సీజ్",
-    "new year", "party", "events", "zoo", "tourist", "traffic", "movie",
-    "film", "trailer", "box office", "horoscope", "accident", "murder",
-    "suicide", "theft", "arrested", "crime", "viral"
+    "new year", "party", "zoo", "tourist", "traffic", "movie", "film",
+    "trailer", "box office", "horoscope", "accident", "murder", "suicide",
+    "theft", "arrested", "crime", "..!", "..?", "?!", "!?"
 ]
 
-ALLOW_WORDS = [
-    "పథకం", "బిల్లు", "చట్టం", "సవరణ", "రాజ్యాంగం", "సుప్రీంకోర్టు", "హైకోర్టు",
-    "కేబినెట్", "మంత్రివర్గం", "ప్రభుత్వం", "కమిటీ", "కమిషన్", "నివేదిక",
-    "సూచీ", "ర్యాంక్", "అవార్డు", "పురస్కారం", "నోబెల్", "పద్మ", "నియామకం",
-    "గవర్నర్", "సదస్సు", "ఒప్పందం", "ఎంఓయూ", "ఇస్రో", "డీఆర్డీఓ", "ఉపగ్రహం",
-    "క్షిపణి", "క్వాంటం", "బడ్జెట్", "ఆర్బీఐ", "సెబీ", "జీడీపీ", "జీఎస్టీ",
-    "ద్రవ్యోల్బణం", "రైల్వే", "మెట్రో", "జాతీయ రహదారి", "ప్రాజెక్టు", "సాగునీటి",
-    "రామ్సర్", "అభయారణ్యం", "పులుల", "పర్యావరణం", "వాతావరణ", "క్రీడలు",
+STRICT_ALLOW = [
+    "పథకం", "బిల్లు", "చట్టం", "రాజ్యాంగ సవరణ", "ఆర్టికల్", "సుప్రీంకోర్టు తీర్పు",
+    "రాజ్యాంగ ధర్మాసనం", "ఆర్డినెన్స్", "కమిటీ", "కమిషన్", "నివేదిక", "సూచీ",
+    "ర్యాంక్", "నోబెల్", "పద్మ", "భారతరత్న", "జ్ఞానపీఠ", "సాహిత్య అకాడమీ",
+    "పురస్కారం", "అవార్డు", "నియామకం", "గవర్నర్", "ప్రధాన న్యాయమూర్తి",
+    "సదస్సు", "ఒప్పందం", "ఎంఓయూ", "ఇస్రో", "డీఆర్డీఓ", "ఉపగ్రహం", "క్షిపణి",
+    "క్వాంటం", "సెమీకండక్టర్", "బడ్జెట్", "ఆర్థిక సర్వే", "ఆర్బీఐ", "రెపో రేటు",
+    "సెబీ", "జీడీపీ", "జీఎస్టీ", "ద్రవ్యోల్బణం", "రామ్సర్", "రామ్‌సర్",
+    "పులుల అభయారణ్యం", "జాతీయ ఉద్యానవనం", "జీఐ ట్యాగ్", "యునెస్కో",
     "ఒలింపిక్స్", "ఆసియా క్రీడలు", "ప్రపంచకప్", "ఛాంపియన్", "టైటిల్", "పతకం",
-    "నోటిఫికేషన్", "ఉద్యోగ", "పోస్టుల", "tgpsc", "appsc", "dsc", "tet",
-    "scheme", "yojana", "bill", "act", "amendment", "constitution", "cabinet",
-    "supreme court", "high court", "committee", "commission", "report", "index",
-    "ranking", "award", "prize", "padma", "nobel", "appointed", "governor",
-    "summit", "mou", "treaty", "brics", "g20", "isro", "drdo", "satellite",
-    "missile", "quantum", "budget", "rbi", "sebi", "gdp", "gst", "inflation",
-    "railway", "highway", "corridor", "irrigation", "ramsar", "tiger reserve",
-    "wildlife", "national park", "climate", "olympics", "asian games", "world cup",
-    "title", "medal", "notification", "recruitment", "policy", "mission", "pib"
+    "నోటిఫికేషన్", "భర్తీ", "పోస్టుల", "tgpsc", "appsc", "dsc", "tet", "upsc", "ssc", "rrb",
+    "scheme", "yojana", "bill passed", "act,", "act ", "amendment", "article ",
+    "supreme court", "constitution bench", "ordinance", "committee", "commission",
+    "index", "ranking", "nobel", "padma", "bharat ratna", "jnanpith", "sahitya akademi",
+    "puraskar", "appointed", "chief justice", "summit", "mou", "treaty",
+    "isro", "drdo", "satellite", "missile", "pslv", "gslv", "gaganyaan", "quantum",
+    "semiconductor", "union budget", "economic survey", "rbi", "repo rate", "sebi",
+    "gdp", "gst", "inflation", "ramsar", "tiger reserve", "national park",
+    "gi tag", "unesco", "olympics", "asian games", "world cup", "gold medal",
+    "notification", "recruitment", "niti aayog", "shanti act", "nh-65", "apredc"
 ]
 
-def is_exam_relevant(text: str) -> bool:
-    tl = (text or "").lower()
-    if not tl or any(b in tl for b in BLOCK_WORDS):
+def is_strict_exam(text: str) -> bool:
+    raw = (text or "").strip()
+    if not raw:
         return False
-    return any(a in tl for a in ALLOW_WORDS)
+    tl = raw.lower()
+    if any(b in tl for b in STRICT_BLOCK):
+        return False
+    return any(a in tl for a in STRICT_ALLOW)
 
 def gtrans(text: str, sl: str, tl: str) -> str:
     clean = re.sub(r"<[^>]+>", "", text or "").strip()
@@ -67,15 +79,15 @@ def gnews_rss(query: str, lang: str = "te") -> str:
     return urlunsplit(("https", "news." + "google.com", "/rss/search", urlencode(params), ""))
 
 RSS_FEEDS = [
-    {"source": "Eenadu", "category": "తెలంగాణ", "lang": "te", "url": gnews_rss("తెలంగాణ ప్రభుత్వం OR TGPSC OR కేబినెట్ OR పథకం", "te")},
-    {"source": "Sakshi", "category": "ఆంధ్రప్రదేశ్", "lang": "te", "url": gnews_rss("ఆంధ్రప్రదేశ్ ప్రభుత్వం OR APPSC OR కేబినెట్ OR పథకం", "te")},
-    {"source": "PIB", "category": "జాతీయం", "lang": "en", "url": gnews_rss("PIB India cabinet scheme supreme court", "en")},
-    {"source": "The Hindu", "category": "అంతర్జాతీయం", "lang": "en", "url": gnews_rss("India summit treaty BRICS G20 international", "en")},
-    {"source": "PIB", "category": "సైన్స్ & టెక్", "lang": "en", "url": gnews_rss("ISRO OR DRDO OR satellite OR quantum India", "en")},
-    {"source": "Mint", "category": "ఆర్థికం", "lang": "en", "url": gnews_rss("RBI OR SEBI OR GDP OR GST India economy", "en")},
-    {"source": "The Hindu", "category": "క్రీడలు", "lang": "en", "url": gnews_rss("India cricket OR hockey OR chess OR olympics title", "en")},
-    {"source": "PIB", "category": "అవార్డులు", "lang": "en", "url": gnews_rss("India award OR prize OR Padma OR Nobel", "en")},
-    {"source": "PIB", "category": "పర్యావరణం & భౌగోళికం", "lang": "en", "url": gnews_rss("Ramsar OR tiger reserve OR wildlife India", "en")},
+    {"source": "PIB", "category": "తెలంగాణ", "lang": "te", "url": gnews_rss("TGPSC నోటిఫికేషన్ OR రామ్సర్ తెలంగాణ OR జాతీయ రహదారి తెలంగాణ -రాజకీయ -కాంగ్రెస్ -బీఆర్ఎస్", "te")},
+    {"source": "PIB", "category": "ఆంధ్రప్రదేశ్", "lang": "te", "url": gnews_rss("APPSC నోటిఫికేషన్ OR క్వాంటం అమరావతి OR పథకం ఆంధ్రప్రదేశ్ -రాజకీయ -టీడీపీ -వైసీపీ", "te")},
+    {"source": "PIB", "category": "జాతీయం", "lang": "en", "url": gnews_rss("site:pib.gov.in scheme OR bill OR commission OR NITI Aayog", "en")},
+    {"source": "The Hindu", "category": "అంతర్జాతీయం", "lang": "en", "url": gnews_rss("India MoU OR treaty OR BRICS OR G20 summit", "en")},
+    {"source": "PIB", "category": "సైన్స్ & టెక్", "lang": "en", "url": gnews_rss("ISRO satellite OR DRDO missile OR quantum mission India", "en")},
+    {"source": "Mint", "category": "ఆర్థికం", "lang": "en", "url": gnews_rss("RBI repo rate OR SEBI OR GDP OR inflation India", "en")},
+    {"source": "The Hindu", "category": "క్రీడలు", "lang": "en", "url": gnews_rss("India wins title OR gold medal OR World Cup OR Asian Games", "en")},
+    {"source": "PIB", "category": "అవార్డులు", "lang": "en", "url": gnews_rss("Padma award OR Nobel Prize OR Rashtriya Bal Puraskar India", "en")},
+    {"source": "PIB", "category": "పర్యావరణం & భౌగోళికం", "lang": "en", "url": gnews_rss("Ramsar site OR tiger reserve OR national park India", "en")},
 ]
 
 def load_existing() -> list:
@@ -89,12 +101,14 @@ def load_existing() -> list:
         data, _ = json.JSONDecoder().raw_decode(raw[start:])
         if not isinstance(data, list):
             return []
-        return [
-            it for it in data
-            if isinstance(it, dict) and is_exam_relevant(
-                f"{it.get('title_te', '')} {it.get('title_en', '')}"
-            )
-        ]
+        cleaned = []
+        for it in data:
+            if not isinstance(it, dict):
+                continue
+            combined = f"{it.get('title_te', '')} {it.get('title_en', '')} {it.get('title', '')}"
+            if is_strict_exam(combined):
+                cleaned.append(it)
+        return cleaned
     except Exception:
         return []
 
@@ -111,11 +125,11 @@ def update_daily_feed():
         parsed = feedparser.parse(feed_info["url"])
         cat_added = 0
         for entry in parsed.entries[:20]:
-            if cat_added >= 5:
+            if cat_added >= 4:
                 break
             link = (entry.get("link") or "").strip()
             raw_title = (entry.get("title") or "").split(" - ")[0].strip()
-            if not raw_title or not is_exam_relevant(raw_title):
+            if not is_strict_exam(raw_title):
                 continue
             key = (link or raw_title).lower()
             if key in seen:
@@ -134,6 +148,10 @@ def update_daily_feed():
                 "title_en": title_en,
                 "summary_te": f"మూలం: {feed_info['source']}",
                 "summary_en": f"Source: {feed_info['source']}",
+                "examQ": f"[{feed_info['category']}] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: {title_te}?",
+                "examA": f"{title_te} (మూలం: {feed_info['source']})",
+                "examQEn": f"[{feed_info['category']}] Exam Bit — Identify the official fact: {title_en}?",
+                "examAEn": f"{title_en} (Source: {feed_info['source']})",
                 "date": today_iso,
                 "category": feed_info["category"],
                 "source": feed_info["source"],
@@ -143,23 +161,11 @@ def update_daily_feed():
             added += 1
             cat_added += 1
 
-    for it in items:
-        t_te = str(it.get("title_te") or "").strip()
-        t_en = str(it.get("title_en") or "").strip()
-        if t_en and not TE_RE.search(t_te):
-            tr = gtrans(t_en, "en", "te")
-            if TE_RE.search(tr):
-                it["title_te"] = tr
-        elif t_te and (not t_en or TE_RE.search(t_en)):
-            tr = gtrans(t_te, "te", "en")
-            if tr and not TE_RE.search(tr):
-                it["title_en"] = tr
-
     FEED_FILE.write_text(
-        "window.LOCAL_DAILY_NEWS = " + json.dumps(items[:250], ensure_ascii=False, indent=2) + ";\n",
+        "window.LOCAL_DAILY_NEWS = " + json.dumps(items[:200], ensure_ascii=False, indent=2) + ";\n",
         encoding="utf-8",
     )
-    print(f"Kept {len(items)} items (added {added} for {today_iso})")
+    print(f"STRICT EXAM ONLY: kept {len(items)} items (added {added} for {today_iso})")
 
 if __name__ == "__main__":
     update_daily_feed()
