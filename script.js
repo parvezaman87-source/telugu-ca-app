@@ -1,4 +1,4 @@
-var BADGE_EN_MAP = {
+﻿var BADGE_EN_MAP = {
   "తెలంగాణ": "Telangana",
   "ఆంధ్రప్రదేశ్": "Andhra Pradesh",
   "జాతీయం": "National",
@@ -1295,3 +1295,219 @@ function replaceAllPrintHeaders(isEn) {
     }
   }
 }
+
+var SLUG_TO_CAT_TE = {
+  telangana: "తెలంగాణ",
+  andhra_pradesh: "ఆంధ్రప్రదేశ్",
+  national: "జాతీయం",
+  international: "అంతర్జాతీయం",
+  science_tech: "సైన్స్ & టెక్",
+  economy: "ఆర్థికం",
+  sports: "క్రీడలు",
+  awards: "అవార్డులు",
+  education_jobs: "విద్య & ఉద్యోగాలు",
+  environment_geography: "పర్యావరణం & భౌగోళికం",
+  polity_governance: "రాజ్యాంగం & పాలన"
+};
+
+function normalizeCategoryKey(cat) {
+  var raw = String(cat || "").trim();
+  if (VALID_CATS.indexOf(raw) >= 0) return raw;
+  var slug = raw.toLowerCase().replace(/[\s-]+/g, "_");
+  return SLUG_TO_CAT_TE[slug] || raw;
+}
+
+matchesDateOffset = function (itemDate, offset) {
+  var d = normalizeDateText(itemDate);
+  var target = new Date();
+  target.setDate(target.getDate() + offset);
+  var iso = target.getFullYear() + "-" +
+    String(target.getMonth() + 1).padStart(2, "0") + "-" +
+    String(target.getDate()).padStart(2, "0");
+  return d === iso || d === getDateByOffset(offset, "te") || d === getDateByOffset(offset, "en");
+};
+
+fixFeedLanguages = function (list) {
+  if (!Array.isArray(list)) return [];
+  return list.map(function (item) {
+    if (!item) return item;
+    var activeTitle = appLang === "en"
+      ? (item.title_en || item.title || item.title_te || "")
+      : (item.title_te || item.title || item.title_en || "");
+    var activeSummary = appLang === "en"
+      ? (item.summary_en || item.summary || item.summary_te || "")
+      : (item.summary_te || item.summary || item.summary_en || "");
+    return Object.assign({}, item, {
+      category: normalizeCategoryKey(item.category),
+      title: activeTitle,
+      summary: activeSummary || ((appLang === "en" ? "Source: " : "మూలం: ") + (item.source || "PIB")),
+      lang: (item.title_en && item.title_te) ? appLang : (/[\u0C00-\u0C7F]/.test(activeTitle) ? "te" : "en")
+    });
+  });
+};
+
+renderFilters();
+renderNews();
+
+SLUG_TO_CAT_TE = {
+  telangana: "\u0C24\u0C46\u0C32\u0C02\u0C17\u0C3E\u0C23",
+  andhra_pradesh: "\u0C06\u0C02\u0C27\u0C4D\u0C30\u0C2A\u0C4D\u0C30\u0C26\u0C47\u0C36\u0C4D",
+  national: "\u0C1C\u0C3E\u0C24\u0C40\u0C2F\u0C02",
+  international: "\u0C05\u0C02\u0C24\u0C30\u0C4D\u0C1C\u0C3E\u0C24\u0C40\u0C2F\u0C02",
+  science_tech: "\u0C38\u0C48\u0C28\u0C4D\u0C38\u0C4D & \u0C1F\u0C46\u0C15\u0C4D",
+  economy: "\u0C06\u0C30\u0C4D\u0C25\u0C3F\u0C15\u0C02",
+  sports: "\u0C15\u0C4D\u0C30\u0C40\u0C21\u0C32\u0C41",
+  awards: "\u0C05\u0C35\u0C3E\u0C30\u0C4D\u0C21\u0C41\u0C32\u0C41",
+  education_jobs: "\u0C35\u0C3F\u0C26\u0C4D\u0C2F & \u0C09\u0C26\u0C4D\u0C2F\u0C4B\u0C17\u0C3E\u0C32\u0C41",
+  environment_geography: "\u0C2A\u0C30\u0C4D\u0C2F\u0C3E\u0C35\u0C30\u0C23\u0C02 & \u0C2D\u0C4C\u0C17\u0C4B\u0C33\u0C3F\u0C15\u0C02",
+  polity_governance: "\u0C30\u0C3E\u0C1C\u0C4D\u0C2F\u0C3E\u0C02\u0C17\u0C02 & \u0C2A\u0C3E\u0C32\u0C28"
+};
+renderFilters();
+renderNews();
+
+SLUG_TO_CAT_TE = {
+  telangana: "\u0C24\u0C46\u0C32\u0C02\u0C17\u0C3E\u0C23",
+  andhra_pradesh: "\u0C06\u0C02\u0C27\u0C4D\u0C30\u0C2A\u0C4D\u0C30\u0C26\u0C47\u0C36\u0C4D",
+  national: "\u0C1C\u0C3E\u0C24\u0C40\u0C2F\u0C02",
+  international: "\u0C05\u0C02\u0C24\u0C30\u0C4D\u0C1C\u0C3E\u0C24\u0C40\u0C2F\u0C02",
+  science_tech: "\u0C38\u0C48\u0C28\u0C4D\u0C38\u0C4D & \u0C1F\u0C46\u0C15\u0C4D",
+  economy: "\u0C06\u0C30\u0C4D\u0C25\u0C3F\u0C15\u0C02",
+  sports: "\u0C15\u0C4D\u0C30\u0C40\u0C21\u0C32\u0C41",
+  awards: "\u0C05\u0C35\u0C3E\u0C30\u0C4D\u0C21\u0C41\u0C32\u0C41",
+  education_jobs: "\u0C35\u0C3F\u0C26\u0C4D\u0C2F & \u0C09\u0C26\u0C4D\u0C2F\u0C4B\u0C17\u0C3E\u0C32\u0C41",
+  environment_geography: "\u0C2A\u0C30\u0C4D\u0C2F\u0C3E\u0C35\u0C30\u0C23\u0C02 & \u0C2D\u0C4C\u0C17\u0C4B\u0C33\u0C3F\u0C15\u0C02",
+  polity_governance: "\u0C30\u0C3E\u0C1C\u0C4D\u0C2F\u0C3E\u0C02\u0C17\u0C02 & \u0C2A\u0C3E\u0C32\u0C28"
+};
+renderFilters();
+renderNews();
+
+isExamOnlyItem = function (item) {
+  return Boolean(item && (item.title || item.title_en || item.title_te));
+};
+if (Array.isArray(window.LOCAL_DAILY_NEWS) && window.LOCAL_DAILY_NEWS.length > 0) {
+  customNews = window.LOCAL_DAILY_NEWS;
+}
+renderFilters();
+renderNews();
+
+var _prevAutoFix = autoFixCategory;
+autoFixCategory = function (item) {
+  var norm = normalizeCategoryKey(item && item.category);
+  if (VALID_CATS.indexOf(norm) >= 0) return norm;
+  return _prevAutoFix(item);
+};
+
+var _prevMatchesPaper = matchesPaper;
+matchesPaper = function (item, paperKey) {
+  if (paperKey === "all") return true;
+  return _prevMatchesPaper(item, paperKey);
+};
+
+ALLOWED_PAPER_KEYS.push("state release", "niti aayog", "mea", "who", "the hindu");
+
+if (Array.isArray(window.LOCAL_DAILY_NEWS) && window.LOCAL_DAILY_NEWS.length > 0) {
+  customNews = fixFeedLanguages(window.LOCAL_DAILY_NEWS);
+}
+renderFilters();
+renderNews();
+
+var _prevRenderNewsCards = renderNewsCards;
+renderNewsCards = function () {
+  _prevRenderNewsCards();
+  if (appLang !== "en" || !newsList) return;
+  newsList.querySelectorAll("p").forEach(function (p) {
+    if (p.textContent.indexOf("\u0C2E\u0C42\u0C32\u0C02:") === 0) {
+      p.textContent = p.textContent.replace("\u0C2E\u0C42\u0C32\u0C02:", "Source:");
+    }
+  });
+  newsList.querySelectorAll(".date").forEach(function (d) {
+    if (d.textContent.indexOf("\u0C21\u0C3F\u0C38\u0C46\u0C02\u0C2C\u0C30\u0C4D") >= 0) {
+      d.textContent = d.textContent.replace("\u0C21\u0C3F\u0C38\u0C46\u0C02\u0C2C\u0C30\u0C4D", "December");
+    }
+  });
+};
+renderNews();
+
+getAllNews = function () {
+  var TS_CAT = "\u0C24\u0C46\u0C32\u0C02\u0C17\u0C3E\u0C23";
+  var pool = [];
+  if (Array.isArray(window.LOCAL_DAILY_NEWS)) pool = pool.concat(window.LOCAL_DAILY_NEWS);
+  if (Array.isArray(customNews)) pool = pool.concat(customNews);
+  if (Array.isArray(EXAM_QA_ONLY)) pool = pool.concat(EXAM_QA_ONLY);
+
+  var seen = {};
+  var out = [];
+
+  pool.forEach(function (it, idx) {
+    if (!it) return;
+    var titleEn = String(it.title_en || "").trim();
+    var titleTe = String(it.title_te || "").trim();
+    var rawTitle = String(it.title || "").trim();
+    var displayTitle = appLang === "en"
+      ? (titleEn || rawTitle || titleTe)
+      : (titleTe || rawTitle || titleEn);
+    if (!displayTitle) return;
+
+    var sumEn = String(it.summary_en || "").trim();
+    var sumTe = String(it.summary_te || "").trim();
+    var rawSum = String(it.summary || "").trim();
+    var src = String(it.source || "").trim() ||
+      rawSum.replace(/^(\u0C2E\u0C42\u0C32\u0C02|Source):\s*/i, "").trim() ||
+      "PIB";
+    var displaySum = appLang === "en"
+      ? (sumEn || rawSum || ("Source: " + src))
+      : (sumTe || rawSum || ("\u0C2E\u0C42\u0C32\u0C02: " + src));
+
+    var cat = normalizeCategoryKey(it.category);
+    var hay = (String(it.category || "") + " " + titleEn + " " + titleTe + " " + rawTitle + " " + sumEn + " " + sumTe).toLowerCase();
+    if (VALID_CATS.indexOf(cat) < 0 && /telangana|hyderabad|nh-65|tgpsc|kaleshwaram|warangal|siddipet|karimnagar|nizamabad|khammam|nalgonda|mahabubnagar|adilabad|\u0C24\u0C46\u0C32\u0C02\u0C17\u0C3E\u0C23|\u0C39\u0C48\u0C26\u0C30\u0C3E\u0C2C\u0C3E\u0C26\u0C4D/.test(hay)) {
+      cat = TS_CAT;
+    } else if (VALID_CATS.indexOf(cat) < 0) {
+      cat = autoFixCategory(Object.assign({}, it, { title: displayTitle, summary: displaySum }));
+    }
+
+    if (activePaper !== "all" && !matchesPaper({ summary: displaySum, link: it.link, source: src }, activePaper)) {
+      return;
+    }
+
+    var dedupKey = (titleEn || rawTitle || titleTe).toLowerCase();
+    if (seen[dedupKey]) return;
+    seen[dedupKey] = true;
+
+    var cleanBody = displayTitle.replace(/^(?:[^:]{2,35}:\s*)+/, "").trim();
+    var catLabel = appLang === "en" ? (BADGE_EN_MAP[cat] || cat) : cat;
+
+    out.push(Object.assign({}, it, {
+      id: it.id || ("ca-" + idx + "-" + dedupKey.slice(0, 24)),
+      category: cat,
+      source: src,
+      title: normalizeExamPrefix(cleanBody, cat),
+      summary: displaySum,
+      examQ: (appLang === "en" ? (it.examQEn || it.examQ) : it.examQ) ||
+        (appLang === "en"
+          ? ("[" + catLabel + "] Key exam fact: \"" + cleanBody + "\"")
+          : ("[" + catLabel + "] \u0C2E\u0C41\u0C16\u0C4D\u0C2F \u0C2A\u0C30\u0C40\u0C15\u0C4D\u0C37\u0C3E \u0C05\u0C02\u0C36\u0C02: \"" + cleanBody + "\"")),
+      examA: (appLang === "en" ? (it.examAEn || it.examA) : it.examA) ||
+        (cleanBody + " (" + (appLang === "en" ? "Source: " : "\u0C2E\u0C42\u0C32\u0C02: ") + src + ")")
+    }));
+  });
+
+  return out;
+};
+
+renderFilters();
+renderNews();
+try { localStorage.removeItem("te_ca_custom_news"); } catch (e) {}
+
+var _origGetAll = getAllNews;
+getAllNews = function () {
+  var rows = _origGetAll();
+  if (appLang !== "en") return rows;
+  return rows.filter(function (row) {
+    return !/[\u0C00-\u0C7F]/.test(String(row.title || ""));
+  });
+};
+
+renderFilters();
+renderNews();
+
