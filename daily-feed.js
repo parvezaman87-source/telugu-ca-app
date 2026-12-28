@@ -1,33 +1,5 @@
 window.LOCAL_DAILY_NEWS = [
   {
-    "title_te": "అంతర్జాతీయ ఆర్థిక సహకారానికి సంబంధించిన G20 కూటమిలో యూరోపియన్ యూనియన్‌తో పాటు ఏ ప్రాంతీయ కూటమి సభ్యత్వం పొందింది",
-    "title_en": "Alongside the European Union, which regional bloc is a permanent member of the G20",
-    "summary_te": "మూలం: PIB",
-    "summary_en": "Source: PIB",
-    "examQ": "అంతర్జాతీయ ఆర్థిక సహకారానికి సంబంధించిన G20 కూటమిలో యూరోపియన్ యూనియన్‌తో పాటు ఏ ప్రాంతీయ కూటమి సభ్యత్వం పొందింది?",
-    "examA": "ఆఫ్రికన్ యూనియన్ (AU) (మూలం: PIB)",
-    "examQEn": "Alongside the European Union, which regional bloc is a permanent member of the G20?",
-    "examAEn": "African Union (AU) (Source: PIB)",
-    "date": "2026-12-28",
-    "category": "అంతర్జాతీయం",
-    "source": "PIB",
-    "link": "https://pib.gov.in"
-  },
-  {
-    "title_te": "బ్రిక్స్ (BRICS) కూటమిలోని ఐదు స్థాపక సభ్య దేశాలు ఏవి",
-    "title_en": "Which five countries form the original BRICS grouping",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "బ్రిక్స్ (BRICS) కూటమిలోని ఐదు స్థాపక సభ్య దేశాలు ఏవి?",
-    "examA": "బ్రెజిల్, రష్యా, భారత్, చైనా, దక్షిణాఫ్రికా (మూలం: The Hindu)",
-    "examQEn": "Which five countries form the original BRICS grouping?",
-    "examAEn": "Brazil, Russia, India, China, and South Africa (Source: The Hindu)",
-    "date": "2026-12-28",
-    "category": "అంతర్జాతీయం",
-    "source": "The Hindu",
-    "link": "https://thehindu.com"
-  },
-  {
     "title_te": "సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు",
     "title_en": "Who comprises the Supreme Court Collegium that recommends judicial appointments",
     "summary_te": "మూలం: Frontline Magazine",
