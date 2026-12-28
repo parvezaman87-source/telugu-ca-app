@@ -17,6 +17,28 @@ CAT_EN = {
 
 TOPIC_RULES = [
     (
+        ["tgpsc", "tspsc"],
+        "తెలంగాణ పబ్లిక్ సర్వీస్ కమిషన్ (TGPSC) వంటి రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ ప్రకారం ఏర్పాటు చేస్తారు?",
+        "ఆర్టికల్ 315",
+        "Under which Article of the Indian Constitution are State Public Service Commissions like TGPSC established?",
+        "Article 315",
+    ),
+    (
+        ["appsc"],
+        "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ (APPSC) చైర్మన్ మరియు సభ్యులను ఎవరు నియమిస్తారు?",
+        "రాష్ట్ర గవర్నర్",
+        "Who appoints the Chairperson and members of a State Public Service Commission like APPSC?",
+        "The Governor of the State",
+    ),
+    (
+        ["నోటిఫికేషన్", "పోస్టుల", "భర్తీ", "notification", "recruitment"],
+        "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
+        "6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది)",
+        "What is the tenure or upper age limit of a State Public Service Commission member?",
+        "6 years or 62 years of age (whichever is earlier)",
+    ),
+
+    (
         ["పాలమూరు", "palamuru", "prlis"],
         "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) ఏ నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు?",
         "కృష్ణా నది",

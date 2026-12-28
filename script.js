@@ -367,6 +367,46 @@ function getRelatedDistractors(qText, correct, isEn) {
   var q = String(qText || "").toLowerCase();
   var banks = [
     {
+      match: /tgpsc|tspsc|ఆర్టికల్ ప్రకారం ఏర్పాటు|which article.*public service commission/,
+      te: [
+        "ఆర్టికల్ 280",
+        "ఆర్టికల్ 324",
+        "ఆర్టికల్ 338"
+      ],
+      en: [
+        "Article 280",
+        "Article 324",
+        "Article 338"
+      ]
+    },
+    {
+      match: /appsc|సభ్యులను ఎవరు నియమిస్తారు|who appoints.*public service commission/,
+      te: [
+        "భారత రాష్ట్రపతి",
+        "రాష్ట్ర ముఖ్యమంత్రి",
+        "హైకోర్టు ప్రధాన న్యాయమూర్తి"
+      ],
+      en: [
+        "The President of India",
+        "The Chief Minister of the State",
+        "The Chief Justice of the High Court"
+      ]
+    },
+    {
+      match: /పదవీకాలం|వయోపరిమితి|tenure or upper age limit/,
+      te: [
+        "6 సంవత్సరాలు లేదా 65 ఏళ్ల వయస్సు (ఏది ముందైతే అది)",
+        "5 సంవత్సరాలు లేదా 60 ఏళ్ల వయస్సు (ఏది ముందైతే అది)",
+        "5 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది)"
+      ],
+      en: [
+        "6 years or 65 years of age (whichever is earlier)",
+        "5 years or 60 years of age (whichever is earlier)",
+        "5 years or 62 years of age (whichever is earlier)"
+      ]
+    },
+
+    {
       match: /పాలమూరు|palamuru|prlis/,
       te: [
         "గోదావరి నది",
