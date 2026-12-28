@@ -14,20 +14,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHRSU1VTdG92cVF2bEhGWmFlMTZGeTJEYldSSWtOSUI1dWpGejJ6aHkzQ09XM1pyU3UtOFdqWEJELTc4SURfelZFYkRlTW1Hb19COFJMQ3Z6SGcyamxkWHpWVW5leFNpNXk3QXRzUFlwRHY3VUVjUHo4b3pDbTZyMTkxUDBSZGtTSG5PQUpkcEJucENmMTMycmFKWkh2Y3FQYVhaMXBFcjlmdlRjS0c1NFZNSDVHM3c2VDJLaEFyaVdLZVFjTE9aSTlrcHpLOWh6OFRDeE9vYTgtWGk5UVVCOUVMRGI4TncyVGRDeUpR?oc=5"
   },
   {
-    "title_te": "నరేందర్ బెర్వాల్ ఎవరు? 2026 ఆసియా క్రీడల్లో బంగారు పతక విజేత పర్వీన్ హుడా బాక్సర్ కాబోయే భర్తను కలవండి",
-    "title_en": "Who is Narender Berwal? Meet 2026 Asian Games' gold medallist Parveen Hooda's boxer fiancé",
-    "summary_te": "మూలం: Livemint",
-    "summary_en": "Source: Livemint",
-    "examQ": "[క్రీడలు] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: నరేందర్ బెర్వాల్ ఎవరు? 2026 ఆసియా క్రీడల్లో బంగారు పతక విజేత పర్వీన్ హుడా బాక్సర్ కాబోయే భర్తను కలవండి?",
-    "examA": "నరేందర్ బెర్వాల్ ఎవరు? 2026 ఆసియా క్రీడల్లో బంగారు పతక విజేత పర్వీన్ హుడా బాక్సర్ కాబోయే భర్తను కలవండి (మూలం: Livemint)",
-    "examQEn": "[క్రీడలు] Exam Bit — Identify the official fact: Who is Narender Berwal? Meet 2026 Asian Games' gold medallist Parveen Hooda's boxer fiancé?",
-    "examAEn": "Who is Narender Berwal? Meet 2026 Asian Games' gold medallist Parveen Hooda's boxer fiancé (Source: Livemint)",
-    "date": "2026-12-28",
-    "category": "క్రీడలు",
-    "source": "Livemint",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQTlaczZRSVBsNllwWE5WdUt1S2U4dzdZTnNScXRqNW8waU5aSTlubnNmaFluQjFkbUNsRjFCQVkzU00xdXJBUlBSNGVVdUNBWDB0Qjg2c3pyQ3pFNlY4SkZUZHU5VHFSZWprSm9fdVVyYUlVdjBObllyZFJiQ29RNmdGaHhoamxDcFVDZDNTdWdSbzJnalJrdzFuZjVBU1BERk1YNlZDeVNTUzZ3V0d1WDdPMjB2WXJrYlp1QnF2cHp2R2VhQVFLM2JtQ01oeFlTUi1mb2ZzN2hEajNDLV9fZEV4MVpBN18zbHNXTUp2MnRzM0dzRjhB0gH8AUFVX3lxTE1oRWhHMDdjekVHdWxYYTR0S0NNTEl2ZmdRTnRyNkxvVjVReUpiTDV3aVEzOW90MmNBMnA3Ry1WVVJNenkzYl92aGdsOHV6Mm50QTN1aGNLbFJlMUktNFFsbllOaUFyeEZVQm5UTVJUallCNG0tb3ZybTNqRHIxVXNaMlhuRDJSY2diMzRMdkRNR092N0cyM1diOWk4bFJWZkdqUndmbi1qTnFybklwakVSSjdsRDZfZUhwNEZmcldNSGdTUHI5aE1oVHpHSXZvWnJmV3JMY0hmcFhqUDBjTDBrend6Q2I2ell6QmVvdU9za2ZZWWEyRUdjOGRZQw?oc=5"
-  },
-  {
     "title_te": "ద్రవ్యోల్బణం ఆందోళనల మధ్య RBI రెపో రేటును 50 బేసిస్ పాయింట్లు పెంచింది. EMIలు పెరగవచ్చు",
     "title_en": "RBI Raises Repo Rate By 50 Basis Points Amid Inflation Concerns. EMIs May Rise",
     "summary_te": "మూలం: NDTV",
@@ -70,20 +56,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUlXOVpjdlROT09tT3NwbVI4SlJ5YXhyN3FTeHppWUsxVk9CZHVBU2VickRlS0V5UDctcFhDRnlSaHZ0MEw2TjFkZ2pWZmhfQXJZaHhkWDgzMk53ZEYxZlM2ZFQySThIVzQxWkRnR0hOMGJtVUN6MnJVSExXZmR0SUhRd1NUaEpWT2tZdVVKMWt1R0d3RXIyS3pCYXUyQndwdXdfT09Xd2lGLXc?oc=5"
   },
   {
-    "title_te": "పాలమూరు-రంగారెడ్డి ప్రాజెక్టుకు కేంద్రం గ్రీన్ సిగ్నల్? పార్లమెంట్‌లో కీలక ప్రకటన",
-    "title_en": "Center's green signal for Palamuru-Ranga Reddy project? A key statement in Parliament",
-    "summary_te": "మూలం: Andhrajyothy",
-    "summary_en": "Source: Andhrajyothy",
-    "examQ": "[తెలంగాణ] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: పాలమూరు-రంగారెడ్డి ప్రాజెక్టుకు కేంద్రం గ్రీన్ సిగ్నల్? పార్లమెంట్‌లో కీలక ప్రకటన?",
-    "examA": "పాలమూరు-రంగారెడ్డి ప్రాజెక్టుకు కేంద్రం గ్రీన్ సిగ్నల్? పార్లమెంట్‌లో కీలక ప్రకటన (మూలం: Andhrajyothy)",
-    "examQEn": "[తెలంగాణ] Exam Bit — Identify the official fact: Center's green signal for Palamuru-Ranga Reddy project? A key statement in Parliament?",
-    "examAEn": "Center's green signal for Palamuru-Ranga Reddy project? A key statement in Parliament (Source: Andhrajyothy)",
-    "date": "2026-12-28",
-    "category": "తెలంగాణ",
-    "source": "Andhrajyothy",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ1VQaXR3b0lKZVlUU0JKOWNzTXIwUV8tSHVZV1JRdzdSOEtfQVNHZklib09SQUlJUTNXb3pTMU1ya0R0b0pkRy00VXRyVkZhTVRLSFJBSjc1eG5fYmNNNTFpclpFOWJRRDJBSHUyS1A5V1djMUZkc3dKamJEcWV5eXZaNEpuM3lpTnFidndpeWxlWFpkZXpvV2dSNmttZHlVaW1PVHNNQzREWW43dW9lYzJITjgtT2o5MDhsMW1ZTFFZZ0N5aVdBSDkxOXdiSV93dl9wUDBHcjJMOGZxQWJvVjk0bVhFeElQXzFESFQ4RHk3dU9ZS0tJ?oc=5"
-  },
-  {
     "title_te": "ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు",
     "title_en": "Award for short film made by FDC",
     "summary_te": "మూలం: Andhrajyothy",
@@ -110,6 +82,20 @@ window.LOCAL_DAILY_NEWS = [
     "category": "తెలంగాణ",
     "source": "Disha daily",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZmYxaEhBNGNEX3dPWGlZNFlEeWhBRWYyQ25BenJmUVRvS2Q1dlJSOVJvNHlVT1JPRGFPOC1YWF8yUHgwdjVTcGw1aXZuZF9nUXl4QkRiMzI3SExuZUd4d0Jrc2ZWY2tYLUptZjdFSlNRNnhKRmZlTktfUVQ3TmxMaExvUjVLbUlkeUxVMGMzTVhRMXZCX2FnV0ZGeW1PVnVubXlMNjV1ZTFEeHpob1k2eldB?oc=5"
+  },
+  {
+    "title_te": "పాలమూరు-రంగారెడ్డి ప్రాజెక్టుకు కేంద్రం గ్రీన్ సిగ్నల్? పార్లమెంట్‌లో కీలక ప్రకటన",
+    "title_en": "Center's green signal for Palamuru-Ranga Reddy project? A key statement in Parliament",
+    "summary_te": "మూలం: Andhrajyothy",
+    "summary_en": "Source: Andhrajyothy",
+    "examQ": "[తెలంగాణ] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: పాలమూరు-రంగారెడ్డి ప్రాజెక్టుకు కేంద్రం గ్రీన్ సిగ్నల్? పార్లమెంట్‌లో కీలక ప్రకటన?",
+    "examA": "పాలమూరు-రంగారెడ్డి ప్రాజెక్టుకు కేంద్రం గ్రీన్ సిగ్నల్? పార్లమెంట్‌లో కీలక ప్రకటన (మూలం: Andhrajyothy)",
+    "examQEn": "[తెలంగాణ] Exam Bit — Identify the official fact: Center's green signal for Palamuru-Ranga Reddy project? A key statement in Parliament?",
+    "examAEn": "Center's green signal for Palamuru-Ranga Reddy project? A key statement in Parliament (Source: Andhrajyothy)",
+    "date": "2026-12-28",
+    "category": "తెలంగాణ",
+    "source": "Andhrajyothy",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ1VQaXR3b0lKZVlUU0JKOWNzTXIwUV8tSHVZV1JRdzdSOEtfQVNHZklib09SQUlJUTNXb3pTMU1ya0R0b0pkRy00VXRyVkZhTVRLSFJBSjc1eG5fYmNNNTFpclpFOWJRRDJBSHUyS1A5V1djMUZkc3dKamJEcWV5eXZaNEpuM3lpTnFidndpeWxlWFpkZXpvV2dSNmttZHlVaW1PVHNNQzREWW43dW9lYzJITjgtT2o5MDhsMW1ZTFFZZ0N5aVdBSDkxOXdiSV93dl9wUDBHcjJMOGZxQWJvVjk0bVhFeElQXzFESFQ4RHk3dU9ZS0tJ?oc=5"
   },
   {
     "title_te": "బ్లాక్‌చెయిన్ టెక్నాలజీ ద్వారా ఎరువుల సబ్సిడీ పంపిణీని అమలు చేయడానికి GNFC లిమిటెడ్‌తో NITI ఆయోగ్ భాగస్వాములు",
