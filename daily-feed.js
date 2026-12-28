@@ -1842,10 +1842,10 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: TV9 Telugu",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTW5iYlR6RG5WcVAzS093RmsxaW5FdjFiMXFCVDBHU0FrVjFEbzlIZVg5M3NMQk9wZEQyZzdhc29XNXdueTdWM2tVcjQyUnNvOFlxOElOUWNMOE9MTXhKTEtLZXJtdlk0U1o0OTNlZmFMVk5KcEJ2X01kb0hrLXlycklib0h1aU5iUjVVRXJ3WU1fVFM0U3QxVjVhdFFmclkxMW0wTzJsMHdYUTVtcUlUdjNBcHRVaWFoTGpCczhSUHNSUkhhVWppT0F4b196eURYVWhIdHpzb19QdDjSAeABQVVfeXFMTnhidmhseG5FLUJ6eWstTTlxMWc3dmdldE9GVm5GcDBVSVVrc1czUkZwWTZaX1lJa3VwUkdRTGJ1a21VQXlIVzg1LW8yaEZYZkZPZFBEdVNGVWYzNGVMLW94d0pGZWRBS1J1dlp5NTl4QzY1SHRDVlp1c2RCSW9CWDJQVmI5bV9xb2pMb01sLTdZVWN4eUFiM0FtandkTVVGUHlxeEotNjRQWEFNMk8wY0F0cGk3QWdUUTRxQjBmQ2czak8xRWIzSnpsRUdNcjBPTWlTUE5UbTZRZFRxRGF5eGE?oc=5",
     "isCustom": true,
-    "examQ": "[తెలంగాణ] తెలంగాణ పబ్లిక్ సర్వీస్ కమిషన్ (TGPSC) వంటి రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ ప్రకారం ఏర్పాటు చేస్తారు?",
-    "examA": "ఆర్టికల్ 315 — సందర్భం: TGPSC / SI Bit: Telangana: ఖర్జూర సాగులో ఇదో వెరైటీ.. సాగు చేస్తున్న తెలంగాణ రైతు అనుభవాలు ఇవే.. (మూలం: PIB)",
-    "examQEn": "[Telangana] Under which Article of the Indian Constitution are State Public Service Commissions like TGPSC established?",
-    "examAEn": "Article 315 — Context: TGPSC / SI Bit: Telangana: ఖర్జూర సాగులో ఇదో వెరైటీ.. సాగు చేస్తున్న తెలంగాణ రైతు అనుభవాలు ఇవే.. (Source: PIB)"
+    "examQ": "[తెలంగాణ] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "TGPSC / SI Bit: Telangana: ఖర్జూర సాగులో ఇదో వెరైటీ.. సాగు చేస్తున్న తెలంగాణ రైతు అనుభవాలు ఇవే.. (మూలం: PIB)",
+    "examQEn": "[Telangana] What key development was reported by PIB?",
+    "examAEn": "TGPSC / SI Bit: Telangana: ఖర్జూర సాగులో ఇదో వెరైటీ.. సాగు చేస్తున్న తెలంగాణ రైతు అనుభవాలు ఇవే.. (Source: PIB)"
   },
   {
     "id": 20261228004,
@@ -1856,10 +1856,10 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFVnNjM2dVZnUDRQQTFqNW9TTm9URjV3eENyTnRvMFp4RG9ER1RDS3MwcWZScHMwekVPV2RjR2FzOXdXcy1VREhpQTY2eW85QXFvT1VPQXZkamREOGhCYVhUSElkX1Uwb1FzRlk3VURoVjFpc3ZSc1lHLUVndWsydXBldWJxVXFKVEZRUFpKNV95eHdacjd1QXpGVy05OGl2UlNWUG1Ib2R1MDlkYkRPYWhNT1ZRQQ?oc=5",
     "isCustom": true,
-    "examQ": "[తెలంగాణ] తెలంగాణ పబ్లిక్ సర్వీస్ కమిషన్ (TGPSC) వంటి రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ ప్రకారం ఏర్పాటు చేస్తారు?",
-    "examA": "ఆర్టికల్ 315 — సందర్భం: TGPSC / SI Bit: తెలంగాణ అసెంబ్లీలో ఎల్‌నినోపై చర్చ.. పంటల బీమా అమలుకు మంత్రి తుమ్మల హామీ (మూలం: PIB)",
-    "examQEn": "[Telangana] Under which Article of the Indian Constitution are State Public Service Commissions like TGPSC established?",
-    "examAEn": "Article 315 — Context: TGPSC / SI Bit: తెలంగాణ అసెంబ్లీలో ఎల్‌నినోపై చర్చ.. పంటల బీమా అమలుకు మంత్రి తుమ్మల హామీ (Source: PIB)"
+    "examQ": "[తెలంగాణ] ఎల్‌నినో (El Nino) ప్రభావం సాధారణంగా భారత నైరుతి రుతుపవనాలపై ఎలాంటి మార్పును కలిగిస్తుంది?",
+    "examA": "పసిఫిక్ మహాసముద్ర ఉపరితల జలాలు వేడెక్కి భారతదేశంలో వర్షపాతం తగ్గే అవకాశం పెరుగుతుంది — సందర్భం: TGPSC / SI Bit: తెలంగాణ అసెంబ్లీలో ఎల్‌నినోపై చర్చ.. పంటల బీమా అమలుకు మంత్రి తుమ్మల హామీ (మూలం: PIB)",
+    "examQEn": "[Telangana] How does El Nino typically affect the Indian southwest monsoon?",
+    "examAEn": "Warming of central/eastern Pacific waters tends to weaken monsoon rainfall over India — Context: TGPSC / SI Bit: తెలంగాణ అసెంబ్లీలో ఎల్‌నినోపై చర్చ.. పంటల బీమా అమలుకు మంత్రి తుమ్మల హామీ (Source: PIB)"
   },
   {
     "id": 20261228006,
@@ -1870,10 +1870,10 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Namasthe Telangana",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdy1kQ2RvTXlZcE5CSUJId25rWEdrV3N0akFMbU54bFM2aUIzM1YtU0dGblU5TVA2OHQ4S1pmSktRQ2hPckZzbU9KbE9uSk91djBqMUNLbzhGakk3dDdoREZlU2t6S0FDazBrN214NnY2U0ZiZUpldDhFRWdyQzhhb3BvM3FMUHVXWFpYaklhTGRPNHh6VjhFaHltNW9OdXpMM2RBYk9jd0YtaENiazlXcURJV2FKUQ?oc=5",
     "isCustom": true,
-    "examQ": "[తెలంగాణ] తెలంగాణ పబ్లిక్ సర్వీస్ కమిషన్ (TGPSC) వంటి రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ ప్రకారం ఏర్పాటు చేస్తారు?",
-    "examA": "ఆర్టికల్ 315 — సందర్భం: TGPSC / SI Bit: Hyderabad | సమ్మర్‌ రాకముందే హైదరాబాద్‌కు నీటి కష్టాలు.. మంజీరా బంద్‌.. సింగూరులో నీళ్లు నిల్‌! (మూలం: PIB)",
-    "examQEn": "[Telangana] Under which Article of the Indian Constitution are State Public Service Commissions like TGPSC established?",
-    "examAEn": "Article 315 — Context: TGPSC / SI Bit: Hyderabad | సమ్మర్‌ రాకముందే హైదరాబాద్‌కు నీటి కష్టాలు.. మంజీరా బంద్‌.. సింగూరులో నీళ్లు నిల్‌! (Source: PIB)"
+    "examQ": "[తెలంగాణ] సింగూరు ఆనకట్ట ఏ నదిపై నిర్మించబడింది (ఇది హైదరాబాద్ తాగునీటి సరఫరాకు కీలకం)?",
+    "examA": "మంజీరా నది (గోదావరి ఉపనది) — సందర్భం: TGPSC / SI Bit: Hyderabad | సమ్మర్‌ రాకముందే హైదరాబాద్‌కు నీటి కష్టాలు.. మంజీరా బంద్‌.. సింగూరులో నీళ్లు నిల్‌! (మూలం: PIB)",
+    "examQEn": "[Telangana] On which river is the Singur Dam built, serving as a key drinking-water source for Hyderabad?",
+    "examAEn": "Manjeera River (a tributary of the Godavari) — Context: TGPSC / SI Bit: Hyderabad | సమ్మర్‌ రాకముందే హైదరాబాద్‌కు నీటి కష్టాలు.. మంజీరా బంద్‌.. సింగూరులో నీళ్లు నిల్‌! (Source: PIB)"
   },
   {
     "id": 20261228008,
@@ -1884,10 +1884,10 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Samayam Telugu",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdXU0cTJZSFBfRy1mdE9kd3Q0WU5QaWtMb3ctNW9nUm1oR3JnaW5EMmg4RWszeDJZZkdqeHRCS0liSE9wMnpNQ180akh1bXRVY0RnVWo2Ry1UN1FXTEZlbHBiaS12bXRUUF8yTHZMQXF6N1FncF8wdVNuLUdfZDVUaXYwVTdNeFNkdndGcHpXU21adjhrdTRVeHNPbldqTjRwWVIwdUItV05Vd3lyT09CSkZScGhCaWNhcGdWcVg5d0pWblBBWHU0VnJJaWNsZlRwYmtfQzhKZ9IB3AFBVV95cUxNQUVYTXJLWllsRVVZc0Q4Y3V4MU9BUkprd0hZRHVYRDViMWhsM0x3WGR5MThxTnRKOHFFV0w0X3dkVW14Rl9UVjc4RzFzaDJDWERhT3l3QUlJREYzSUlQVW5hdmpOTVVYal9MNUZ0ZWRPN0p1MmtqbWo0RGRCSkVnYmhEX29UbVdqdno0SEI0Z0dodm5DSUpoQUhsRlpndzlBOWxBQkVFNkFwZmlTU3pVaF9QR1RzOGZKWVJlR3dldUUtbDNPcnI1aGRKYXFiODQ1SkI3YzhSS2FURmFK?oc=5",
     "isCustom": true,
-    "examQ": "[తెలంగాణ] తెలంగాణ పబ్లిక్ సర్వీస్ కమిషన్ (TGPSC) వంటి రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ ప్రకారం ఏర్పాటు చేస్తారు?",
-    "examA": "ఆర్టికల్ 315 — సందర్భం: TGPSC / SI Bit: హైదరాబాద్‌-విజయవాడ హైవేపై నాన్‌స్టాప్‌ ప్రయాణం.. టోల్‌ కోసం ఇక ఆగాల్సిన పనిలేదు (మూలం: PIB)",
-    "examQEn": "[Telangana] Under which Article of the Indian Constitution are State Public Service Commissions like TGPSC established?",
-    "examAEn": "Article 315 — Context: TGPSC / SI Bit: హైదరాబాద్‌-విజయవాడ హైవేపై నాన్‌స్టాప్‌ ప్రయాణం.. టోల్‌ కోసం ఇక ఆగాల్సిన పనిలేదు (Source: PIB)"
+    "examQ": "[తెలంగాణ] భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది?",
+    "examA": "భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం కింద) — సందర్భం: TGPSC / SI Bit: హైదరాబాద్‌-విజయవాడ హైవేపై నాన్‌స్టాప్‌ ప్రయాణం.. టోల్‌ కోసం ఇక ఆగాల్సిన పనిలేదు (మూలం: PIB)",
+    "examQEn": "[Telangana] Which statutory authority oversees national highway development and tolling in India?",
+    "examAEn": "National Highways Authority of India (NHAI, established under the 1988 Act) — Context: TGPSC / SI Bit: హైదరాబాద్‌-విజయవాడ హైవేపై నాన్‌స్టాప్‌ ప్రయాణం.. టోల్‌ కోసం ఇక ఆగాల్సిన పనిలేదు (Source: PIB)"
   },
   {
     "id": 20261228009,
@@ -1898,10 +1898,10 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Samayam Telugu",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOWRxRGhRT3FfYmdkNHZnRGdjdkI4cktINmpNTkpFNHpEeVNseUQzYkVsVWNpYW0yUGZyMlMwdG1GNkZ6cE04Q3NXWVFCWlF2el81Y3JnT3dKTENoeGliUDd2Y25BNG8wRkh0dEJDZjY3S3A5MlM2b01yeGp0Q1Npb0Z2ODl6WFNYbkJKS0dfNTdjTnlnODZMUXFJeGFTdWVfOWdhcGVrYTBya3dVV001U01naklQYVNQWkhCc2FXY1dGbWdxRUhGOUEyQ3NOMGRJQmgzRlptbWtTRW5QQTg0ZUNHWlVZeWh1YXMzTXFqV2dmOFnSAfgBQVVfeXFMUGh5VDRNZFFORklPd1A1ei1EY3N2REw3QzFhS0RZdHdxRWF2RGhpR055MHhtWkhmZ05HUlliUXgxOXY1RnM4TnZTZWdGaGlQZ2loOHlPNW9YMm92YnpySTBNNm83RHJnSDlSLUNLMnNwaGhLaHhsZVlINnZJTzFvTldCUUd0R1pxVjNVaXdWVVdpTG5VNENaS1htb0J3ZGpmN215MFN5V1ZVWWsyTUM3cFBZV1ZsZG92VEc1R2F6akd2cWEydDdxOWI0YXZLNzdka2ZYR2QydEFHWUdjNkdiTUVTYlRvTFhHMkJSdjBSOHFnMjgxckhMbl8?oc=5",
     "isCustom": true,
-    "examQ": "[ఆంధ్రప్రదేశ్] రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ (APPSC) చైర్మన్ మరియు సభ్యులను ఎవరు నియమిస్తారు?",
-    "examA": "రాష్ట్ర గవర్నర్ — సందర్భం: APPSC / DSC Bit: అమరావతి రైతులకు శుభవార్త.. భూ సమీకరణలో కొత్త రూల్స్.. ఇకపై రూ.40వేలు, రూ.60వేలు ఇస్తారు (మూలం: PIB)",
-    "examQEn": "[Andhra Pradesh] Who appoints the Chairperson and members of a State Public Service Commission like APPSC?",
-    "examAEn": "The Governor of the State — Context: APPSC / DSC Bit: అమరావతి రైతులకు శుభవార్త.. భూ సమీకరణలో కొత్త రూల్స్.. ఇకపై రూ.40వేలు, రూ.60వేలు ఇస్తారు (Source: PIB)"
+    "examQ": "[ఆంధ్రప్రదేశ్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "APPSC / DSC Bit: అమరావతి రైతులకు శుభవార్త.. భూ సమీకరణలో కొత్త రూల్స్.. ఇకపై రూ.40వేలు, రూ.60వేలు ఇస్తారు (మూలం: PIB)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by PIB?",
+    "examAEn": "APPSC / DSC Bit: అమరావతి రైతులకు శుభవార్త.. భూ సమీకరణలో కొత్త రూల్స్.. ఇకపై రూ.40వేలు, రూ.60వేలు ఇస్తారు (Source: PIB)"
   },
   {
     "id": 20261228010,
@@ -1912,10 +1912,10 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZzBaMlRmLWJDb2c0Y09fS1VmVm96LVFVeDBHVVhXczRyVVl2Mk13VHYwcnl6TkE0TWRQT3NqR0ViQVF4c0hRMF95ekxjQ09wTDhJZXNSQ3Q5UVBpa2xjSjhCVjV1QmdUenBHQTNTc21ZWV9jUVJkS2FqdGdwMmJlbjFxTzJ6M0cwQXpGZXBCM3d1YUY4eVhUY1JyNVJwck84aUlFSURLODFaczhkX29GWkxJbEtvVk1TQnF4WVpFY0YtakxDWnliMU92X1JyXzQ3?oc=5",
     "isCustom": true,
-    "examQ": "[ఆంధ్రప్రదేశ్] రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ (APPSC) చైర్మన్ మరియు సభ్యులను ఎవరు నియమిస్తారు?",
-    "examA": "రాష్ట్ర గవర్నర్ — సందర్భం: APPSC / DSC Bit: అమరావతిలో అంతర్జాతీయ స్థాయి ప్రాజెక్టులు! (మూలం: PIB)",
-    "examQEn": "[Andhra Pradesh] Who appoints the Chairperson and members of a State Public Service Commission like APPSC?",
-    "examAEn": "The Governor of the State — Context: APPSC / DSC Bit: అమరావతిలో అంతర్జాతీయ స్థాయి ప్రాజెక్టులు! (Source: PIB)"
+    "examQ": "[ఆంధ్రప్రదేశ్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "APPSC / DSC Bit: అమరావతిలో అంతర్జాతీయ స్థాయి ప్రాజెక్టులు! (మూలం: PIB)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by PIB?",
+    "examAEn": "APPSC / DSC Bit: అమరావతిలో అంతర్జాతీయ స్థాయి ప్రాజెక్టులు! (Source: PIB)"
   },
   {
     "id": 20261228012,
@@ -1926,10 +1926,10 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM09jbDBYRmZMTTNfaFJhVFpOMWFHZVliUXpjRjg3bkFNRHdsOHBmNy1fOE9sQWVsMS1YaEY1R2ZUYzJCZG9mZ3ozX0xINVBHakxiSXg5ZXdGdnZ0anVWRWFBanNaNmNWeFRYQUdQZWE4WW5qVjFzZnlrcmwzdVdieW1rYThSazBWUWUwUC0tb0VudTRsTUVGTVk3MzVfNVU?oc=5",
     "isCustom": true,
-    "examQ": "[ఆంధ్రప్రదేశ్] రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ (APPSC) చైర్మన్ మరియు సభ్యులను ఎవరు నియమిస్తారు?",
-    "examA": "రాష్ట్ర గవర్నర్ — సందర్భం: APPSC / DSC Bit: స్కూల్‌ అసిస్టెంట్లకు జేఎల్‌ పదోన్నతి ఎందుకివ్వరు? (మూలం: PIB)",
-    "examQEn": "[Andhra Pradesh] Who appoints the Chairperson and members of a State Public Service Commission like APPSC?",
-    "examAEn": "The Governor of the State — Context: APPSC / DSC Bit: స్కూల్‌ అసిస్టెంట్లకు జేఎల్‌ పదోన్నతి ఎందుకివ్వరు? (Source: PIB)"
+    "examQ": "[ఆంధ్రప్రదేశ్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "APPSC / DSC Bit: స్కూల్‌ అసిస్టెంట్లకు జేఎల్‌ పదోన్నతి ఎందుకివ్వరు? (మూలం: PIB)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by PIB?",
+    "examAEn": "APPSC / DSC Bit: స్కూల్‌ అసిస్టెంట్లకు జేఎల్‌ పదోన్నతి ఎందుకివ్వరు? (Source: PIB)"
   },
   {
     "id": 20261228013,
@@ -1940,10 +1940,10 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: PM India",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOemh0RUYzbjYydWlqdzR5eVVLTERlSTZTanFhMnppQU05OWJjSjRBbFRlT0tLcXVsYlo0RXhtN0d0d2Y2cnhwdi1RRmFvNW5NRm9USjE1b1AwQVZrUE5wX0JhcmVSUnQxcjJUcHJVUmZVLUg3MzA5UWk4WXo4bzhjaVBDTU9MQzFoZjI0M24ydmNvVE9HZnVIMWQ5YkpPR19EQk0xZk9Gb2RqNFQ2b0l2a1J5Ym5DR1EzV1hhOFBGbkwtaWQwYkpCd0VpQkM?oc=5",
     "isCustom": true,
-    "examQ": "[ఆంధ్రప్రదేశ్] రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ (APPSC) చైర్మన్ మరియు సభ్యులను ఎవరు నియమిస్తారు?",
-    "examA": "రాష్ట్ర గవర్నర్ — సందర్భం: APPSC / DSC Bit: PM condoles loss of lives in a mishap in Kurnool district, Andhra Pradesh (మూలం: PIB)",
-    "examQEn": "[Andhra Pradesh] Who appoints the Chairperson and members of a State Public Service Commission like APPSC?",
-    "examAEn": "The Governor of the State — Context: APPSC / DSC Bit: PM condoles loss of lives in a mishap in Kurnool district, Andhra Pradesh (Source: PIB)"
+    "examQ": "[ఆంధ్రప్రదేశ్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "APPSC / DSC Bit: PM condoles loss of lives in a mishap in Kurnool district, Andhra Pradesh (మూలం: PIB)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by PIB?",
+    "examAEn": "APPSC / DSC Bit: PM condoles loss of lives in a mishap in Kurnool district, Andhra Pradesh (Source: PIB)"
   },
   {
     "id": 20261228014,
@@ -1954,10 +1954,10 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: NewsBytes Telugu",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWFnUDk5Wk9laGxLWkk1U1ZoMzl3N1ZJUHhrUXQ1WEMzVGstdzNvWk93V3I0bTh2MzBRQWgzUW1RMUg3bkgxUWRsZ3V5UWhHQ2ZRN2Z2cXRlOEhoQnlYWWlWakZUaXFuenA4NFB1a2VVMHpUajE4U0JLSkEzX1lFUFM0bm9JS1R0aTEyVUZmMVVhRmVFaklmamdHVWRpSDFiZk5Xc3gxdUZ1a1kzVS10blh4Qkh6SXFYV0tMbA?oc=5",
     "isCustom": true,
-    "examQ": "[ఆంధ్రప్రదేశ్] రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ (APPSC) చైర్మన్ మరియు సభ్యులను ఎవరు నియమిస్తారు?",
-    "examA": "రాష్ట్ర గవర్నర్ — సందర్భం: APPSC / DSC Bit: Andhra Pradesh: ఏపీకి భారీ పెట్టుబడులే లక్ష్యం.. పరిశ్రమల కోసం ఐదు కీలక సంస్కరణలు (మూలం: PIB)",
-    "examQEn": "[Andhra Pradesh] Who appoints the Chairperson and members of a State Public Service Commission like APPSC?",
-    "examAEn": "The Governor of the State — Context: APPSC / DSC Bit: Andhra Pradesh: ఏపీకి భారీ పెట్టుబడులే లక్ష్యం.. పరిశ్రమల కోసం ఐదు కీలక సంస్కరణలు (Source: PIB)"
+    "examQ": "[ఆంధ్రప్రదేశ్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "APPSC / DSC Bit: Andhra Pradesh: ఏపీకి భారీ పెట్టుబడులే లక్ష్యం.. పరిశ్రమల కోసం ఐదు కీలక సంస్కరణలు (మూలం: PIB)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by PIB?",
+    "examAEn": "APPSC / DSC Bit: Andhra Pradesh: ఏపీకి భారీ పెట్టుబడులే లక్ష్యం.. పరిశ్రమల కోసం ఐదు కీలక సంస్కరణలు (Source: PIB)"
   },
   {
     "id": 20261228016,
@@ -1968,10 +1968,10 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM1h1am11V0FXVWlRR2lQajl5S3NGR2dQTDN0QjU1UG9UbnhIb0phZU12eVZ1WnB1UHZ4d3RxNVFBLVZfSlN6YlFhXzU5RkFuWDExUEZVaHAzYnBEVG96VUtLUUFRX1pRM1NOMHRxWEdjMVpEb3ptZ2pSNktNZU4xc3RuaXZHOUNUWlVveEQ1cnh5eDRUQVZESmFUNExDd0FFSDVEd01jS3pQdks0cC1UTm1B0gGyAUFVX3lxTE0zWHVqbXVXQVdVaVFHaVBqOXlLc0ZHZ1BMM3RCNTVQb1RueEhvSmFlTXZ5VnVacHVQdnh3dHE1UUEtVl9KU3piUWFfNTlGQW5YMTFQRlVocDNicERUb3pVS0tRQVFfWlEzU04wdHFYR2MxWkRvem1nalI2S01lTjFzdG5pdkc5Q1RaVW94RDVyeHl4NFRBVkRKYVQ0TEN3QUVINUR3TWNLelB2SzRwLVRObUE?oc=5",
     "isCustom": true,
-    "examQ": "[ఆంధ్రప్రదేశ్] రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ (APPSC) చైర్మన్ మరియు సభ్యులను ఎవరు నియమిస్తారు?",
-    "examA": "రాష్ట్ర గవర్నర్ — సందర్భం: APPSC / DSC Bit: AP IAS-IPS: ఏపీలో 37 మంది ఐఏఎస్‌, 19 మంది ఐపీఎస్‌లకు పదోన్నతి (మూలం: PIB)",
-    "examQEn": "[Andhra Pradesh] Who appoints the Chairperson and members of a State Public Service Commission like APPSC?",
-    "examAEn": "The Governor of the State — Context: APPSC / DSC Bit: AP IAS-IPS: ఏపీలో 37 మంది ఐఏఎస్‌, 19 మంది ఐపీఎస్‌లకు పదోన్నతి (Source: PIB)"
+    "examQ": "[ఆంధ్రప్రదేశ్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "APPSC / DSC Bit: AP IAS-IPS: ఏపీలో 37 మంది ఐఏఎస్‌, 19 మంది ఐపీఎస్‌లకు పదోన్నతి (మూలం: PIB)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by PIB?",
+    "examAEn": "APPSC / DSC Bit: AP IAS-IPS: ఏపీలో 37 మంది ఐఏఎస్‌, 19 మంది ఐపీఎస్‌లకు పదోన్నతి (Source: PIB)"
   },
   {
     "id": 20261228017,

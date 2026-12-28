@@ -17,6 +17,28 @@ CAT_EN = {
 
 TOPIC_RULES = [
     (
+        ["ఎల్‌నినో", "ఎల్నినో", "el nino", "el-nino"],
+        "ఎల్‌నినో (El Nino) ప్రభావం సాధారణంగా భారత నైరుతి రుతుపవనాలపై ఎలాంటి మార్పును కలిగిస్తుంది?",
+        "పసిఫిక్ మహాసముద్ర ఉపరితల జలాలు వేడెక్కి భారతదేశంలో వర్షపాతం తగ్గే అవకాశం పెరుగుతుంది",
+        "How does El Nino typically affect the Indian southwest monsoon?",
+        "Warming of central/eastern Pacific waters tends to weaken monsoon rainfall over India",
+    ),
+    (
+        ["మంజీరా", "సింగూరు", "manjeera", "singur"],
+        "సింగూరు ఆనకట్ట ఏ నదిపై నిర్మించబడింది (ఇది హైదరాబాద్ తాగునీటి సరఫరాకు కీలకం)?",
+        "మంజీరా నది (గోదావరి ఉపనది)",
+        "On which river is the Singur Dam built, serving as a key drinking-water source for Hyderabad?",
+        "Manjeera River (a tributary of the Godavari)",
+    ),
+    (
+        ["హైవే", "టోల్", "nh-65", "nhai", "fastag", "highway", "toll"],
+        "భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది?",
+        "భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం కింద)",
+        "Which statutory authority oversees national highway development and tolling in India?",
+        "National Highways Authority of India (NHAI, established under the 1988 Act)",
+    ),
+
+    (
         ["tgpsc", "tspsc"],
         "తెలంగాణ పబ్లిక్ సర్వీస్ కమిషన్ (TGPSC) వంటి రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ ప్రకారం ఏర్పాటు చేస్తారు?",
         "ఆర్టికల్ 315",
@@ -154,7 +176,10 @@ TOPIC_RULES = [
 ]
 
 def make_exam_qa(category: str, title_te: str, title_en: str, source: str):
-    low = f"{title_te} {title_en}".lower()
+    import re as _re
+    clean_te = _re.sub(r"^(?:TGPSC|APPSC|UPSC|SI|DSC|SSC|RRB)(?:\s*/\s*(?:TGPSC|APPSC|UPSC|SI|DSC|SSC|RRB))*\s*Bit\s*:\s*", "", title_te or "", flags=_re.I)
+    clean_en = _re.sub(r"^(?:TGPSC|APPSC|UPSC|SI|DSC|SSC|RRB)(?:\s*/\s*(?:TGPSC|APPSC|UPSC|SI|DSC|SSC|RRB))*\s*Bit\s*:\s*", "", title_en or "", flags=_re.I)
+    low = f"{clean_te} {clean_en}".lower()
     cat_en = CAT_EN.get(category, "Current Affairs")
 
     for keys, q_te, a_te, q_en, a_en in TOPIC_RULES:
