@@ -1,19 +1,5 @@
 window.LOCAL_DAILY_NEWS = [
   {
-    "title_te": "ఎన్నికల కమిషనర్ నియామకాల చట్టం చెల్లుబాటును నిర్ణయించేందుకు సుప్రీంకోర్టు ఐదుగురు సభ్యులతో కూడిన రాజ్యాంగ ధర్మాసనాన్ని ఏర్పాటు చేసింది.",
-    "title_en": "Supreme Court constitutes 5-judge Constitution Bench to decide validity of Election Commissioner Appointments Act",
-    "summary_te": "మూలం: Bar and Bench",
-    "summary_en": "Source: Bar and Bench",
-    "examQ": "[రాజ్యాంగం & పాలన] రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి?",
-    "examA": "కనీసం 5 మంది న్యాయమూర్తులు (ఆర్టికల్ 145(3)) — సందర్భం: ఎన్నికల కమిషనర్ నియామకాల చట్టం చెల్లుబాటును నిర్ణయించేందుకు సుప్రీంకోర్టు ఐదుగురు సభ్యులతో కూడిన రాజ్యాంగ ధర్మాసనాన్ని ఏర్పాటు చేసింది. (మూలం: Bar and Bench)",
-    "examQEn": "[Polity & Governance] What is the minimum number of judges required on a Supreme Court Constitution Bench?",
-    "examAEn": "At least 5 judges (under Article 145(3) of the Constitution) — Context: Supreme Court constitutes 5-judge Constitution Bench to decide validity of Election Commissioner Appointments Act (Source: Bar and Bench)",
-    "date": "2026-12-28",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "Bar and Bench",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHRSU1VTdG92cVF2bEhGWmFlMTZGeTJEYldSSWtOSUI1dWpGejJ6aHkzQ09XM1pyU3UtOFdqWEJELTc4SURfelZFYkRlTW1Hb19COFJMQ3Z6SGcyamxkWHpWVW5leFNpNXk3QXRzUFlwRHY3VUVjUHo4b3pDbTZyMTkxUDBSZGtTSG5PQUpkcEJucENmMTMycmFKWkh2Y3FQYVhaMXBFcjlmdlRjS0c1NFZNSDVHM3c2VDJLaEFyaVdLZVFjTE9aSTlrcHpLOWh6OFRDeE9vYTgtWGk5UVVCOUVMRGI4TncyVGRDeUpR?oc=5"
-  },
-  {
     "title_te": "RRB JE CBT 2 పరీక్ష తేదీ 2026 ముగిసింది, అధికారిక పరీక్ష షెడ్యూల్‌ను ఇక్కడ చూడండి",
     "title_en": "RRB JE CBT 2 Exam Date 2026 Out, Check the Official Exam Schedule Here",
     "summary_te": "మూలం: Adda247",
@@ -84,34 +70,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYU5YZzNhV1RycGNleFp0YUYwZlY4UTZTNGh6NHhlbWNmS0ZkOUpVQjFCY1FTbS1hRHFOYWY5bWJPMmIxWkd1Mi1lYzZZRkV5Z0NEVVJNTzdpZHI2ZmU4ZG1XZzUyNmFlVW9pZ2JqbnIwREpweHJWb1ZCY3FhbkpxVTdtaWRqZDZKNEJUTXM3WE9UNnPSAZoBQVVfeXFMT2NaQjB1aWpYUHVVSXRWY25xdUZxMTFlWVRPVUJsdWtTNUJibjNuN29MRExUeFZwN3FmTzZqOXdxNnV0LXZwQzBVLWlrYUZBMGNkdHNyNUxpWGE5b3lUOWFzWVAwdTljaF8wamo0TGFSRE5yMm5nOUFGNFpTWTZaU2FvcXc3LTFxOC1mb2cwUktqLTR0U1ptMEw1QQ?oc=5"
   },
   {
-    "title_te": "ద్రవ్యోల్బణం ఆందోళనల మధ్య RBI రెపో రేటును 50 బేసిస్ పాయింట్లు పెంచింది. EMIలు పెరగవచ్చు",
-    "title_en": "RBI Raises Repo Rate By 50 Basis Points Amid Inflation Concerns. EMIs May Rise",
-    "summary_te": "మూలం: NDTV",
-    "summary_en": "Source: NDTV",
-    "examQ": "[ఆర్థికం] ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది?",
-    "examA": "బ్యాంకుల రుణ వ్యయం పెరిగి గృహ, వాహన రుణాల వడ్డీ రేట్లు మరియు EMIలు పెరుగుతాయి — సందర్భం: ద్రవ్యోల్బణం ఆందోళనల మధ్య RBI రెపో రేటును 50 బేసిస్ పాయింట్లు పెంచింది. EMIలు పెరగవచ్చు (మూలం: NDTV)",
-    "examQEn": "[Economy] How does an RBI repo rate hike to curb inflation affect commercial bank lending rates?",
-    "examAEn": "Borrowing costs rise for banks, pushing up loan interest rates and EMIs — Context: RBI Raises Repo Rate By 50 Basis Points Amid Inflation Concerns. EMIs May Rise (Source: NDTV)",
-    "date": "2026-12-28",
-    "category": "ఆర్థికం",
-    "source": "NDTV",
-    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOY2JYd2M4WllSMlQwV2dTZTVjSTZDTEtpQ1g1NDRPOGR2bXlRN2RZSVB0SlhtdGlJZ1kzZURrNVE1dHdBSndlV0xuSVZzdDhjRUp0Q2pVQnhMU0FEc25Dd1ZZSktIakwwZk00S0c3dlp3U2wtRGgtUlZ4cDEtNjFnR0ZmaUExaVZHM0pNVVo2NV80WkEzaWlmU2dpLXQwMFA0eGMzOEpOUURoOGljWG5JeUhtXzhpNC1Bd3otXzJaWmhxb2lPSmI2T3F1c05Wd2dRc1g0ZTNwQXJmX1BiM193bXhTcDBqWWlKUlBnRFBCTEVMaVUtT1dsOThiNU1LanhsWnBxa1FlMk56aExrN0IzVEtpSjFCSDFKYmVz0gGjAkFVX3lxTFBRbWxYV2FadUVDQ2xpWmdVZWVTeGFhVzdOai1ESFNnaHlsZWVxVjR3TVZHU190NXFrM3JNWWxkbmwzeHpSallWMmRnNXR1aVdlYUlhWnFFQVJ4ZWZTM29QUURtdHFDRFc4QmxOTHBDYTg2MVk5ek5wdjlfU0s2bWw4T2VEdTNtSndfX3pmb29IUWwxdHNQd25lQTMzQXpjbXRQNnpBWnVLeDNZQ3lNZS11c1BoQjMxNzBtX0txUUxfYzlRYzl0NTJqNzQwMjZhR09sMm10MG44NHVySlFDOTFWbGp6OG9PX3FKQkhzSUhlNWZmeTNQdzRFUUtOYXpHeV9nU2dnaEQ1eDd2LTNzQW1mMTdIS3lXMlpuSXBKUG5QUEwzMA?oc=5"
-  },
-  {
-    "title_te": "ఆహార ద్రవ్యోల్బణం ఆందోళనలను RBI బులెటిన్ ఫ్లాగ్ చేయడంతో గృహ, కార్ లోన్ EMIలు మరింత పెరగవచ్చు",
-    "title_en": "Home, Car Loan EMIs May Rise Further As RBI Bulletin Flags Food Inflation Concerns",
-    "summary_te": "మూలం: ETV Bharat",
-    "summary_en": "Source: ETV Bharat",
-    "examQ": "[ఆర్థికం] ETV Bharat కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "ఆహార ద్రవ్యోల్బణం ఆందోళనలను RBI బులెటిన్ ఫ్లాగ్ చేయడంతో గృహ, కార్ లోన్ EMIలు మరింత పెరగవచ్చు (మూలం: ETV Bharat)",
-    "examQEn": "[Economy] What key development was reported by ETV Bharat?",
-    "examAEn": "Home, Car Loan EMIs May Rise Further As RBI Bulletin Flags Food Inflation Concerns (Source: ETV Bharat)",
-    "date": "2026-12-28",
-    "category": "ఆర్థికం",
-    "source": "ETV Bharat",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLWFuaGVQZ0hIY2ZQbDlZRjNJWXlveHAzckJHLUY5Z09IQmtHc3pLWUJfOElvQ2tsdXhpRURwZEplOXRQUFY3bGgwRGplVmZNMWE3bGMxdnJUYWJuVE5uNDJJYWxrSEVMTVRKaW16bWNaLUxOcEJMMXl2R3ctMUR5d2Ezbl9Pd19UYUw1ZnlUcGplNUZOdEdfMTlfWWRyeXdXbFhRRkpjX09IQVJsbWJ4di1iVnhxc2UwZ2p4ZlJDaUkzTkJzdm9vTmlUbkR5WDjSAdQBQVVfeXFMTzF0cWdqM3dhaFlQSmhkUFlQLVlsYzBKeUJ3bmM3VGFLWS0tamdLakJXSEN3ajEzWnZpc21LSkVEdy1PMzhzWHNicnRaUUQ0S2t3OGNOdzJGWU1qQVdheWhGZWxoX0ZRRzh6UUVpT0hXY2p0VW5sR3NiRkxnczlGYzFQb25wT1BZVDZWSExTUGRTN1drM1RfWlRxYkl6ZTUzM0NyMVZGTklUYldrdWJYWmFEU1R2SkVDYWxwVFEzbkE3bTVKR2hDVXpMUEtWR3A5djlaRTE?oc=5"
-  },
-  {
     "title_te": "మిషన్ శక్తి: భారతదేశం యొక్క 'అంతరిక్ష క్షిపణి' సాంకేతికతను హైదరాబాద్‌లోని DRDO అభివృద్ధి చేసింది",
     "title_en": "Mission Shakti: India's 'space missile' technology was developed by DRDO in Hyderabad",
     "summary_te": "మూలం: The News Minute",
@@ -126,20 +84,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPakRJUW5pNC12ZUtMSTB5bUw3MGhmZkZ3QV92OFQxQ2g5XzBJTkJDOFJQcjhReGVSN3dOanl5N2tkaFRDRVhkLWZUR0I0dHJzNDZBNkFqLWVnWFF1T3V5ZUFoOThrb0xyY3lNLTdaTDNKVGRta0Rzb055TzVhM3J5RUpSb1ZnV1dhYVB2RmJ2aDU5N0ZSdFFaSWhlM1hqUHJ6QmJZcEh2RTM2YTJkVjJEYXpoN3pBWTB2UDc1UDFn?oc=5"
   },
   {
-    "title_te": "స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు",
-    "title_en": "CS should appear in person: High Court",
-    "summary_te": "మూలం: Disha daily",
-    "summary_en": "Source: Disha daily",
-    "examQ": "[తెలంగాణ] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 — సందర్భం: స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు (మూలం: Disha daily)",
-    "examQEn": "[Telangana] Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 — Context: CS should appear in person: High Court (Source: Disha daily)",
-    "date": "2026-12-28",
-    "category": "తెలంగాణ",
-    "source": "Disha daily",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZmYxaEhBNGNEX3dPWGlZNFlEeWhBRWYyQ25BenJmUVRvS2Q1dlJSOVJvNHlVT1JPRGFPOC1YWF8yUHgwdjVTcGw1aXZuZF9nUXl4QkRiMzI3SExuZUd4d0Jrc2ZWY2tYLUptZjdFSlNRNnhKRmZlTktfUVQ3TmxMaExvUjVLbUlkeUxVMGMzTVhRMXZCX2FnV0ZGeW1PVnVubXlMNjV1ZTFEeHpob1k2eldB?oc=5"
-  },
-  {
     "title_te": "సుప్రీం కోర్ట్ లేదా 'ఒక విధమైన పెరిపెటిక్ కోర్టు'?",
     "title_en": "Supreme Court or ‘a sort of peripatetic court’?",
     "summary_te": "మూలం: Supreme Court Observer",
@@ -152,20 +96,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "రాజ్యాంగం & పాలన",
     "source": "Supreme Court Observer",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdERWLWhhLUt6MmRLaFVWMERvUVhzY1JubHk2WGpZMVNWZlFHSnUyTDhZalg2U1pRQjdCd2U5YXY1T0V0aF9HT1JSWVA3UWJmMDA0Uk8weW9jV0NXdXpuVWFwQlJFVC01bWRJYjFIbGFnbjFmOXNMTV9JaG84MTMzal83RWhBZw?oc=5"
-  },
-  {
-    "title_te": "సుప్రీంకోర్టు ఐదుగురు న్యాయమూర్తుల బెంచ్ జనవరి 2027లో CEC చట్టం సవాలును వినడానికి; జస్టిస్‌పై పిటిషన్‌ తిరస్కరణ...",
-    "title_en": "Supreme Court Five-Judge Bench To Hear CEC Act Challenge In January 2027; Refuses Plea Over Justice SC...",
-    "summary_te": "మూలం: LawBeat",
-    "summary_en": "Source: LawBeat",
-    "examQ": "[రాజ్యాంగం & పాలన] ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
-    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 — సందర్భం: సుప్రీంకోర్టు ఐదుగురు న్యాయమూర్తుల బెంచ్ జనవరి 2027లో CEC చట్టం సవాలును వినడానికి; జస్టిస్‌పై పిటిషన్‌ తిరస్కరణ... (మూలం: LawBeat)",
-    "examQEn": "[Polity & Governance] Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
-    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 — Context: Supreme Court Five-Judge Bench To Hear CEC Act Challenge In January 2027; Refuses Plea Over Justice SC... (Source: LawBeat)",
-    "date": "2026-12-28",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "LawBeat",
-    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVmN1eW43V3pwbVlnU0REQ0Jmb19ROGl0ZDNNQUFsVm9jTFp6cUcxeTZlckhiN1k3T29FT21oLW53MUVBeDNXOE1nVGV2NFo0VWdfT1pza2RFc0N5eDJUT0hWZkhUVWpaWVB6YkN0czROQlowZHBjZ2VobjJpdE42TkY2THByTWZaX28zczFFYmd6QUhqdXBQY243cV9yYmVjN2VXaEVoVm96QkJsRzIwVWstZ1lJaThrYm1vdng1RnFvcjJJTUpvVzY2dUNmZzFWODRRQ0x2cTM4SnNRMEVBRHJWeWNDQVY1UzFHMGhFQ01WUVhURnpkS1NYX0p3RFBLSG84TnpfUWvSAY4CQVVfeXFMTk5rUW1mSXNwS0FrVzZGRDJ5N3YtRW9hSWtCclROcTZYM1kzalU1b2VvajBfOU5EN2F3TWNXT21sS2I3VUdsQ3o3akU1c1dJV2hDdzlzZkhlRGFjSEliRjQ5emppMVZCb0RHVGhldXJ6eEpCUTNnMlRwRmJvWW01YWt3ajQzeW5PbkYyTHF5MS1BUVR4QzJvNV9VdnZIcUpqcnd1RW1ZYTFaZTBXdk5MdzlhN3NNRWZ4bkJkTkJUQUFhZi1mR0NEaU8zczV1cDlhNkdPaVJyRTNnQllzcTJqRlU4N0FTZXM1ZFRIM3ZPREMxbHpNbTlEY1pidzVvdjQ0Wm5PQV8yQ2xGbzhEZUhn?oc=5"
   },
   {
     "title_te": "42వ సవరణలో 'సెక్యులర్' & 'సోషలిస్ట్'ని చొప్పించడంపై తాజా సవాలును సుప్రీంకోర్టు కొట్టివేసింది...",
@@ -462,20 +392,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMGI0YngzSmRPb18zazZpSl9LVExEQmE3XzNQckZoTHRvbXgwaG1Vb2NlUzB3azlMemhIVkRsMERwZmRkbUpPZnZyRHRESDZud2FRTmM4VGdRRE41dlY3TXUxczY1UkpZNFFNdnZGVW0xQXdlNjBuQ1RrbDVsWURybVF3V2JaeFcwSmpudmhzTmtCdFFRUHRuaFQ2UUZTN1FyWFdlaFRONC1LRUppM05SU0l4TVQweExt0gGuAUFVX3lxTE8wczR2bVFRcnQ3X0g4anFmN0M0MnhLaEhhZzBHRllhdkVkNU5CeVN0VmhrNnBuSnRLd202cW5OVHJtUm9CTVRKRU45bmtxdktkcDl3Tm5WbEZYX0VBQ3VLV0NUcURpN0Q0VVcxYUJMN1FIYXI5MWp3Z0FIVjRzSkxadk1XX2dBZjFwZXd6dWo2NHBKZGVDeWc5R0lPNGlHREJ5ZVhiZ0RZbzFHZ2c5Zw?oc=5"
   },
   {
-    "title_te": "ఏపీ అసెంబ్లీ తీర్మానం రాజ్యాంగబద్ధమే: హైకోర్టు న్యాయవాది ఉమేష్ చంద్ర",
-    "title_en": "AP Assembly Resolution Constitutional: High Court Advocate Umesh Chandra",
-    "summary_te": "మూలం: Andhrajyothy",
-    "summary_en": "Source: Andhrajyothy",
-    "examQ": "[ఆంధ్రప్రదేశ్] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 — సందర్భం: ఏపీ అసెంబ్లీ తీర్మానం రాజ్యాంగబద్ధమే: హైకోర్టు న్యాయవాది ఉమేష్ చంద్ర (మూలం: Andhrajyothy)",
-    "examQEn": "[Andhra Pradesh] Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 — Context: AP Assembly Resolution Constitutional: High Court Advocate Umesh Chandra (Source: Andhrajyothy)",
-    "date": "2026-12-28",
-    "category": "ఆంధ్రప్రదేశ్",
-    "source": "Andhrajyothy",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbjJDczZpdi16S3dMVmF3WFV5SnNURnJkN0xhZXlzRE1ad19sLUE0cGV3NkhyRWtoVnB4VVVVcHVpd05ndFBZRmxrX3dtZW1zRzBUS2k0bnRBRW5Nc09IekVmSjNBeTV6dTRCOHRRRFBaekdGTW5MQW5uU2U4UktacU1LTWY2dm5icWNKdmNZVG1adE1KWFFncHJ1c0ppVHdVb0RXLTFaNFE2QlVZZGx0Ykk0WEhrQTFrdk8tYzJiNDExNUNmdng3ZzE0RGdLeXFSV0Y4aHFqZ3hwaUk?oc=5"
-  },
-  {
     "title_te": "దశాబ్ద కాలంగా, CEC నియామకాలపై సుప్రీంకోర్టు రెండవ రాజ్యాంగ ధర్మాసనాన్ని ఏర్పాటు చేసింది",
     "title_en": "Over a decade on, Supreme Court constitutes second Constitution Bench on CEC appointments",
     "summary_te": "మూలం: The Hindu",
@@ -488,20 +404,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "రాజ్యాంగం & పాలన",
     "source": "The Hindu",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQY2NkeHVzREVreHhKQ0R2UWZHUmRKcnB0ZWhNQlVOZVMyRjlibzFQQk5naGpTQUE2ZjBPd0Fwc0pLenRkU012a0NvVDVTdzY2NVBHUkNKNm1GQi1XTGI0eVAzS0lKb21pYng2Zkg5bS00am1RVlI0dkpQMXlveU1KRzhIME9wSHVNRUN3MVc0YUlDWnN0TDBmYkluOGtYaWo1RHFLX01obE9VeGRoU1pLQkNJbnlxQjVaLXBTOU1OZXNuSkk5S0sxSVUtanVkVzhJUFEzbHc0MUNKc3FrLWdEMVpoV0JuZUZIQ1VxV0VDX1FvMG_SAfoBQVVfeXFMTVFkNl9PMGxwT2JnZE4yVTQwNElRcDVWTjFHS0JfQW5HSUZmWW1HVmxGVUIzU2U3alBWZkk4Wm1jb1AwRU40dzJ0Y2pWNWxpQUM2bUk2eTJtbXlIS1ZZcDZ5Mi1mN1YzQnp4UF9SX0dzRVlxTUZWbFFGb0JXTGRONTVGc3hBR2dpMmh6UTZUR2JJcUs3NWphejZnQng2QTYtU29JbURTVUk1NXR3bWY5VFEwOHJnRGhRWTFBa1l3WUtnRi1RdDNUblU4YWJjN1h1Y3I2WFVOVU56NmJaSHZkN05WMTZobHUwOWRYckJHdFhTOXhoNHNDRFR0UQ?oc=5"
-  },
-  {
-    "title_te": "ECI నియామకాల చట్టం, 2023 | జస్టిస్ ఎస్‌సి శర్మ ఆరోపించిన విరుద్ధ ప్రయోజనాలపై రీకాల్ అభ్యర్ధనలను రాజ్యాంగ ధర్మాసనం తిరస్కరించింది",
-    "title_en": "ECI Appointments Act, 2023 | Constitution Bench rejects recall pleas over Justice S.C. Sharma’s alleged conflict of interest",
-    "summary_te": "మూలం: Supreme Court Observer",
-    "summary_en": "Source: Supreme Court Observer",
-    "examQ": "[రాజ్యాంగం & పాలన] రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి?",
-    "examA": "కనీసం 5 మంది న్యాయమూర్తులు (ఆర్టికల్ 145(3)) — సందర్భం: ECI నియామకాల చట్టం, 2023 | జస్టిస్ ఎస్‌సి శర్మ ఆరోపించిన విరుద్ధ ప్రయోజనాలపై రీకాల్ అభ్యర్ధనలను రాజ్యాంగ ధర్మాసనం తిరస్కరించింది (మూలం: Supreme Court Observer)",
-    "examQEn": "[Polity & Governance] What is the minimum number of judges required on a Supreme Court Constitution Bench?",
-    "examAEn": "At least 5 judges (under Article 145(3) of the Constitution) — Context: ECI Appointments Act, 2023 | Constitution Bench rejects recall pleas over Justice S.C. Sharma’s alleged conflict of interest (Source: Supreme Court Observer)",
-    "date": "2026-12-28",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "Supreme Court Observer",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNWh4N0p5ZF9vSHZMaFpKOHRGbDhJaUYxdHltVmtpUjdUcjZVVjJqWG9oUXhkQUlJRERqZ0tLalByU01qTGNsaTV4a0JjODlBMlluMXZUdHQ5VHpzRnhzcjlRWERmcndkdlF3RWRhZThEblFzVzlZMy1MM2tXM2lnckMwRUxVQ3ZTYjFqVHBFcG5vYVVpS25JbFhqN0J3Yk1zNWVGZkc0SjREV2VvVldiMlNNeExiQUN6ek94SnVxYzJTSTg1czJOS1djbzJFakFQUktpZUI2aW5iMEFvYkRacnVIU2NKM2dpckE?oc=5"
   },
   {
     "title_te": "ఎన్నికల కమిషనర్ల నియామక చట్టం చెల్లుబాటును పరిశీలించడానికి ఎస్సీ ఐదుగురు న్యాయమూర్తుల బెంచ్‌ను ఏర్పాటు చేసింది",
@@ -812,20 +714,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa3BRMXFsQ2lSb2F3Z1pySlhVZUJ3MjBMVlFQT0ZhemN5S000YlBtd1ZfQ3lPbmFCX2NQcHlRcjdfLThhZjNwQmlQVThRdFhMazNPS01GLTQyTTlGTFo2S3ZKZl9CeDZuNHg1VHV4TTVkckdDUFF1MXdvZEFEZ3h0X2ZSMHNyc2xQOVVCWkhVOF9xN3djUVJnaTh5TGZGZlg3cWxoSHk1OFhpZFZUNHpuY3ZmTnJlNXNmbHdZ?oc=5"
   },
   {
-    "title_te": "మియామిలో జరిగే 21వ G20 సమ్మిట్‌కు హాజరుకానున్న ప్రధాని మోదీ; వృద్ధి, శక్తి మరియు ఆవిష్కరణలపై భారతదేశ ప్రాధాన్యతలను హైలైట్ చేయండి",
-    "title_en": "PM Modi to attend 21st G20 Summit in Miami; highlight India’s priorities on growth, energy and innovation",
-    "summary_te": "మూలం: News On AIR",
-    "summary_en": "Source: News On AIR",
-    "examQ": "[అంతర్జాతీయం] అంతర్జాతీయ ఆర్థిక సహకారానికి సంబంధించిన G20 కూటమిలో యూరోపియన్ యూనియన్‌తో పాటు ఏ ప్రాంతీయ కూటమి సభ్యత్వం పొందింది?",
-    "examA": "ఆఫ్రికన్ యూనియన్ (AU) — సందర్భం: మియామిలో జరిగే 21వ G20 సమ్మిట్‌కు హాజరుకానున్న ప్రధాని మోదీ; వృద్ధి, శక్తి మరియు ఆవిష్కరణలపై భారతదేశ ప్రాధాన్యతలను హైలైట్ చేయండి (మూలం: News On AIR)",
-    "examQEn": "[International] Alongside the European Union, which regional bloc is a permanent member of the G20?",
-    "examAEn": "African Union (AU) — Context: PM Modi to attend 21st G20 Summit in Miami; highlight India’s priorities on growth, energy and innovation (Source: News On AIR)",
-    "date": "2026-12-28",
-    "category": "అంతర్జాతీయం",
-    "source": "News On AIR",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTEtGWDF1b09SVXg1MWZIUEpOU2hnR3R1YkRUd2ZXZU1hNmt6M0JKWloyUVFQM0x2ZWlwZmhrbFp3RkI0OWFZekstUVlyNHpIYWVtRFZ2aGE0dXIyZmZZMnJLNi1lYmMxR3RtSFhDd0V2eWhTd1JXLUg0WERNY2x2R0JTdlFTU0JMcDRZR3plNU42N2M4TmFZUlpYTE00S3JaS1lWUk5lcFVmc3VzSVZNeVdIdld0WFdjY0I1eUVXd19SWG1VZ2Nj?oc=5"
-  },
-  {
     "title_te": "AP Deepam 2.0 Scheme : మహిళలకు మరో గుడ్ న్యూస్.. దీపం 2.0 పథకం మూడో ఉచిత గ్యాస్ సిలిండర్ బుకింగ్ షురూ!",
     "title_en": "AP Deepam 2.0 Scheme : Another good news for women.. Deepam 2.0 scheme third free gas cylinder booking Shuru!",
     "summary_te": "మూలం: 10TV Telugu",
@@ -852,20 +740,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆంధ్రప్రదేశ్",
     "source": "NewsMeter Telugu",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZERhbFZuS29DZEhPekxQRmRub0NaU19VTWM0d0Z0TENGOXJqNFVXek9SY1NDQkdCaVBSWGxVVDlubUpSbVFmWlRfLUE5UVhLNzVPcWZHOGEwby11S0hvbGdsNlZUaDZpcUxxMHNYUmc2eWd2TlNSNjlxMjlKOVUwLWNib0pxVVpDbDZZUzJCNEpKTHQ0NG10ZmFsTFNyTUVaMXJPZGctSzRUTlZlQnItVW5rZzBKVW5PbGtSeU15Q3BEcnl6Y0Q4ZWVQRnBQYUJ3UVlWSUp4bnM5SzhGUlBCU2NEUQ?oc=5"
-  },
-  {
-    "title_te": "'పాత లావాదేవీలకు షెడ్యూల్ ప్రాంత భూ బదిలీ నిబంధనలు వర్తించవు' : హైకోర్టు",
-    "title_en": "'Schedule area land transfer rules not applicable to old transactions' : High Court",
-    "summary_te": "మూలం: ETV Bharat",
-    "summary_en": "Source: ETV Bharat",
-    "examQ": "[ఆంధ్రప్రదేశ్] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 — సందర్భం: 'పాత లావాదేవీలకు షెడ్యూల్ ప్రాంత భూ బదిలీ నిబంధనలు వర్తించవు' : హైకోర్టు (మూలం: ETV Bharat)",
-    "examQEn": "[Andhra Pradesh] Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 — Context: 'Schedule area land transfer rules not applicable to old transactions' : High Court (Source: ETV Bharat)",
-    "date": "2026-12-28",
-    "category": "ఆంధ్రప్రదేశ్",
-    "source": "ETV Bharat",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYnJiMGZNRXBaZUlheGs5b0l0UU95VHNYRnB4QVkzdGxjYzJPNWZVamNLdWZad1ltRlYwUmNyX0xqdHRBNDlRT2tReFNSajl2M1g5VUhPODBFSGcxRW5ST3lvTWJoY0N6ZFFJal9pWVlIM1pUVGJ1ZGlPbmt2YTR4ZFVqYjFWa2lIeVRQbUVxa1BGMGlULXlVdnJTSUJFVUlVNGdZMENHT0hHVURBNnh6ekZDc2duSUNwVlBnYTRKOTY2bXVKbF95ajBwR2NqZ0VwZWfSAdcBQVVfeXFMUGxWZkEyQkxRamIxTjdpZTdfRUY2RUs0bmM4LUkyeHY2Umx0LWZFeGhhemw1YzRaRF8xa2RDUU11SFRoSUVsekVSRE4yQnA4N20wUGFsSk56aEZVUWE5dWtuQTVKd1QzYk11dlFCU3YyeW84MlZqZzBYTUVzWm1LMENHY2dTcWpqaHlXd3ViVWxQOTAtVktEMjJNSHJrNE5NOHZEd1VfRnZZeThadXdqWnpfV050VjM0RVJSdjV4TWVYNVJiXzBKSG9YUVlWeXJNeXNfNGQwek0?oc=5"
   },
   {
     "title_te": "Lisa Gill Tirupati Visit | ఏపీ హైకోర్టు ప్రధాన న్యాయమూర్తి జస్టిస్‌ లిసా గిల్‌కు ఘన స్వాగతం",
@@ -1302,20 +1176,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lYmlQeENZWE0zRTFMcGoyaVY1Rkl4T1BWYWE2dG1ST3NKQUdaWjF0dUctU3o5WkhiWE94eUR3aWs2X3FTdW9wYTMtS2g1WGNMT1l1Z3dEaW1SMzduZ0R2cGlKekdjcWVv?oc=5"
   },
   {
-    "title_te": "AP High Court: అమరావతి వలస కార్మికుల పిల్లలకు గుడ్‌న్యూస్.. హైకోర్టు కీలక ఆదేశాలు",
-    "title_en": "AP High Court: Good news for the children of migrant workers in Amaravati.. Important orders of the High Court",
-    "summary_te": "మూలం: NTV Telugu",
-    "summary_en": "Source: NTV Telugu",
-    "examQ": "[ఆంధ్రప్రదేశ్] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 — సందర్భం: AP High Court: అమరావతి వలస కార్మికుల పిల్లలకు గుడ్‌న్యూస్.. హైకోర్టు కీలక ఆదేశాలు (మూలం: NTV Telugu)",
-    "examQEn": "[Andhra Pradesh] Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 — Context: AP High Court: Good news for the children of migrant workers in Amaravati.. Important orders of the High Court (Source: NTV Telugu)",
-    "date": "2026-12-28",
-    "category": "ఆంధ్రప్రదేశ్",
-    "source": "NTV Telugu",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMUJIMnhaRTRyR2M5VGlVZFkyc2UwTWlGMkhQMjNHNGhnSHcxTW4yMVhmYlYtYjJyYVloNXpVNGNpRmlQb2pKeWZrRnU0SnhKdVh4ZGFZdWdCaWlwVV94bnpjVFU2ekowQWI1WXVnRUVUcTBDdDlBSUlLUXZneDVPMWNHWWJ6MEVRZVZRakgxRzhRRlNnRUFNQ2pnTW8yR19HdjRlVHRjcWEtUWVIQ19RY3NXWUlDUFpIZDBUdXhwR2oxQVp3V0lzb0tEWTYzbUlkM1lwYmtUdmM4aGw0ZDEyUUh30gHnAUFVX3lxTE5SWTF3WGlGRk1qVVVSVGZ1SGdfU2o0MFlBNndTMU85aUpsVDlxSGhud19KUUFNZzF5b2xPNE5iTkNrWkFLN3g0aWxVaFFoSElsaEhzcWdWNTQ0ZXlVRTg3bWRPX2pDZF9EQWtjb1AzYlJyeFlrTXZhYWw0VDluNXFqbUFaemtCVEV3aWpuWTFKbWhzV0trM0lidzlJb0NJMWY1ZXVuY0EyQmFuay1MNVgzVWRDVUwtSUNQSkdJLWJ0OEp3dE56X09LWU15MHNWXzk0TlVUenF1Y2JLdHZXT2VyZXhGdjVCaw?oc=5"
-  },
-  {
     "title_te": "జీఎస్టీ చట్టాన్ని వాణిజ్య శాఖ అధికారులు ఉల్లంఘిచవద్దు: ఏపీ హైకోర్టు",
     "title_en": "Commerce Department officials should not violate GST Act: AP High Court",
     "summary_te": "మూలం: ETV Bharat",
@@ -1330,20 +1190,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb2g1SVUxVEpfQ2ZwTDJoUkRMU2NEdGVkRFNHZXlfaHhidDNFcEh3cVg1SVVUcUd1bkxodXlyaEhreDdRNFhTdzdFT1M4T3R6TUxoRXBnMUtoVlNLUVFTVTd2VDNFdVV3QzF2NEd3aEROSWloMjF0ekFSTE95WmJoWDBxdms5MVNJUWNQTkt6QVFBUk9lTzliTzdUNGJSaFhJTmVQcjZkY3BQdXd6Zmd5ZDdEa20zX3BTOHpNQzhGMy3SAcYBQVVfeXFMTmZCbllpbWZweFIwZmhIZm5HSU5TWGQ4ZGROT1VhVERQMloyS2h0SVU1VnctUm9NVWhzdFcyeTdBSUpRY0JBdkIzcVEzTTZYRUpIUURzLTMyLVZfY1JPeFZJeFZWVHREUUtKNnNHeHJiX2phQ1VaeXpodU1XZnp6UTlKQWFGMlJYamt4M2ltcDVkTExWNEVTSnA2TmFMWGdZZ1RRS1lBRHFmbktDNUNKX2NjNHJwNTM5a3NaY0g3MllkSEdLRUtR?oc=5"
   },
   {
-    "title_te": "కనకదుర్గమ్మను దర్శించుకున్న హైకోర్టు న్యాయమూర్తి",
-    "title_en": "High Court Judge visited Kanakadurgamma",
-    "summary_te": "మూలం: Andhraprabha Daily",
-    "summary_en": "Source: Andhraprabha Daily",
-    "examQ": "[ఆంధ్రప్రదేశ్] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 — సందర్భం: కనకదుర్గమ్మను దర్శించుకున్న హైకోర్టు న్యాయమూర్తి (మూలం: Andhraprabha Daily)",
-    "examQEn": "[Andhra Pradesh] Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 — Context: High Court Judge visited Kanakadurgamma (Source: Andhraprabha Daily)",
-    "date": "2026-12-28",
-    "category": "ఆంధ్రప్రదేశ్",
-    "source": "Andhraprabha Daily",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSHdTMXZvSmkwb1Y5R0I5cXNwQ2J0MWZKWHZBRTctWU1rbXcyZ2V1SGRBY1hCdERFTVh2UGpyampia0FKTHBHSjhFejVWM3FnWjdRdHB0X3BWUmdyX3MwcHVhMHhnbjRqZG1OLXJaWlpnU1lwVVVkRWdHMklVR19jV20zU2w0NTlzQUlTVndDaURTQWFj?oc=5"
-  },
-  {
     "title_te": "Renigunta: రేణిగుంట విమానాశ్రయానికి హైకోర్టు ప్రధాన న్యాయమూర్తి జస్టిస్ లిసా గిల్!",
     "title_en": "Renigunta: High Court Chief Justice Lisa Gill to Renigunta Airport!",
     "summary_te": "మూలం: HMTV",
@@ -1356,34 +1202,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆంధ్రప్రదేశ్",
     "source": "HMTV",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZzByT1M1MnpKR2xyLVkxYkJVUldqb24wX2ZOOVZxekRMRE94eWxJR0FSeGNSamZza2hCelJSTXFaVTEyRmg0RG04SU9QM3ZVMkVvVmo4ZXpjREQzT0xCUDg4bmtXc256cUlUc1B3S0NZa2dFa3hyUER1TDJ1Nm9YVG5WMjJGSk5zX0tvNHAtY25pbDBMUjF4WThmdGNqZzJJNEZ1NERJQ1pWYTRCdEdTeElGU0ppWEnSAbwBQVVfeXFMT3ZLLWVCRzdkaERoWnYzbXpJTlhCLVNWekVGMFpGTUFPdUpZaDlIaHFWVmZTQl9uSUxDaU9vbWdqWmdPR25LZnFhRjlxTTh1Qi1rRzJNN2pqZGR2d2NTcnJiNEl6dFQ3SkZJRE1LYkFaQi1RX3pvZlRPQTBBUGFuajViSVBOdmYwbzZzdGtGNzVrNkpoN2k3alVraF81TjBKSzcxVk9sNjVmM3M3clRjc2RNdzJyX3ladkY5Mko?oc=5"
-  },
-  {
-    "title_te": "సద్గురు హెల్త్‌కేర్‌కు తెలంగాణ హైకోర్టులో ఎదురుదెబ్బ",
-    "title_en": "Sadguru Healthcare gets a setback in Telangana High Court",
-    "summary_te": "మూలం: Andhrajyothy",
-    "summary_en": "Source: Andhrajyothy",
-    "examQ": "[తెలంగాణ] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 — సందర్భం: సద్గురు హెల్త్‌కేర్‌కు తెలంగాణ హైకోర్టులో ఎదురుదెబ్బ (మూలం: Andhrajyothy)",
-    "examQEn": "[Telangana] Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 — Context: Sadguru Healthcare gets a setback in Telangana High Court (Source: Andhrajyothy)",
-    "date": "2026-12-28",
-    "category": "తెలంగాణ",
-    "source": "Andhrajyothy",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT3pGVHFGbmUwTTM4RE1OMk5yZGdTRWZXbWtqdFRDdjd6TG11TDZIN2Zob3MyN2ROSjZTV3lEdjEwUElGc3Y2STR1TUJpbjE3SEVBSHA3WTB1SU8yTUR3V3B2QVdGYWdRMTBBWERFRGFTOHJYQXNhVnFIdFFRZkJSWWtYRHZWUk8wbC1lTEdWU2UzYnpXd2J0cFZEcWcyNFJNMkppWWRZYkJSY09pWjdtZUFSZ1BTbk9hTHZueUh4WEdtcmotSklEMUZROUlvdTM5U0JaWEh2dzdNUHNN?oc=5"
-  },
-  {
-    "title_te": "ప్రైవేటు స్కూళ్లలో పేద విద్యార్థులకు 25 శాతం ఫ్రీ సీట్లు.. తెలంగాణ ప్రభుత్వానికి హైకోర్టు కీలక ఆదేశాలు",
-    "title_en": "25 percent free seats for poor students in private schools. High Court orders Telangana government",
-    "summary_te": "మూలం: Samayam Telugu",
-    "summary_en": "Source: Samayam Telugu",
-    "examQ": "[తెలంగాణ] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 — సందర్భం: ప్రైవేటు స్కూళ్లలో పేద విద్యార్థులకు 25 శాతం ఫ్రీ సీట్లు.. తెలంగాణ ప్రభుత్వానికి హైకోర్టు కీలక ఆదేశాలు (మూలం: Samayam Telugu)",
-    "examQEn": "[Telangana] Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 — Context: 25 percent free seats for poor students in private schools. High Court orders Telangana government (Source: Samayam Telugu)",
-    "date": "2026-12-28",
-    "category": "తెలంగాణ",
-    "source": "Samayam Telugu",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNFVJcm5Ka1BfU0xKY2QwUkR1VWVCcHBmdG9LQURadjhiYm90enI1MWphbTNiTWZ5V2RlRWVOaXByakZuYkgxV2NtOENIZFhMQXJXSHV5c185VjZUYk53M1hfQkFyNjI1M0xMRHdWZXEydUdhRDZJQlpZX2lSMXVEZEFuNGVPR0pKbTRuSWtPSWxuanh2ZHNKMUdkdzl5bmJPckQ3akVYMU8zT1J3TDF4b0MxM3UzTVRRY0RXWWlqdGxPYjV6dFRRN2l2akY2NkpXMEw3enljYUNTUFRsMjBwQ9IB5gFBVV95cUxNSi1lZ1dycVV2OF8tS2t0UXpKMFp3M1M4amJNM3ZoSU9fU0d4NDhaSFNadlFHWEZaU1Z4M1VVVE95alZZNVdpRDJiM09iR001TzAzQkhDQ0JfU0FsdWlsT2EwWmhpbHZYLTVTZUlxclJqTjdKTTQybUlGRWF3ZWgwRXJRRkh0ejIweEpkZWtVUjZqNG1fMEhVVUY5UFFuQVE0UDBLSWd1QWNQNGNiQUZSa1dwaUlqTVlOa0h2LVZUbENJeXJfOFk4cUNUcjNrMlZETzJ2dGhmeVlLY3lYNXNNUU9ZTzR0QQ?oc=5"
   },
   {
     "title_te": "ఆ తెలంగాణ ప్రాజెక్టులను ఆమోదించకండి",
@@ -2000,20 +1818,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "తెలంగాణ",
     "source": "Eenadu",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tcVc1bmg2OTViVTZTRU14MS05dWtTcm9NeXJqSVpPU3J1WWpXM1lVOHZPVFBfVnhaZDd3OVpCY0JoQS1xMDhSVm01aldQSENjenBQQTdiQVVlMmE4eTNuZTlqOEctRGRaNzV3amVlZlZvSVBGVGfSAXZBVV95cUxPbXFXNW5oNjk1YlU2U0VNeDEtOXVrU3JvTXlyaklaT1NydVlqVzNZVTh2T1RQX1Z4WmQ3dzlaQmNCaEEtcTA4UlZtNWpXUEhDY3pwUEE3YkFVZTJhOHkzbmU5ajhHLURkWjc1d2plZWZWb0lQRlRn?oc=5"
-  },
-  {
-    "title_te": "'ఆలయానికి దానంగా ఇచ్చిన ఆస్తిపై వారసులకు హక్కుండదు'.. తెలంగాణ హైకోర్టు కీలక తీర్పు",
-    "title_en": "'Heirs have no right over the property donated to the temple'... Telangana High Court's key verdict",
-    "summary_te": "మూలం: NewsMeter Telugu",
-    "summary_en": "Source: NewsMeter Telugu",
-    "examQ": "[తెలంగాణ] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 — సందర్భం: 'ఆలయానికి దానంగా ఇచ్చిన ఆస్తిపై వారసులకు హక్కుండదు'.. తెలంగాణ హైకోర్టు కీలక తీర్పు (మూలం: NewsMeter Telugu)",
-    "examQEn": "[Telangana] Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 — Context: 'Heirs have no right over the property donated to the temple'... Telangana High Court's key verdict (Source: NewsMeter Telugu)",
-    "date": "2026-12-28",
-    "category": "తెలంగాణ",
-    "source": "NewsMeter Telugu",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV0pyXzA5R3dCUzNTaTR5NUpXZlg1T3ZpSVdnQlZ2ZHpFU2diOG5JMnBDMURlOENoY3ljRjRndHhrZXpKQ2NJY0NjMVc5LUdfZ2lTV3hjVUVSZWFUM2ZybFhSWWoybjR4b01FWDZJQl9DcDVKeTBULTFmOHdzaU1PelY2M3pTc3E3MWMtaGhzNEJFeThZUE9aeXpxcGNwVlRWZHp2a3czeEwyTzJVT0pqMHFvSGNwc3VCZUU2TC1KS2NIQQ?oc=5"
   },
   {
     "id": 20261228001,

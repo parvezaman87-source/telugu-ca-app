@@ -11,6 +11,7 @@ FEED_FILE = Path(r"C:\Users\Aman\OneDrive\Desktop\telugu-ca-app\daily-feed.js")
 TE_RE = re.compile(r"[\u0C00-\u0C7F]")
 
 STRICT_BLOCK = [
+    "ఎదురుదెబ్బ", "హాజరు కావాలి", "హాజరు", "హెల్త్‌కేర్", "హెల్త్ కేర్", "ఆస్పత్రి", "ఆసుపత్రి", "కంపెనీ", "నోటీసులు", "పిటిషన్", "వ్యాజ్యం", "కోర్టు ధిక్కరణ", "ధిక్కరణ", "setback", "summoned", "personal appearance", "contempt", "private", "hospital", "healthcare", "petitioner", "plea", "hc directs", "hc slams", "hc pulls up", "hc issues notice",
     "short film", "షార్ట్ ఫిలిం", "ఫిలిం",
     "husband", "fiance", "fiancé", "wedding", "భర్త", "పెళ్లి",
     "#", "rtv", "youtube", "shorts", "reels", "viral", "breaking", "exclusive",
@@ -38,7 +39,7 @@ STRICT_ALLOW = [
     "సెబీ", "జీడీపీ", "జీఎస్టీ", "ద్రవ్యోల్బణం", "రామ్సర్", "రామ్‌సర్",
     "పులుల అభయారణ్యం", "జాతీయ ఉద్యానవనం", "జీఐ ట్యాగ్", "యునెస్కో",
     "ఒలింపిక్స్", "ఆసియా క్రీడలు", "ప్రపంచకప్", "ఛాంపియన్", "టైటిల్", "పతకం",
-    "నోటిఫికేషన్", "భర్తీ", "పోస్టుల", "ప్రాజెక్టు", "జాతీయ రహదారి", "రైల్వే", "మెట్రో", "హైకోర్టు", "సాగునీటి", "tgpsc", "appsc", "dsc", "tet", "upsc", "ssc", "rrb",
+    "నోటిఫికేషన్", "భర్తీ", "పోస్టుల", "ప్రాజెక్టు", "జాతీయ రహదారి", "రైల్వే", "మెట్రో", "సాగునీటి", "tgpsc", "appsc", "dsc", "tet", "upsc", "ssc", "rrb",
     "scheme", "yojana", "bill passed", "act,", "act ", "amendment", "article ",
     "supreme court", "constitution bench", "ordinance", "committee", "commission",
     "index", "ranking", "nobel", "padma", "bharat ratna", "jnanpith", "sahitya akademi",
@@ -82,8 +83,8 @@ def gnews_rss(query: str, lang: str = "te") -> str:
     return urlunsplit(("https", "news." + "google.com", "/rss/search", urlencode(params), ""))
 
 RSS_FEEDS = [
-    {"source": "PIB", "category": "తెలంగాణ", "lang": "te", "url": gnews_rss("తెలంగాణ (పథకం OR నోటిఫికేషన్ OR ప్రాజెక్టు OR అవార్డు OR బడ్జెట్ OR హైకోర్టు OR TGPSC)", "te")},
-    {"source": "PIB", "category": "ఆంధ్రప్రదేశ్", "lang": "te", "url": gnews_rss("ఆంధ్రప్రదేశ్ (పథకం OR నోటిఫికేషన్ OR ప్రాజెక్టు OR అవార్డు OR బడ్జెట్ OR హైకోర్టు OR APPSC)", "te")},
+    {"source": "PIB", "category": "తెలంగాణ", "lang": "te", "url": gnews_rss("తెలంగాణ (పథకం OR నోటిఫికేషన్ OR ప్రాజెక్టు OR అవార్డు OR బడ్జెట్ OR TGPSC)", "te")},
+    {"source": "PIB", "category": "ఆంధ్రప్రదేశ్", "lang": "te", "url": gnews_rss("ఆంధ్రప్రదేశ్ (పథకం OR నోటిఫికేషన్ OR ప్రాజెక్టు OR అవార్డు OR బడ్జెట్ OR APPSC)", "te")},
     {"source": "PIB", "category": "జాతీయం", "lang": "en", "url": gnews_rss("site:pib.gov.in scheme OR bill OR commission OR NITI Aayog", "en")},
     {"source": "The Hindu", "category": "అంతర్జాతీయం", "lang": "en", "url": gnews_rss("India MoU OR treaty OR BRICS OR G20 summit", "en")},
     {"source": "PIB", "category": "సైన్స్ & టెక్", "lang": "en", "url": gnews_rss("ISRO satellite OR DRDO missile OR quantum mission India", "en")},
