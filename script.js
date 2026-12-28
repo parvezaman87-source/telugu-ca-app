@@ -304,7 +304,7 @@ function renderNews() {
     card.appendChild(p);
     card.appendChild(dt);
 
-    var qaQ = appLang === "en" ? (item.examQEn || item.examQ) : (item.examQ || item.examQEn);
+    var qaQ = (appLang === "en" ? (item.examQEn || item.examQ) : (item.examQ || item.examQEn) || "").replace(/^\s*\[[^\]]+\]\s*/, "").trim();
     var qaA = appLang === "en" ? (item.examAEn || item.examA) : (item.examA || item.examAEn);
     if (qaQ) {
       var qa = document.createElement("div");
