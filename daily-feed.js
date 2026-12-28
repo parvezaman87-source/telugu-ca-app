@@ -1,19 +1,5 @@
 window.LOCAL_DAILY_NEWS = [
   {
-    "title_te": "42వ సవరణలో 'సెక్యులర్' & 'సోషలిస్ట్'ని చొప్పించడంపై తాజా సవాలును సుప్రీంకోర్టు కొట్టివేసింది...",
-    "title_en": "Supreme Court Dismisses Fresh Challenge To 42nd Amendment Inserting 'Secular' & 'Socialist' In...",
-    "summary_te": "మూలం: PIB",
-    "summary_en": "Source: PIB",
-    "examQ": "[రాజ్యాంగం & పాలన] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: 42వ సవరణలో 'సెక్యులర్' & 'సోషలిస్ట్'ని చొప్పించడంపై తాజా సవాలును సుప్రీంకోర్టు కొట్టివేసింది...?",
-    "examA": "42వ సవరణలో 'సెక్యులర్' & 'సోషలిస్ట్'ని చొప్పించడంపై తాజా సవాలును సుప్రీంకోర్టు కొట్టివేసింది... (మూలం: PIB)",
-    "examQEn": "[రాజ్యాంగం & పాలన] Exam Bit — Identify the official fact: Supreme Court Dismisses Fresh Challenge To 42nd Amendment Inserting 'Secular' & 'Socialist' In...?",
-    "examAEn": "Supreme Court Dismisses Fresh Challenge To 42nd Amendment Inserting 'Secular' & 'Socialist' In... (Source: PIB)",
-    "date": "2026-12-28",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "PIB",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTUNLcklUeVhYd0lvaHYtRkFSVXRiLWZjS1BHa2hpVHJzdF9EX0l6Xy1uTkNYMGRySG5FM1JYQnVkX1hENTdDU25qNzRFQW5lWEJfbEdCRE1nX1RZODVxWkNaZGRQYmpwMGZERUFBR2V5QThvVmRCTGF2TmtzM1JybTdqZVVnMmpLOVRMdXhnYWxWQVdlOFh2elZTclFwYXNSVE9HTmN1YkN5c1ljTXFtZGdtdC1OUGZ4RzEwQnNGUE4zNExraU85NTJKVEFRV2FKRkNLcUFkNnFMak1Cc1QwVy0tQ1dsVjVl0gHuAUFVX3lxTE1jUzFzVUFsOXJocVdrMmNuY2NhdEh1bWlRcGRyQjNmZHZOZlA2X0pOdGVWZWFQQzZnT0VOQTFoR0ROdUdmTkF3WTRnZzNuTVlzUWVfcjl1Q1VEQVVTQnN3N2l5MVloNTZPajFLNnBIQ3BIeXVjVlBPd2lBb09NcXJkNVpKU1hreGhlLUN4WmpDZHpzRE1MTTNWQnFqNnF2c1R4U3dtZzFsQUpUTEg3ZDE4NVlNZ1k0QWtHbldfTmN1d19BT3g5SHVfamRJdnJtWlp6clNoa3dLVUFhSEtQVmltck5XY1FtSE9QTXFyYlE?oc=5"
-  },
-  {
     "title_te": "ఎన్నికల కమిషనర్ నియామకాల చట్టం చెల్లుబాటును నిర్ణయించేందుకు సుప్రీంకోర్టు ఐదుగురు సభ్యులతో కూడిన రాజ్యాంగ ధర్మాసనాన్ని ఏర్పాటు చేసింది.",
     "title_en": "Supreme Court constitutes 5-judge Constitution Bench to decide validity of Election Commissioner Appointments Act",
     "summary_te": "మూలం: PIB",
@@ -26,6 +12,146 @@ window.LOCAL_DAILY_NEWS = [
     "category": "రాజ్యాంగం & పాలన",
     "source": "PIB",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHRSU1VTdG92cVF2bEhGWmFlMTZGeTJEYldSSWtOSUI1dWpGejJ6aHkzQ09XM1pyU3UtOFdqWEJELTc4SURfelZFYkRlTW1Hb19COFJMQ3Z6SGcyamxkWHpWVW5leFNpNXk3QXRzUFlwRHY3VUVjUHo4b3pDbTZyMTkxUDBSZGtTSG5PQUpkcEJucENmMTMycmFKWkh2Y3FQYVhaMXBFcjlmdlRjS0c1NFZNSDVHM3c2VDJLaEFyaVdLZVFjTE9aSTlrcHpLOWh6OFRDeE9vYTgtWGk5UVVCOUVMRGI4TncyVGRDeUpR?oc=5"
+  },
+  {
+    "title_te": "హాకీ, రెజ్లింగ్, క్రికెట్ మరియు గోల్ఫ్‌లలో చారిత్రాత్మకమైన గోల్డ్ రష్ తర్వాత భారతదేశపు ఆసియా క్రీడల హీరోలను ప్రధాని మోదీ ప్రశంసించారు.",
+    "title_en": "PM Modi hails India’s Asian Games heroes after historic Gold rush in hockey, wrestling, cricket and golf",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "[క్రీడలు] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: హాకీ, రెజ్లింగ్, క్రికెట్ మరియు గోల్ఫ్‌లలో చారిత్రాత్మకమైన గోల్డ్ రష్ తర్వాత భారతదేశపు ఆసియా క్రీడల హీరోలను ప్రధాని మోదీ ప్రశంసించారు.?",
+    "examA": "హాకీ, రెజ్లింగ్, క్రికెట్ మరియు గోల్ఫ్‌లలో చారిత్రాత్మకమైన గోల్డ్ రష్ తర్వాత భారతదేశపు ఆసియా క్రీడల హీరోలను ప్రధాని మోదీ ప్రశంసించారు. (మూలం: The Hindu)",
+    "examQEn": "[క్రీడలు] Exam Bit — Identify the official fact: PM Modi hails India’s Asian Games heroes after historic Gold rush in hockey, wrestling, cricket and golf?",
+    "examAEn": "PM Modi hails India’s Asian Games heroes after historic Gold rush in hockey, wrestling, cricket and golf (Source: The Hindu)",
+    "date": "2026-12-28",
+    "category": "క్రీడలు",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN1JfNEpYOU9vd3Z5al80ZGxkMUdOUWdVN0pkV1l4NjJtSFhNTE0yOG5vM2R2SEtEMHNidnpkVF92RTRyZDRkZnpoeWo0RlJ0M3Byd19uM1NtdzYtNmJMc0hNYy03YndIUjZ4bExRTDV5WGRIYWxCYjd2bC1oOHRPM1JlQ0VudEpXY3dhMGJhWWluQWRFajFCSHdWS0hFMXBQY29RVzNjaGlwMlNtb0had2Z1VnJCOVhReG5vRkJXcjMwX3FDOXc?oc=5"
+  },
+  {
+    "title_te": "నరేందర్ బెర్వాల్ ఎవరు? 2026 ఆసియా క్రీడల్లో బంగారు పతక విజేత పర్వీన్ హుడా బాక్సర్ కాబోయే భర్తను కలవండి",
+    "title_en": "Who is Narender Berwal? Meet 2026 Asian Games' gold medallist Parveen Hooda's boxer fiancé",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "[క్రీడలు] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: నరేందర్ బెర్వాల్ ఎవరు? 2026 ఆసియా క్రీడల్లో బంగారు పతక విజేత పర్వీన్ హుడా బాక్సర్ కాబోయే భర్తను కలవండి?",
+    "examA": "నరేందర్ బెర్వాల్ ఎవరు? 2026 ఆసియా క్రీడల్లో బంగారు పతక విజేత పర్వీన్ హుడా బాక్సర్ కాబోయే భర్తను కలవండి (మూలం: The Hindu)",
+    "examQEn": "[క్రీడలు] Exam Bit — Identify the official fact: Who is Narender Berwal? Meet 2026 Asian Games' gold medallist Parveen Hooda's boxer fiancé?",
+    "examAEn": "Who is Narender Berwal? Meet 2026 Asian Games' gold medallist Parveen Hooda's boxer fiancé (Source: The Hindu)",
+    "date": "2026-12-28",
+    "category": "క్రీడలు",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQTlaczZRSVBsNllwWE5WdUt1S2U4dzdZTnNScXRqNW8waU5aSTlubnNmaFluQjFkbUNsRjFCQVkzU00xdXJBUlBSNGVVdUNBWDB0Qjg2c3pyQ3pFNlY4SkZUZHU5VHFSZWprSm9fdVVyYUlVdjBObllyZFJiQ29RNmdGaHhoamxDcFVDZDNTdWdSbzJnalJrdzFuZjVBU1BERk1YNlZDeVNTUzZ3V0d1WDdPMjB2WXJrYlp1QnF2cHp2R2VhQVFLM2JtQ01oeFlTUi1mb2ZzN2hEajNDLV9fZEV4MVpBN18zbHNXTUp2MnRzM0dzRjhB0gH8AUFVX3lxTE1oRWhHMDdjekVHdWxYYTR0S0NNTEl2ZmdRTnRyNkxvVjVReUpiTDV3aVEzOW90MmNBMnA3Ry1WVVJNenkzYl92aGdsOHV6Mm50QTN1aGNLbFJlMUktNFFsbllOaUFyeEZVQm5UTVJUallCNG0tb3ZybTNqRHIxVXNaMlhuRDJSY2diMzRMdkRNR092N0cyM1diOWk4bFJWZkdqUndmbi1qTnFybklwakVSSjdsRDZfZUhwNEZmcldNSGdTUHI5aE1oVHpHSXZvWnJmV3JMY0hmcFhqUDBjTDBrend6Q2I2ell6QmVvdU9za2ZZWWEyRUdjOGRZQw?oc=5"
+  },
+  {
+    "title_te": "RBI రెపో రేటు పెరుగుదల తర్వాత NBFCలు FD రేట్లను పెంచాయి: బజాజ్ ఫైనాన్స్, శ్రీరామ్ ఫైనాన్స్ ఆఫర్ 8.95% వరకు- తాజా ఆఫర్‌లను తనిఖీ చేయండి",
+    "title_en": "NBFCs hike FD rates after RBI repo rate increase: Bajaj Finance, Shriram Finance offer up to 8.95%- Check latest offers",
+    "summary_te": "మూలం: Mint",
+    "summary_en": "Source: Mint",
+    "examQ": "[ఆర్థికం] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: RBI రెపో రేటు పెరుగుదల తర్వాత NBFCలు FD రేట్లను పెంచాయి: బజాజ్ ఫైనాన్స్, శ్రీరామ్ ఫైనాన్స్ ఆఫర్ 8.95% వరకు- తాజా ఆఫర్‌లను తనిఖీ చేయండి?",
+    "examA": "RBI రెపో రేటు పెరుగుదల తర్వాత NBFCలు FD రేట్లను పెంచాయి: బజాజ్ ఫైనాన్స్, శ్రీరామ్ ఫైనాన్స్ ఆఫర్ 8.95% వరకు- తాజా ఆఫర్‌లను తనిఖీ చేయండి (మూలం: Mint)",
+    "examQEn": "[ఆర్థికం] Exam Bit — Identify the official fact: NBFCs hike FD rates after RBI repo rate increase: Bajaj Finance, Shriram Finance offer up to 8.95%- Check latest offers?",
+    "examAEn": "NBFCs hike FD rates after RBI repo rate increase: Bajaj Finance, Shriram Finance offer up to 8.95%- Check latest offers (Source: Mint)",
+    "date": "2026-12-28",
+    "category": "ఆర్థికం",
+    "source": "Mint",
+    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNFV5ckNtUGdjSk1PRzZYdnVmcWpsdXJaMjRiNnN1UHRYLXAwYm5zcXhpdjgxblNlbnY5VzRyT3M5eUR0TUFjMTNrbkpCbUp5Ym5TbFRMb2FGbUlLZm5KQWR0RjdVdEpBbnREanNwUUtfRS1Xd3hWc2Rac3dtbHh3YWo5cDUzRXNOV09xZEJ2ZHgxS1RVUXpNS3pHOFJlY0dSd0FWbkMtSkpkVE1VR2c4RS1uNFNyWlF5bVU0MlN0dV9LVVFmcUNnWEZSZ2tUMjg2b2RmY194bm9IVmJSdjFuQTA0bDhCZEdLWmpQRFdRWEVnenNsVFJ0c0xn0gH_AUFVX3lxTFBIbWNLdVN0b0xTVTBjWENJaXYtZUtQWjFUMjA4cndqdU03aDkxZWo0bGpxN0hKY05KWFFhY3BFWXQ1aWxlZDM3MV9tSVlkeXl1NHk0MFZ2R3FlTTRYcGhTSlJqX3BqNEs1aHB6a2NBMFlNSDFRQ1pZOVNMRlB4OEx0c0gyOEJUdWZna1RGS2xoNFpxZ1h0N2xUd2xvbVQtb25qeUgzOHkzdFBUYVpzSEdfazFUbGM0QnZLTXh3bEkyU1h1Y0kzbkFiRjhaWXNRUDFybER6aFpfOTVrRmZvSGRNX3VZYUFxcnhjek16UDQzUm1JSjB6WnR1QWI0NXlNRQ?oc=5"
+  },
+  {
+    "title_te": "ద్రవ్యోల్బణం ఆందోళనల మధ్య RBI రెపో రేటును 50 బేసిస్ పాయింట్లు పెంచింది. EMIలు పెరగవచ్చు",
+    "title_en": "RBI Raises Repo Rate By 50 Basis Points Amid Inflation Concerns. EMIs May Rise",
+    "summary_te": "మూలం: Mint",
+    "summary_en": "Source: Mint",
+    "examQ": "[ఆర్థికం] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: ద్రవ్యోల్బణం ఆందోళనల మధ్య RBI రెపో రేటును 50 బేసిస్ పాయింట్లు పెంచింది. EMIలు పెరగవచ్చు?",
+    "examA": "ద్రవ్యోల్బణం ఆందోళనల మధ్య RBI రెపో రేటును 50 బేసిస్ పాయింట్లు పెంచింది. EMIలు పెరగవచ్చు (మూలం: Mint)",
+    "examQEn": "[ఆర్థికం] Exam Bit — Identify the official fact: RBI Raises Repo Rate By 50 Basis Points Amid Inflation Concerns. EMIs May Rise?",
+    "examAEn": "RBI Raises Repo Rate By 50 Basis Points Amid Inflation Concerns. EMIs May Rise (Source: Mint)",
+    "date": "2026-12-28",
+    "category": "ఆర్థికం",
+    "source": "Mint",
+    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOY2JYd2M4WllSMlQwV2dTZTVjSTZDTEtpQ1g1NDRPOGR2bXlRN2RZSVB0SlhtdGlJZ1kzZURrNVE1dHdBSndlV0xuSVZzdDhjRUp0Q2pVQnhMU0FEc25Dd1ZZSktIakwwZk00S0c3dlp3U2wtRGgtUlZ4cDEtNjFnR0ZmaUExaVZHM0pNVVo2NV80WkEzaWlmU2dpLXQwMFA0eGMzOEpOUURoOGljWG5JeUhtXzhpNC1Bd3otXzJaWmhxb2lPSmI2T3F1c05Wd2dRc1g0ZTNwQXJmX1BiM193bXhTcDBqWWlKUlBnRFBCTEVMaVUtT1dsOThiNU1LanhsWnBxa1FlMk56aExrN0IzVEtpSjFCSDFKYmVz0gGjAkFVX3lxTFBRbWxYV2FadUVDQ2xpWmdVZWVTeGFhVzdOai1ESFNnaHlsZWVxVjR3TVZHU190NXFrM3JNWWxkbmwzeHpSallWMmRnNXR1aVdlYUlhWnFFQVJ4ZWZTM29QUURtdHFDRFc4QmxOTHBDYTg2MVk5ek5wdjlfU0s2bWw4T2VEdTNtSndfX3pmb29IUWwxdHNQd25lQTMzQXpjbXRQNnpBWnVLeDNZQ3lNZS11c1BoQjMxNzBtX0txUUxfYzlRYzl0NTJqNzQwMjZhR09sMm10MG44NHVySlFDOTFWbGp6OG9PX3FKQkhzSUhlNWZmeTNQdzRFUUtOYXpHeV9nU2dnaEQ1eDd2LTNzQW1mMTdIS3lXMlpuSXBKUG5QUEwzMA?oc=5"
+  },
+  {
+    "title_te": "ఆహార ద్రవ్యోల్బణం ఆందోళనలను RBI బులెటిన్ ఫ్లాగ్ చేయడంతో గృహ, కార్ లోన్ EMIలు మరింత పెరగవచ్చు",
+    "title_en": "Home, Car Loan EMIs May Rise Further As RBI Bulletin Flags Food Inflation Concerns",
+    "summary_te": "మూలం: Mint",
+    "summary_en": "Source: Mint",
+    "examQ": "[ఆర్థికం] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: ఆహార ద్రవ్యోల్బణం ఆందోళనలను RBI బులెటిన్ ఫ్లాగ్ చేయడంతో గృహ, కార్ లోన్ EMIలు మరింత పెరగవచ్చు?",
+    "examA": "ఆహార ద్రవ్యోల్బణం ఆందోళనలను RBI బులెటిన్ ఫ్లాగ్ చేయడంతో గృహ, కార్ లోన్ EMIలు మరింత పెరగవచ్చు (మూలం: Mint)",
+    "examQEn": "[ఆర్థికం] Exam Bit — Identify the official fact: Home, Car Loan EMIs May Rise Further As RBI Bulletin Flags Food Inflation Concerns?",
+    "examAEn": "Home, Car Loan EMIs May Rise Further As RBI Bulletin Flags Food Inflation Concerns (Source: Mint)",
+    "date": "2026-12-28",
+    "category": "ఆర్థికం",
+    "source": "Mint",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLWFuaGVQZ0hIY2ZQbDlZRjNJWXlveHAzckJHLUY5Z09IQmtHc3pLWUJfOElvQ2tsdXhpRURwZEplOXRQUFY3bGgwRGplVmZNMWE3bGMxdnJUYWJuVE5uNDJJYWxrSEVMTVRKaW16bWNaLUxOcEJMMXl2R3ctMUR5d2Ezbl9Pd19UYUw1ZnlUcGplNUZOdEdfMTlfWWRyeXdXbFhRRkpjX09IQVJsbWJ4di1iVnhxc2UwZ2p4ZlJDaUkzTkJzdm9vTmlUbkR5WDjSAdQBQVVfeXFMTzF0cWdqM3dhaFlQSmhkUFlQLVlsYzBKeUJ3bmM3VGFLWS0tamdLakJXSEN3ajEzWnZpc21LSkVEdy1PMzhzWHNicnRaUUQ0S2t3OGNOdzJGWU1qQVdheWhGZWxoX0ZRRzh6UUVpT0hXY2p0VW5sR3NiRkxnczlGYzFQb25wT1BZVDZWSExTUGRTN1drM1RfWlRxYkl6ZTUzM0NyMVZGTklUYldrdWJYWmFEU1R2SkVDYWxwVFEzbkE3bTVKR2hDVXpMUEtWR3A5djlaRTE?oc=5"
+  },
+  {
+    "title_te": "G20 సమ్మిట్ సందర్భంగా PM యొక్క వ్యాఖ్యలు: సెషన్ 1- “వృద్ధి మరియు నియంత్రణ”",
+    "title_en": "PM’s Remarks during G20 Summit: Session 1- “Growth and Deregulation”",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "[అంతర్జాతీయం] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: G20 సమ్మిట్ సందర్భంగా PM యొక్క వ్యాఖ్యలు: సెషన్ 1- “వృద్ధి మరియు నియంత్రణ”?",
+    "examA": "G20 సమ్మిట్ సందర్భంగా PM యొక్క వ్యాఖ్యలు: సెషన్ 1- “వృద్ధి మరియు నియంత్రణ” (మూలం: The Hindu)",
+    "examQEn": "[అంతర్జాతీయం] Exam Bit — Identify the official fact: PM’s Remarks during G20 Summit: Session 1- “Growth and Deregulation”?",
+    "examAEn": "PM’s Remarks during G20 Summit: Session 1- “Growth and Deregulation” (Source: The Hindu)",
+    "date": "2026-12-28",
+    "category": "అంతర్జాతీయం",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUlXOVpjdlROT09tT3NwbVI4SlJ5YXhyN3FTeHppWUsxVk9CZHVBU2VickRlS0V5UDctcFhDRnlSaHZ0MEw2TjFkZ2pWZmhfQXJZaHhkWDgzMk53ZEYxZlM2ZFQySThIVzQxWkRnR0hOMGJtVUN6MnJVSExXZmR0SUhRd1NUaEpWT2tZdVVKMWt1R0d3RXIyS3pCYXUyQndwdXdfT09Xd2lGLXc?oc=5"
+  },
+  {
+    "title_te": "Gas Cylinder : ఆంధ్రప్రదేశ్ లో దీపం పథకం పై లేటెస్ట్ అప్ డేట్ ఇదే",
+    "title_en": "Gas Cylinder: This is the latest update on Deepam scheme in Andhra Pradesh",
+    "summary_te": "మూలం: PIB",
+    "summary_en": "Source: PIB",
+    "examQ": "[ఆంధ్రప్రదేశ్] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: Gas Cylinder : ఆంధ్రప్రదేశ్ లో దీపం పథకం పై లేటెస్ట్ అప్ డేట్ ఇదే?",
+    "examA": "Gas Cylinder : ఆంధ్రప్రదేశ్ లో దీపం పథకం పై లేటెస్ట్ అప్ డేట్ ఇదే (మూలం: PIB)",
+    "examQEn": "[ఆంధ్రప్రదేశ్] Exam Bit — Identify the official fact: Gas Cylinder: This is the latest update on Deepam scheme in Andhra Pradesh?",
+    "examAEn": "Gas Cylinder: This is the latest update on Deepam scheme in Andhra Pradesh (Source: PIB)",
+    "date": "2026-12-28",
+    "category": "ఆంధ్రప్రదేశ్",
+    "source": "PIB",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN0hZUEQzNXJ3MHZvaWhIXzNBSHJkQl85eF9Vc3RpMlFZT3RaVTRkUVZRZmwxM2NoUXlqelVSSDEtdkV4UU9ra3dBdHd0UkFWSnAyVU9nT1VMdmFsWGc4czZscnJnNEQzbW1nVG41TGFwMHZfMWFBR0g3VnNkTW52WDVCcHN6X0V3VXl6QUp30gGTAUFVX3lxTE5oa2I2V1V0Q3hFcWphZ2puYWFNcFVCM21oX3hvUjJzTEVHYVZLelE1cm5ESkhmcHM0Nk5jcnpjWEdnckxpWUNrNUZSenFOS1RkbFJRZnJ3aGlmOGU1YzVLTHlLcE9kXy1jVWk2aEJkbzRtWkxacE5tdWVxTE1QSkl2MEZ0NkFmYzdXNmt4czVTekpnVQ?oc=5"
+  },
+  {
+    "title_te": "ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు",
+    "title_en": "Award for short film made by FDC",
+    "summary_te": "మూలం: PIB",
+    "summary_en": "Source: PIB",
+    "examQ": "[తెలంగాణ] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు?",
+    "examA": "ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు (మూలం: PIB)",
+    "examQEn": "[తెలంగాణ] Exam Bit — Identify the official fact: Award for short film made by FDC?",
+    "examAEn": "Award for short film made by FDC (Source: PIB)",
+    "date": "2026-12-28",
+    "category": "తెలంగాణ",
+    "source": "PIB",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNFk1OHFZMWFSWWt5M2RLWGRZSkV1d0NSX2dTbDZuU2FTYmRaVTNacFpQSnZKeWFqNnBEZVZrQnRZTk1xYkFpSWF5c1Y0dzM5Mm1MRmEzaDBpaHVlZ2VWdzFiLWZRYUxDNl93MjEycFpMRkhtWjc3ZkViTWlNWnhyeFJxbzNjZDBRUHZFeDNidHZMNnFEOUJiRFFXV29pcnZuT2ZEZ0h0UmNKUWRGUTd3ajQwV1pkM0pPQnRTSWtKamlURHdO?oc=5"
+  },
+  {
+    "title_te": "స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు",
+    "title_en": "CS should appear in person: High Court",
+    "summary_te": "మూలం: PIB",
+    "summary_en": "Source: PIB",
+    "examQ": "[తెలంగాణ] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు?",
+    "examA": "స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు (మూలం: PIB)",
+    "examQEn": "[తెలంగాణ] Exam Bit — Identify the official fact: CS should appear in person: High Court?",
+    "examAEn": "CS should appear in person: High Court (Source: PIB)",
+    "date": "2026-12-28",
+    "category": "తెలంగాణ",
+    "source": "PIB",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZmYxaEhBNGNEX3dPWGlZNFlEeWhBRWYyQ25BenJmUVRvS2Q1dlJSOVJvNHlVT1JPRGFPOC1YWF8yUHgwdjVTcGw1aXZuZF9nUXl4QkRiMzI3SExuZUd4d0Jrc2ZWY2tYLUptZjdFSlNRNnhKRmZlTktfUVQ3TmxMaExvUjVLbUlkeUxVMGMzTVhRMXZCX2FnV0ZGeW1PVnVubXlMNjV1ZTFEeHpob1k2eldB?oc=5"
+  },
+  {
+    "title_te": "42వ సవరణలో 'సెక్యులర్' & 'సోషలిస్ట్'ని చొప్పించడంపై తాజా సవాలును సుప్రీంకోర్టు కొట్టివేసింది...",
+    "title_en": "Supreme Court Dismisses Fresh Challenge To 42nd Amendment Inserting 'Secular' & 'Socialist' In...",
+    "summary_te": "మూలం: PIB",
+    "summary_en": "Source: PIB",
+    "examQ": "[రాజ్యాంగం & పాలన] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: 42వ సవరణలో 'సెక్యులర్' & 'సోషలిస్ట్'ని చొప్పించడంపై తాజా సవాలును సుప్రీంకోర్టు కొట్టివేసింది...?",
+    "examA": "42వ సవరణలో 'సెక్యులర్' & 'సోషలిస్ట్'ని చొప్పించడంపై తాజా సవాలును సుప్రీంకోర్టు కొట్టివేసింది... (మూలం: PIB)",
+    "examQEn": "[రాజ్యాంగం & పాలన] Exam Bit — Identify the official fact: Supreme Court Dismisses Fresh Challenge To 42nd Amendment Inserting 'Secular' & 'Socialist' In...?",
+    "examAEn": "Supreme Court Dismisses Fresh Challenge To 42nd Amendment Inserting 'Secular' & 'Socialist' In... (Source: PIB)",
+    "date": "2026-12-28",
+    "category": "రాజ్యాంగం & పాలన",
+    "source": "PIB",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTUNLcklUeVhYd0lvaHYtRkFSVXRiLWZjS1BHa2hpVHJzdF9EX0l6Xy1uTkNYMGRySG5FM1JYQnVkX1hENTdDU25qNzRFQW5lWEJfbEdCRE1nX1RZODVxWkNaZGRQYmpwMGZERUFBR2V5QThvVmRCTGF2TmtzM1JybTdqZVVnMmpLOVRMdXhnYWxWQVdlOFh2elZTclFwYXNSVE9HTmN1YkN5c1ljTXFtZGdtdC1OUGZ4RzEwQnNGUE4zNExraU85NTJKVEFRV2FKRkNLcUFkNnFMak1Cc1QwVy0tQ1dsVjVl0gHuAUFVX3lxTE1jUzFzVUFsOXJocVdrMmNuY2NhdEh1bWlRcGRyQjNmZHZOZlA2X0pOdGVWZWFQQzZnT0VOQTFoR0ROdUdmTkF3WTRnZzNuTVlzUWVfcjl1Q1VEQVVTQnN3N2l5MVloNTZPajFLNnBIQ3BIeXVjVlBPd2lBb09NcXJkNVpKU1hreGhlLUN4WmpDZHpzRE1MTTNWQnFqNnF2c1R4U3dtZzFsQUpUTEg3ZDE4NVlNZ1k0QWtHbldfTmN1d19BT3g5SHVfamRJdnJtWlp6clNoa3dLVUFhSEtQVmltck5XY1FtSE9QTXFyYlE?oc=5"
   },
   {
     "title_te": "UIIC అసిస్టెంట్ ఆన్‌లైన్‌లో దరఖాస్తు చేసుకోండి 2026 ఇప్పుడు ప్రారంభమవుతుంది, అధికారిక నోటిఫికేషన్ PDFని తనిఖీ చేయండి మరియు లింక్‌ను వర్తించండి",
@@ -98,20 +224,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMTU2YmNiNzJJVGhMTUN6LWJ6bHBsU3piQV9iaUYxaUF1X3NhX2FuZzlvQTFFeHFxcFdNMlpFMzc2LWN1d2ItR2Jja0FDTGdsVldISTJKYWZEaWJPQzgtdjJLQThTdjM5QlJOTjhoSnRmcW1iYjJZRVZjeU1pY08tdGxvNUhnZmhnZXIyeGRERy1fcTZkNEV3UDlKU1ViZFBjX3d3Tjh6SFdRNDc0eGpLNUQydU9TeWpGTndvNlZ0aUJ5VV9Od0ZtLUktcnc3cU5aaUxaYVlya1BxdkFXQzVJc2lKTFdBR3M3a0R1SkNHTnQ0RnNtZ3ZJUGVJWG9SRjR1Slpnd3NnYw?oc=5"
   },
   {
-    "title_te": "నరేందర్ బెర్వాల్ ఎవరు? 2026 ఆసియా క్రీడల్లో బంగారు పతక విజేత పర్వీన్ హుడా బాక్సర్ కాబోయే భర్తను కలవండి",
-    "title_en": "Who is Narender Berwal? Meet 2026 Asian Games' gold medallist Parveen Hooda's boxer fiancé",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "[క్రీడలు] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: నరేందర్ బెర్వాల్ ఎవరు? 2026 ఆసియా క్రీడల్లో బంగారు పతక విజేత పర్వీన్ హుడా బాక్సర్ కాబోయే భర్తను కలవండి?",
-    "examA": "నరేందర్ బెర్వాల్ ఎవరు? 2026 ఆసియా క్రీడల్లో బంగారు పతక విజేత పర్వీన్ హుడా బాక్సర్ కాబోయే భర్తను కలవండి (మూలం: The Hindu)",
-    "examQEn": "[క్రీడలు] Exam Bit — Identify the official fact: Who is Narender Berwal? Meet 2026 Asian Games' gold medallist Parveen Hooda's boxer fiancé?",
-    "examAEn": "Who is Narender Berwal? Meet 2026 Asian Games' gold medallist Parveen Hooda's boxer fiancé (Source: The Hindu)",
-    "date": "2026-12-28",
-    "category": "క్రీడలు",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQTlaczZRSVBsNllwWE5WdUt1S2U4dzdZTnNScXRqNW8waU5aSTlubnNmaFluQjFkbUNsRjFCQVkzU00xdXJBUlBSNGVVdUNBWDB0Qjg2c3pyQ3pFNlY4SkZUZHU5VHFSZWprSm9fdVVyYUlVdjBObllyZFJiQ29RNmdGaHhoamxDcFVDZDNTdWdSbzJnalJrdzFuZjVBU1BERk1YNlZDeVNTUzZ3V0d1WDdPMjB2WXJrYlp1QnF2cHp2R2VhQVFLM2JtQ01oeFlTUi1mb2ZzN2hEajNDLV9fZEV4MVpBN18zbHNXTUp2MnRzM0dzRjhB0gH8AUFVX3lxTE1oRWhHMDdjekVHdWxYYTR0S0NNTEl2ZmdRTnRyNkxvVjVReUpiTDV3aVEzOW90MmNBMnA3Ry1WVVJNenkzYl92aGdsOHV6Mm50QTN1aGNLbFJlMUktNFFsbllOaUFyeEZVQm5UTVJUallCNG0tb3ZybTNqRHIxVXNaMlhuRDJSY2diMzRMdkRNR092N0cyM1diOWk4bFJWZkdqUndmbi1qTnFybklwakVSSjdsRDZfZUhwNEZmcldNSGdTUHI5aE1oVHpHSXZvWnJmV3JMY0hmcFhqUDBjTDBrend6Q2I2ell6QmVvdU9za2ZZWWEyRUdjOGRZQw?oc=5"
-  },
-  {
     "title_te": "ఆసియా క్రీడల బాక్సింగ్ పట్టికలో భారత్ ఎలా అగ్రస్థానంలో నిలిచింది",
     "title_en": "How India topped the Asian Games boxing table",
     "summary_te": "మూలం: The Hindu",
@@ -138,20 +250,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "క్రీడలు",
     "source": "The Hindu",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kMm5OOTZ2OXB5MGtzM0d2cXZUdEpUenhVNDFUdk9fc2x0MGlvUG5FQmhpU3VCSUJvU2RGZUlJUjJBWlVVMmthdGRpWHlYYzBCSW54b01saUlxVUZyXzNsWlBPeXMxSW1mdlNyRUJ3MjRxVWdwODR3?oc=5"
-  },
-  {
-    "title_te": "ఆహార ద్రవ్యోల్బణం ఆందోళనలను RBI బులెటిన్ ఫ్లాగ్ చేయడంతో గృహ, కార్ లోన్ EMIలు మరింత పెరగవచ్చు",
-    "title_en": "Home, Car Loan EMIs May Rise Further As RBI Bulletin Flags Food Inflation Concerns",
-    "summary_te": "మూలం: Mint",
-    "summary_en": "Source: Mint",
-    "examQ": "[ఆర్థికం] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: ఆహార ద్రవ్యోల్బణం ఆందోళనలను RBI బులెటిన్ ఫ్లాగ్ చేయడంతో గృహ, కార్ లోన్ EMIలు మరింత పెరగవచ్చు?",
-    "examA": "ఆహార ద్రవ్యోల్బణం ఆందోళనలను RBI బులెటిన్ ఫ్లాగ్ చేయడంతో గృహ, కార్ లోన్ EMIలు మరింత పెరగవచ్చు (మూలం: Mint)",
-    "examQEn": "[ఆర్థికం] Exam Bit — Identify the official fact: Home, Car Loan EMIs May Rise Further As RBI Bulletin Flags Food Inflation Concerns?",
-    "examAEn": "Home, Car Loan EMIs May Rise Further As RBI Bulletin Flags Food Inflation Concerns (Source: Mint)",
-    "date": "2026-12-28",
-    "category": "ఆర్థికం",
-    "source": "Mint",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLWFuaGVQZ0hIY2ZQbDlZRjNJWXlveHAzckJHLUY5Z09IQmtHc3pLWUJfOElvQ2tsdXhpRURwZEplOXRQUFY3bGgwRGplVmZNMWE3bGMxdnJUYWJuVE5uNDJJYWxrSEVMTVRKaW16bWNaLUxOcEJMMXl2R3ctMUR5d2Ezbl9Pd19UYUw1ZnlUcGplNUZOdEdfMTlfWWRyeXdXbFhRRkpjX09IQVJsbWJ4di1iVnhxc2UwZ2p4ZlJDaUkzTkJzdm9vTmlUbkR5WDjSAdQBQVVfeXFMTzF0cWdqM3dhaFlQSmhkUFlQLVlsYzBKeUJ3bmM3VGFLWS0tamdLakJXSEN3ajEzWnZpc21LSkVEdy1PMzhzWHNicnRaUUQ0S2t3OGNOdzJGWU1qQVdheWhGZWxoX0ZRRzh6UUVpT0hXY2p0VW5sR3NiRkxnczlGYzFQb25wT1BZVDZWSExTUGRTN1drM1RfWlRxYkl6ZTUzM0NyMVZGTklUYldrdWJYWmFEU1R2SkVDYWxwVFEzbkE3bTVKR2hDVXpMUEtWR3A5djlaRTE?oc=5"
   },
   {
     "title_te": "RBI రెపో రేటును 50 bps నుండి 6%కి పెంచింది: మీ రుణాలు, EMIలు మరియు పొదుపుల కోసం దీని అర్థం ఏమిటి | వివరించారు",
@@ -222,20 +320,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "అంతర్జాతీయం",
     "source": "The Hindu",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXlwY3Y5X1pBcFJvWkRneWh0NFNTMXBWNnFZdjJmWHJKLUo4b29nTzJmMGZJUlN0T0F6VTY2ZWp2ZVdydjl6bEJwY3ZCY09Eb1h2Smk4djVhTk5Sc1J3ekczams1clowWFRYVlBiMHg3SUpBSXVlNGxBeHViSENZel8yenozekpLYnZIdXh4bUhmUjZOclV6ZlMyV29rNFIxMG5PRXFhOTBicXI0WmNJSFlTLWpidw?oc=5"
-  },
-  {
-    "title_te": "G20 సమ్మిట్ సందర్భంగా PM యొక్క వ్యాఖ్యలు: సెషన్ 1- “వృద్ధి మరియు నియంత్రణ”",
-    "title_en": "PM’s Remarks during G20 Summit: Session 1- “Growth and Deregulation”",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "[అంతర్జాతీయం] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: G20 సమ్మిట్ సందర్భంగా PM యొక్క వ్యాఖ్యలు: సెషన్ 1- “వృద్ధి మరియు నియంత్రణ”?",
-    "examA": "G20 సమ్మిట్ సందర్భంగా PM యొక్క వ్యాఖ్యలు: సెషన్ 1- “వృద్ధి మరియు నియంత్రణ” (మూలం: The Hindu)",
-    "examQEn": "[అంతర్జాతీయం] Exam Bit — Identify the official fact: PM’s Remarks during G20 Summit: Session 1- “Growth and Deregulation”?",
-    "examAEn": "PM’s Remarks during G20 Summit: Session 1- “Growth and Deregulation” (Source: The Hindu)",
-    "date": "2026-12-28",
-    "category": "అంతర్జాతీయం",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUlXOVpjdlROT09tT3NwbVI4SlJ5YXhyN3FTeHppWUsxVk9CZHVBU2VickRlS0V5UDctcFhDRnlSaHZ0MEw2TjFkZ2pWZmhfQXJZaHhkWDgzMk53ZEYxZlM2ZFQySThIVzQxWkRnR0hOMGJtVUN6MnJVSExXZmR0SUhRd1NUaEpWT2tZdVVKMWt1R0d3RXIyS3pCYXUyQndwdXdfT09Xd2lGLXc?oc=5"
   },
   {
     "title_te": "ముగింపు 2026: భారతదేశం EU వాణిజ్య ఒప్పందాన్ని ముగించింది, బ్రిక్స్ శిఖరాగ్ర సమావేశానికి ఆతిథ్యం ఇచ్చింది",
@@ -320,34 +404,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆంధ్రప్రదేశ్",
     "source": "PIB",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWnJtckJnaEoyOS1NSjdreWN2QVE2VEpyN2lGRXk3V2IzOFh1eUotZDREMEstNW9oaDhjazBfWWFSc29qWm1rbzdwTW01UGVUZXNQZHZGNjdENk5lcEhwdWp6NDVNVXUtb3BFTU9GX0t0UFZNQmpVNHllallOMmJPaXVHTThWU0ZYVXh1dDBRY2czSFN0X2lhZ19pemFoRnp4eWlITHhEVkRTTV9EejZvNEY1N2M2dnZ4T1F6SWo4WTJTcjZtQXhubDF3SDnSAcwBQVVfeXFMTlpybXJCZ2hKMjktTUo3a3ljdkFRNlRKcjdpRkV5N1diMzhYdXlKLWQ0RDBLLTVvaGg4Y2swX1lhUnNvalpta283cE1tNVBlVGVzUGR2RjY3RDZOZXBIcHVqejQ1TVV1LW9wRU1PRl9LdFBWTUJqVTR5ZWpZTjJiT2l1R004VlNGWFV4dXQwUWNnM0hTdF9pYWdfaXphaEZ6eHlpSEx4RFZEU01fRHo2bzRGNTdjNnZ2eE9ReklqOFkyU3I2bUF4bmwxd0g5?oc=5"
-  },
-  {
-    "title_te": "ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు",
-    "title_en": "Award for short film made by FDC",
-    "summary_te": "మూలం: PIB",
-    "summary_en": "Source: PIB",
-    "examQ": "[తెలంగాణ] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు?",
-    "examA": "ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు (మూలం: PIB)",
-    "examQEn": "[తెలంగాణ] Exam Bit — Identify the official fact: Award for short film made by FDC?",
-    "examAEn": "Award for short film made by FDC (Source: PIB)",
-    "date": "2026-12-28",
-    "category": "తెలంగాణ",
-    "source": "PIB",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNFk1OHFZMWFSWWt5M2RLWGRZSkV1d0NSX2dTbDZuU2FTYmRaVTNacFpQSnZKeWFqNnBEZVZrQnRZTk1xYkFpSWF5c1Y0dzM5Mm1MRmEzaDBpaHVlZ2VWdzFiLWZRYUxDNl93MjEycFpMRkhtWjc3ZkViTWlNWnhyeFJxbzNjZDBRUHZFeDNidHZMNnFEOUJiRFFXV29pcnZuT2ZEZ0h0UmNKUWRGUTd3ajQwV1pkM0pPQnRTSWtKamlURHdO?oc=5"
-  },
-  {
-    "title_te": "స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు",
-    "title_en": "CS should appear in person: High Court",
-    "summary_te": "మూలం: PIB",
-    "summary_en": "Source: PIB",
-    "examQ": "[తెలంగాణ] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు?",
-    "examA": "స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు (మూలం: PIB)",
-    "examQEn": "[తెలంగాణ] Exam Bit — Identify the official fact: CS should appear in person: High Court?",
-    "examAEn": "CS should appear in person: High Court (Source: PIB)",
-    "date": "2026-12-28",
-    "category": "తెలంగాణ",
-    "source": "PIB",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZmYxaEhBNGNEX3dPWGlZNFlEeWhBRWYyQ25BenJmUVRvS2Q1dlJSOVJvNHlVT1JPRGFPOC1YWF8yUHgwdjVTcGw1aXZuZF9nUXl4QkRiMzI3SExuZUd4d0Jrc2ZWY2tYLUptZjdFSlNRNnhKRmZlTktfUVQ3TmxMaExvUjVLbUlkeUxVMGMzTVhRMXZCX2FnV0ZGeW1PVnVubXlMNjV1ZTFEeHpob1k2eldB?oc=5"
   },
   {
     "title_te": "వచ్చే నెలలో తెలంగాణకు ప్రధాని మోడీ.. వరంగల్‌కు భారీ ప్రాజెక్టుల కానుక!",
@@ -2734,45 +2790,5 @@ window.LOCAL_DAILY_NEWS = [
     "category": "పర్యావరణం & భౌగోళికం",
     "source": "PIB",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTUhYb0VCQnQ0bUUtb3NTWFdwOWFyZWxhOUJtWkgyX3dLQXVqNm01MDF2bHlkZXFPUTRQeElJM3Frd2xEckJsb1ljV2Zib2RyUmtET0JqeVA1SmNhZG80cG9lLXhaSk5rR1I3THhMODFiVW1ENGdkZl9DTkllb2ZRRVFPX09aTGFVRXJpYmdYZjk4OGdhSGhOY09WVVlNLVBDMm9qTTE5LWswSkFOV2VIN0J6dEt1UEVTMkI1X3F5amZ3RWJHTlFWLUVydzZpZ3FMQTgxZnRR0gHbAUFVX3lxTE5ELVZYelJ6djJISHVGZFBTSDVGQ2lXdFdySU43a3NrVFNxN3RDZ2ZpWUFDMmktY0dZRTNSVXdaTF9vV2tobHM0eWE0R2ZVRGFFMUY2dHVIVXpHQW5EYThPc2xraXZOTGZBYlVKNzJZY2FLUXJESE1GaGYzamJHRWtHcUFoMTlTSHpweHE1S25FWW9SZExaV2FlTkxWSWs1eWJZZ05tTVBHck95S2o4dk1heF9SZlFMS3dTM1BsMTRJaVVKb1lIYmE1MUJGUVlma21BNnNkc3Bvd0xQaw?oc=5"
-  },
-  {
-    "title_te": "వీరాంగన దుర్గావతి టైగర్ రిజర్వ్ మధ్యప్రదేశ్‌లోని చిరుతలకు మూడో నిలయంగా మారనుంది",
-    "title_en": "Veerangana Durgavati Tiger Reserve set to become third home for cheetahs in Madhya Pradesh",
-    "summary_te": "మూలం: PIB",
-    "summary_en": "Source: PIB",
-    "date": "2026-12-27",
-    "category": "పర్యావరణం & భౌగోళికం",
-    "source": "PIB",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkZZSzItc24wc3otbVY2RUI2SFIzY3hXWXpzVFZDeEdmUVFMUlc1c0x1VWNBYlg2ZmxqYkI1RWUzMkdPLUctSHFwTlp4X3VOcU8zZlRVWjFGb2pIenQwelB6OS0xX2NjQXBicDdxbUVqWGtjTFJCYTF1czFTWGNWYlVfaFViMHVqZy16OEZGNFNOaFczX2I1TnI5aTNvTEhGcmxaVmRTbnlZMWdDYzQ4YUlIYWJIZWM?oc=5"
-  },
-  {
-    "title_te": "లాతూర్ విద్యార్థి ఇక్రా ఖుర్షీద్ భారతదేశ ఐక్యతపై పెయింటింగ్‌లో జాతీయ అవార్డును గెలుచుకున్నారు",
-    "title_en": "Latur student Iqra Khursheed wins national award for painting on India’s unity",
-    "summary_te": "మూలం: PIB",
-    "summary_en": "Source: PIB",
-    "date": "2026-12-27",
-    "category": "అవార్డులు",
-    "source": "PIB",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQmVjRExNejNhMDVfYXMtZVlPX3BaTlR5YmxKOXU2bEM2c2p6aDA4eEJuOHM2WmR2NFNsUUducG1fbDNQMjZDQmlad3hvNEFtMWlGZEVmQm9vdnk1bnpscjRBdzdDOE5JX3kyajRKc0UyZEpZbXVYVnJtQlVrc1JyRG94bWpKb1U4T1hvUTFCWWRkSGtaN2lDSWZMcFg3RmxaLWZVaWxLZXFya2dwNTIwMDBkTkotZUxObzI5eDlWZnZsdExjOWp3?oc=5"
-  },
-  {
-    "title_te": "హాకీ ఇండియా అవార్డులు: నవనీత్, హార్దిక్ ప్లేయర్స్ ఆఫ్ ది ఇయర్; జాఫర్ ఇక్బాల్‌కు లైఫ్‌టైమ్ అచీవ్‌మెంట్ అవార్డు లభించింది",
-    "title_en": "Hockey India Awards: Navneet, Hardik named Players of the Year; Zafar Iqbal gets Lifetime Achievement Award",
-    "summary_te": "మూలం: PIB",
-    "summary_en": "Source: PIB",
-    "date": "2026-12-27",
-    "category": "అవార్డులు",
-    "source": "PIB",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcjhDSEwxSGpNSGxRazFKVUJ1enROOVVQLXU5ZTMyR1RWRy15SzA0MkpFQ3J5OTZTUExpdDFTXzVlaU5iNGlSVWhWTlgzb1dzTnJ6ZUJyNXdRRXlwb3QxQ19LQUNHZzhZN3lUeHdVdEFVamVfX1Q0b1FCS0hQUVBMS3VELXFxeHMzNHZ0VkVMaUVvVm5XV1JBZER3UmM4b0hxVnFCODc4SWo3N0ZFMzVfUkphZE0wMHVzbDc5WG1Uc3Zvd2pncVdEY0Z3?oc=5"
-  },
-  {
-    "title_te": "భారత మాజీ క్రికెటర్ సురేశ్ రైనాను న్యూఢిల్లీలో అటల్ రత్న సమ్మాన్ అవార్డుతో సత్కరించారు",
-    "title_en": "Former Indian cricketer Suresh Raina honoured with Atal Ratna Samman Award in New Delhi",
-    "summary_te": "మూలం: PIB",
-    "summary_en": "Source: PIB",
-    "date": "2026-12-27",
-    "category": "అవార్డులు",
-    "source": "PIB",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR2VuRUVQSHlLbUNKbjJmdnpzRkp6Q3NsQ01wM01zMkZZbFN1TUJ5QTlqTTllSldqQXZjUGRCTjN1TVlqTDh4THVPM1VVQ245LWhkcy1kdERLejljN1ZpVjFKUDZrNkJkaGJXOXpMc1hYTnFlZ2dQQzNEc2c2UVJONmVUaE9LQXBZMEZRdDM5UDRmVTJ1VWFkU0poamU3Tng1TGNYR29NaWIzaDQzeHFhSEtLWUhrZ1hLbWhPai1aQ2xPVFRSenVRbFVLdExnOU9NQ1hjUHN3WXpUYUlzaWc?oc=5"
   }
 ];
