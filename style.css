@@ -698,3 +698,12 @@ main {
   display: block !important;
   padding: 12px 16px !important;
 }
+/* QA print reveal */
+@media print {
+  .card-qa-box button {
+    display: none !important;
+  }
+  .card-qa-box div {
+    display: block !important;
+  }
+}

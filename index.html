@@ -3,17 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
- <title>డైలీ కరెంట్ అఫైర్స్ (తెలుగు / English)</title>
+  <title>డైలీ కరెంట్ అఫైర్స్ (తెలుగు / English)</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="manifest" href="manifest.json" />
   <meta name="theme-color" content="#1d4ed8" />
-
-    <link rel="icon" type="image/x-icon" href="./favicon.ico?v=2" />
-  <link rel="icon" type="image/png" href="./icon.png?v=2" />
+  <link rel="icon" type="image/x-icon" href="./favicon.ico?v=14" />
+  <link rel="icon" type="image/png" href="./icon.png?v=14" />
 </head>
 <body>
-    <header>
-   <h1>డైలీ కరెంట్ అఫైర్స్ (తెలుగు / English)</h1>
+  <header>
+    <h1>డైలీ కరెంట్ అఫైర్స్ (తెలుగు / English)</h1>
     <p>UPSC, TGPSC, APPSC, SI, DSC, SSC &amp; RRB ప్రాక్టీస్ యాప్ / Practice App</p>
 
     <div class="header-controls">
@@ -21,18 +20,17 @@
       <button type="button" id="font-inc" class="ctrl-btn" aria-label="ఫాంట్ పెంచు">A+</button>
       <button type="button" id="theme-toggle" class="ctrl-btn">డార్క్ మోడ్</button>
       <button type="button" id="pdf-btn" class="ctrl-btn">PDF సేవ్</button>
-
     </div>
   </header>
 
-
   <main class="container">
     <div class="tabs">
-      <button class="tab-btn active" data-tab="news">వార్తలు</button>
-      <button class="tab-btn" data-tab="bookmarks">బుక్‌మార్క్స్ (<span id="bm-count">0</span>)</button>
-      <button class="tab-btn" data-tab="quiz">MCQ క్విజ్</button>
-      <button class="tab-btn" data-tab="add">+ వార్త చేర్చు</button>
+      <button type="button" class="tab-btn active" data-tab="news">వార్తలు</button>
+      <button type="button" class="tab-btn" data-tab="bookmarks">బుక్‌మార్క్స్ (<span id="bm-count">0</span>)</button>
+      <button type="button" class="tab-btn" data-tab="quiz">MCQ క్విజ్</button>
+      <button type="button" class="tab-btn" data-tab="add">+ వార్త చేర్చు</button>
     </div>
+
     <div id="print-header" class="print-only">
       <h2>డైలీ కరెంట్ అఫైర్స్ (తెలుగు)</h2>
       <p id="print-meta"></p>
@@ -52,11 +50,10 @@
     <section id="quiz-section" class="hidden">
       <div class="score-box">
         <span>స్కోర్: <span id="score">0</span> / <span id="total-q">0</span></span>
-        <button class="reset-btn" id="reset-quiz">మళ్లీ రాయండి</button>
+        <button type="button" class="reset-btn" id="reset-quiz">మళ్లీ రాయండి</button>
       </div>
       <div id="quiz-list"></div>
       <div id="print-answer-key" class="print-only card"></div>
-
     </section>
 
     <section id="add-section" class="hidden">
@@ -85,32 +82,25 @@
 
         <label for="news-category">విభాగం (Category)</label>
         <select id="news-category" class="form-input">
-  <option value="తెలంగాణ">తెలంగాణ</option>
-  <option value="ఆంధ్రప్రదేశ్">ఆంధ్రప్రదేశ్</option>
-  <option value="జాతీయం">జాతీయం</option>
-  <option value="అంతర్జాతీయం">అంతర్జాతీయం</option>
-  <option value="సైన్స్ & టెక్">సైన్స్ & టెక్</option>
-  <option value="ఆర్థికం">ఆర్థికం</option>
-  <option value="క్రీడలు">క్రీడలు</option>
-  <option value="అవార్డులు">అవార్డులు</option>
-</select>
-<select id="news-category" class="form-input">
-  <option value="తెలంగాణ">తెలంగాణ</option>
-  <option value="ఆంధ్రప్రదేశ్">ఆంధ్రప్రదేశ్</option>
-  <option value="జాతీయం">జాతీయం</option>
-  <option value="అంతర్జాతీయం">అంతర్జాతీయం</option>
-  <option value="సైన్స్ & టెక్">సైన్స్ & టెక్</option>
-  <option value="ఆర్థికం">ఆర్థికం</option>
-  <option value="క్రీడలు">క్రీడలు</option>
-  <option value="అవార్డులు">అవార్డులు</option>
-</select>
+          <option value="తెలంగాణ">తెలంగాణ</option>
+          <option value="ఆంధ్రప్రదేశ్">ఆంధ్రప్రదేశ్</option>
+          <option value="జాతీయం">జాతీయం</option>
+          <option value="అంతర్జాతీయం">అంతర్జాతీయం</option>
+          <option value="సైన్స్ & టెక్">సైన్స్ &amp; టెక్</option>
+          <option value="ఆర్థికం">ఆర్థికం</option>
+          <option value="క్రీడలు">క్రీడలు</option>
+          <option value="అవార్డులు">అవార్డులు</option>
+          <option value="విద్య & ఉద్యోగాలు">విద్య &amp; ఉద్యోగాలు</option>
+          <option value="పర్యావరణం & భౌగోళికం">పర్యావరణం &amp; భౌగోళికం</option>
+          <option value="రాజ్యాంగం & పాలన">రాజ్యాంగం &amp; పాలన</option>
+        </select>
 
         <label for="news-date">తేదీ (Date)</label>
         <input
           type="text"
           id="news-date"
           class="form-input"
-          placeholder="ఉదా: 20 డిసెంబర్ 2026"
+          placeholder="ఉదా: 28 డిసెంబర్ 2026"
           required
         />
 
@@ -168,4 +158,3 @@
   <script src="script.js"></script>
 </body>
 </html>
-

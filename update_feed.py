@@ -1,4 +1,5 @@
-﻿import datetime
+from fix_qa_style import make_exam_qa
+import datetime
 import json
 import re
 from pathlib import Path
@@ -10,11 +11,12 @@ FEED_FILE = Path(r"C:\Users\Aman\OneDrive\Desktop\telugu-ca-app\daily-feed.js")
 TE_RE = re.compile(r"[\u0C00-\u0C7F]")
 
 STRICT_BLOCK = [
+    "husband", "fiance", "fiancé", "wedding", "భర్త", "పెళ్లి",
     "#", "rtv", "youtube", "shorts", "reels", "viral", "breaking", "exclusive",
     "ముహూర్తం", "విస్తరణ", "ఔట్", "చోటు", "ఎవరు", "ధర్నా", "మహాధర్నా", "నిరసన",
     "ఆందోళన", "సభ", "ర్యాలీ", "వ్యాఖ్యలు", "విమర్శలు", "కౌంటర్", "సవాల్",
     "రాజకీయ", "కాంగ్రెస్", "బీఆర్ఎస్", "బిఆర్ఎస్", "బీజేపీ", "టీడీపీ", "వైసీపీ", "జనసేన",
-    "revanth", "kcr", "ktr", "chandrababu", "jagan", "pawan", "రేవంత్", "కేసీఆర్", "కేటీఆర్", "చంద్రబాబు", "జగన్", "పవన్", "భార్య", "కుమారుడు", "కుమార్తె", "రిట్ పిటిషన్", "డిస్మిస్", "బెయిల్", "సమన్లు", "ఈడీ", "ఏసీబీ", "bail", "summons", "writ petition", "wife", "son", "modi slams",
+    "revanth", "kcr", "ktr", "chandrababu", "jagan", "pawan", "రేవంత్", "కేసీఆర్", "కేటీఆర్", "చంద్రబాబు", "జగన్", "పవన్", "భార్య", "కుమారుడు", "కుమార్తె", "రిట్ పిటిషన్", "డిస్మిస్", "బెయిల్", "సమన్లు", "ఈడీ", "ఏసీబీ", "bail", "summons", "writ petition", "wife", "son", "husband", "fiance", "wedding", "భర్త", "పెళ్లి", "modi slams",
     "congress", "bjp", "brs", "tdp", "ysrcp", "politics", "cabinet expansion",
     "reshuffle", "protest", "dharna", "rally", "slams", "hits out", "rumour",
     "న్యూ ఇయర్", "పార్టీ", "ఈవెంట్", "జూపార్క్", "సందర్శకుల", "ట్రాఫిక్",
@@ -144,21 +146,31 @@ def update_daily_feed():
             else:
                 title_en = raw_title
                 title_te = gtrans(raw_title, "en", "te")
+            src_obj = entry.get("source")
+            actual_source = (
+                src_obj.get("title", "").strip()
+                if isinstance(src_obj, dict)
+                else ""
+            ) or feed_info["source"]
 
+            q_te, a_te, q_en, a_en = make_exam_qa(feed_info["category"], title_te, title_en, actual_source)
             items.insert(0, {
                 "title_te": title_te,
                 "title_en": title_en,
-                "summary_te": f"మూలం: {feed_info['source']}",
-                "summary_en": f"Source: {feed_info['source']}",
-                "examQ": f"[{feed_info['category']}] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: {title_te}?",
-                "examA": f"{title_te} (మూలం: {feed_info['source']})",
-                "examQEn": f"[{feed_info['category']}] Exam Bit — Identify the official fact: {title_en}?",
-                "examAEn": f"{title_en} (Source: {feed_info['source']})",
+                "summary_te": f"మూలం: {actual_source}",
+                "summary_en": f"Source: {actual_source}",
+                "examQ": q_te,
+                "examA": a_te,
+                "examQEn": q_en,
+                "examAEn": a_en,
                 "date": today_iso,
                 "category": feed_info["category"],
-                "source": feed_info["source"],
+                "source": actual_source,
                 "link": link,
             })
+
+
+          
             seen.add(key)
             added += 1
             cat_added += 1
