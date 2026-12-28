@@ -363,6 +363,190 @@ function cleanAnswerText(raw) {
     .trim();
 }
 
+function getRelatedDistractors(qText, correct, isEn) {
+  var q = String(qText || "").toLowerCase();
+  var banks = [
+    {
+      match: /ఎంత మంది న్యాయమూర్తులు|minimum number of judges|రాజ్యాంగ ధర్మాసనం|constitution bench/,
+      te: [
+        "కనీసం 3 మంది న్యాయమూర్తులు (ఆర్టికల్ 143)",
+        "కనీసం 7 మంది న్యాయమూర్తులు (ఆర్టికల్ 136)",
+        "కనీసం 9 మంది న్యాయమూర్తులు (ఆర్టికల్ 141)"
+      ],
+      en: [
+        "At least 3 judges (under Article 143)",
+        "At least 7 judges (under Article 136)",
+        "At least 9 judges (under Article 141)"
+      ]
+    },
+    {
+      match: /కొలీజియం|collegium/,
+      te: [
+        "భారత ప్రధాన న్యాయమూర్తి (CJI) మరియు ఇద్దరు సీనియర్ న్యాయమూర్తులు",
+        "కేంద్ర న్యాయశాఖ మంత్రి మరియు అటార్నీ జనరల్ ఆఫ్ ఇండియా",
+        "భారత రాష్ట్రపతి మరియు లోక్‌సభ స్పీకర్"
+      ],
+      en: [
+        "The Chief Justice of India (CJI) and two senior-most judges",
+        "Union Law Minister and Attorney General of India",
+        "President of India and Speaker of the Lok Sabha"
+      ]
+    },
+    {
+      match: /ఎన్నికల కమిషనర్|election commissioner/,
+      te: [
+        "ప్రజా ప్రాతినిధ్య చట్టం, 1951",
+        "ఎన్నికల కమిషన్ (సేవా నిబంధనలు) చట్టం, 1991",
+        "కేంద్ర విజిలెన్స్ కమిషన్ చట్టం, 2003"
+      ],
+      en: [
+        "Representation of the People Act, 1951",
+        "Election Commission (Conditions of Service) Act, 1991",
+        "Central Vigilance Commission Act, 2003"
+      ]
+    },
+    {
+      match: /రాజ్యాంగ సవరణ|సోషలిస్ట్|సెక్యులర్|amendment|preamble/,
+      te: [
+        "44వ రాజ్యాంగ సవరణ చట్టం, 1978",
+        "24వ రాజ్యాంగ సవరణ చట్టం, 1971",
+        "61వ రాజ్యాంగ సవరణ చట్టం, 1988"
+      ],
+      en: [
+        "44th Constitutional Amendment Act, 1978",
+        "24th Constitutional Amendment Act, 1971",
+        "61st Constitutional Amendment Act, 1988"
+      ]
+    },
+    {
+      match: /ఆర్టికల్|article|రిట్|writ/,
+      te: [
+        "ఆర్టికల్ 32",
+        "ఆర్టికల్ 136",
+        "ఆర్టికల్ 227"
+      ],
+      en: [
+        "Article 32 of the Constitution",
+        "Article 136 of the Constitution",
+        "Article 227 of the Constitution"
+      ]
+    },
+    {
+      match: /రెపో రేటు|వడ్డీ రేట్ల|repo rate|lending rates/,
+      te: [
+        "బ్యాంకుల నిధుల వ్యయం తగ్గి రుణ వడ్డీ రేట్లు మరియు EMIలు తగ్గుతాయి",
+        "బ్యాంకుల నగదు నిల్వల నిష్పత్తి (CRR) ఆటోమేటిక్‌గా సున్నాకు చేరుతుంది",
+        "వాణిజ్య బ్యాంకుల రుణ వడ్డీ రేట్లపై ఎలాంటి మార్పు ఉండదు"
+      ],
+      en: [
+        "Borrowing costs fall for banks, lowering loan interest rates and EMIs",
+        "Cash Reserve Ratio (CRR) automatically drops to zero",
+        "Commercial bank lending rates remain completely unchanged"
+      ]
+    },
+    {
+      match: /రామ్‌సర్|రామ్సర్|ramsar|సంవత్సరంలో|which year/,
+      te: [
+        "1972 (స్టాక్‌హోమ్ సదస్సు)",
+        "1987 (మాంట్రియల్ ప్రోటోకాల్)",
+        "1992 (రియో భూసదస్సు)"
+      ],
+      en: [
+        "1972 (Stockholm Conference)",
+        "1987 (Montreal Protocol)",
+        "1992 (Rio Earth Summit)"
+      ]
+    },
+    {
+      match: /navic|asat|మిషన్ శక్తి|mission shakti|అంతరిక్ష సంస్థ|which agency/,
+      te: [
+        "రక్షణ పరిశోధన మరియు అభివృద్ధి సంస్థ (DRDO)",
+        "భారత అణుశక్తి విభాగం (DAE)",
+        "శాస్త్రీయ మరియు పారిశ్రామిక పరిశోధనా మండలి (CSIR)"
+      ],
+      en: [
+        "Defence Research and Development Organisation (DRDO)",
+        "Department of Atomic Energy (DAE)",
+        "Council of Scientific and Industrial Research (CSIR)"
+      ]
+    },
+    {
+      match: /క్వాంటం|quantum/,
+      te: [
+        "నేషనల్ సూపర్ కంప్యూటింగ్ మిషన్ (NSM)",
+        "ఇండియా ఏఐ మిషన్ (IndiaAI)",
+        "నేషనల్ డీప్ ఓషన్ మిషన్"
+      ],
+      en: [
+        "National Supercomputing Mission (NSM)",
+        "IndiaAI Mission",
+        "Deep Ocean Mission"
+      ]
+    },
+    {
+      match: /బ్రిక్స్|brics/,
+      te: [
+        "భారత్, అమెరికా, జపాన్, ఆస్ట్రేలియా, దక్షిణ కొరియా",
+        "బ్రెజిల్, అర్జెంటీనా, మెక్సికో, భారత్, దక్షిణాఫ్రికా",
+        "రష్యా, భారత్, ఇరాన్, తుర్కియే, ఈజిప్ట్"
+      ],
+      en: [
+        "India, United States, Japan, Australia, and South Korea",
+        "Brazil, Argentina, Mexico, India, and South Africa",
+        "Russia, India, Iran, Turkiye, and Egypt"
+      ]
+    },
+    {
+      match: /g20|జి20|జీ20|ప్రాంతీయ కూటమి|regional bloc/,
+      te: [
+        "ఆగ్నేయాసియా దేశాల కూటమి (ASEAN)",
+        "దక్షిణాసియా ప్రాంతీయ సహకార సంఘం (SAARC)",
+        "గల్ఫ్ సహకార మండలి (GCC)"
+      ],
+      en: [
+        "Association of Southeast Asian Nations (ASEAN)",
+        "South Asian Association for Regional Cooperation (SAARC)",
+        "Gulf Cooperation Council (GCC)"
+      ]
+    },
+    {
+      match: /బాల్ పురస్కార్|బాల పురస్కార్|bal puraskar|నీతి ఆయోగ్|niti aayog|ఎవరు|who /,
+      te: [
+        "భారత ఉపరాష్ట్రపతి",
+        "కేంద్ర ఆర్థిక శాఖ మంత్రి",
+        "లోక్‌సభ స్పీకర్"
+      ],
+      en: [
+        "The Vice President of India",
+        "The Union Finance Minister",
+        "The Speaker of the Lok Sabha"
+      ]
+    },
+    {
+      match: /ఆసియా క్రీడలు|asian games|సంవత్సరాలకు ఒకసారి|how often/,
+      te: [
+        "ప్రతి 2 సంవత్సరాలకు ఒకసారి",
+        "ప్రతి 3 సంవత్సరాలకు ఒకసారి",
+        "ప్రతి 5 సంవత్సరాలకు ఒకసారి"
+      ],
+      en: [
+        "Once every 2 years",
+        "Once every 3 years",
+        "Once every 5 years"
+      ]
+    }
+  ];
+
+  for (var i = 0; i < banks.length; i++) {
+    if (banks[i].match.test(q)) {
+      return (isEn ? banks[i].en : banks[i].te).filter(function (x) {
+        return x !== correct;
+      });
+    }
+  }
+  return [];
+}
+
 function getQuizItems() {
   var isEn = appLang === "en";
   var all = getAllNews().filter(function (it) {
@@ -377,52 +561,30 @@ function getQuizItems() {
     if (!qRaw || /ఏ పరీక్షా విభాగానికి చెందినది|Which exam category|కథనం ప్రకారం ఇటీవల నమోదైన|key development was reported by/i.test(qRaw)) return;
     var qClean = qRaw.replace(/^\[[^\]]+\]\s*/, "").trim();
     if (!qClean || usedQ[qClean]) return;
+    var aRaw = isEn ? (it.examAEn || it.examA) : (it.examA || it.examAEn);
+    var correct = cleanAnswerText(aRaw || it.title);
+    var related = getRelatedDistractors(qClean, correct, isEn);
+    if (!correct || related.length < 3) return;
     usedQ[qClean] = true;
-    picked.push({ item: it, q: qClean });
+    picked.push({
+      item: it,
+      q: qClean,
+      correct: correct,
+      related: related.slice(0, 3),
+      explanation: String(aRaw || it.summary || it.title || "").trim()
+    });
   });
 
-  var fallbackOpts = isEn
-    ? [
-        "At least 5 judges (under Article 145(3))",
-        "The Prime Minister of India",
-        "Indian Space Research Organisation (ISRO)",
-        "42nd Constitutional Amendment Act, 1976",
-        "Article 226 of the Constitution",
-        "National Quantum Mission (NQM)"
-      ]
-    : [
-        "కనీసం 5 మంది న్యాయమూర్తులు (ఆర్టికల్ 145(3))",
-        "భారత ప్రధానమంత్రి",
-        "భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO)",
-        "42వ రాజ్యాంగ సవరణ చట్టం, 1976",
-        "రాజ్యాంగంలోని ఆర్టికల్ 226",
-        "నేషనల్ క్వాంటం మిషన్ (NQM)"
-      ];
-
-  var answerPool = picked.map(function (entry) {
-    var aRaw = isEn ? (entry.item.examAEn || entry.item.examA) : (entry.item.examA || entry.item.examAEn);
-    return cleanAnswerText(aRaw || entry.item.title);
-  }).filter(Boolean);
-
   var generated = picked.map(function (entry, idx) {
-    var it = entry.item;
-    var aRaw = isEn ? (it.examAEn || it.examA) : (it.examA || it.examAEn);
-    var correct = cleanAnswerText(aRaw || it.title) || fallbackOpts[0];
-    var opts = [correct];
-
-    fallbackOpts.concat(answerPool).forEach(function (cand) {
-      if (opts.length < 4 && cand && opts.indexOf(cand) === -1) {
-        opts.push(cand);
-      }
-    });
-
+    var opts = [entry.correct].concat(entry.related);
     var shift = idx % opts.length;
     var rotated = opts.slice(shift).concat(opts.slice(0, shift));
     return {
-      category: isEn ? (BADGE_EN_MAP[it.category] || it.category) : it.category,
+      category: isEn ? (BADGE_EN_MAP[entry.item.category] || entry.item.category) : entry.item.category,
       q: entry.q,
       options: rotated,
-      answer: rotated.indexOf(correct)
+      answer: rotated.indexOf(entry.correct),
+      explanation: entry.explanation
     };
   });
 
