@@ -367,6 +367,33 @@ function getRelatedDistractors(qText, correct, isEn) {
   var q = String(qText || "").toLowerCase();
   var banks = [
     {
+      match: /mpc|monetary policy committee|\u0c26\u0c4d\u0c30\u0c35\u0c4d\u0c2f \u0c35\u0c3f\u0c27\u0c3e\u0c28 \u0c15\u0c2e\u0c3f\u0c1f\u0c40/,
+      te: [
+        "4 \u0c2e\u0c02\u0c26\u0c3f \u0c38\u0c2d\u0c4d\u0c2f\u0c41\u0c32\u0c41 (2 RBI + 2 \u0c15\u0c47\u0c02\u0c26\u0c4d\u0c30 \u0c2a\u0c4d\u0c30\u0c2d\u0c41\u0c24\u0c4d\u0c35 \u0c28\u0c3e\u0c2e\u0c3f\u0c28\u0c40\u0c32\u0c41)",
+        "8 \u0c2e\u0c02\u0c26\u0c3f \u0c38\u0c2d\u0c4d\u0c2f\u0c41\u0c32\u0c41 (4 RBI + 4 \u0c15\u0c47\u0c02\u0c26\u0c4d\u0c30 \u0c2a\u0c4d\u0c30\u0c2d\u0c41\u0c24\u0c4d\u0c35 \u0c28\u0c3e\u0c2e\u0c3f\u0c28\u0c40\u0c32\u0c41)",
+        "10 \u0c2e\u0c02\u0c26\u0c3f \u0c38\u0c2d\u0c4d\u0c2f\u0c41\u0c32\u0c41 (5 RBI + 5 \u0c15\u0c47\u0c02\u0c26\u0c4d\u0c30 \u0c2a\u0c4d\u0c30\u0c2d\u0c41\u0c24\u0c4d\u0c35 \u0c28\u0c3e\u0c2e\u0c3f\u0c28\u0c40\u0c32\u0c41)"
+      ],
+      en: [
+        "4 members (2 from RBI and 2 Government nominees)",
+        "8 members (4 from RBI and 4 Government nominees)",
+        "10 members (5 from RBI and 5 Government nominees)"
+      ]
+    },
+    {
+      match: /pesa|\u0c2a\u0c46\u0c38\u0c3e|project tiger|\u0c2a\u0c4d\u0c30\u0c3e\u0c1c\u0c46\u0c15\u0c4d\u0c1f\u0c4d \u0c1f\u0c48\u0c17\u0c30\u0c4d/,
+      te: [
+        "1972 (\u0c35\u0c28\u0c4d\u0c2f\u0c2a\u0c4d\u0c30\u0c3e\u0c23\u0c3f \u0c38\u0c02\u0c30\u0c15\u0c4d\u0c37\u0c23 \u0c1a\u0c1f\u0c4d\u0c1f\u0c02)",
+        "1986 (\u0c2a\u0c30\u0c4d\u0c2f\u0c3e\u0c35\u0c30\u0c23 \u0c38\u0c02\u0c30\u0c15\u0c4d\u0c37\u0c23 \u0c1a\u0c1f\u0c4d\u0c1f\u0c02)",
+        "1992 (73\u0c35 \u0c30\u0c3e\u0c1c\u0c4d\u0c2f\u0c3e\u0c02\u0c17 \u0c38\u0c35\u0c30\u0c23)"
+      ],
+      en: [
+        "1972 (Wildlife Protection Act)",
+        "1986 (Environment Protection Act)",
+        "1992 (73rd Constitutional Amendment Act)"
+      ]
+    },
+
+    {
       match: /tgpsc|tspsc|ఆర్టికల్ ప్రకారం ఏర్పాటు|which article.*public service commission/,
       te: [
         "ఆర్టికల్ 280",
