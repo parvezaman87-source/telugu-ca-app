@@ -410,7 +410,7 @@ function getQuizItems() {
     var correct = cleanAnswerText(aRaw || it.title) || fallbackOpts[0];
     var opts = [correct];
 
-    answerPool.concat(fallbackOpts).forEach(function (cand) {
+    fallbackOpts.concat(answerPool).forEach(function (cand) {
       if (opts.length < 4 && cand && opts.indexOf(cand) === -1) {
         opts.push(cand);
       }
