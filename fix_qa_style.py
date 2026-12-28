@@ -261,7 +261,7 @@ if __name__ == "__main__":
         )
         clean_head_te = re.sub(r"^\[[^\]]+\]\s*", "", q_te).split("?")[0].strip()
         clean_head_en = re.sub(r"^\[[^\]]+\]\s*", "", q_en).split("?")[0].strip()
-        it["title_te"] = f"{it.get('category', 'జాతీయం')} పరీక్షా నోట్: {clean_head_te}"
+        it["title_te"] = f"{clean_head_te}"
         it["title_en"] = f"{CAT_EN.get(it.get('category', 'జాతీయం'), 'Current Affairs')} Exam Note: {clean_head_en}"
         if "title" in it:
             it["title"] = it["title_te"]

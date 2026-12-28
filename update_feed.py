@@ -173,8 +173,8 @@ def update_daily_feed():
             _cat = feed_info["category"]
             _head_te = re.sub(r"^\[[^\]]+\]\s*", "", q_te).split("?")[0].strip()
             _head_en = re.sub(r"^\[[^\]]+\]\s*", "", q_en).split("?")[0].strip()
-            title_te = f"{_cat} పరీక్షా నోట్: {_head_te}"
-            title_en = f"{CAT_EN.get(_cat, 'Current Affairs')} Exam Note: {_head_en}"
+            title_te = f"{_head_te}"
+            title_en = f"{_head_en}"
             items.insert(0, {
                 "title_te": title_te,
                 "title_en": title_en,

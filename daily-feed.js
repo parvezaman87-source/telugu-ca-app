@@ -1,7 +1,7 @@
 window.LOCAL_DAILY_NEWS = [
   {
-    "title_te": "రాజ్యాంగం & పాలన పరీక్షా నోట్: సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు",
-    "title_en": "Polity & Governance Exam Note: Who comprises the Supreme Court Collegium that recommends judicial appointments",
+    "title_te": "సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు",
+    "title_en": "Who comprises the Supreme Court Collegium that recommends judicial appointments",
     "summary_te": "మూలం: Frontline Magazine",
     "summary_en": "Source: Frontline Magazine",
     "examQ": "[రాజ్యాంగం & పాలన] సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు?",
@@ -14,8 +14,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMm4yRWZZMXp2T0ttZFpKRzVqMnV1UTVTb1Y3dmNvOVJ5ZC1uNmg5UTdfTWRSdDZZY1FUY0NUVTMzOTZON2JCUVQ2azVXNmdHWnRFUnJ5TS1vR09HU0xfNzBUai1OaGJOdmtFWndXTS1IQ3hYYWRGX3I4ODA5R3hyYWVKV2Y1N3Yya3R6RHE3bUR2SjZVcW1VZjNJTmbSAaMBQVVfeXFMUDdKMzFUeGoyOUZpMFZfampURG9neE9meEw3amJUcGZGLWNzSF9XTmpPa0FMUW1fZWZCSGM0X2VTSGtaTWRlQjg2UjNzMlVwTEhmN2Npa01pOXdCS3p3QlVpcjBubWFzdnFwWXo5RVRuc0NrWkZaam4xNHlGcXdNNjlVcnlPUnFCTzc2cm9Obzh3QXJWUnFUN2RFM3hZSFViQ1llaw?oc=5"
   },
   {
-    "title_te": "రాజ్యాంగం & పాలన పరీక్షా నోట్: సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు",
-    "title_en": "Polity & Governance Exam Note: Who comprises the Supreme Court Collegium that recommends judicial appointments",
+    "title_te": "సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు",
+    "title_en": "Who comprises the Supreme Court Collegium that recommends judicial appointments",
     "summary_te": "మూలం: Live Law",
     "summary_en": "Source: Live Law",
     "examQ": "[రాజ్యాంగం & పాలన] సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు?",
@@ -28,8 +28,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS19yelVFWjhENVBvRk1KRGw0VnNrdG91Z2NWRXdjbXNzZXJwNHlxdVlUb1lGcHpvWUV0T2ROUTRNNUtmY2lGc3YwQ3RyMnhZRWdmLTJ1R1BTZDU1cDlabk1pdERCN2U3alNrdGw5RVBmcy1iMEdjWHItcHl0M2d4MVpDTzRDQkNMM3JRb2ZSRE5YNVk1VDd0Uy0xcmM3VFBtS2ZmNWk0a1NIR3ZBT0ozcVFoNkxZaHBGem1LbkZCaEU0cUt4ejlwVXhwVGJ0SFQ4OTFLTFdOYTfSAd4BQVVfeXFMTi1oOXZDNnJVSFF3bzRHNFNRYWZTekpKZU5MamZZSFJDZ2dpRHFwYWhPbXRFNURFS0tXU2pPOWdMamZpQTI4TWVLYnJmQ0E3NVNSR2ZkZVFtY0JEQWNIejZ4ZV9Ba1NKdEtmbGJjMXJyOFpyVDE4ZlZNVGNOTVBsS3VuOEU5dDlKMkVnem1SNHVwdDVxbi1qbUx4MHlkd1ZyS0RROG9NTTlJQUxrNkgtY3lZWTFKOGtrUWdzS251cVRXYldDOEFiYVNhQm5ETUVMSHR0T3dlV0ItWDhIVGxR?oc=5"
   },
   {
-    "title_te": "రాజ్యాంగం & పాలన పరీక్షా నోట్: వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్‌ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు",
-    "title_en": "Polity & Governance Exam Note: Under which Constitutional Article is the Goods and Services Tax (GST) Council constituted",
+    "title_te": "వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్‌ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు",
+    "title_en": "Under which Constitutional Article is the Goods and Services Tax (GST) Council constituted",
     "summary_te": "మూలం: Live Law",
     "summary_en": "Source: Live Law",
     "examQ": "[రాజ్యాంగం & పాలన] వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్‌ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు?",
@@ -42,8 +42,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU2N6SHVJWHZMRW90N3ZyR0FGTHNXV3BQQVpJbnkxVkRvekNYaFJFR3dCWUdqVnA0X3lTYmE3NjkxRjFVWGhkRDJrcW1kLUk3ejlramVnbVg2SGZYaEFCbjlmUmRTVThWWkxoeXVWTUhLeEtYaWd3V1ZnSkZDRGFhbFdyUjF1cmZKRVN0S0pLOTIwOTlMODRMd1NDVGRkb0oyTkJCR1RubUtQcms2bHNJSGdsTFFBNEo3Q0lObS1R0gHDAUFVX3lxTE5vQ0xwM2lkSXBianBOTVd5d2dEUzBvSy1FeTdXSEF1QXc2ZVpuWWVJTFFpVWxDSTBEWE1DUlNGRVl3QUdoc3ZqSklDMGRNbWpwcko3WkxqUFBIT19Oampid1VUbFZHalhJbndHTnZKbHFWeTZTMHdSbWhPc3RYREN1V213enFrLWEybFdMbjNsNlkyU2RkNUN5WjRZeVZBZ185TTVPdzViWkFHenBieUZ3bDRkMFFvZjBXMG1mZXN0U01sMA?oc=5"
   },
   {
-    "title_te": "రాజ్యాంగం & పాలన పరీక్షా నోట్: రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి",
-    "title_en": "Polity & Governance Exam Note: What is the minimum number of judges required on a Supreme Court Constitution Bench",
+    "title_te": "రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి",
+    "title_en": "What is the minimum number of judges required on a Supreme Court Constitution Bench",
     "summary_te": "మూలం: Live Law",
     "summary_en": "Source: Live Law",
     "examQ": "[రాజ్యాంగం & పాలన] రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి?",
@@ -56,8 +56,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaEdrLUlfTHo2aDZCQThUWUNQNU1YeDItUnA1TnhUNF9vVDlKSzRKblo2QkltdU5QbmZaS0QxcHQwVGlXaGJaTGpDN3pYUTVWNU5KRUY3NlR2NzhvdFhObC1LeW5vVmZUNjRmVzlsdXYtcG9FcE5QeUE2VUhGZlV5NFBBSUJVdVh0TlhaVUZNTGPSAZYBQVVfeXFMTXhoMGp3aDNFaDFleENGbGRCM3FkR2x5bVc3RkY5TGI5OUZjeTJnSVM4T0JrUEs4MkZGRzhsbFlUcFdzRVRIXzVsZWZnMGtGR3FsVjRvdXNDSmpodTFrR3VCNlZUZWh5bDAxSVNqSTZfS1F1VXZHdkVPUTNxOTNlWXdXSEN1R2RCdVBlNmNnOWhweWRhMVpB?oc=5"
   },
   {
-    "title_te": "పర్యావరణం & భౌగోళికం పరీక్షా నోట్: భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది",
-    "title_en": "Environment & Geography Exam Note: In which year was Project Tiger launched in India for tiger conservation",
+    "title_te": "భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది",
+    "title_en": "In which year was Project Tiger launched in India for tiger conservation",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
     "examQ": "[పర్యావరణం & భౌగోళికం] భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది?",
@@ -70,8 +70,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRUNIbVQwQnFKWEdqVDVlLUx2STduQXFIRjdYZ21rRVhObWM1Z1JJMkozV3NmMnQ1RWNPTHpfMS1fMWNjMXNXVTN5di1MdlRySlludVlXYVpxMjdQem9Bdk1GQnlsQkhmZmd2SUJDcUxVUExkdUVTWU83RVpFMXpTczdEMV90VTZLbzNVMW4wQ0NiampVSTdpaWg2bU9ZVkhFX0taX0NLcjZQc0xQNFY0dkRRTnpyMGsyTmh3V1dqcmZmZXR5Mmd4QVFucVJCbzRqVENuSdIB2wFBVV95cUxPQUUzTVlvdHFwaDBqQW1ZVUI2UTFnZkxQajA2dHlKS0VCaHhrU0xBSHJBbUNSa1FNWDRZWl9FYm5sM2xpejJGT096TjBKdHFybjd6VU1xRVB1a3JCcjVVclJSSlh2d3E0MXBMa0VQSVdSd2R0TlVXNm90UlBoRHVSb3VsT0lSbC1IM3g4MHRneS0wbUFTZmVFajVVUFpzUHowb3Fkd2FIRUJRS3BIeXJDeXBjc1NJQ0lzUFowMWRvTERlVnNOaEdCZGhOeldNczFzV2wwSDF6MmtHbmc?oc=5"
   },
   {
-    "title_te": "పర్యావరణం & భౌగోళికం పరీక్షా నోట్: భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది",
-    "title_en": "Environment & Geography Exam Note: In which year was Project Tiger launched in India for tiger conservation",
+    "title_te": "భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది",
+    "title_en": "In which year was Project Tiger launched in India for tiger conservation",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
     "examQ": "[పర్యావరణం & భౌగోళికం] భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది?",
@@ -84,8 +84,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUpkSmk3Mk50ZTdleU5EME9qWFBIZno1d2RTdFRVcjRPUHJVT191eU1QeUk0OHZUWk1OV0ItZ0lseDJwOHhGVGwwWjk4cUw3ZjFkT0FzVzJhUDRVeEtpUmFEdnlmSkZ2MXVFUWRIOXRfdTJLdE96YjVZdXllamtlWDRVZjhydVl4ZzBKaURCb0ZrUjJBbGJxODJrR3BsZHB5MnIwZ180MmROR1R4TXF2alpnSUotcGV0RmhORGNmQdIBxgFBVV95cUxNQzhpMXJjT1pJQkc4ZGV4TURzVjNHZDRCTG1vVTh4N2tkVklzWE83MFZIeFJhNmw4ZnNnR1psbElMeHl2dHJJUDhackhkWjV3LUVyV3ppWnlsdmEybVdrbXFpOGo5d1pOckZERmRDaV84ekZya3JzM1I1dVZ6S2JjdFFoT0FiQ3U2c2h2SVJ5ZFl5ZzdieDhvMnVROVljM256azhnMENqRHRpYnowWFN1czlWSVhDeExFVnVPdVVUUXhpM3VGSGc?oc=5"
   },
   {
-    "title_te": "పర్యావరణం & భౌగోళికం పరీక్షా నోట్: అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది",
-    "title_en": "Environment & Geography Exam Note: In which year was the Ramsar Convention on Wetlands of International Importance signed",
+    "title_te": "అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది",
+    "title_en": "In which year was the Ramsar Convention on Wetlands of International Importance signed",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
     "examQ": "[పర్యావరణం & భౌగోళికం] అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
@@ -98,8 +98,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeFRRNW1EYVBHaE9NR29WdTNkWE51UDNBRnBvbkFOQkE2emhoanI2SDBUb2pwbW81WXlkZDRKeUNGRGRHclg3bWZrNmJ0QVh5Zkt2Qm1SYmNXV05DMmZ6T1pFd1RZazU2T2xjdFdPNkxFOTF5eUx4blRQMHEtZkU3WURiTTZTY1RKTlI5WjdzckJhQ190MVU0Sm5qUk1DTzdrXzBWdkFkVTBkRWVPQXM1YmdLZlZmTThWRDRjdk04alhaVEUxd0dxRktR0gHQAUFVX3lxTE5ITFpIbE52UzB4cDJrOUVMcnEwV3V0Uk55R0N6WmpoenpvdjdFdHJuOEIwSjNzeGdQS2o2N3hRSDhWUm1wRFE1VHVoOXppOENGMHBYeG9VUEJ0YjY1MlhUYWNWRGJtbHpTVlE2ZTdEdW91MkJMMkFTYWg0azBFaEM2dTBQWmE5T0hieE8yTWsxSTJwbGM1QjV3VzJFcmNjOVNVMkZvNHVaTHlaa2l1eUhoRHo3WEZJbUxSSUlSVGRwcW95dG16VDRYNDMxUVdiRXU?oc=5"
   },
   {
-    "title_te": "పర్యావరణం & భౌగోళికం పరీక్షా నోట్: భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది",
-    "title_en": "Environment & Geography Exam Note: In which year was Project Tiger launched in India for tiger conservation",
+    "title_te": "భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది",
+    "title_en": "In which year was Project Tiger launched in India for tiger conservation",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
     "examQ": "[పర్యావరణం & భౌగోళికం] భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది?",
@@ -112,8 +112,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWENnU0ZMaktzU0ZkUGZreFZkQU1iR0NEX3lzcVRXS2VGNmEyMkFibVRwVDQtNXFUMlhMVkktZE9BZ1lWbExvNFJwNHRqMnQwcUFPRzFhVnF0MEZ4aUFMRXN0bzg1Szd2UFVBNTZUcWYzaDEwSVZuekw3enk1RUgxaTBUbVRfZHdjelpyQVFpWEVva1N0SHc2SVFVczY4cG5ISW5CamNlcEtKbWo2ZmfSAbQBQVVfeXFMT1lTZWFzcGI0Sml5QXJSbWFsRTBlQ2gtbHFtVGZkVmRUZzRwb2ZKckRKVk5qc0FFSF9WRUdsdmt3RHMtSnN6ZTZlMzVIel9fYjVQQmNHV3I3bXphSEhIV0ZsbDFqdEFqY0p6UERpdHZua0lFeVFmVWJrajhoempNbXlNQ0x2dkNwXzBtRTE1ZU5EeUcxZDhFWFp4OE84a2hrTlozekdWN1ZmVVUxenRRQk5SN0l2?oc=5"
   },
   {
-    "title_te": "అవార్డులు పరీక్షా నోట్: ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
-    "title_en": "Awards Exam Note: Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
+    "title_te": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
+    "title_en": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
     "summary_te": "మూలం: Press Information Bureau",
     "summary_en": "Source: Press Information Bureau",
     "examQ": "[అవార్డులు] ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
@@ -126,8 +126,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RZVRBR2kwQm5YQUwxazBFMXdVY0hPMVdTQm5ndVFCWU40dkpTeG1sZXBiNUJkYUxKRTE5aUwxUnFiVm9BT1hwb2FGR2pJQzd5ZG5CZU5SaTlnUWJ2YVlfMUlyOUlCb29Z?oc=5"
   },
   {
-    "title_te": "ఆర్థికం పరీక్షా నోట్: రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత",
-    "title_en": "Economy Exam Note: What is the tenure or upper age limit of a State Public Service Commission member",
+    "title_te": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత",
+    "title_en": "What is the tenure or upper age limit of a State Public Service Commission member",
     "summary_te": "మూలం: Livemint",
     "summary_en": "Source: Livemint",
     "examQ": "[ఆర్థికం] రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
@@ -140,8 +140,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWDB1eTU1Qm0tWk13QXBHRVNFQTRzS0RYTUNIdjhXVi13bEJ2TE03STRNNkhoTmFoTXBGNHZ4SEJfR0c2bmRuSGdtMXU2OENuMzZYYnlvX1lqM2ttNlhvbFY1ZDJXc0hpNGczYWktQXUzUXhDXzRDbEwtaGF0NU9HQ1dZaDNxMEtxTzBzUzE5SFA2RmtTR1hfVTRVTEpnRy1JUUs3alpwZnJRR0tybzVUT1cwUHVjRVlhYmVrejRpQnFUWk51eXVIbXhNS3h0a0NSMHl6ZklQcTlGeElHNlFsVjNEdGIyZTBtMHFJdXU0OHEyUTBITmxUbXZPQm9FbWNQYzZZZ9IBigJBVV95cUxOSWpITVZ5V2V6UmNqUmNJY1ZtalF2cExJc0VUcUNHMFQ2NktEbFVEdklFUnNGMXhfMmpiSnZ5elRRaDQzOVhEMDQxRGJpVWJjaWpyMTRJRnptOUt6N3hNX1pud1c1OGU3M3R6NnI0cklrVHU0aWRQNi04QnFmaEFacU5rbGRPNUJMcmFlTnJoQ2IyNVNFSFBfdHhmbzFYdVlTMGJTdWJCN1lrTFVaNjF3dmRoWE05WXQ4QmJ0V01JbktjeUhZaXF2eUtieHZUanlpVWF0NktXS3p2NnhsTkoxNTQzRThRWlI2cVhMTzEzNFRxT1Z0Sm40ZnlGZ3Awcy1rMUZqSGZyS0Nadw?oc=5"
   },
   {
-    "title_te": "ఆర్థికం పరీక్షా నోట్: ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది",
-    "title_en": "Economy Exam Note: How does an RBI repo rate hike to curb inflation affect commercial bank lending rates",
+    "title_te": "ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది",
+    "title_en": "How does an RBI repo rate hike to curb inflation affect commercial bank lending rates",
     "summary_te": "మూలం: Livemint",
     "summary_en": "Source: Livemint",
     "examQ": "[ఆర్థికం] ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది?",
@@ -154,8 +154,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOV0NrNDNHREgtRFltWng3NTZSUlJxX2Z1TDV2cko1bVB0VFNFTHl2a3F1cGpNVmFKX1NtYVR2bm00MWZvZk1nX0ZHMW9ZVXZOazlxNVpjQVphQzZuN3ROZmVXcFVKV2g5SUdpYmpWU0VNUFBWUnNoUWpWV3Z2MkQyXzBjaUh5S2FGQkJieWQ4RHFWUjUzbmZWalVMbDQ5SzVXOEgyQkZ3NzREYzhqQkhwMm1sSDJaRkF0LXpaVWtHc0kxcjR2LUdkTWRHZlZKN1dFVlVWek1TdG5kTVgzUHJwNFlhXzdOQkpzMk1KcHo1OVFTa1huY21idDhqTFVKbjhILXlqVmR1VHVuZ0ZLRGN0ZtIBlgJBVV95cUxORFd3UHRLdVZDZ3pHZ3lDd0NKNE1sVUhNOFRWemRhQTN5Z3RsMkE4ZXN2SXZVeXdpYVV2Q0FZN3ZURERGOGtKc2ZuZjNWeGJScW1ueGczeXR1Qnd0Q2IxSHYwT0FqbFhOMHVpSHI5cmQ2N01Sa3dHVDRuSmttanFhMXBndllHYjI1c1VxNGdVSzJfZXBFbGZBXzdLcWRQc2p5WUxzQndHYU53LWZnMGlRZ0ZwdmF2Q2FKcS1MN0p3UnI4WlFRRVNLcUtuLUQ1b2Z3dE95UHlmMHBtVEpiaWk1bXBySG5IU0lCRWJMQzZtNFFfUTd5WV8zRlZFbWgwZW1GVFdGUWlQVWltYlE1NkhySk5CbW1FQQ?oc=5"
   },
   {
-    "title_te": "ఆర్థికం పరీక్షా నోట్: భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది",
-    "title_en": "Economy Exam Note: Which statutory authority oversees national highway development and tolling in India",
+    "title_te": "భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది",
+    "title_en": "Which statutory authority oversees national highway development and tolling in India",
     "summary_te": "మూలం: Livemint",
     "summary_en": "Source: Livemint",
     "examQ": "[ఆర్థికం] భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది?",
@@ -168,8 +168,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcGdxTkxHSDZERmhwRGJyR3ZPVTFtWUdja2VsOF9EQXJISGVSbVJfWXVRckI1UU5laUYwcVFGQmNmLXJOeTZucEsycmxtS3dBRmtYaGVFODUtMzVZNjVfSnVyekFvcktTbUlZbXhhTGtLZGpvbF9qNmpsNjFRekRZOXNkR0JLNzBIOTN3Y0EtQ3ZtaU1Dd0REZmxMLXFZZGxsYVpnYzFUWjlwNXlDd0RDYjJpZmdqWGh6ZkJDdmxsd05BdU5pYXRTR0Q3MWtNYzNEYXBQLTBwZ2JvTGJlazNzeXRuUXdpR0Z1eS1UUEVwV0VSNElDTTl2dEhEZXlpNEd5NWt4SGg2X28yd214Z3ZVUtIBlgJBVV95cUxNQ0VZMHhYUmpZMnJmMGVaLWlaTUlYNzhod0tqQ1ZybTNLQVdrM3k3U2lqU0JHM2JOSzc1Q2d0bFE3U0NtSTdSbkhiNjRzQlRfZFZMRDc0V1BVTVI1bmJCWF8yMGF0emRxekVBM1hzdU1jMUtkZWotNzdXcXhiRFZOYzA2UURVODVLQk1fT1BFSmc5RUpsN1NzdDVfQ0dweHVwblZYR19SdC1IUWxmdTd6b2NVd25KT1did0dpZWh1Q2xqMHJpQmJTQ2lnUGpsbjR5cjc0dWNRY0pNVzJjV0xhWEdpdDBFdmtHRV82UVFnRHg5MmhVcGY4dlhNLU9oR0Fka0Q3ZUxxM3gxUC0xLVNoOFczeEF1QQ?oc=5"
   },
   {
-    "title_te": "సైన్స్ & టెక్ పరీక్షా నోట్: భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది",
-    "title_en": "Science & Tech Exam Note: Which statutory authority oversees national highway development and tolling in India",
+    "title_te": "భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది",
+    "title_en": "Which statutory authority oversees national highway development and tolling in India",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
     "examQ": "[సైన్స్ & టెక్] భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది?",
@@ -182,8 +182,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbi1wVGlFbjFRVXZldmVubWFBeUl5dU1oZTlzRm5lMWgtN2JYVFI0NlN5eWxDcXppUHlIcksxUThPVnBrSEpLaWhEM2h4cW1NMWNaNlp2czNSZm1QUUNWSFZnelFUSVVCOGxsUWhOSlhvTThoNEQyeFFQRF80NHBlQzhrOVpfRGdwaG94OEJVYU1xT2ZxemcyTHIzMmhCd1o3T0VrbGVUbnNOaF9wdEdQUUYxSGxxRkRoWlFBRXlNLUZKZHpYdER4aVB4M19kYnZYRWZUTmdNdDTSAd8BQVVfeXFMTU1kaUJvVmhPQ1dIejRyczlIR0tTdm44UDhrQW9TVG9NdTljcmVVaUJmYzVYdnV0OTVIQXlaZmZjZjU1NWpwcnZqcDFiZ0kwS0VyTVpUaUYzQzlyUDNKTXFfTDdVTk03RkhVMnpiOWEwWE1xRjdvOTkwWkxqLS15V1padzhpVDhZSngxbDZUcEpGYVllMFpSbjFtT1ViSVpueVk2TW84UkVOVnpaWGl1eTIyWC12ODBKWGVzdUpWTm91Zll6RThQeFF6WS05OEFQNGNYRWJZR0tZV2xJYzdRaw?oc=5"
   },
   {
-    "title_te": "అంతర్జాతీయం పరీక్షా నోట్: రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత",
-    "title_en": "International Exam Note: What is the tenure or upper age limit of a State Public Service Commission member",
+    "title_te": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత",
+    "title_en": "What is the tenure or upper age limit of a State Public Service Commission member",
     "summary_te": "మూలం: Business Standard",
     "summary_en": "Source: Business Standard",
     "examQ": "[అంతర్జాతీయం] రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
@@ -196,8 +196,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTkRydnVuSHlWZEdoa2FVX0hjamNfSnhwcnFmUDljaWd6MWlEbWc0NkM4SG1iNEpFaHJNWlhTRzFZNlhGbllHX1FSenh6cU1WU2lKeFlQMmZQU21JUUdMR0RYX2sxUzZRXzUzbFp1NWdSTHNfY01lQVVQcW1sMk51NkY2blVVdGx5bWxoTVlZbFJLZDJfSnpHQXdRRHhDaEFZblY3UC11XzIwSlMzTll0ZDFWdnp0Vlc1MXdJcHlPWC1KN18xQURjekR5aDAwUE1WYl9YcTl30gHbAUFVX3lxTE9uTHFnYXR3NVgybklHZzRNb3ZpMkVlVU11V0ZkS0RVdDVSSVlHaHJrSHZvd0pGQ3h6SUFqM084TjU5SXZLSU11T3ZiV2xqNy1UdjJwbnBPM2FmWEJkTG91R1BYWm1XN1ZHaWxqbHprMnVGSGhXOTVnS3dmSV9IVDBic18wVTktS0hIYjFlZHJqLVBPU3VmZnBzNmhOdHZEWXl0dTBDZENBUjJBd0ZWb2JtQnJmeV9fYjNud2o4NjQteHN1OGhvRXNYbXBjRkVzZllfaDhFVlJEZWxhcw?oc=5"
   },
   {
-    "title_te": "జాతీయం పరీక్షా నోట్: భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు",
-    "title_en": "National Exam Note: Who serves as the ex-officio Chairperson of NITI Aayog",
+    "title_te": "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు",
+    "title_en": "Who serves as the ex-officio Chairperson of NITI Aayog",
     "summary_te": "మూలం: Business Standard",
     "summary_en": "Source: Business Standard",
     "examQ": "[జాతీయం] భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు?",
@@ -210,8 +210,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbHVPSXBwZm5NUHVHMW42MlFicG5NcERrbjBkLVZYS2NKWHpDRFptZmhSa1g0MW5PX2VNYjZ4bjNUaWVIb2FOclRuU3BLWFlacjJBdHhxNkZSbF9fU0t5eGVkYlVORFlXR2MtbHppOGtlSU0wSWpnOEZLNHNQN192WU5rZEtzekQxLUNSaHdYamR4VElZQ01wa016LUlYODMyVnJjOG91aWswT1p2UldoZ19SQk84MV84dVM5R0o1V2dTeUtHa2FWQmVfLUhBa3h5WlNUR2hB0gHbAUFVX3lxTE5YRWdqcFhmWk5OSlhWdGlGQzBoSC01aHZScF9MWGZxX2hycE1kRUxPMlg1WEhCZnZxZUFWUUxVVk8zeDVZU28ycWhPUzB5SXRhbXcxT2VCSkxoZERBdGJTQjNTX3FEUERyMldqWmtkZTdfTEtLY19LdjNiaUUwNmxSVDY3enBKTFNPRzNYQjE0dWNiUmwwWWVNTlY5X01CVnNuZ0VHRVEzc1B3OXVVMUxvTy1ic09GYVJYUUpvdEtDaHFoUHczeVAtZ0QzRHgyZldrSTZhSmVQVzIzUQ?oc=5"
   },
   {
-    "title_te": "ఆంధ్రప్రదేశ్ పరీక్షా నోట్: రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత",
-    "title_en": "Andhra Pradesh Exam Note: What is the tenure or upper age limit of a State Public Service Commission member",
+    "title_te": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత",
+    "title_en": "What is the tenure or upper age limit of a State Public Service Commission member",
     "summary_te": "మూలం: Namasthe Telangana",
     "summary_en": "Source: Namasthe Telangana",
     "examQ": "[ఆంధ్రప్రదేశ్] రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
@@ -224,8 +224,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQklDbTR1X1h1ODBqY0pMbVM0bHQwa2UyODFDbkxqSUJMMzNmQ2F6RTFOSVdOWHJFSzNVcVY0NjNCanJSYmRBa2tkYTlQMGRRNVQ4Qkp2MnJHMHZrZ2dlN1pYejRfWHU0RVBscm9zWnFaZnVhOGc0eDRidGJEVnpJZmRvaHUxQVVGeTg1UFhlbzVHN213TVBxOENYdkxodm14LVBPam01Mk80a1FYRUwtNDRtSXMySzlUMVI4?oc=5"
   },
   {
-    "title_te": "తెలంగాణ పరీక్షా నోట్: రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత",
-    "title_en": "Telangana Exam Note: What is the tenure or upper age limit of a State Public Service Commission member",
+    "title_te": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత",
+    "title_en": "What is the tenure or upper age limit of a State Public Service Commission member",
     "summary_te": "మూలం: Andhrajyothy",
     "summary_en": "Source: Andhrajyothy",
     "examQ": "[తెలంగాణ] రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
@@ -238,8 +238,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOFlJN3FZbnVwMFFpYmw4MmU5ZktqcnNUbUplN05aUmk2TzBNa0ZnRk5Vc0pxZDJNMEhERDEzVTUtZl9mWU1Sa2VjRHZNQ28yUGR2QjlWODY4Wk1aSUFhb2N5NHhXekpCb0dyZU9NTWxKQWlWVXVaOEZwMl94bDdFLTJSQ09XaHJUaV9TcjhEZWc4cGVBbDcyNkxhZ1I2Q2c3eEVqd3BWTVpzRXltRk1rS3d5M01NQnNCMHVnTWtlaHpLYTlXS2dCQzNBYXo?oc=5"
   },
   {
-    "title_te": "జాతీయం పరీక్షా నోట్: వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్‌ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు",
-    "title_en": "National Exam Note: Under which Constitutional Article is the Goods and Services Tax (GST) Council constituted",
+    "title_te": "వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్‌ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు",
+    "title_en": "Under which Constitutional Article is the Goods and Services Tax (GST) Council constituted",
     "summary_te": "మూలం: Business Standard",
     "summary_en": "Source: Business Standard",
     "examQ": "[జాతీయం] వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్‌ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు?",
@@ -252,8 +252,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYkE4Q1p4R3JiaVhnQzJueTJLLTVSOUFtc1VJdHZCdXFlLWZNZGdIeGdlRDhMSFVxd1lwb2NSNG1kNkhKQ051OVdhb285b1RqRTUtUkZGUkI0b2Z4TzlKd0tUX0VFMTdaaW51aDZXcEFZZDZZVU9FakwweXB3YXQ5Mzlqd0VvbjVYc1BPQW9FRWZMTnVBX3k3dnVIME9oNk90aTFDMkQteWRkTDNUMDJIYWx2S2dyWVhzS3g1VmJqbjg1Mk01VEdDbjE2TXk0b0lQYWZOSDBzbGjSAd4BQVVfeXFMTXl1UDdGNWpQcWlVeTFvcGF2b2Y3Z3lMZ1lIdGhhTnB1X1Z0Mko2QlFCRXBpam5QSFBWbFZGOS0xOEJ3MlQzTjh6ZXNUTUJqOG5jZVotY3RJQ2ZTQlYxTEJHMUJqYXZPdm50OVYxOF9HYnFjQW1wYWtyOVdYRnN1UnNNOUpyM0ZEMlhudVBGeFJ5YnVJX1JDdDVyOGcwR0ZtMDRRczk1anZiOGJ2YWRHSzVoTVAwaXhPcC1VeEh6M2RUR2lqdTJpR0x5amszODJnTEE2d2x1emZpb3poSXVR?oc=5"
   },
   {
-    "title_te": "ఆర్థికం పరీక్షా నోట్: భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది",
-    "title_en": "Economy Exam Note: Which national programme promotes quantum computing and communication R&D in India",
+    "title_te": "భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది",
+    "title_en": "Which national programme promotes quantum computing and communication R&D in India",
     "summary_te": "మూలం: Livemint",
     "summary_en": "Source: Livemint",
     "examQ": "[ఆర్థికం] భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది?",
@@ -266,8 +266,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORnh4MC04V2NCVXhzbC1pellvRTBtUk1FU0w5Nld0QUxOUjU3N2JCN1NDZS1aUUtSclFZN18yMUNnZG02bTAxQTJIbGlGcG4zeTJHWGZxMDJQVWZMZVpSa1FiZzZ1UzdHeFdqLWVBVXFwNkFxVldQS0VydmM4ZEtJcllsRGs0OVNuX3pvQUZ4QlpmZ3FTanRabFJrMzFxRlYxaVZrSzRndC1pR0p2cWkwemVUUdIBuAFBVV95cUxPeEp1MkFXTTE0S1dlbldVREl4aHBieUtZNTVlbWJ5dnNObUhPbHl6OFMxUXllVGwxRE5oVDlrU3FfeU5rTjZuaFNsWDVaWld6Zm93Vm9pNmFweGRGUkNXMWhqSGE4YWF1RFQ2QjJ0SDZyVE1zYWQzSXEwemFrVnNWSTFreFdUaUhDbzI5ZXNYTHBwQktzX1QwbHpLWl8ySG9aNXM2SThUOG82Z3hCYzJma1drUDZmUVR0?oc=5"
   },
   {
-    "title_te": "రాజ్యాంగం & పాలన పరీక్షా నోట్: రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది",
-    "title_en": "Polity & Governance Exam Note: Under which Article of the Constitution do High Courts issue writs",
+    "title_te": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది",
+    "title_en": "Under which Article of the Constitution do High Courts issue writs",
     "summary_te": "మూలం: Live Law",
     "summary_en": "Source: Live Law",
     "examQ": "[రాజ్యాంగం & పాలన] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
@@ -280,8 +280,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOR3Nfa0ZLaWRNNGphN2tvRjh4QVkzdGxZMmJQYnFQbi1EZVZZN0owM3Izb1ZEMV9oVEJxTjhwcGRVYmdoUnZYSi1aOVVwQjNhLXR1a3NwT3ZSTWlGVzk5c01Zdm81UXhLTUdYd0o4VWZUbkNKSGxIbUdJTTZLTlJNR0w5SGhjQjI1Z09fZWo3OHRQLUxZdWgyLW4yaDM4T1dMSWpEN05sdWtxQ3dQNzB0WnByQ1YtbUFGYjBDNk13bE9JT1RNUVhybllSdXpkY1hMZ2fSAdIBQVVfeXFMTkdzX2tGS2lkTTRqYTdrb0Y4eEFZM3RsWTJiUGJxUG4tRGVWWTdKMDNyM29WRDFfaFRCcU44cHBkVWJnaFJ2WEotWjlVcEIzYS10dWtzcE92Uk1pRlc5OXNNWXZvNVF4S01HWHdKOFVmVG5DSkhsSG1HSU02S05STUdMOUhoY0IyNWdPX2VqNzh0UC1MWXVoMi1uMmgzOE9XTElqRDdObHVrcUN3UDcwdFpwckNWLW1BRmIwQzZNd2xPSU9UTVFYcm5ZUnV6ZGNYTGdn?oc=5"
   },
   {
-    "title_te": "రాజ్యాంగం & పాలన పరీక్షా నోట్: ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
-    "title_en": "Polity & Governance Exam Note: Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
+    "title_te": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
+    "title_en": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
     "summary_te": "మూలం: Live Law",
     "summary_en": "Source: Live Law",
     "examQ": "[రాజ్యాంగం & పాలన] ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
@@ -294,8 +294,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYXB2TWlQWlhoWWw4b2ZIdVdFNHQ1M3BoVm9EeTZucjd4OE5nU19jMERtT1BOYkpUMVRSU290SEZ5aWJmNXBPZlRmcjZweXdqdjVRa2d4UlZ5MjhEYnZHRkNXS0xJU1JrNlphbTdNeWNWVXV1VUtlNHpkYWdFdWhoNmtaNEtTVll5Xy1TeW1YRkwtQXFRVmt3czZsTGZhUEJPXzVtQmZUTUxnMGVTdFItUWVvWEprZTJELU5HSjhUT3JFVG9BdXNkR0ZZM1hxV3lCenfSAdcBQVVfeXFMTmpCazZtM0pTX1NVeEdLdnhRXzJYYkVmcmNiWDFUcDNQTXZlcHZ4VEVqZmxUN3I4VUh3Z3ZYZnBzeWdMUU0zNVZ6d2Y1OWxTU2R6N2FfTndYS1AxdGMtOWJtMmRsaWJlZmlCUWVsTjUzOTF0MzRXZjcxREdXQkU5ZUVKamZNeXFGdnpaNENSMlotUGVYZzRiSkNYSTdSX0NKYWVLcC1EUnlOU2J4LTZxNU5zd0JZV28wXzdxYTNNZEl6akZMRnY3a0ZMUXR4WGZCT1V5Z3Uxcms?oc=5"
   },
   {
-    "title_te": "విద్య & ఉద్యోగాలు పరీక్షా నోట్: ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
-    "title_en": "Education & Jobs Exam Note: Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
+    "title_te": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
+    "title_en": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
     "summary_te": "మూలం: The Indian Express",
     "summary_en": "Source: The Indian Express",
     "examQ": "[విద్య & ఉద్యోగాలు] ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
@@ -308,8 +308,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDM5bDVzYjlwcnM0ZmgwbXd6R1FtOVNEM1JTb2VOMVN4a3I5MWhvZmZZZkw0elBDSUlYazBRRzBrMlV5dkZEQnBXT09SbkJiaWVBUzUtczI5YXJuVXZLYkhuQnBnczItU3NRQmZ1S0JmNlk2SlV5VFJua3J3RjR2ZkgtZ0ZMbWxqZE5JMFNwTXRsMzFjM2VtOEp1dEJrWTFvczFOajZlZndDSmVIOEF6VWRUNFdqU0hNTEdXWS1jbWdJbDNoamtWdmVKTEVpbGxHMHY40gHaAUFVX3lxTE4yU2lSTWFTTGdCWWNRWTBHSDJERDluazJIaXlQV1Z5VzhnbzJMNDBxRWt5SEpVVV81Z3k4Tk1BajVTUzNERms1TGxGRlF1ajdzTjFYVUE1endMUElBb2lnT1VQQlZhY05VN21BQVdINUZTYkRYZUFEZXh4Y19vOWNqR0huOEdKekNzODhEaHFPc3Bab3hFeXZFUExxS1JEdFczTGNwX1dUd2RISWRNZmFZcm5mNmYwSDFpQ0NNU3BYVjQ2bkp6am9mS1V5Z2RRbmRGcl82d2s5cVBB?oc=5"
   },
   {
-    "title_te": "పర్యావరణం & భౌగోళికం పరీక్షా నోట్: రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది",
-    "title_en": "Environment & Geography Exam Note: Under which Article of the Constitution do High Courts issue writs",
+    "title_te": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది",
+    "title_en": "Under which Article of the Constitution do High Courts issue writs",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
     "examQ": "[పర్యావరణం & భౌగోళికం] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
@@ -322,8 +322,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaEhnOVd5ZDFBVEp6YzdiVk95SEh6bnFVWERXUF9uYWd0Sm5FVG4zOWpwQU1zSjVoQnFrUmpEdElramJsUm0yS216U1J5OGJPZm9EQVdFMGF1N3dBcGR1dmh6dG0zWFlFS0oydHZwT3JfeHhWdkVfLU81QV9ZX2dPaWRKeldFSEYtY3o2bzRhaUpOQTlTWnk5TGt4SUtUSTNrMDVmSEpLeWE3aERLQVBmMVdSSU1qNGdpQV9OVjRBMTUyeW81WVFSWXkyWnpGQ0VoaTFhWDBB0gHcAUFVX3lxTE1CQ1BOczJuV3RoZ09ucXFBaHFoRFVHOVhQNGVlN0VsWmdPY2YtQzJrOThvVnIxaEVEbUVmZk50MUltd0EwdHNxeUVlZTRRUXdpUmlxcUFiSEFVWXFTSFV2ZU5ndzJKSjgzUVJ0UU5YaWM0eEdoZUpUSTdUNW9PMEtFeEVuZVkteXJMU2ZUaVRwY0Z2LUROVzg1Tk9RUVdvWXU2MmV5cUFGUTQ4Z0dtWTR2V3NGcDF6QmtqOUFBUFp3b3hqRXdmLWtxbV9oaDRnZVBFbFNrWVNxN1lnNWo?oc=5"
   },
   {
-    "title_te": "పర్యావరణం & భౌగోళికం పరీక్షా నోట్: అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది",
-    "title_en": "Environment & Geography Exam Note: In which year was the Ramsar Convention on Wetlands of International Importance signed",
+    "title_te": "అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది",
+    "title_en": "In which year was the Ramsar Convention on Wetlands of International Importance signed",
     "summary_te": "మూలం: Press Information Bureau",
     "summary_en": "Source: Press Information Bureau",
     "examQ": "[పర్యావరణం & భౌగోళికం] అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
@@ -336,8 +336,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nVlhsT204MkhwNGxvczJLVl93R0EwMDhSOEdvdkxaRkJ2UTdUTGh5a211b0lZcGE2M1lYRlExeTJTeERRYXUzb1ZFUkZYYlFTVHJhOEZLVjBFdWpNWXM4M0dNWk5IZmNvV3hyMndR?oc=5"
   },
   {
-    "title_te": "అవార్డులు పరీక్షా నోట్: ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
-    "title_en": "Awards Exam Note: Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
+    "title_te": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
+    "title_en": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
     "summary_te": "మూలం: Business Standard",
     "summary_en": "Source: Business Standard",
     "examQ": "[అవార్డులు] ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
@@ -350,8 +350,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQWUzcm9od0VrTkdibWpvZ1VZS1JlZG5fNTF0d0hiTy1HaFZWV29SS0dOeDh3dDdHT1ZfSDl0OHJzTGY1TTBjNGVyZTRybVk2MU9iOVBJRWcxc2FzRnJ2WG5LV1BPNEt1YjJqUDBRWWoxNHp2SVg0V1E3azJUVzdEWFZpNlpTWkJtUF9XYWswZ3diUVN4MnZZRklmLTdkU2Zzdnp2YWcyM2ZCVklZdlNJTTFnNGp0dTE2cHhRUG0wWTVKYm5TTEdDNEZvTFZPc2YwdERTUw?oc=5"
   },
   {
-    "title_te": "ఆంధ్రప్రదేశ్ పరీక్షా నోట్: ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు ఏ నదిపై ఉంది",
-    "title_en": "Andhra Pradesh Exam Note: On which river is the Polavaram Irrigation Project (declared a National Project under the AP Reorganisation Act, 2014) located",
+    "title_te": "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు ఏ నదిపై ఉంది",
+    "title_en": "On which river is the Polavaram Irrigation Project (declared a National Project under the AP Reorganisation Act, 2014) located",
     "summary_te": "మూలం: Andhrajyothy",
     "summary_en": "Source: Andhrajyothy",
     "examQ": "[ఆంధ్రప్రదేశ్] ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు ఏ నదిపై ఉంది?",
@@ -364,8 +364,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQS1BuejdwZG1zYnJuQndtWHVadEt4OEhpTnBCbFJOY0htLWZwVld3cjlHZFlzSElwam1aM3AwR0lFM2ZxV1dNR1hHWE94OWU4cXM1bUdzMGRpUkFTZUN1a0ltNlZpQVY2Rk1zTlM0dHNQLXE4UURxZE1EQnU4YVdlTWJLX1drMjB2UXIzYjROaDJjLWxDYktSTThraTV3VTZwWDhPQkFsSzVaRVpHZEE1UzJGZUstVEFYREV1c3plOER2OEppS0Jva0ptZ1lSSXZvQkZRaGs5QVV5TmU1a29KRng2NW1wdw?oc=5"
   },
   {
-    "title_te": "తెలంగాణ పరీక్షా నోట్: ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
-    "title_en": "Telangana Exam Note: Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
+    "title_te": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
+    "title_en": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
     "summary_te": "మూలం: Andhrajyothy",
     "summary_en": "Source: Andhrajyothy",
     "examQ": "[తెలంగాణ] ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
@@ -378,8 +378,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMlp0OVNydExZRktIWV94T3ZDX2tmQ2pjZGw5VzNkZC1xUHZpaG1rM3RkanZRSEVNTXlWSzJwdVVVdFZzeFM2dHdGVE84VXRMQUtOczZXeHB5d0ZXaU9DUm9ZdHpCQnR2Q3Q3SlJ1ZFBiNV93NTRoRXg5alBWWnNUamtDdXQybUdlYTN3TTl3VG1rWGM1TjdZNTZQTWFEd2gwOGt0eFhrTmFkV2Faa0xlb0VCcWlmOUZweUVqTFZMQXNkeEtONHp0MXZDMmdYWmNSam1PSUJZdDZFM1BuSm1VVEZUOWxGWW9zT2ZCUXZn?oc=5"
   },
   {
-    "title_te": "తెలంగాణ పరీక్షా నోట్: పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) ఏ నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు",
-    "title_en": "Telangana Exam Note: From which river does the Palamuru-Rangareddy Lift Irrigation Scheme (PRLIS) lift flood water",
+    "title_te": "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) ఏ నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు",
+    "title_en": "From which river does the Palamuru-Rangareddy Lift Irrigation Scheme (PRLIS) lift flood water",
     "summary_te": "మూలం: Andhrajyothy",
     "summary_en": "Source: Andhrajyothy",
     "examQ": "[తెలంగాణ] పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) ఏ నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు?",
@@ -392,8 +392,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ1VQaXR3b0lKZVlUU0JKOWNzTXIwUV8tSHVZV1JRdzdSOEtfQVNHZklib09SQUlJUTNXb3pTMU1ya0R0b0pkRy00VXRyVkZhTVRLSFJBSjc1eG5fYmNNNTFpclpFOWJRRDJBSHUyS1A5V1djMUZkc3dKamJEcWV5eXZaNEpuM3lpTnFidndpeWxlWFpkZXpvV2dSNmttZHlVaW1PVHNNQzREWW43dW9lYzJITjgtT2o5MDhsMW1ZTFFZZ0N5aVdBSDkxOXdiSV93dl9wUDBHcjJMOGZxQWJvVjk0bVhFeElQXzFESFQ4RHk3dU9ZS0tJ?oc=5"
   },
   {
-    "title_te": "ఆర్థికం పరీక్షా నోట్: ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది",
-    "title_en": "Economy Exam Note: How does an RBI repo rate hike to curb inflation affect commercial bank lending rates",
+    "title_te": "ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది",
+    "title_en": "How does an RBI repo rate hike to curb inflation affect commercial bank lending rates",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
     "examQ": "[ఆర్థికం] ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది?",
@@ -406,8 +406,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOVRBQTBFd2VVZzJ3NjZBTEtQb0dXb01aRWhnVkt1bkpod3hxQmktamxCNl9qam82TUItRDBKcjVnMWJwRDlDVEk0cTBiZlZ2cWREWTZoMWhNSU82ZUx3ZjF4cTJnd2V0Sm1BUGdDaW9pSDF4VmxuTkNrQ280UzZNU1A0Y25abFUzSEFlOGRJUzg1RV9rRm5ZczJSTlVneldiTlg5ZEpLd1VpTDRTeGZyUUJVSGlIckVGMUd5RUxUbkI5blRFVTRpdkFWSDlwTjhLZmw2dzNfNW0wNkhsaFYyamZBblh3aHPSAe4BQVVfeXFMUGg0cDNWalgwQkdGYzRaNkpsRENhTlc3NElpN2d0RkZwUkhUeWdzVE1hVnQyakM4MEE2TDRFOWxaWTFVWUxoOEVhOWFoYno0OFcwWnFiNTMyZVRtWGVfb1BWSy1yNzdTaGltU1IxNW1GNmJkblljRTZWeUNoY2VjTDlPLVJHSWFRdlJaUm5JeVJrbEx6OTRxaXdQMHRiTG5DMmJIdF84QVVfSVlab1dlOEFzRURLWmY5RlVyaGNDc1pwSEYtSk1FcEhZZzRLa25ldDc5c3FfXzBwMllzRng2ZXVuMFNCem1Qdi1wUmwwZw?oc=5"
   },
   {
-    "title_te": "తెలంగాణ పరీక్షా నోట్: తెలంగాణ పబ్లిక్ సర్వీస్ కమిషన్ (TGPSC) వంటి రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ ప్రకారం ఏర్పాటు చేస్తారు",
-    "title_en": "Telangana Exam Note: Under which Article of the Indian Constitution are State Public Service Commissions like TGPSC established",
+    "title_te": "తెలంగాణ పబ్లిక్ సర్వీస్ కమిషన్ (TGPSC) వంటి రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ ప్రకారం ఏర్పాటు చేస్తారు",
+    "title_en": "Under which Article of the Indian Constitution are State Public Service Commissions like TGPSC established",
     "summary_te": "మూలం: Hindustan Times",
     "summary_en": "Source: Hindustan Times",
     "examQ": "[తెలంగాణ] తెలంగాణ పబ్లిక్ సర్వీస్ కమిషన్ (TGPSC) వంటి రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ ప్రకారం ఏర్పాటు చేస్తారు?",
@@ -420,8 +420,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2NpMHpnSU5JNlg4U2ZuZ3h2RFk2aElpY05CcGFwbXZtbGxtbU1lRHZNX0xFQzFLLWUzVUU0QXUwNTNjMDVNcURJM2Z5VTFzVklUdXRNTnlDUTNrMHRVNnR4eGdaZElLSVhCQVozSEJBLWxCTnVyM2JWVjh3VXNHbVVteUMxOE1RaFdvUDhYVUx4dXRDbFhRbmV6R3NFZDFrQlB1WElkZ3U3YVZDWndGWUZPaEEtUExBRmViWVlHX1JKNVVMcDY2SEdyYWRvTzU1WWtMak43RV9VYTZPenfSAeMBQVVfeXFMT1lmY2xhZW1uOVJBcE9oSkUxYTc2ZnVpd1RjeGw2X3d3WEVjYllCd1NnOUotaUpsVDVYN3puVFhXTUZySGQ2RjlPNjZEQkJUYnNaSGZHdTh5UWh0MnotZFhnRTJXRmJUQmJlLUxZYzRsaGRNSkl3WXNRR1FCNmRBWnNxV2JXdndMdG9yTE1qbkZNSXlTMkdMeXA0bTJTUlI2YTJITXVVeTZPYkpMQnRUTGZwN3RSUkNnR2x2bzBZNTVPQnEzdUVYVXhmVjhUdGJOai1pUGJWV2ZCT3EtaTFPQl92ODA?oc=5"
   },
   {
-    "title_te": "క్రీడలు పరీక్షా నోట్: ఆసియా క్రీడలను (Asian Games) సాధారణంగా ఎన్ని సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు",
-    "title_en": "Sports Exam Note: How often are the Asian Games normally held",
+    "title_te": "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ఎన్ని సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు",
+    "title_en": "How often are the Asian Games normally held",
     "summary_te": "మూలం: https://www.newsage.in/",
     "summary_en": "Source: https://www.newsage.in/",
     "examQ": "[క్రీడలు] ఆసియా క్రీడలను (Asian Games) సాధారణంగా ఎన్ని సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు?",
@@ -434,8 +434,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CVlpGNE9DWDE3SnExU0phb214UnRUcU5DN2JaT0xNNGwzeDBJcTIwaF9mMWNSenQzbkMwSW1ZbG1IWEdkaVpmLWN5Y0Q5UWkyRER3V3dxdFFhRGlwTDQwRmlhQW41cWdEY19FOWRLVkZaeFJjSGEzQ1V3?oc=5"
   },
   {
-    "title_te": "ఆంధ్రప్రదేశ్ పరీక్షా నోట్: ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
-    "title_en": "Andhra Pradesh Exam Note: Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
+    "title_te": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
+    "title_en": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
     "summary_te": "మూలం: Andhrajyothy",
     "summary_en": "Source: Andhrajyothy",
     "examQ": "[ఆంధ్రప్రదేశ్] ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
@@ -448,8 +448,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWHhtaWx2bjNCdWxyOHRWMnNReXZrcm5YcnBUVzIxdUtBcmxGWlBhMFJEem1VdkZ4NWdPR3NZSHRITWFQRXVNYlBJSzMzQWpZeVQtc3gxTkQ2M1RyX0Myb2ZVdDFRT2NZd2NrZmZRRElna0Q4QWlRWDE2bmFhTzZwRkJxaWQzdWdwX2hzbWhJTjF6OC0tZHptQkdRcnNzZThXUWl3S2JLNnFYdkJXaUlVOUtpUlZ3aGd1N3BTbXhLM2hXUVNpa09R?oc=5"
   },
   {
-    "title_te": "సైన్స్ & టెక్ పరీక్షా నోట్: తక్కువ భూకక్ష్యలోని ఉపగ్రహాన్ని క్షిపణితో కూల్చివేసే భారత యాంటీ-శాటిలైట్ పరీక్ష పేరు ఏమిటి",
-    "title_en": "Science & Tech Exam Note: What is the name of India's anti-satellite (ASAT) missile test capability",
+    "title_te": "తక్కువ భూకక్ష్యలోని ఉపగ్రహాన్ని క్షిపణితో కూల్చివేసే భారత యాంటీ-శాటిలైట్ పరీక్ష పేరు ఏమిటి",
+    "title_en": "What is the name of India's anti-satellite (ASAT) missile test capability",
     "summary_te": "మూలం: The News Minute",
     "summary_en": "Source: The News Minute",
     "examQ": "[సైన్స్ & టెక్] తక్కువ భూకక్ష్యలోని ఉపగ్రహాన్ని క్షిపణితో కూల్చివేసే భారత యాంటీ-శాటిలైట్ పరీక్ష పేరు ఏమిటి?",
@@ -462,8 +462,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPakRJUW5pNC12ZUtMSTB5bUw3MGhmZkZ3QV92OFQxQ2g5XzBJTkJDOFJQcjhReGVSN3dOanl5N2tkaFRDRVhkLWZUR0I0dHJzNDZBNkFqLWVnWFF1T3V5ZUFoOThrb0xyY3lNLTdaTDNKVGRta0Rzb055TzVhM3J5RUpSb1ZnV1dhYVB2RmJ2aDU5N0ZSdFFaSWhlM1hqUHJ6QmJZcEh2RTM2YTJkVjJEYXpoN3pBWTB2UDc1UDFn?oc=5"
   },
   {
-    "title_te": "రాజ్యాంగం & పాలన పరీక్షా నోట్: భారత రాజ్యాంగ ప్రవేశికలో 'సోషలిస్ట్', 'సెక్యులర్', 'సమగ్రత' పదాలను ఏ రాజ్యాంగ సవరణ ద్వారా చేర్చారు",
-    "title_en": "Polity & Governance Exam Note: Which constitutional amendment added the words 'Socialist', 'Secular', and 'Integrity' to the Preamble",
+    "title_te": "భారత రాజ్యాంగ ప్రవేశికలో 'సోషలిస్ట్', 'సెక్యులర్', 'సమగ్రత' పదాలను ఏ రాజ్యాంగ సవరణ ద్వారా చేర్చారు",
+    "title_en": "Which constitutional amendment added the words 'Socialist', 'Secular', and 'Integrity' to the Preamble",
     "summary_te": "మూలం: Live Law",
     "summary_en": "Source: Live Law",
     "examQ": "[రాజ్యాంగం & పాలన] భారత రాజ్యాంగ ప్రవేశికలో 'సోషలిస్ట్', 'సెక్యులర్', 'సమగ్రత' పదాలను ఏ రాజ్యాంగ సవరణ ద్వారా చేర్చారు?",
@@ -476,8 +476,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTUNLcklUeVhYd0lvaHYtRkFSVXRiLWZjS1BHa2hpVHJzdF9EX0l6Xy1uTkNYMGRySG5FM1JYQnVkX1hENTdDU25qNzRFQW5lWEJfbEdCRE1nX1RZODVxWkNaZGRQYmpwMGZERUFBR2V5QThvVmRCTGF2TmtzM1JybTdqZVVnMmpLOVRMdXhnYWxWQVdlOFh2elZTclFwYXNSVE9HTmN1YkN5c1ljTXFtZGdtdC1OUGZ4RzEwQnNGUE4zNExraU85NTJKVEFRV2FKRkNLcUFkNnFMak1Cc1QwVy0tQ1dsVjVl0gHuAUFVX3lxTE1jUzFzVUFsOXJocVdrMmNuY2NhdEh1bWlRcGRyQjNmZHZOZlA2X0pOdGVWZWFQQzZnT0VOQTFoR0ROdUdmTkF3WTRnZzNuTVlzUWVfcjl1Q1VEQVVTQnN3N2l5MVloNTZPajFLNnBIQ3BIeXVjVlBPd2lBb09NcXJkNVpKU1hreGhlLUN4WmpDZHpzRE1MTTNWQnFqNnF2c1R4U3dtZzFsQUpUTEg3ZDE4NVlNZ1k0QWtHbldfTmN1d19BT3g5SHVfamRJdnJtWlp6clNoa3dLVUFhSEtQVmltck5XY1FtSE9QTXFyYlE?oc=5"
   },
   {
-    "title_te": "సైన్స్ & టెక్ పరీక్షా నోట్: భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది",
-    "title_en": "Science & Tech Exam Note: Which national programme promotes quantum computing and communication R&D in India",
+    "title_te": "భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది",
+    "title_en": "Which national programme promotes quantum computing and communication R&D in India",
     "summary_te": "మూలం: The Quantum Insider",
     "summary_en": "Source: The Quantum Insider",
     "examQ": "[సైన్స్ & టెక్] భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది?",
@@ -490,8 +490,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNjRIX2dpVmRnZlU0OEhiT2E2YVdvTlBLdDNkbk1WTGE2TWJ0Nk9rRUxSM0ppbGhJV29qZjNLa0ZVV3pBUkdtWHZodUJtSU9BNl9qSVViNGtyXzhlSWhuNFo5UllsZGd5VU9RRU1yWkxzNS1BOGlBQXlHak5tLWFleFg2dG94WmVUOVp2eTBBOHhGZjZOdWVEUE52Y081U0xhS1ZBVGcxcmhzVWx6bk4wV25rSGJvamJmTDdxdEYzaGNCOFRDMy1hODRwMmNUb2RwRDJpalhGRENnSDlsREUtbmRZM0RoT3VUbFpqbnpiSjg3a01vc1E?oc=5"
   },
   {
-    "title_te": "ఆంధ్రప్రదేశ్ పరీక్షా నోట్: రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది",
-    "title_en": "Andhra Pradesh Exam Note: Under which Article of the Constitution do High Courts issue writs",
+    "title_te": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది",
+    "title_en": "Under which Article of the Constitution do High Courts issue writs",
     "summary_te": "మూలం: Suryaa News",
     "summary_en": "Source: Suryaa News",
     "examQ": "[ఆంధ్రప్రదేశ్] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
@@ -504,8 +504,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMGI0YngzSmRPb18zazZpSl9LVExEQmE3XzNQckZoTHRvbXgwaG1Vb2NlUzB3azlMemhIVkRsMERwZmRkbUpPZnZyRHRESDZud2FRTmM4VGdRRE41dlY3TXUxczY1UkpZNFFNdnZGVW0xQXdlNjBuQ1RrbDVsWURybVF3V2JaeFcwSmpudmhzTmtCdFFRUHRuaFQ2UUZTN1FyWFdlaFRONC1LRUppM05SU0l4TVQweExt0gGuAUFVX3lxTE8wczR2bVFRcnQ3X0g4anFmN0M0MnhLaEhhZzBHRllhdkVkNU5CeVN0VmhrNnBuSnRLd202cW5OVHJtUm9CTVRKRU45bmtxdktkcDl3Tm5WbEZYX0VBQ3VLV0NUcURpN0Q0VVcxYUJMN1FIYXI5MWp3Z0FIVjRzSkxadk1XX2dBZjFwZXd6dWo2NHBKZGVDeWc5R0lPNGlHREJ5ZVhiZ0RZbzFHZ2c5Zw?oc=5"
   },
   {
-    "title_te": "ఆర్థికం పరీక్షా నోట్: ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
-    "title_en": "Economy Exam Note: Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
+    "title_te": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
+    "title_en": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
     "summary_te": "మూలం: Kotak Neo",
     "summary_en": "Source: Kotak Neo",
     "examQ": "[ఆర్థికం] ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
@@ -518,8 +518,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdFJ1ZTluajNEdi12czJ1dFlQa1JHYWk2aHlUa3ViampiaTBRLXFYczJCd0l5M2V0UnBvU193ekRrSFRjX09yR1FIaVpCYXpZckw0UUgxNERQQUtHcVdIRnZTSUFEWERZV1IyOGxUNUVqOWIyQWtxcmJuZVM2S19kT0JkMmF5VGFIRDFidms5VDB1bU1tMW5pUVFldWptZWdjOFhUZWpybF9vaElKZ0NnaFk3eFctV3dvRGRmSWVOXzA5YkxJZUc2U2JwUUlETHBNdmRORXBn?oc=5"
   },
   {
-    "title_te": "సైన్స్ & టెక్ పరీక్షా నోట్: భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ (NavIC) ను ఏ అంతరిక్ష సంస్థ నిర్వహిస్తోంది",
-    "title_en": "Science & Tech Exam Note: Which agency operates India's regional navigation satellite system NavIC",
+    "title_te": "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ (NavIC) ను ఏ అంతరిక్ష సంస్థ నిర్వహిస్తోంది",
+    "title_en": "Which agency operates India's regional navigation satellite system NavIC",
     "summary_te": "మూలం: The Economic Times",
     "summary_en": "Source: The Economic Times",
     "examQ": "[సైన్స్ & టెక్] భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ (NavIC) ను ఏ అంతరిక్ష సంస్థ నిర్వహిస్తోంది?",
