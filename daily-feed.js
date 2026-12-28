@@ -14,6 +14,34 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHRSU1VTdG92cVF2bEhGWmFlMTZGeTJEYldSSWtOSUI1dWpGejJ6aHkzQ09XM1pyU3UtOFdqWEJELTc4SURfelZFYkRlTW1Hb19COFJMQ3Z6SGcyamxkWHpWVW5leFNpNXk3QXRzUFlwRHY3VUVjUHo4b3pDbTZyMTkxUDBSZGtTSG5PQUpkcEJucENmMTMycmFKWkh2Y3FQYVhaMXBFcjlmdlRjS0c1NFZNSDVHM3c2VDJLaEFyaVdLZVFjTE9aSTlrcHpLOWh6OFRDeE9vYTgtWGk5UVVCOUVMRGI4TncyVGRDeUpR?oc=5"
   },
   {
+    "title_te": "రాష్ట్రీయ బాల్ పురస్కార్ 2019 విజేతలతో ప్ర‌ధాన మంత్రి సంభాషించారు",
+    "title_en": "PM interacts with winners of Rashtriya Bal Puraskar 2019",
+    "summary_te": "మూలం: PIB",
+    "summary_en": "Source: PIB",
+    "examQ": "[అవార్డులు] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: రాష్ట్రీయ బాల్ పురస్కార్ 2019 విజేతలతో ప్ర‌ధాన మంత్రి సంభాషించారు?",
+    "examA": "రాష్ట్రీయ బాల్ పురస్కార్ 2019 విజేతలతో ప్ర‌ధాన మంత్రి సంభాషించారు (మూలం: PIB)",
+    "examQEn": "[అవార్డులు] Exam Bit — Identify the official fact: PM interacts with winners of Rashtriya Bal Puraskar 2019?",
+    "examAEn": "PM interacts with winners of Rashtriya Bal Puraskar 2019 (Source: PIB)",
+    "date": "2026-12-28",
+    "category": "అవార్డులు",
+    "source": "PIB",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkpTWFhhQ0YweV9yUERhdXNfTktqd3RJV19lazlKMVpsSW9SZE9GaVZWcW1hYmZSN1NNeWNIX2V0c0VoTUc1aXZRVkRicHN3NnNCS0dLX21FNFFNRmt5WXJPdVlLYXhkR19uc1c3X3AwS2RfU0l4a19fVlExekp4aU90S1pOMHV1RW1ZOC1MVExTSmlzelFqaHVwMzFleXQyaEE?oc=5"
+  },
+  {
+    "title_te": "12 ఒడియాలు పద్మ అవార్డులతో సత్కరించారు",
+    "title_en": "12 Odias honoured with Padma awards",
+    "summary_te": "మూలం: PIB",
+    "summary_en": "Source: PIB",
+    "examQ": "[అవార్డులు] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: 12 ఒడియాలు పద్మ అవార్డులతో సత్కరించారు?",
+    "examA": "12 ఒడియాలు పద్మ అవార్డులతో సత్కరించారు (మూలం: PIB)",
+    "examQEn": "[అవార్డులు] Exam Bit — Identify the official fact: 12 Odias honoured with Padma awards?",
+    "examAEn": "12 Odias honoured with Padma awards (Source: PIB)",
+    "date": "2026-12-28",
+    "category": "అవార్డులు",
+    "source": "PIB",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa195YTFkU0tYMi1fREl0QzdJaEREd2dydUQ2QWt4cmpxakRzaXFSdm85TzhONjdfUmpqZUZCTXlTS1RScjRjdTZ5VU5XdzhIbEhoNEVMYnFOeXJZSF93UDdqZUNCckRtOHFJWU01d3RIN01ndGVRbWhkbENkbjQ2dzltSlpJeC1Tc3ZsZzZraUY0aXVUbFVxcURFMkhnUV9Wb0JLc1ZfN2JkUWfSAbgBQVVfeXFMTUd3bnpkcmNDVGFZbFdnazNXeTktRFVhQVkzcnNkODlFVm91YlR2TXhkSmlGY1RWSGwycUVYY2c3bWhtWjdiQVJjWVBiNWhZZW13eTcyZWNMazFKdlFWWjg5ZG4zTzRZc0lOOFFNdEgxbjJrdnQ2Rk1oWWUyUGlUT0hXRWVMeTdTUjFKRmotc0JfaWRNME0yN3pCSVl0VDE5UVNZVmNrRWNBZkxnRU1iVF9kVWczQW9QeQ?oc=5"
+  },
+  {
     "title_te": "హాకీ, రెజ్లింగ్, క్రికెట్ మరియు గోల్ఫ్‌లలో చారిత్రాత్మకమైన గోల్డ్ రష్ తర్వాత భారతదేశపు ఆసియా క్రీడల హీరోలను ప్రధాని మోదీ ప్రశంసించారు.",
     "title_en": "PM Modi hails India’s Asian Games heroes after historic Gold rush in hockey, wrestling, cricket and golf",
     "summary_te": "మూలం: The Hindu",
@@ -2621,26 +2649,6 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్‌ విడుదల - 235 ఉద్యోగ ఖాళీలు, పూర్తి వివరాలివే | Hindustan Times Telugu",
     "summary": "మూలం: Hindustan Times",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2NpMHpnSU5JNlg4U2ZuZ3h2RFk2aElpY05CcGFwbXZtbGxtbU1lRHZNX0xFQzFLLWUzVUU0QXUwNTNjMDVNcURJM2Z5VTFzVklUdXRNTnlDUTNrMHRVNnR4eGdaZElLSVhCQVozSEJBLWxCTnVyM2JWVjh3VXNHbVVteUMxOE1RaFdvUDhYVUx4dXRDbFhRbmV6R3NFZDFrQlB1WElkZ3U3YVZDWndGWUZPaEEtUExBRmViWVlHX1JKNVVMcDY2SEdyYWRvTzU1WWtMak43RV9VYTZPenfSAeMBQVVfeXFMT1lmY2xhZW1uOVJBcE9oSkUxYTc2ZnVpd1RjeGw2X3d3WEVjYllCd1NnOUotaUpsVDVYN3puVFhXTUZySGQ2RjlPNjZEQkJUYnNaSGZHdTh5UWh0MnotZFhnRTJXRmJUQmJlLUxZYzRsaGRNSkl3WXNRR1FCNmRBWnNxV2JXdndMdG9yTE1qbkZNSXlTMkdMeXA0bTJTUlI2YTJITXVVeTZPYkpMQnRUTGZwN3RSUkNnR2x2bzBZNTVPQnEzdUVYVXhmVjhUdGJOai1pUGJWV2ZCT3EtaTFPQl92ODA?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261228040,
-    "category": "విద్య & ఉద్యోగాలు",
-    "lang": "te",
-    "date": "28 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: TGPSC Recruitment 2026:235 టెక్నికల్ పోస్టులకు నోటిఫికేషన్ విడుదల.... పూర్తి వివరాలు ఇవే!",
-    "summary": "మూలం: Sakshi Education",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdTVKYWR4Y0dvYm1KTnhacGMtNEVVNGhETXBTOEwxR1NfU1ZBalZ2VkJWOW02QXZiYXdZS0ZDVG9YQzFzLU5OY2RQTTlSVk5ZUzdlcUprd1A3X25fODdSTS1YZWJPdS0yM2RhYXlhbklHc2NUQ1FjYjJVczh2eXFEZEw3NjlNeXJ1cmRpME16T0F0SVhVY3FabGpNMmFLMjJncXVMRjlsMWlwVUJzalpMNVFTZDVNQi1zeERlcEh3ZVR1WVRCc29YcWNPYUtTMmZWbXlhMkN5bDg3MjBYUXFZY3RJaUhSdw?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261228042,
-    "category": "తెలంగాణ",
-    "lang": "te",
-    "date": "28 డిసెంబర్ 2026",
-    "title": "TGPSC / SI Bit: KVS | కేంద్రీయ విద్యాలయ అడ్మిషన్లు జనవరి 4 నుంచి ప్రారంభం.. 23 వరకు దరఖాస్తు చేసుకోవచ్చు",
-    "summary": "మూలం: Namasthe Telangana",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbDk1d29oLUpzWlJ1OXp6QkJfQXFUdnRRNWdITWtSSTBTYVI1WVJpakY4dVI2ekhyX29OemZISEVNc0tGYW1NTXRxUnp3Z3gxVUU3UWRpZTlhTXpISS16VWFvWHQ0SXY2Tnd6QmdHeE04VFh3ZXdNaEZFMlg4bGtHc1lKWWpOVmZXYzE4ZGJBeHlpSm5NZ0hJSXRUUWxWTlpETGZJR3FmcXg1d1phcFZFMy1QU1dBVnFDZjFLWUplbEdpV0Nwc2IxdTR0WmU?oc=5",
     "isCustom": true
   }
 ];
