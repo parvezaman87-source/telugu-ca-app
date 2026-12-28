@@ -14,20 +14,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHRSU1VTdG92cVF2bEhGWmFlMTZGeTJEYldSSWtOSUI1dWpGejJ6aHkzQ09XM1pyU3UtOFdqWEJELTc4SURfelZFYkRlTW1Hb19COFJMQ3Z6SGcyamxkWHpWVW5leFNpNXk3QXRzUFlwRHY3VUVjUHo4b3pDbTZyMTkxUDBSZGtTSG5PQUpkcEJucENmMTMycmFKWkh2Y3FQYVhaMXBFcjlmdlRjS0c1NFZNSDVHM3c2VDJLaEFyaVdLZVFjTE9aSTlrcHpLOWh6OFRDeE9vYTgtWGk5UVVCOUVMRGI4TncyVGRDeUpR?oc=5"
   },
   {
-    "title_te": "హాకీ, రెజ్లింగ్, క్రికెట్ మరియు గోల్ఫ్‌లలో చారిత్రాత్మకమైన గోల్డ్ రష్ తర్వాత భారతదేశపు ఆసియా క్రీడల హీరోలను ప్రధాని మోదీ ప్రశంసించారు.",
-    "title_en": "PM Modi hails India’s Asian Games heroes after historic Gold rush in hockey, wrestling, cricket and golf",
-    "summary_te": "మూలం: DD News",
-    "summary_en": "Source: DD News",
-    "examQ": "[క్రీడలు] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: హాకీ, రెజ్లింగ్, క్రికెట్ మరియు గోల్ఫ్‌లలో చారిత్రాత్మకమైన గోల్డ్ రష్ తర్వాత భారతదేశపు ఆసియా క్రీడల హీరోలను ప్రధాని మోదీ ప్రశంసించారు.?",
-    "examA": "హాకీ, రెజ్లింగ్, క్రికెట్ మరియు గోల్ఫ్‌లలో చారిత్రాత్మకమైన గోల్డ్ రష్ తర్వాత భారతదేశపు ఆసియా క్రీడల హీరోలను ప్రధాని మోదీ ప్రశంసించారు. (మూలం: DD News)",
-    "examQEn": "[క్రీడలు] Exam Bit — Identify the official fact: PM Modi hails India’s Asian Games heroes after historic Gold rush in hockey, wrestling, cricket and golf?",
-    "examAEn": "PM Modi hails India’s Asian Games heroes after historic Gold rush in hockey, wrestling, cricket and golf (Source: DD News)",
-    "date": "2026-12-28",
-    "category": "క్రీడలు",
-    "source": "DD News",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN1JfNEpYOU9vd3Z5al80ZGxkMUdOUWdVN0pkV1l4NjJtSFhNTE0yOG5vM2R2SEtEMHNidnpkVF92RTRyZDRkZnpoeWo0RlJ0M3Byd19uM1NtdzYtNmJMc0hNYy03YndIUjZ4bExRTDV5WGRIYWxCYjd2bC1oOHRPM1JlQ0VudEpXY3dhMGJhWWluQWRFajFCSHdWS0hFMXBQY29RVzNjaGlwMlNtb0had2Z1VnJCOVhReG5vRkJXcjMwX3FDOXc?oc=5"
-  },
-  {
     "title_te": "నరేందర్ బెర్వాల్ ఎవరు? 2026 ఆసియా క్రీడల్లో బంగారు పతక విజేత పర్వీన్ హుడా బాక్సర్ కాబోయే భర్తను కలవండి",
     "title_en": "Who is Narender Berwal? Meet 2026 Asian Games' gold medallist Parveen Hooda's boxer fiancé",
     "summary_te": "మూలం: Livemint",
@@ -82,6 +68,20 @@ window.LOCAL_DAILY_NEWS = [
     "category": "అంతర్జాతీయం",
     "source": "PM India",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUlXOVpjdlROT09tT3NwbVI4SlJ5YXhyN3FTeHppWUsxVk9CZHVBU2VickRlS0V5UDctcFhDRnlSaHZ0MEw2TjFkZ2pWZmhfQXJZaHhkWDgzMk53ZEYxZlM2ZFQySThIVzQxWkRnR0hOMGJtVUN6MnJVSExXZmR0SUhRd1NUaEpWT2tZdVVKMWt1R0d3RXIyS3pCYXUyQndwdXdfT09Xd2lGLXc?oc=5"
+  },
+  {
+    "title_te": "పాలమూరు-రంగారెడ్డి ప్రాజెక్టుకు కేంద్రం గ్రీన్ సిగ్నల్? పార్లమెంట్‌లో కీలక ప్రకటన",
+    "title_en": "Center's green signal for Palamuru-Ranga Reddy project? A key statement in Parliament",
+    "summary_te": "మూలం: Andhrajyothy",
+    "summary_en": "Source: Andhrajyothy",
+    "examQ": "[తెలంగాణ] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: పాలమూరు-రంగారెడ్డి ప్రాజెక్టుకు కేంద్రం గ్రీన్ సిగ్నల్? పార్లమెంట్‌లో కీలక ప్రకటన?",
+    "examA": "పాలమూరు-రంగారెడ్డి ప్రాజెక్టుకు కేంద్రం గ్రీన్ సిగ్నల్? పార్లమెంట్‌లో కీలక ప్రకటన (మూలం: Andhrajyothy)",
+    "examQEn": "[తెలంగాణ] Exam Bit — Identify the official fact: Center's green signal for Palamuru-Ranga Reddy project? A key statement in Parliament?",
+    "examAEn": "Center's green signal for Palamuru-Ranga Reddy project? A key statement in Parliament (Source: Andhrajyothy)",
+    "date": "2026-12-28",
+    "category": "తెలంగాణ",
+    "source": "Andhrajyothy",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ1VQaXR3b0lKZVlUU0JKOWNzTXIwUV8tSHVZV1JRdzdSOEtfQVNHZklib09SQUlJUTNXb3pTMU1ya0R0b0pkRy00VXRyVkZhTVRLSFJBSjc1eG5fYmNNNTFpclpFOWJRRDJBSHUyS1A5V1djMUZkc3dKamJEcWV5eXZaNEpuM3lpTnFidndpeWxlWFpkZXpvV2dSNmttZHlVaW1PVHNNQzREWW43dW9lYzJITjgtT2o5MDhsMW1ZTFFZZ0N5aVdBSDkxOXdiSV93dl9wUDBHcjJMOGZxQWJvVjk0bVhFeElQXzFESFQ4RHk3dU9ZS0tJ?oc=5"
   },
   {
     "title_te": "ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు",
