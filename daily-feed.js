@@ -14,6 +14,76 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHRSU1VTdG92cVF2bEhGWmFlMTZGeTJEYldSSWtOSUI1dWpGejJ6aHkzQ09XM1pyU3UtOFdqWEJELTc4SURfelZFYkRlTW1Hb19COFJMQ3Z6SGcyamxkWHpWVW5leFNpNXk3QXRzUFlwRHY3VUVjUHo4b3pDbTZyMTkxUDBSZGtTSG5PQUpkcEJucENmMTMycmFKWkh2Y3FQYVhaMXBFcjlmdlRjS0c1NFZNSDVHM3c2VDJLaEFyaVdLZVFjTE9aSTlrcHpLOWh6OFRDeE9vYTgtWGk5UVVCOUVMRGI4TncyVGRDeUpR?oc=5"
   },
   {
+    "title_te": "ద్రవ్యోల్బణం ఆందోళనల మధ్య RBI రెపో రేటును 50 బేసిస్ పాయింట్లు పెంచింది. EMIలు పెరగవచ్చు",
+    "title_en": "RBI Raises Repo Rate By 50 Basis Points Amid Inflation Concerns. EMIs May Rise",
+    "summary_te": "మూలం: NDTV",
+    "summary_en": "Source: NDTV",
+    "examQ": "[ఆర్థికం] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: ద్రవ్యోల్బణం ఆందోళనల మధ్య RBI రెపో రేటును 50 బేసిస్ పాయింట్లు పెంచింది. EMIలు పెరగవచ్చు?",
+    "examA": "ద్రవ్యోల్బణం ఆందోళనల మధ్య RBI రెపో రేటును 50 బేసిస్ పాయింట్లు పెంచింది. EMIలు పెరగవచ్చు (మూలం: NDTV)",
+    "examQEn": "[ఆర్థికం] Exam Bit — Identify the official fact: RBI Raises Repo Rate By 50 Basis Points Amid Inflation Concerns. EMIs May Rise?",
+    "examAEn": "RBI Raises Repo Rate By 50 Basis Points Amid Inflation Concerns. EMIs May Rise (Source: NDTV)",
+    "date": "2026-12-28",
+    "category": "ఆర్థికం",
+    "source": "NDTV",
+    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOY2JYd2M4WllSMlQwV2dTZTVjSTZDTEtpQ1g1NDRPOGR2bXlRN2RZSVB0SlhtdGlJZ1kzZURrNVE1dHdBSndlV0xuSVZzdDhjRUp0Q2pVQnhMU0FEc25Dd1ZZSktIakwwZk00S0c3dlp3U2wtRGgtUlZ4cDEtNjFnR0ZmaUExaVZHM0pNVVo2NV80WkEzaWlmU2dpLXQwMFA0eGMzOEpOUURoOGljWG5JeUhtXzhpNC1Bd3otXzJaWmhxb2lPSmI2T3F1c05Wd2dRc1g0ZTNwQXJmX1BiM193bXhTcDBqWWlKUlBnRFBCTEVMaVUtT1dsOThiNU1LanhsWnBxa1FlMk56aExrN0IzVEtpSjFCSDFKYmVz0gGjAkFVX3lxTFBRbWxYV2FadUVDQ2xpWmdVZWVTeGFhVzdOai1ESFNnaHlsZWVxVjR3TVZHU190NXFrM3JNWWxkbmwzeHpSallWMmRnNXR1aVdlYUlhWnFFQVJ4ZWZTM29QUURtdHFDRFc4QmxOTHBDYTg2MVk5ek5wdjlfU0s2bWw4T2VEdTNtSndfX3pmb29IUWwxdHNQd25lQTMzQXpjbXRQNnpBWnVLeDNZQ3lNZS11c1BoQjMxNzBtX0txUUxfYzlRYzl0NTJqNzQwMjZhR09sMm10MG44NHVySlFDOTFWbGp6OG9PX3FKQkhzSUhlNWZmeTNQdzRFUUtOYXpHeV9nU2dnaEQ1eDd2LTNzQW1mMTdIS3lXMlpuSXBKUG5QUEwzMA?oc=5"
+  },
+  {
+    "title_te": "ఆహార ద్రవ్యోల్బణం ఆందోళనలను RBI బులెటిన్ ఫ్లాగ్ చేయడంతో గృహ, కార్ లోన్ EMIలు మరింత పెరగవచ్చు",
+    "title_en": "Home, Car Loan EMIs May Rise Further As RBI Bulletin Flags Food Inflation Concerns",
+    "summary_te": "మూలం: ETV Bharat",
+    "summary_en": "Source: ETV Bharat",
+    "examQ": "[ఆర్థికం] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: ఆహార ద్రవ్యోల్బణం ఆందోళనలను RBI బులెటిన్ ఫ్లాగ్ చేయడంతో గృహ, కార్ లోన్ EMIలు మరింత పెరగవచ్చు?",
+    "examA": "ఆహార ద్రవ్యోల్బణం ఆందోళనలను RBI బులెటిన్ ఫ్లాగ్ చేయడంతో గృహ, కార్ లోన్ EMIలు మరింత పెరగవచ్చు (మూలం: ETV Bharat)",
+    "examQEn": "[ఆర్థికం] Exam Bit — Identify the official fact: Home, Car Loan EMIs May Rise Further As RBI Bulletin Flags Food Inflation Concerns?",
+    "examAEn": "Home, Car Loan EMIs May Rise Further As RBI Bulletin Flags Food Inflation Concerns (Source: ETV Bharat)",
+    "date": "2026-12-28",
+    "category": "ఆర్థికం",
+    "source": "ETV Bharat",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLWFuaGVQZ0hIY2ZQbDlZRjNJWXlveHAzckJHLUY5Z09IQmtHc3pLWUJfOElvQ2tsdXhpRURwZEplOXRQUFY3bGgwRGplVmZNMWE3bGMxdnJUYWJuVE5uNDJJYWxrSEVMTVRKaW16bWNaLUxOcEJMMXl2R3ctMUR5d2Ezbl9Pd19UYUw1ZnlUcGplNUZOdEdfMTlfWWRyeXdXbFhRRkpjX09IQVJsbWJ4di1iVnhxc2UwZ2p4ZlJDaUkzTkJzdm9vTmlUbkR5WDjSAdQBQVVfeXFMTzF0cWdqM3dhaFlQSmhkUFlQLVlsYzBKeUJ3bmM3VGFLWS0tamdLakJXSEN3ajEzWnZpc21LSkVEdy1PMzhzWHNicnRaUUQ0S2t3OGNOdzJGWU1qQVdheWhGZWxoX0ZRRzh6UUVpT0hXY2p0VW5sR3NiRkxnczlGYzFQb25wT1BZVDZWSExTUGRTN1drM1RfWlRxYkl6ZTUzM0NyMVZGTklUYldrdWJYWmFEU1R2SkVDYWxwVFEzbkE3bTVKR2hDVXpMUEtWR3A5djlaRTE?oc=5"
+  },
+  {
+    "title_te": "G20 సమ్మిట్ సందర్భంగా PM యొక్క వ్యాఖ్యలు: సెషన్ 1- “వృద్ధి మరియు నియంత్రణ”",
+    "title_en": "PM’s Remarks during G20 Summit: Session 1- “Growth and Deregulation”",
+    "summary_te": "మూలం: PM India",
+    "summary_en": "Source: PM India",
+    "examQ": "[అంతర్జాతీయం] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: G20 సమ్మిట్ సందర్భంగా PM యొక్క వ్యాఖ్యలు: సెషన్ 1- “వృద్ధి మరియు నియంత్రణ”?",
+    "examA": "G20 సమ్మిట్ సందర్భంగా PM యొక్క వ్యాఖ్యలు: సెషన్ 1- “వృద్ధి మరియు నియంత్రణ” (మూలం: PM India)",
+    "examQEn": "[అంతర్జాతీయం] Exam Bit — Identify the official fact: PM’s Remarks during G20 Summit: Session 1- “Growth and Deregulation”?",
+    "examAEn": "PM’s Remarks during G20 Summit: Session 1- “Growth and Deregulation” (Source: PM India)",
+    "date": "2026-12-28",
+    "category": "అంతర్జాతీయం",
+    "source": "PM India",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUlXOVpjdlROT09tT3NwbVI4SlJ5YXhyN3FTeHppWUsxVk9CZHVBU2VickRlS0V5UDctcFhDRnlSaHZ0MEw2TjFkZ2pWZmhfQXJZaHhkWDgzMk53ZEYxZlM2ZFQySThIVzQxWkRnR0hOMGJtVUN6MnJVSExXZmR0SUhRd1NUaEpWT2tZdVVKMWt1R0d3RXIyS3pCYXUyQndwdXdfT09Xd2lGLXc?oc=5"
+  },
+  {
+    "title_te": "ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు",
+    "title_en": "Award for short film made by FDC",
+    "summary_te": "మూలం: Andhrajyothy",
+    "summary_en": "Source: Andhrajyothy",
+    "examQ": "[తెలంగాణ] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు?",
+    "examA": "ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు (మూలం: Andhrajyothy)",
+    "examQEn": "[తెలంగాణ] Exam Bit — Identify the official fact: Award for short film made by FDC?",
+    "examAEn": "Award for short film made by FDC (Source: Andhrajyothy)",
+    "date": "2026-12-28",
+    "category": "తెలంగాణ",
+    "source": "Andhrajyothy",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNFk1OHFZMWFSWWt5M2RLWGRZSkV1d0NSX2dTbDZuU2FTYmRaVTNacFpQSnZKeWFqNnBEZVZrQnRZTk1xYkFpSWF5c1Y0dzM5Mm1MRmEzaDBpaHVlZ2VWdzFiLWZRYUxDNl93MjEycFpMRkhtWjc3ZkViTWlNWnhyeFJxbzNjZDBRUHZFeDNidHZMNnFEOUJiRFFXV29pcnZuT2ZEZ0h0UmNKUWRGUTd3ajQwV1pkM0pPQnRTSWtKamlURHdO?oc=5"
+  },
+  {
+    "title_te": "స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు",
+    "title_en": "CS should appear in person: High Court",
+    "summary_te": "మూలం: Disha daily",
+    "summary_en": "Source: Disha daily",
+    "examQ": "[తెలంగాణ] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు?",
+    "examA": "స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు (మూలం: Disha daily)",
+    "examQEn": "[తెలంగాణ] Exam Bit — Identify the official fact: CS should appear in person: High Court?",
+    "examAEn": "CS should appear in person: High Court (Source: Disha daily)",
+    "date": "2026-12-28",
+    "category": "తెలంగాణ",
+    "source": "Disha daily",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZmYxaEhBNGNEX3dPWGlZNFlEeWhBRWYyQ25BenJmUVRvS2Q1dlJSOVJvNHlVT1JPRGFPOC1YWF8yUHgwdjVTcGw1aXZuZF9nUXl4QkRiMzI3SExuZUd4d0Jrc2ZWY2tYLUptZjdFSlNRNnhKRmZlTktfUVQ3TmxMaExvUjVLbUlkeUxVMGMzTVhRMXZCX2FnV0ZGeW1PVnVubXlMNjV1ZTFEeHpob1k2eldB?oc=5"
+  },
+  {
     "title_te": "బ్రిక్స్ సమ్మిట్‌లో న్యూఢిల్లీ డిక్లరేషన్‌ను ఏకగ్రీవంగా ఆమోదించడాన్ని గోయల్ అభినందించారు",
     "title_en": "Goyal hails unanimous adoption of New Delhi Declaration at BRICS Summit",
     "summary_te": "మూలం: DD News",
@@ -54,34 +124,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "అంతర్జాతీయం",
     "source": "East Asia Forum",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVjVIQm5OSmt5Wm83dGJyc2V4Z3lwUlhRYUZILWIzamhyMy10VVVLVGZlQUFfNUI1VncwZFgxbGQxV19XWWJhdWxObkpTY1ZKZVluQy1NNWsycVMtUnd6d0FMZ1YtQ3ZUelNZSVotOFl0RmJXUmhnOHpWUTVNMi1tWXBDaUlTelBWb2dXSkdWVURyeHVWZzNKaFRKdlR2ZmdLR1lqOURfNFFaejJy?oc=5"
-  },
-  {
-    "title_te": "ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు",
-    "title_en": "Award for short film made by FDC",
-    "summary_te": "మూలం: Andhrajyothy",
-    "summary_en": "Source: Andhrajyothy",
-    "examQ": "[తెలంగాణ] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు?",
-    "examA": "ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు (మూలం: Andhrajyothy)",
-    "examQEn": "[తెలంగాణ] Exam Bit — Identify the official fact: Award for short film made by FDC?",
-    "examAEn": "Award for short film made by FDC (Source: Andhrajyothy)",
-    "date": "2026-12-28",
-    "category": "తెలంగాణ",
-    "source": "Andhrajyothy",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNFk1OHFZMWFSWWt5M2RLWGRZSkV1d0NSX2dTbDZuU2FTYmRaVTNacFpQSnZKeWFqNnBEZVZrQnRZTk1xYkFpSWF5c1Y0dzM5Mm1MRmEzaDBpaHVlZ2VWdzFiLWZRYUxDNl93MjEycFpMRkhtWjc3ZkViTWlNWnhyeFJxbzNjZDBRUHZFeDNidHZMNnFEOUJiRFFXV29pcnZuT2ZEZ0h0UmNKUWRGUTd3ajQwV1pkM0pPQnRTSWtKamlURHdO?oc=5"
-  },
-  {
-    "title_te": "స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు",
-    "title_en": "CS should appear in person: High Court",
-    "summary_te": "మూలం: Disha daily",
-    "summary_en": "Source: Disha daily",
-    "examQ": "[తెలంగాణ] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు?",
-    "examA": "స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు (మూలం: Disha daily)",
-    "examQEn": "[తెలంగాణ] Exam Bit — Identify the official fact: CS should appear in person: High Court?",
-    "examAEn": "CS should appear in person: High Court (Source: Disha daily)",
-    "date": "2026-12-28",
-    "category": "తెలంగాణ",
-    "source": "Disha daily",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZmYxaEhBNGNEX3dPWGlZNFlEeWhBRWYyQ25BenJmUVRvS2Q1dlJSOVJvNHlVT1JPRGFPOC1YWF8yUHgwdjVTcGw1aXZuZF9nUXl4QkRiMzI3SExuZUd4d0Jrc2ZWY2tYLUptZjdFSlNRNnhKRmZlTktfUVQ3TmxMaExvUjVLbUlkeUxVMGMzTVhRMXZCX2FnV0ZGeW1PVnVubXlMNjV1ZTFEeHpob1k2eldB?oc=5"
   },
   {
     "title_te": "పాలమూరు-రంగారెడ్డి ప్రాజెక్టుకు కేంద్రం గ్రీన్ సిగ్నల్? పార్లమెంట్‌లో కీలక ప్రకటన",
@@ -2631,26 +2673,6 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Tamil Nadu: Mekedatu’s surrounding landscape has recorded tiger presence: NTCA",
     "summary": "మూలం: The Hindu",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONzVkM2dCeUlhWlVGSjUtWUZtYVNrbFRrcGVaZG93bWhfNThROTRVVkhlOU9hTTdhaXhobUIxUW1aclJzM1p2LVcyLTk4M2ZkdEhrRkdMX3htdWZTWWFPMlFJUlNEY3Q1TWxicU83dFIxMk1mZ2lNUV9Ic3FNcGhEQmJpaW83bG1reXVxdmlLUVYyZFJobWlfRXFlYmRMYlJsLVQ5SVZtTG1aMkt2QVAxZXAzUjg2d21fTzVWdUNYVmQwTnBNZVdMaDlvM1FwenPSAdYBQVVfeXFMT3JtTTRzUlhQU2FqWEV4UUF4emlaMWZJVzh1Si1zbE50Y18xaGk0c01uRkZnTWV4V2tUYXVOTXhNYWlaS0N6akxxTlpnel9nbFhKUzhPLVRyV0pTR01aakJIQjFrQnQ4R0VWMjMwMXRhU2hkUy1vSzlhVDhVYTFVd19PTE1SbzdiM1dXaF9EalVCREVyVWlrVlVZNGhOc2VDOFBCSThoNkltb1RxWDdLMF8ydjNjVnhoajZVTFQ1Zi1qWDNrb3pvSkgza0l3QlVkbC1rUm9iZw?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261228033,
-    "category": "పర్యావరణం & భౌగోళికం",
-    "lang": "en",
-    "date": "28 December 2026",
-    "title": "UPSC / SSC Bit: Bhupender Yadav chairs 93rd meeting of Standing Committee of National Board for Wildlife",
-    "summary": "మూలం: Manorama Yearbook",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ1c5WWx5VEYxRUNwVkZ3eWF6dDFtWm9Jb20yX0U5eUctM0NQRkdHejVXZ25yM0tENTFCRmpJaE5FY0pPekQ3YlZiWGliX3dzMTZ4MFJWY19nN2w0c21jcGxQalpYQjdKTGdzUDJwR3k0VC12UU9WTDZXUjI4enFwUktyeDd4NGFBRy15UVpvVlY4WGZZWWhpby1CRklFcmN4R1h0S1pnN1VyWjA?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261228034,
-    "category": "పర్యావరణం & భౌగోళికం",
-    "lang": "en",
-    "date": "28 December 2026",
-    "title": "UPSC / SSC Bit: No approval yet for tiger sterilisation proposal in Tadoba reserve: Centre tells Parliament",
-    "summary": "మూలం: The Tribune",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORXlRa3drbEUyd3RNWnM3RlVVVEVDU25LcFRxeHRWZU5EUzhjZXpaZ21XTi04RUJuZTI5dTlHcTBzSFFsOWdFMzhIUnRyd2dwd3FIZzlVbEdmMDB1OXQtSktBMmtaQnpOb0l5NWRFZms2RHJqMHNKVkZnZlVMdjVrQ1U2YkRhQ1VpSHh3YXEwM3NKNExoWXBXTDFUUEtGdHdIazdUUlQ4Qk9LUGphVVJUYURhR1BZNDQtTDFnZF9tNWJOZ0JHYVp3SHB4Z9IBzwFBVV95cUxNX2poQnAweWFhTXd2Tk5XQ21zTENsOWx5eEJfSHYwMVMzelc4dHd4WE1tanU4QXhsWWtXMExDZDZZYmxhSjhHN2NMWm1WWktNSkg4Q1JFRW9mVFV4UVh6ZVMtcjJVYmgxcnVibGs1dlIxamtfWW13a3R1cElMYnpMQmthb0U4TTlOLUY4NldITWY2Zmlua0dDM2NKNjJmTVMyWlZ6QW1RaTFPWU55UzBCUTJtSkg1dTU0VEtXOGZiUnZVUDByb0NGNHFFWThXOVU?oc=5",
     "isCustom": true
   }
 ];
