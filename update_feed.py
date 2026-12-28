@@ -52,6 +52,12 @@ STRICT_ALLOW = [
     "notification", "recruitment", "niti aayog", "shanti act", "nh-65", "apredc"
 ]
 
+
+EXAM_ONLY_PAT = re.compile(
+    r"(upsc|tgpsc|tspsc|appsc|ssc|rrb|dsc|tet|isro|drdo|rbi|mpc|sebi|gst|pesa|nhai|niti aayog|ramsar|brics|g20|collegium|constitution bench|finance commission|project tiger|bal puraskar|asian games|el nino|singur|manjeera|palamuru|kaleshwaram|polavaram|42nd amendment|navic|asat|quantum|election commissioner|high court|\u0c2a\u0c30\u0c40\u0c15\u0c4d\u0c37\u0c3e \u0c28\u0c4b\u0c1f\u0c4d)",
+    re.I,
+)
+
 def is_strict_exam(text: str) -> bool:
     raw = (text or "").strip()
     if not raw:
