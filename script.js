@@ -374,7 +374,7 @@ function getQuizItems() {
   all.forEach(function (it) {
     if (picked.length >= 10) return;
     var qRaw = isEn ? (it.examQEn || it.examQ) : (it.examQ || it.examQEn);
-    if (!qRaw || /ఏ పరీక్షా విభాగానికి చెందినది|Which exam category/i.test(qRaw)) return;
+    if (!qRaw || /ఏ పరీక్షా విభాగానికి చెందినది|Which exam category|కథనం ప్రకారం ఇటీవల నమోదైన|key development was reported by/i.test(qRaw)) return;
     var qClean = qRaw.replace(/^\[[^\]]+\]\s*/, "").trim();
     if (!qClean || usedQ[qClean]) return;
     usedQ[qClean] = true;
