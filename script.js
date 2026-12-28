@@ -1,4 +1,3 @@
-
 var VALID_CATS = [
   "తెలంగాణ",
   "ఆంధ్రప్రదేశ్",
@@ -59,6 +58,8 @@ var ALL_PAPERS = [
   ["business standard", "Business Standard", "Business Standard"]
 ];
 
+var ADMIN_PIN = "202699";
+var isAdminUnlocked = false;
 var appLang = "te";
 var customNews = [];
 var customQuiz = [];
@@ -80,11 +81,30 @@ try {
   if (!isNaN(savedScale)) fontScale = Math.min(1.4, Math.max(0.85, savedScale));
 } catch (e) {}
 
+function checkAdminAccess() {
+  var isAdminUrl = new URLSearchParams(window.location.search).get("admin") === "1";
+  if (isAdminUrl) {
+    var pin = window.prompt("Admin PIN నమోదు చేయండి:");
+    isAdminUnlocked = pin === ADMIN_PIN;
+  }
+  var addBtn = document.querySelector('.tab-btn[data-tab="add"]');
+  var addSec = document.getElementById("add-section");
+  if (addBtn) addBtn.style.display = isAdminUnlocked ? "" : "none";
+  if (addSec && !isAdminUnlocked) addSec.classList.add("hidden");
+}
+
 function normalizeCategory(cat) {
   var raw = String(cat || "").trim();
   if (VALID_CATS.indexOf(raw) >= 0) return raw;
   var slug = raw.toLowerCase().replace(/[\s-]+/g, "_");
   return SLUG_TO_CAT_TE[slug] || "జాతీయం";
+}
+
+function extractRealSource(it) {
+  var rawSum = String(it.summary_te || it.summary || it.summary_en || "").trim();
+  var m = rawSum.match(/^(?:మూలం|Source)\s*:\s*(.+)$/i);
+  if (m && m[1].trim()) return m[1].trim();
+  return String(it.source || "Official Update").trim();
 }
 
 function getDateStrings(offset) {
@@ -126,14 +146,12 @@ function getAllNews() {
     var title = appLang === "en" ? (titleEn || titleTe) : (titleTe || titleEn);
     if (!title) return;
 
-    var src = String(it.source || "PIB").trim();
-    var sumTe = String(it.summary_te || it.summary || ("మూలం: " + src)).trim();
-    var sumEn = String(it.summary_en || it.summary || ("Source: " + src)).trim();
-    var summary = appLang === "en" ? (sumEn || sumTe) : (sumTe || sumEn);
+    var src = extractRealSource(it);
+    var summary = appLang === "en" ? ("Source: " + src) : ("మూలం: " + src);
 
     if (!matchesPaper(src + " " + summary + " " + (it.link || ""), activePaper)) return;
 
-    var key = String(it.link || titleEn || titleTe).toLowerCase();
+    var key = String(titleTe || titleEn).replace(/\s+/g, " ").toLowerCase();
     if (seen[key]) return;
     seen[key] = true;
 
@@ -260,9 +278,13 @@ function renderNews() {
     var bm = document.createElement("button");
     bm.type = "button";
     bm.className = "bookmark-btn" + (saved ? " saved" : "");
-    bm.textContent = saved ? (appLang === "en" ? "Saved" : "సేవ్ అయింది") : (appLang === "en" ? "Bookmark" : "బుక్‌మార్క్");
+    bm.textContent = saved
+      ? (appLang === "en" ? "Saved" : "సేవ్ అయింది")
+      : (appLang === "en" ? "Bookmark" : "బుక్‌మార్క్");
     bm.onclick = function () {
-      bookmarks = saved ? bookmarks.filter(function (x) { return x !== item.id; }) : bookmarks.concat([item.id]);
+      bookmarks = saved
+        ? bookmarks.filter(function (x) { return x !== item.id; })
+        : bookmarks.concat([item.id]);
       saveBookmarks();
       renderNews();
     };
@@ -280,6 +302,7 @@ function renderNews() {
     card.appendChild(h3);
     card.appendChild(p);
     card.appendChild(dt);
+
     var qaQ = appLang === "en" ? (item.examQEn || item.examQ) : (item.examQ || item.examQEn);
     var qaA = appLang === "en" ? (item.examAEn || item.examA) : (item.examA || item.examAEn);
     if (qaQ) {
@@ -324,34 +347,34 @@ function renderNews() {
       a.className = "read-more-link";
       a.href = item.link;
       a.target = "_blank";
-a.textContent = appLang === "en" ? "Read full article" : "పూర్తి కథనం చదవండి ↗";
-card.appendChild(a);
+      a.rel = "noopener noreferrer";
+      a.textContent = appLang === "en" ? "Read full article" : "పూర్తి కథనం చదవండి ↗";
+      card.appendChild(a);
+    }
+    newsList.appendChild(card);
+  });
 }
-newsList.appendChild(card);
-});
-}
+
 function getQuizItems() {
   var isEn = appLang === "en";
   var items = getAllNews().slice(0, 10);
-  var answers = items.map(function (it) {
-    return it.source || (isEn ? "PIB" : "జాతీయం");
-  });
-
   var generated = items.map(function (it, idx) {
-    var correct = it.source || "PIB";
-    var opts = [correct];
-    answers.concat(["PIB", "Eenadu", "The Hindu", "NITI Aayog"]).forEach(function (cand) {
+    var correctCat = isEn ? (BADGE_EN_MAP[it.category] || it.category) : it.category;
+    var pool = VALID_CATS.map(function (c) {
+      return isEn ? (BADGE_EN_MAP[c] || c) : c;
+    });
+    var opts = [correctCat];
+    pool.forEach(function (cand) {
       if (opts.length < 4 && opts.indexOf(cand) === -1) opts.push(cand);
     });
     var shift = idx % opts.length;
     var rotated = opts.slice(shift).concat(opts.slice(0, shift));
     return {
-      q: (isEn ? "Source of this news: " : "ఈ వార్త మూలం ఏది: ") + it.title,
+      q: (isEn ? "Which exam section covers: " : "ఈ వార్త ఏ పరీక్షా విభాగానికి చెందినది: ") + it.title,
       options: rotated,
-      answer: rotated.indexOf(correct)
+      answer: rotated.indexOf(correctCat)
     };
   });
-
   return customQuiz.concat(generated);
 }
 
@@ -406,6 +429,7 @@ function wireFormsAndBackup() {
   if (newsForm) {
     newsForm.onsubmit = function (ev) {
       ev.preventDefault();
+      if (!isAdminUnlocked) return;
       var title = document.getElementById("news-title").value.trim();
       var cat = document.getElementById("news-category").value;
       var dt = document.getElementById("news-date").value.trim();
@@ -439,6 +463,7 @@ function wireFormsAndBackup() {
   if (quizForm) {
     quizForm.onsubmit = function (ev) {
       ev.preventDefault();
+      if (!isAdminUnlocked) return;
       var q = document.getElementById("quiz-q").value.trim();
       var opts = [
         document.getElementById("opt-0").value.trim(),
@@ -481,6 +506,7 @@ function wireFormsAndBackup() {
   var importInput = document.getElementById("import-file");
   if (importInput) {
     importInput.onchange = function () {
+      if (!isAdminUnlocked) return;
       var file = importInput.files && importInput.files[0];
       if (!file) return;
       var reader = new FileReader();
@@ -504,6 +530,7 @@ function wireFormsAndBackup() {
     };
   }
 }
+
 function applyTheme(dark) {
   isDark = !!dark;
   document.body.classList.toggle("dark", isDark);
@@ -542,6 +569,7 @@ function updateLangUI() {
   document.title = h1 ? h1.textContent : document.title;
 
   var pdfBtn = document.getElementById("pdf-btn");
+
   if (pdfBtn) pdfBtn.textContent = isEn ? "Save PDF" : "PDF సేవ్";
 
   var searchInput = document.getElementById("search-input");
@@ -558,9 +586,8 @@ function updateLangUI() {
     var tab = btn.getAttribute("data-tab");
     if (tab === "news") btn.textContent = isEn ? "News" : "వార్తలు";
     else if (tab === "bookmarks") {
-      btn.innerHTML = isEn
-        ? 'Bookmarks (<span id="bm-count">' + bookmarks.length + "</span>)"
-        : 'బుక్‌మార్క్స్ (<span id="bm-count">' + bookmarks.length + "</span>)";
+      btn.innerHTML = (isEn ? "Bookmarks (" : "బుక్‌మార్క్స్ (") +
+        '<span id="bm-count">' + bookmarks.length + "</span>)";
     } else if (tab === "quiz") btn.textContent = isEn ? "MCQ Quiz" : "MCQ క్విజ్";
     else if (tab === "add") btn.textContent = isEn ? "+ Add News" : "+ వార్త చేర్చు";
   });
@@ -576,6 +603,7 @@ function updateLangUI() {
 }
 
 function switchTab(tabName) {
+  if (tabName === "add" && !isAdminUnlocked) tabName = "news";
   activeTab = tabName || "news";
   document.querySelectorAll(".tab-btn").forEach(function (b) {
     b.classList.toggle("active", b.getAttribute("data-tab") === activeTab);
@@ -586,7 +614,7 @@ function switchTab(tabName) {
   var addSec = document.getElementById("add-section");
   if (newsSec) newsSec.classList.toggle("hidden", activeTab !== "news" && activeTab !== "bookmarks");
   if (quizSec) quizSec.classList.toggle("hidden", activeTab !== "quiz");
-  if (addSec) addSec.classList.toggle("hidden", activeTab !== "add");
+  if (addSec) addSec.classList.toggle("hidden", activeTab !== "add" || !isAdminUnlocked);
 
   if (activeTab === "quiz") {
     renderQuiz();
@@ -695,6 +723,7 @@ function loadDailyFeed() {
   document.body.appendChild(feed);
 }
 
+checkAdminAccess();
 mountLanguageButtons();
 bindControls();
 wireFormsAndBackup();
@@ -704,4 +733,4 @@ updateLangUI();
 switchTab("news");
 loadDailyFeed();
 
-
+   

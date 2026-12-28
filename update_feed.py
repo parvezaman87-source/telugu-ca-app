@@ -11,6 +11,7 @@ FEED_FILE = Path(r"C:\Users\Aman\OneDrive\Desktop\telugu-ca-app\daily-feed.js")
 TE_RE = re.compile(r"[\u0C00-\u0C7F]")
 
 STRICT_BLOCK = [
+    "short film", "షార్ట్ ఫిలిం", "ఫిలిం",
     "husband", "fiance", "fiancé", "wedding", "భర్త", "పెళ్లి",
     "#", "rtv", "youtube", "shorts", "reels", "viral", "breaking", "exclusive",
     "ముహూర్తం", "విస్తరణ", "ఔట్", "చోటు", "ఎవరు", "ధర్నా", "మహాధర్నా", "నిరసన",

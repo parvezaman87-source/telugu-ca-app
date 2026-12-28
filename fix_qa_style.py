@@ -1,4 +1,6 @@
+
 import json
+import re
 from pathlib import Path
 
 CAT_EN = {
@@ -15,60 +17,90 @@ CAT_EN = {
     "రాజ్యాంగం & పాలన": "Polity & Governance",
 }
 
-def make_exam_qa(category: str, title_te: str, title_en: str, source: str):
-    low = f"{title_te} {title_en}".lower()
+
+def extract_source(item: dict) -> str:
+    for field in ("summary_te", "summary", "summary_en"):
+        val = str(item.get(field) or "").strip()
+        m = re.match(r"^(?:మూలం|Source)\s*:\s*(.+)$", val, flags=re.IGNORECASE)
+        if m and m.group(1).strip():
+            return m.group(1).strip()
+    return str(item.get("source") or "Official Update").strip()
+
+
+def make_exam_qa(category: str, title_te: str, title_en: str, source: str, date_str: str = ""):
     cat_en = CAT_EN.get(category, "Current Affairs")
+    clean_src = (
+        re.sub(r"^(?:మూలం|Source)\s*:\s*", "", str(source or ""), flags=re.IGNORECASE).strip()
+        or "Official Update"
+    )
+    clean_te = re.sub(r"^(TGPSC|APPSC|UPSC|SSC|RRB|DSC|SI)[^:]*:\s*", "", str(title_te or "")).strip()
+    clean_en = re.sub(r"^(TGPSC|APPSC|UPSC|SSC|RRB|DSC|SI)[^:]*:\s*", "", str(title_en or "")).strip()
 
-    if any(k in low for k in ["పతకం", "టైటిల్", "ప్రపంచకప్", "ఛాంపియన్", "ఖేలో", "medal", "title", "world cup", "trophy", "khelo"]):
-        q_te = f"[{category}] ఇటీవల క్రీడా రంగంలో నమోదైన ముఖ్య విజయం ఏది?"
-        q_en = f"[{cat_en}] Which notable sports victory or title was recently achieved?"
-    elif any(k in low for k in ["అవార్డు", "పురస్కారం", "నోబెల్", "పద్మ", "award", "prize", "puraskar", "nobel"]):
-        q_te = f"[{category}] ఇటీవల వార్తల్లో నిలిచిన పురస్కార ప్రకటన దేనికి సంబంధించినది?"
-        q_en = f"[{cat_en}] Which achievement or institution is associated with the award recently in the news?"
-    elif any(k in low for k in ["ప్రాజెక్టు", "సాగునీటి", "రహదారి", "మెట్రో", "రైల్వే", "project", "highway", "railway", "metro"]):
-        q_te = f"[{category}] ఇటీవల కేంద్ర/రాష్ట్ర స్థాయిలో వార్తల్లో నిలిచిన కీలక మౌలిక ప్రాజెక్టు ఏది?"
-        q_en = f"[{cat_en}] Which key infrastructure or irrigation project was recently in the news?"
-    elif any(k in low for k in ["హైకోర్టు", "సుప్రీంకోర్టు", "తీర్పు", "ధర్మాసనం", "high court", "supreme court", "bench"]):
-        q_te = f"[{category}] ఇటీవల పాలనాపరమైన కీలక ఆదేశాలు జారీ చేసిన న్యాయస్థాన అంశం ఏది?"
-        q_en = f"[{cat_en}] Which major judicial directive or ruling was recently issued?"
-    elif any(k in low for k in ["పథకం", "బిల్లు", "చట్టం", "ఆర్డినెన్స్", "scheme", "yojana", "bill", "act", "ordinance"]):
-        q_te = f"[{category}] ఇటీవల వార్తల్లోకి వచ్చిన ప్రభుత్వ పథకం లేదా చట్టపరమైన నిర్ణయం ఏది?"
-        q_en = f"[{cat_en}] Which government scheme or legislative measure was recently in the news?"
-    elif any(k in low for k in ["ఇస్రో", "డీఆర్డీఓ", "ఉపగ్రహం", "క్షిపణి", "క్వాంటం", "isro", "drdo", "satellite", "missile", "quantum"]):
-        q_te = f"[{category}] ఇటీవల శాస్త్ర, సాంకేతిక రంగంలో నమోదైన ముఖ్య పురోగతి ఏది?"
-        q_en = f"[{cat_en}] Which major science and technology milestone was recently reported?"
-    elif any(k in low for k in ["ఆర్బీఐ", "సెబీ", "జీడీపీ", "జీఎస్టీ", "రెపో", "rbi", "sebi", "gdp", "gst", "repo"]):
-        q_te = f"[{category}] ఇటీవల ఆర్థిక, నియంత్రణ రంగంలో ప్రకటించిన ముఖ్య నిర్ణయం ఏది?"
-        q_en = f"[{cat_en}] Which key economic or regulatory update was recently announced?"
-    elif any(k in low for k in ["రామ్సర్", "రామ్‌సర్", "చీతా", "అభయారణ్యం", "జీఐ ట్యాగ్", "ramsar", "cheetah", "sanctuary", "gi tag"]):
-        q_te = f"[{category}] ఇటీవల పర్యావరణ, జీవవైవిధ్య రంగంలో వార్తల్లో నిలిచిన అంశం ఏది?"
-        q_en = f"[{cat_en}] Which environment or biodiversity milestone was recently in the news?"
-    else:
-        q_te = f"[{category}] ఇటీవల అధికారిక వార్తల్లో నిలిచిన ముఖ్య కరెంట్ అఫైర్స్ అంశం ఏది?"
-        q_en = f"[{cat_en}] Which key official current affairs development was recently reported?"
+    fact_match = re.search(
+        r"(₹\s?[\d,]+(?:\.\d+)?\s?(?:కోట్ల|కోట్లు|లక్షలు)?|"
+        r"Rs\.?\s?[\d,]+(?:\.\d+)?\s?crore|"
+        r"\b[A-Z]{2,}(?:-\d+)?\b|"
+        r"\d+(?:\.\d+)?%|"
+        r"\d[\d,]*)",
+        clean_te,
+    )
+    date_tag = f" ({date_str})" if date_str else ""
 
-    a_te = f"{title_te} (మూలం: {source})"
-    a_en = f"{title_en} (Source: {source})"
+    if fact_match:
+        fact = fact_match.group(1).strip()
+        masked_te = clean_te.replace(fact, "______", 1)
+        q_te = f"[{category}]{date_tag} ఖాళీని పూరించండి: {masked_te}"
+        a_te = f"{fact} — {clean_te} (మూలం: {clean_src})"
+        q_en = f"[{cat_en}]{date_tag} Identify the exact term/figure in: {clean_en}"
+        a_en = f"{fact} — {clean_en} (Source: {clean_src})"
+        return q_te, a_te, q_en, a_en
+
+    q_te = f"[{category}]{date_tag} '{clean_te[:70]}' వార్తలోని ప్రధాన నిర్ణయం ఏది?"
+    a_te = f"{clean_te} (మూలం: {clean_src})"
+    q_en = f"[{cat_en}]{date_tag} What is the key exam point in: {clean_en[:80]}?"
+    a_en = f"{clean_en} (Source: {clean_src})"
     return q_te, a_te, q_en, a_en
 
+
 if __name__ == "__main__":
-    feed_path = Path("daily-feed.js")
+    feed_path = Path(__file__).resolve().parent / "daily-feed.js"
     raw = feed_path.read_text(encoding="utf-8")
     items, _ = json.JSONDecoder().raw_decode(raw[raw.index("["):])
+
+    seen = set()
+    cleaned_items = []
     for it in items:
+        if not isinstance(it, dict):
+            continue
+        title_te = str(it.get("title_te") or it.get("title") or "").strip()
+        title_en = str(it.get("title_en") or it.get("title") or "").strip()
+        key = re.sub(r"\s+", " ", (title_te or title_en).lower())
+        if not key or key in seen:
+            continue
+        seen.add(key)
+
+        real_source = extract_source(it)
+        dt = str(it.get("date") or "").strip()
+        it["source"] = real_source
+        it["summary"] = f"మూలం: {real_source}"
+        it["summary_te"] = f"మూలం: {real_source}"
+        it["summary_en"] = f"Source: {real_source}"
+
         q_te, a_te, q_en, a_en = make_exam_qa(
             it.get("category", "జాతీయం"),
-            it.get("title_te", it.get("title", "")),
-            it.get("title_en", it.get("title", "")),
-            it.get("source", "PIB"),
+            title_te,
+            title_en,
+            real_source,
+            dt,
         )
         it["examQ"] = q_te
         it["examA"] = a_te
         it["examQEn"] = q_en
         it["examAEn"] = a_en
+        cleaned_items.append(it)
 
     feed_path.write_text(
-        "window.LOCAL_DAILY_NEWS = " + json.dumps(items, ensure_ascii=False, indent=2) + ";\n",
+        "window.LOCAL_DAILY_NEWS = " + json.dumps(cleaned_items, ensure_ascii=False, indent=2) + ";\n",
         encoding="utf-8",
     )
-    print(f"Updated {len(items)} items in daily-feed.js")
+    print(f"Updated {len(cleaned_items)} unique items in daily-feed.js")
