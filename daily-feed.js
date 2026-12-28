@@ -1,5 +1,33 @@
 window.LOCAL_DAILY_NEWS = [
   {
+    "title_te": "బ్రిక్స్ (BRICS) కూటమిలోని ఐదు స్థాపక సభ్య దేశాలు ఏవి",
+    "title_en": "Which five countries form the original BRICS grouping",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "బ్రిక్స్ (BRICS) కూటమిలోని ఐదు స్థాపక సభ్య దేశాలు ఏవి?",
+    "examA": "బ్రెజిల్, రష్యా, భారత్, చైనా, దక్షిణాఫ్రికా (మూలం: The Hindu)",
+    "examQEn": "Which five countries form the original BRICS grouping?",
+    "examAEn": "Brazil, Russia, India, China, and South Africa (Source: The Hindu)",
+    "date": "2026-12-28",
+    "category": "అంతర్జాతీయం",
+    "source": "The Hindu",
+    "link": "https://thehindu.com"
+  },
+  {
+    "title_te": "అంతర్జాతీయ ఆర్థిక సహకారానికి సంబంధించిన G20 కూటమిలో యూరోపియన్ యూనియన్‌తో పాటు ఏ ప్రాంతీయ కూటమి సభ్యత్వం పొందింది",
+    "title_en": "Alongside the European Union, which regional bloc is a permanent member of the G20",
+    "summary_te": "మూలం: PIB",
+    "summary_en": "Source: PIB",
+    "examQ": "అంతర్జాతీయ ఆర్థిక సహకారానికి సంబంధించిన G20 కూటమిలో యూరోపియన్ యూనియన్‌తో పాటు ఏ ప్రాంతీయ కూటమి సభ్యత్వం పొందింది?",
+    "examA": "ఆఫ్రికన్ యూనియన్ (AU) (మూలం: PIB)",
+    "examQEn": "Alongside the European Union, which regional bloc is a permanent member of the G20?",
+    "examAEn": "African Union (AU) (Source: PIB)",
+    "date": "2026-12-28",
+    "category": "అంతర్జాతీయం",
+    "source": "PIB",
+    "link": "https://pib.gov.in"
+  },
+  {
     "title_te": "భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది",
     "title_en": "In which year was Project Tiger launched in India for tiger conservation",
     "summary_te": "మూలం: The Hindu",
@@ -82,20 +110,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "సైన్స్ & టెక్",
     "source": "The Hindu",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbi1wVGlFbjFRVXZldmVubWFBeUl5dU1oZTlzRm5lMWgtN2JYVFI0NlN5eWxDcXppUHlIcksxUThPVnBrSEpLaWhEM2h4cW1NMWNaNlp2czNSZm1QUUNWSFZnelFUSVVCOGxsUWhOSlhvTThoNEQyeFFQRF80NHBlQzhrOVpfRGdwaG94OEJVYU1xT2ZxemcyTHIzMmhCd1o3T0VrbGVUbnNOaF9wdEdQUUYxSGxxRkRoWlFBRXlNLUZKZHpYdER4aVB4M19kYnZYRWZUTmdNdDTSAd8BQVVfeXFMTU1kaUJvVmhPQ1dIejRyczlIR0tTdm44UDhrQW9TVG9NdTljcmVVaUJmYzVYdnV0OTVIQXlaZmZjZjU1NWpwcnZqcDFiZ0kwS0VyTVpUaUYzQzlyUDNKTXFfTDdVTk03RkhVMnpiOWEwWE1xRjdvOTkwWkxqLS15V1padzhpVDhZSngxbDZUcEpGYVllMFpSbjFtT1ViSVpueVk2TW84UkVOVnpaWGl1eTIyWC12ODBKWGVzdUpWTm91Zll6RThQeFF6WS05OEFQNGNYRWJZR0tZV2xJYzdRaw?oc=5"
-  },
-  {
-    "title_te": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత",
-    "title_en": "What is the tenure or upper age limit of a State Public Service Commission member",
-    "summary_te": "మూలం: Business Standard",
-    "summary_en": "Source: Business Standard",
-    "examQ": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
-    "examA": "6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది) (మూలం: Business Standard)",
-    "examQEn": "What is the tenure or upper age limit of a State Public Service Commission member?",
-    "examAEn": "6 years or 62 years of age (whichever is earlier) (Source: Business Standard)",
-    "date": "2026-12-28",
-    "category": "అంతర్జాతీయం",
-    "source": "Business Standard",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTkRydnVuSHlWZEdoa2FVX0hjamNfSnhwcnFmUDljaWd6MWlEbWc0NkM4SG1iNEpFaHJNWlhTRzFZNlhGbllHX1FSenh6cU1WU2lKeFlQMmZQU21JUUdMR0RYX2sxUzZRXzUzbFp1NWdSTHNfY01lQVVQcW1sMk51NkY2blVVdGx5bWxoTVlZbFJLZDJfSnpHQXdRRHhDaEFZblY3UC11XzIwSlMzTll0ZDFWdnp0Vlc1MXdJcHlPWC1KN18xQURjekR5aDAwUE1WYl9YcTl30gHbAUFVX3lxTE9uTHFnYXR3NVgybklHZzRNb3ZpMkVlVU11V0ZkS0RVdDVSSVlHaHJrSHZvd0pGQ3h6SUFqM084TjU5SXZLSU11T3ZiV2xqNy1UdjJwbnBPM2FmWEJkTG91R1BYWm1XN1ZHaWxqbHprMnVGSGhXOTVnS3dmSV9IVDBic18wVTktS0hIYjFlZHJqLVBPU3VmZnBzNmhOdHZEWXl0dTBDZENBUjJBd0ZWb2JtQnJmeV9fYjNud2o4NjQteHN1OGhvRXNYbXBjRkVzZllfaDhFVlJEZWxhcw?oc=5"
   },
   {
     "title_te": "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు",

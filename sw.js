@@ -1,11 +1,11 @@
-const CACHE_NAME = "te-current-affairs-v96";
+const CACHE_NAME = "te-current-affairs-v97";
 
 const APP_FILES = [
   "./",
   "./index.html",
   "./style.css",
-  "./script.js?v=96",
-  "./daily-feed.js?v=96",
+  "./script.js?v=97",
+  "./daily-feed.js?v=97",
   "./manifest.json",
   "./icon.png?v=14"
 ];

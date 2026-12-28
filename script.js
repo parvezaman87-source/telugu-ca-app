@@ -250,7 +250,7 @@ function renderNews() {
     var okDate = activeDateFilter === "all" ||
       (activeDateFilter === "today" && matchesDateOffset(item.date, 0)) ||
       (activeDateFilter === "yesterday" && matchesDateOffset(item.date, -1));
-    var normCat = function(v){ return String(v || "").replace(/[\u200b-\u200d\ufeff]/g, "").trim(); }; var normCat = function(v){ return String(v || "").replace(/[\u200b-\u200d\ufeff]/g, "").trim(); }; var okCat = (!activeCategory || normCat(activeCategory) === "\u0c05\u0c28\u0c4d\u0c28\u0c40" || activeCategory === "All") ? true : (normCat(it.category) === normCat(activeCategory));
+    var normCat = function(v){ return String(v || "").replace(/[\u200b-\u200d\ufeff]/g, "").replace(/\u0c05\u0c02\u0c24\u0c30\u0c4d\u0c25\u0c3e\u0c24\u0c40\u0c2f\u0c02/g, "\u0c05\u0c02\u0c24\u0c30\u0c4d\u0c1c\u0c3e\u0c24\u0c40\u0c2f\u0c02").trim(); }; var okCat = (!activeCategory || normCat(activeCategory) === "\u0c05\u0c28\u0c4d\u0c28\u0c40" || activeCategory === "All") ? true : (normCat(it.category) === normCat(activeCategory));
     var okQ = !q || item.title.toLowerCase().indexOf(q) >= 0 || item.summary.toLowerCase().indexOf(q) >= 0;
     return okTab && okDate && okCat && okQ;
   });
