@@ -1,47 +1,5 @@
 window.LOCAL_DAILY_NEWS = [
   {
-    "title_te": "సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు",
-    "title_en": "Who comprises the Supreme Court Collegium that recommends judicial appointments",
-    "summary_te": "మూలం: Frontline Magazine",
-    "summary_en": "Source: Frontline Magazine",
-    "examQ": "సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు?",
-    "examA": "భారత ప్రధాన న్యాయమూర్తి (CJI) మరియు నలుగురు సీనియర్ సుప్రీంకోర్టు న్యాయమూర్తులు (మూలం: Frontline Magazine)",
-    "examQEn": "Who comprises the Supreme Court Collegium that recommends judicial appointments?",
-    "examAEn": "The Chief Justice of India (CJI) and the four senior-most Supreme Court judges (Source: Frontline Magazine)",
-    "date": "2026-12-28",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "Frontline Magazine",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMm4yRWZZMXp2T0ttZFpKRzVqMnV1UTVTb1Y3dmNvOVJ5ZC1uNmg5UTdfTWRSdDZZY1FUY0NUVTMzOTZON2JCUVQ2azVXNmdHWnRFUnJ5TS1vR09HU0xfNzBUai1OaGJOdmtFWndXTS1IQ3hYYWRGX3I4ODA5R3hyYWVKV2Y1N3Yya3R6RHE3bUR2SjZVcW1VZjNJTmbSAaMBQVVfeXFMUDdKMzFUeGoyOUZpMFZfampURG9neE9meEw3amJUcGZGLWNzSF9XTmpPa0FMUW1fZWZCSGM0X2VTSGtaTWRlQjg2UjNzMlVwTEhmN2Npa01pOXdCS3p3QlVpcjBubWFzdnFwWXo5RVRuc0NrWkZaam4xNHlGcXdNNjlVcnlPUnFCTzc2cm9Obzh3QXJWUnFUN2RFM3hZSFViQ1llaw?oc=5"
-  },
-  {
-    "title_te": "సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు",
-    "title_en": "Who comprises the Supreme Court Collegium that recommends judicial appointments",
-    "summary_te": "మూలం: Live Law",
-    "summary_en": "Source: Live Law",
-    "examQ": "సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు?",
-    "examA": "భారత ప్రధాన న్యాయమూర్తి (CJI) మరియు నలుగురు సీనియర్ సుప్రీంకోర్టు న్యాయమూర్తులు (మూలం: Live Law)",
-    "examQEn": "Who comprises the Supreme Court Collegium that recommends judicial appointments?",
-    "examAEn": "The Chief Justice of India (CJI) and the four senior-most Supreme Court judges (Source: Live Law)",
-    "date": "2026-12-28",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "Live Law",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS19yelVFWjhENVBvRk1KRGw0VnNrdG91Z2NWRXdjbXNzZXJwNHlxdVlUb1lGcHpvWUV0T2ROUTRNNUtmY2lGc3YwQ3RyMnhZRWdmLTJ1R1BTZDU1cDlabk1pdERCN2U3alNrdGw5RVBmcy1iMEdjWHItcHl0M2d4MVpDTzRDQkNMM3JRb2ZSRE5YNVk1VDd0Uy0xcmM3VFBtS2ZmNWk0a1NIR3ZBT0ozcVFoNkxZaHBGem1LbkZCaEU0cUt4ejlwVXhwVGJ0SFQ4OTFLTFdOYTfSAd4BQVVfeXFMTi1oOXZDNnJVSFF3bzRHNFNRYWZTekpKZU5MamZZSFJDZ2dpRHFwYWhPbXRFNURFS0tXU2pPOWdMamZpQTI4TWVLYnJmQ0E3NVNSR2ZkZVFtY0JEQWNIejZ4ZV9Ba1NKdEtmbGJjMXJyOFpyVDE4ZlZNVGNOTVBsS3VuOEU5dDlKMkVnem1SNHVwdDVxbi1qbUx4MHlkd1ZyS0RROG9NTTlJQUxrNkgtY3lZWTFKOGtrUWdzS251cVRXYldDOEFiYVNhQm5ETUVMSHR0T3dlV0ItWDhIVGxR?oc=5"
-  },
-  {
-    "title_te": "రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి",
-    "title_en": "What is the minimum number of judges required on a Supreme Court Constitution Bench",
-    "summary_te": "మూలం: Live Law",
-    "summary_en": "Source: Live Law",
-    "examQ": "రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి?",
-    "examA": "కనీసం 5 మంది న్యాయమూర్తులు (ఆర్టికల్ 145(3)) (మూలం: Live Law)",
-    "examQEn": "What is the minimum number of judges required on a Supreme Court Constitution Bench?",
-    "examAEn": "At least 5 judges (under Article 145(3) of the Constitution) (Source: Live Law)",
-    "date": "2026-12-28",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "Live Law",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaEdrLUlfTHo2aDZCQThUWUNQNU1YeDItUnA1TnhUNF9vVDlKSzRKblo2QkltdU5QbmZaS0QxcHQwVGlXaGJaTGpDN3pYUTVWNU5KRUY3NlR2NzhvdFhObC1LeW5vVmZUNjRmVzlsdXYtcG9FcE5QeUE2VUhGZlV5NFBBSUJVdVh0TlhaVUZNTGPSAZYBQVVfeXFMTXhoMGp3aDNFaDFleENGbGRCM3FkR2x5bVc3RkY5TGI5OUZjeTJnSVM4T0JrUEs4MkZGRzhsbFlUcFdzRVRIXzVsZWZnMGtGR3FsVjRvdXNDSmpodTFrR3VCNlZUZWh5bDAxSVNqSTZfS1F1VXZHdkVPUTNxOTNlWXdXSEN1R2RCdVBlNmNnOWhweWRhMVpB?oc=5"
-  },
-  {
     "title_te": "భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది",
     "title_en": "In which year was Project Tiger launched in India for tiger conservation",
     "summary_te": "మూలం: The Hindu",
