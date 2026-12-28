@@ -355,26 +355,74 @@ function renderNews() {
   });
 }
 
+function cleanAnswerText(raw) {
+  return String(raw || "")
+    .replace(/\s*[—-]\s*(సందర్భం|Context):.*$/i, "")
+    .replace(/\s*\((మూలం|Source):.*?\)\s*$/i, "")
+    .trim();
+}
+
 function getQuizItems() {
   var isEn = appLang === "en";
-  var items = getAllNews().slice(0, 10);
-  var generated = items.map(function (it, idx) {
-    var correctCat = isEn ? (BADGE_EN_MAP[it.category] || it.category) : it.category;
-    var pool = VALID_CATS.map(function (c) {
-      return isEn ? (BADGE_EN_MAP[c] || c) : c;
+  var all = getAllNews();
+  var usedQ = {};
+  var picked = [];
+
+  all.forEach(function (it) {
+    if (picked.length >= 10) return;
+    var qRaw = isEn ? (it.examQEn || it.examQ) : (it.examQ || it.examQEn);
+    if (!qRaw || /ఏ పరీక్షా విభాగానికి చెందినది|Which exam category/i.test(qRaw)) return;
+    var qClean = qRaw.replace(/^\[[^\]]+\]\s*/, "").trim();
+    if (!qClean || usedQ[qClean]) return;
+    usedQ[qClean] = true;
+    picked.push({ item: it, q: qClean });
+  });
+
+  var fallbackOpts = isEn
+    ? [
+        "At least 5 judges (under Article 145(3))",
+        "The Prime Minister of India",
+        "Indian Space Research Organisation (ISRO)",
+        "42nd Constitutional Amendment Act, 1976",
+        "Article 226 of the Constitution",
+        "National Quantum Mission (NQM)"
+      ]
+    : [
+        "కనీసం 5 మంది న్యాయమూర్తులు (ఆర్టికల్ 145(3))",
+        "భారత ప్రధానమంత్రి",
+        "భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO)",
+        "42వ రాజ్యాంగ సవరణ చట్టం, 1976",
+        "రాజ్యాంగంలోని ఆర్టికల్ 226",
+        "నేషనల్ క్వాంటం మిషన్ (NQM)"
+      ];
+
+  var answerPool = picked.map(function (entry) {
+    var aRaw = isEn ? (entry.item.examAEn || entry.item.examA) : (entry.item.examA || entry.item.examAEn);
+    return cleanAnswerText(aRaw || entry.item.title);
+  }).filter(Boolean);
+
+  var generated = picked.map(function (entry, idx) {
+    var it = entry.item;
+    var aRaw = isEn ? (it.examAEn || it.examA) : (it.examA || it.examAEn);
+    var correct = cleanAnswerText(aRaw || it.title) || fallbackOpts[0];
+    var opts = [correct];
+
+    answerPool.concat(fallbackOpts).forEach(function (cand) {
+      if (opts.length < 4 && cand && opts.indexOf(cand) === -1) {
+        opts.push(cand);
+      }
     });
-    var opts = [correctCat];
-    pool.forEach(function (cand) {
-      if (opts.length < 4 && opts.indexOf(cand) === -1) opts.push(cand);
-    });
+
     var shift = idx % opts.length;
     var rotated = opts.slice(shift).concat(opts.slice(0, shift));
     return {
-      q: (isEn ? "Which exam section covers: " : "ఈ వార్త ఏ పరీక్షా విభాగానికి చెందినది: ") + it.title,
+      category: isEn ? (BADGE_EN_MAP[it.category] || it.category) : it.category,
+      q: entry.q,
       options: rotated,
-      answer: rotated.indexOf(correctCat)
+      answer: rotated.indexOf(correct)
     };
   });
+
   return customQuiz.concat(generated);
 }
 
@@ -384,6 +432,7 @@ function renderQuiz() {
   var list = getQuizItems();
   var answered = {};
   var score = 0;
+  var labels = ["A", "B", "C", "D"];
 
   var scoreEl = document.getElementById("score");
   var totalEl = document.getElementById("total-q");
@@ -395,15 +444,28 @@ function renderQuiz() {
     var card = document.createElement("div");
     card.className = "card";
 
+    if (item.category) {
+      var top = document.createElement("div");
+      top.className = "card-top";
+      var badge = document.createElement("span");
+      badge.className = "badge";
+      badge.textContent = item.category;
+      top.appendChild(badge);
+      card.appendChild(top);
+    }
+
     var h3 = document.createElement("h3");
-    h3.textContent = (qi + 1) + ". " + item.q;
+    h3.textContent = "Q" + (qi + 1) + ". " + item.q;
+    h3.style.marginBottom = "12px";
+    h3.style.lineHeight = "1.5";
     card.appendChild(h3);
 
     item.options.forEach(function (optText, oi) {
       var btn = document.createElement("button");
       btn.type = "button";
       btn.className = "option-btn";
-      btn.textContent = optText;
+      btn.style.textAlign = "left";
+      btn.textContent = (labels[oi] || (oi + 1)) + ")  " + optText;
       btn.onclick = function () {
         if (answered[qi]) return;
         answered[qi] = true;
