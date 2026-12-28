@@ -70,34 +70,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLWFuaGVQZ0hIY2ZQbDlZRjNJWXlveHAzckJHLUY5Z09IQmtHc3pLWUJfOElvQ2tsdXhpRURwZEplOXRQUFY3bGgwRGplVmZNMWE3bGMxdnJUYWJuVE5uNDJJYWxrSEVMTVRKaW16bWNaLUxOcEJMMXl2R3ctMUR5d2Ezbl9Pd19UYUw1ZnlUcGplNUZOdEdfMTlfWWRyeXdXbFhRRkpjX09IQVJsbWJ4di1iVnhxc2UwZ2p4ZlJDaUkzTkJzdm9vTmlUbkR5WDjSAdQBQVVfeXFMTzF0cWdqM3dhaFlQSmhkUFlQLVlsYzBKeUJ3bmM3VGFLWS0tamdLakJXSEN3ajEzWnZpc21LSkVEdy1PMzhzWHNicnRaUUQ0S2t3OGNOdzJGWU1qQVdheWhGZWxoX0ZRRzh6UUVpT0hXY2p0VW5sR3NiRkxnczlGYzFQb25wT1BZVDZWSExTUGRTN1drM1RfWlRxYkl6ZTUzM0NyMVZGTklUYldrdWJYWmFEU1R2SkVDYWxwVFEzbkE3bTVKR2hDVXpMUEtWR3A5djlaRTE?oc=5"
   },
   {
-    "title_te": "మిషన్ శక్తి: భారతదేశం యొక్క 'అంతరిక్ష క్షిపణి' సాంకేతికతను హైదరాబాద్‌లోని DRDO అభివృద్ధి చేసింది",
-    "title_en": "Mission Shakti: India's 'space missile' technology was developed by DRDO in Hyderabad",
-    "summary_te": "మూలం: PIB",
-    "summary_en": "Source: PIB",
-    "examQ": "[సైన్స్ & టెక్] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: మిషన్ శక్తి: భారతదేశం యొక్క 'అంతరిక్ష క్షిపణి' సాంకేతికతను హైదరాబాద్‌లోని DRDO అభివృద్ధి చేసింది?",
-    "examA": "మిషన్ శక్తి: భారతదేశం యొక్క 'అంతరిక్ష క్షిపణి' సాంకేతికతను హైదరాబాద్‌లోని DRDO అభివృద్ధి చేసింది (మూలం: PIB)",
-    "examQEn": "[సైన్స్ & టెక్] Exam Bit — Identify the official fact: Mission Shakti: India's 'space missile' technology was developed by DRDO in Hyderabad?",
-    "examAEn": "Mission Shakti: India's 'space missile' technology was developed by DRDO in Hyderabad (Source: PIB)",
-    "date": "2026-12-28",
-    "category": "సైన్స్ & టెక్",
-    "source": "PIB",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPakRJUW5pNC12ZUtMSTB5bUw3MGhmZkZ3QV92OFQxQ2g5XzBJTkJDOFJQcjhReGVSN3dOanl5N2tkaFRDRVhkLWZUR0I0dHJzNDZBNkFqLWVnWFF1T3V5ZUFoOThrb0xyY3lNLTdaTDNKVGRta0Rzb055TzVhM3J5RUpSb1ZnV1dhYVB2RmJ2aDU5N0ZSdFFaSWhlM1hqUHJ6QmJZcEh2RTM2YTJkVjJEYXpoN3pBWTB2UDc1UDFn?oc=5"
-  },
-  {
-    "title_te": "G20 సమ్మిట్‌కు ముందు మియామిలో వాణిజ్యం, సాంకేతిక సంబంధాలను ప్రధాని మోదీ ముందుకు తెచ్చారు",
-    "title_en": "PM Modi pushes trade, technology ties in Miami ahead of G20 Summit",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "[అంతర్జాతీయం] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: G20 సమ్మిట్‌కు ముందు మియామిలో వాణిజ్యం, సాంకేతిక సంబంధాలను ప్రధాని మోదీ ముందుకు తెచ్చారు?",
-    "examA": "G20 సమ్మిట్‌కు ముందు మియామిలో వాణిజ్యం, సాంకేతిక సంబంధాలను ప్రధాని మోదీ ముందుకు తెచ్చారు (మూలం: The Hindu)",
-    "examQEn": "[అంతర్జాతీయం] Exam Bit — Identify the official fact: PM Modi pushes trade, technology ties in Miami ahead of G20 Summit?",
-    "examAEn": "PM Modi pushes trade, technology ties in Miami ahead of G20 Summit (Source: The Hindu)",
-    "date": "2026-12-28",
-    "category": "అంతర్జాతీయం",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2tUUlpXWGxsdWNkSGxIemtHMFhQNHcweWFvYWNPQTlYZkVmMzNxWTBXb0lSZy1Jcno2d1NHbXMtUm1mLXdOdEVPM05HcHFWbEpENEdrc0pVNzNCbnhSWXN3cDVhOUhNMEZ1YUZsdkdETDFoUEdrdk5vUVo3REFvYkJHa0dqYlNiT3pBQU1CTy1UeFVIZ2c?oc=5"
-  },
-  {
     "title_te": "G20 సమ్మిట్ సందర్భంగా PM యొక్క వ్యాఖ్యలు: సెషన్ 1- “వృద్ధి మరియు నియంత్రణ”",
     "title_en": "PM’s Remarks during G20 Summit: Session 1- “Growth and Deregulation”",
     "summary_te": "మూలం: The Hindu",
@@ -138,6 +110,34 @@ window.LOCAL_DAILY_NEWS = [
     "category": "తెలంగాణ",
     "source": "PIB",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZmYxaEhBNGNEX3dPWGlZNFlEeWhBRWYyQ25BenJmUVRvS2Q1dlJSOVJvNHlVT1JPRGFPOC1YWF8yUHgwdjVTcGw1aXZuZF9nUXl4QkRiMzI3SExuZUd4d0Jrc2ZWY2tYLUptZjdFSlNRNnhKRmZlTktfUVQ3TmxMaExvUjVLbUlkeUxVMGMzTVhRMXZCX2FnV0ZGeW1PVnVubXlMNjV1ZTFEeHpob1k2eldB?oc=5"
+  },
+  {
+    "title_te": "మిషన్ శక్తి: భారతదేశం యొక్క 'అంతరిక్ష క్షిపణి' సాంకేతికతను హైదరాబాద్‌లోని DRDO అభివృద్ధి చేసింది",
+    "title_en": "Mission Shakti: India's 'space missile' technology was developed by DRDO in Hyderabad",
+    "summary_te": "మూలం: PIB",
+    "summary_en": "Source: PIB",
+    "examQ": "[సైన్స్ & టెక్] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: మిషన్ శక్తి: భారతదేశం యొక్క 'అంతరిక్ష క్షిపణి' సాంకేతికతను హైదరాబాద్‌లోని DRDO అభివృద్ధి చేసింది?",
+    "examA": "మిషన్ శక్తి: భారతదేశం యొక్క 'అంతరిక్ష క్షిపణి' సాంకేతికతను హైదరాబాద్‌లోని DRDO అభివృద్ధి చేసింది (మూలం: PIB)",
+    "examQEn": "[సైన్స్ & టెక్] Exam Bit — Identify the official fact: Mission Shakti: India's 'space missile' technology was developed by DRDO in Hyderabad?",
+    "examAEn": "Mission Shakti: India's 'space missile' technology was developed by DRDO in Hyderabad (Source: PIB)",
+    "date": "2026-12-28",
+    "category": "సైన్స్ & టెక్",
+    "source": "PIB",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPakRJUW5pNC12ZUtMSTB5bUw3MGhmZkZ3QV92OFQxQ2g5XzBJTkJDOFJQcjhReGVSN3dOanl5N2tkaFRDRVhkLWZUR0I0dHJzNDZBNkFqLWVnWFF1T3V5ZUFoOThrb0xyY3lNLTdaTDNKVGRta0Rzb055TzVhM3J5RUpSb1ZnV1dhYVB2RmJ2aDU5N0ZSdFFaSWhlM1hqUHJ6QmJZcEh2RTM2YTJkVjJEYXpoN3pBWTB2UDc1UDFn?oc=5"
+  },
+  {
+    "title_te": "G20 సమ్మిట్‌కు ముందు మియామిలో వాణిజ్యం, సాంకేతిక సంబంధాలను ప్రధాని మోదీ ముందుకు తెచ్చారు",
+    "title_en": "PM Modi pushes trade, technology ties in Miami ahead of G20 Summit",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "[అంతర్జాతీయం] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: G20 సమ్మిట్‌కు ముందు మియామిలో వాణిజ్యం, సాంకేతిక సంబంధాలను ప్రధాని మోదీ ముందుకు తెచ్చారు?",
+    "examA": "G20 సమ్మిట్‌కు ముందు మియామిలో వాణిజ్యం, సాంకేతిక సంబంధాలను ప్రధాని మోదీ ముందుకు తెచ్చారు (మూలం: The Hindu)",
+    "examQEn": "[అంతర్జాతీయం] Exam Bit — Identify the official fact: PM Modi pushes trade, technology ties in Miami ahead of G20 Summit?",
+    "examAEn": "PM Modi pushes trade, technology ties in Miami ahead of G20 Summit (Source: The Hindu)",
+    "date": "2026-12-28",
+    "category": "అంతర్జాతీయం",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2tUUlpXWGxsdWNkSGxIemtHMFhQNHcweWFvYWNPQTlYZkVmMzNxWTBXb0lSZy1Jcno2d1NHbXMtUm1mLXdOdEVPM05HcHFWbEpENEdrc0pVNzNCbnhSWXN3cDVhOUhNMEZ1YUZsdkdETDFoUEdrdk5vUVo3REFvYkJHa0dqYlNiT3pBQU1CTy1UeFVIZ2c?oc=5"
   },
   {
     "title_te": "RRB JE CBT 2 పరీక్ష తేదీ 2026 ముగిసింది, అధికారిక పరీక్ష షెడ్యూల్‌ను ఇక్కడ చూడండి",
