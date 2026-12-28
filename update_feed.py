@@ -1,4 +1,4 @@
-from fix_qa_style import make_exam_qa
+from fix_qa_style import make_exam_qa, CAT_EN
 import datetime
 import json
 import re
@@ -83,18 +83,21 @@ def gnews_rss(query: str, lang: str = "te") -> str:
     )
     return urlunsplit(("https", "news." + "google.com", "/rss/search", urlencode(params), ""))
 
+TE_PAPERS = "(site:eenadu.net OR site:sakshi.com OR site:andhrajyothy.com OR site:ntnews.com OR site:v6velugu.com OR site:dishadaily.com)"
+EN_PAPERS = "(site:pib.gov.in OR site:thehindu.com OR site:indianexpress.com OR site:livemint.com OR site:business-standard.com OR site:livelaw.in)"
+
 RSS_FEEDS = [
-    {"source": "PIB", "category": "తెలంగాణ", "lang": "te", "url": gnews_rss("తెలంగాణ (పథకం OR నోటిఫికేషన్ OR ప్రాజెక్టు OR అవార్డు OR బడ్జెట్ OR TGPSC)", "te")},
-    {"source": "PIB", "category": "ఆంధ్రప్రదేశ్", "lang": "te", "url": gnews_rss("ఆంధ్రప్రదేశ్ (పథకం OR నోటిఫికేషన్ OR ప్రాజెక్టు OR అవార్డు OR బడ్జెట్ OR APPSC)", "te")},
-    {"source": "PIB", "category": "జాతీయం", "lang": "en", "url": gnews_rss("site:pib.gov.in scheme OR bill OR commission OR NITI Aayog", "en")},
-    {"source": "The Hindu", "category": "అంతర్జాతీయం", "lang": "en", "url": gnews_rss("India MoU OR treaty OR BRICS OR G20 summit", "en")},
-    {"source": "PIB", "category": "సైన్స్ & టెక్", "lang": "en", "url": gnews_rss("ISRO satellite OR DRDO missile OR quantum mission India", "en")},
-    {"source": "Mint", "category": "ఆర్థికం", "lang": "en", "url": gnews_rss("RBI repo rate OR SEBI OR GDP OR inflation India", "en")},
-    {"source": "The Hindu", "category": "క్రీడలు", "lang": "en", "url": gnews_rss("India wins title OR gold medal OR World Cup OR Asian Games", "en")},
-    {"source": "PIB", "category": "అవార్డులు", "lang": "en", "url": gnews_rss("Padma award OR Nobel Prize OR Rashtriya Bal Puraskar India", "en")},
-    {"source": "PIB", "category": "పర్యావరణం & భౌగోళికం", "lang": "en", "url": gnews_rss("Ramsar site OR tiger reserve OR national park India", "en")},
-    {"source": "PIB", "category": "విద్య & ఉద్యోగాలు", "lang": "en", "url": gnews_rss("UPSC OR SSC OR RRB OR TGPSC OR APPSC notification recruitment India", "en")},
-    {"source": "PIB", "category": "రాజ్యాంగం & పాలన", "lang": "en", "url": gnews_rss("Supreme Court constitution bench OR amendment OR ordinance OR bill India", "en")},
+    {"source": "Eenadu", "category": "తెలంగాణ", "lang": "te", "url": gnews_rss(f"{TE_PAPERS} తెలంగాణ (పథకం OR పాలమూరు OR కాళేశ్వరం OR నోటిఫికేషన్ OR TGPSC OR బడ్జెట్ OR జీఐ ట్యాగ్)", "te")},
+    {"source": "Sakshi", "category": "ఆంధ్రప్రదేశ్", "lang": "te", "url": gnews_rss(f"{TE_PAPERS} ఆంధ్రప్రదేశ్ (పథకం OR పోలవరం OR నోటిఫికేషన్ OR APPSC OR బడ్జెట్ OR జీఐ ట్యాగ్)", "te")},
+    {"source": "PIB", "category": "జాతీయం", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} (scheme OR bill OR amendment OR NITI Aayog OR commission OR index) India", "en")},
+    {"source": "The Hindu", "category": "అంతర్జాతీయం", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} India (MoU OR treaty OR BRICS OR G20 OR summit OR UNESCO)", "en")},
+    {"source": "PIB", "category": "సైన్స్ & టెక్", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} (ISRO OR DRDO OR NavIC OR ASAT OR satellite OR missile OR quantum) India", "en")},
+    {"source": "Mint", "category": "ఆర్థికం", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} (RBI OR repo rate OR SEBI OR GDP OR GST OR inflation OR Union Budget) India", "en")},
+    {"source": "The Hindu", "category": "క్రీడలు", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} India (Asian Games OR Olympics OR World Cup OR gold medal OR title)", "en")},
+    {"source": "PIB", "category": "అవార్డులు", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} (Padma OR Nobel OR Bharat Ratna OR Jnanpith OR Sahitya Akademi OR Bal Puraskar)", "en")},
+    {"source": "PIB", "category": "పర్యావరణం & భౌగోళికం", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} (Ramsar OR tiger reserve OR national park OR GI tag OR UNESCO) India", "en")},
+    {"source": "PIB", "category": "విద్య & ఉద్యోగాలు", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} (UPSC OR SSC OR RRB OR TGPSC OR APPSC OR DSC OR TET) notification OR recruitment", "en")},
+    {"source": "The Hindu", "category": "రాజ్యాంగం & పాలన", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} (Supreme Court OR Constitution Bench OR Collegium OR Article OR ordinance OR Election Commissioner) India", "en")},
 ]
 
 def load_existing() -> list:
@@ -131,8 +134,8 @@ def update_daily_feed():
     for feed_info in RSS_FEEDS:
         parsed = feedparser.parse(feed_info["url"])
         cat_added = 0
-        for entry in parsed.entries[:20]:
-            if cat_added >= 4:
+        for entry in parsed.entries[:40]:
+            if cat_added >= 12:
                 break
             link = (entry.get("link") or "").strip()
             raw_title = (entry.get("title") or "").split(" - ")[0].strip()
@@ -157,6 +160,15 @@ def update_daily_feed():
             ) or feed_info["source"]
 
             q_te, a_te, q_en, a_en = make_exam_qa(feed_info["category"], title_te, title_en, actual_source)
+            if "కథనం ప్రకారం ఇటీవల నమోదైన" in q_te or "key development was reported by" in q_en:
+                continue
+            if not q_te:
+                continue
+            _cat = feed_info["category"]
+            _head_te = re.sub(r"^\[[^\]]+\]\s*", "", q_te).split("?")[0].strip()
+            _head_en = re.sub(r"^\[[^\]]+\]\s*", "", q_en).split("?")[0].strip()
+            title_te = f"{_cat} పరీక్షా నోట్: {_head_te}"
+            title_en = f"{CAT_EN.get(_cat, 'Current Affairs')} Exam Note: {_head_en}"
             items.insert(0, {
                 "title_te": title_te,
                 "title_en": title_en,
