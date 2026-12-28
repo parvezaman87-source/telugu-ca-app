@@ -1,5 +1,19 @@
 window.LOCAL_DAILY_NEWS = [
   {
+    "title_te": "'కొలీజియం వ్యవస్థలో పూర్తి అస్పష్టత & ఏకపక్షం ఉంది': జస్టిస్ గిరీష్ కథ్‌పాలియా తీవ్ర వ్యాఖ్యలు...",
+    "title_en": "'There Is Total Opacity & Arbitrariness In Collegium System' : Justice Girish Kathpalia Mounts Scathing...",
+    "summary_te": "మూలం: Live Law",
+    "summary_en": "Source: Live Law",
+    "examQ": "[రాజ్యాంగం & పాలన] సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు?",
+    "examA": "భారత ప్రధాన న్యాయమూర్తి (CJI) మరియు నలుగురు సీనియర్ సుప్రీంకోర్టు న్యాయమూర్తులు — సందర్భం: 'కొలీజియం వ్యవస్థలో పూర్తి అస్పష్టత & ఏకపక్షం ఉంది': జస్టిస్ గిరీష్ కథ్‌పాలియా తీవ్ర వ్యాఖ్యలు... (మూలం: Live Law)",
+    "examQEn": "[Polity & Governance] Who comprises the Supreme Court Collegium that recommends judicial appointments?",
+    "examAEn": "The Chief Justice of India (CJI) and the four senior-most Supreme Court judges — Context: 'There Is Total Opacity & Arbitrariness In Collegium System' : Justice Girish Kathpalia Mounts Scathing... (Source: Live Law)",
+    "date": "2026-12-28",
+    "category": "రాజ్యాంగం & పాలన",
+    "source": "Live Law",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS19yelVFWjhENVBvRk1KRGw0VnNrdG91Z2NWRXdjbXNzZXJwNHlxdVlUb1lGcHpvWUV0T2ROUTRNNUtmY2lGc3YwQ3RyMnhZRWdmLTJ1R1BTZDU1cDlabk1pdERCN2U3alNrdGw5RVBmcy1iMEdjWHItcHl0M2d4MVpDTzRDQkNMM3JRb2ZSRE5YNVk1VDd0Uy0xcmM3VFBtS2ZmNWk0a1NIR3ZBT0ozcVFoNkxZaHBGem1LbkZCaEU0cUt4ejlwVXhwVGJ0SFQ4OTFLTFdOYTfSAd4BQVVfeXFMTi1oOXZDNnJVSFF3bzRHNFNRYWZTekpKZU5MamZZSFJDZ2dpRHFwYWhPbXRFNURFS0tXU2pPOWdMamZpQTI4TWVLYnJmQ0E3NVNSR2ZkZVFtY0JEQWNIejZ4ZV9Ba1NKdEtmbGJjMXJyOFpyVDE4ZlZNVGNOTVBsS3VuOEU5dDlKMkVnem1SNHVwdDVxbi1qbUx4MHlkd1ZyS0RROG9NTTlJQUxrNkgtY3lZWTFKOGtrUWdzS251cVRXYldDOEFiYVNhQm5ETUVMSHR0T3dlV0ItWDhIVGxR?oc=5"
+  },
+  {
     "title_te": "చెన్నైలోని కొలత్తూరులో 245 ఇళ్లను తొలగించాలన్న మద్రాసు హైకోర్టు ఆదేశాలపై సుప్రీంకోర్టు స్టే విధించింది.",
     "title_en": "Supreme Court Stays Madras High Court Order For Removal Of 245 Houses In Chennai's Kolathur",
     "summary_te": "మూలం: Live Law",
@@ -26,20 +40,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "రాజ్యాంగం & పాలన",
     "source": "Live Law",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYXB2TWlQWlhoWWw4b2ZIdVdFNHQ1M3BoVm9EeTZucjd4OE5nU19jMERtT1BOYkpUMVRSU290SEZ5aWJmNXBPZlRmcjZweXdqdjVRa2d4UlZ5MjhEYnZHRkNXS0xJU1JrNlphbTdNeWNWVXV1VUtlNHpkYWdFdWhoNmtaNEtTVll5Xy1TeW1YRkwtQXFRVmt3czZsTGZhUEJPXzVtQmZUTUxnMGVTdFItUWVvWEprZTJELU5HSjhUT3JFVG9BdXNkR0ZZM1hxV3lCenfSAdcBQVVfeXFMTmpCazZtM0pTX1NVeEdLdnhRXzJYYkVmcmNiWDFUcDNQTXZlcHZ4VEVqZmxUN3I4VUh3Z3ZYZnBzeWdMUU0zNVZ6d2Y1OWxTU2R6N2FfTndYS1AxdGMtOWJtMmRsaWJlZmlCUWVsTjUzOTF0MzRXZjcxREdXQkU5ZUVKamZNeXFGdnpaNENSMlotUGVYZzRiSkNYSTdSX0NKYWVLcC1EUnlOU2J4LTZxNU5zd0JZV28wXzdxYTNNZEl6akZMRnY3a0ZMUXR4WGZCT1V5Z3Uxcms?oc=5"
-  },
-  {
-    "title_te": "'కొలీజియం వ్యవస్థలో పూర్తి అస్పష్టత & ఏకపక్షం ఉంది': జస్టిస్ గిరీష్ కథ్‌పాలియా తీవ్ర వ్యాఖ్యలు...",
-    "title_en": "'There Is Total Opacity & Arbitrariness In Collegium System' : Justice Girish Kathpalia Mounts Scathing...",
-    "summary_te": "మూలం: Live Law",
-    "summary_en": "Source: Live Law",
-    "examQ": "[రాజ్యాంగం & పాలన] సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు?",
-    "examA": "భారత ప్రధాన న్యాయమూర్తి (CJI) మరియు నలుగురు సీనియర్ సుప్రీంకోర్టు న్యాయమూర్తులు — సందర్భం: 'కొలీజియం వ్యవస్థలో పూర్తి అస్పష్టత & ఏకపక్షం ఉంది': జస్టిస్ గిరీష్ కథ్‌పాలియా తీవ్ర వ్యాఖ్యలు... (మూలం: Live Law)",
-    "examQEn": "[Polity & Governance] Who comprises the Supreme Court Collegium that recommends judicial appointments?",
-    "examAEn": "The Chief Justice of India (CJI) and the four senior-most Supreme Court judges — Context: 'There Is Total Opacity & Arbitrariness In Collegium System' : Justice Girish Kathpalia Mounts Scathing... (Source: Live Law)",
-    "date": "2026-12-28",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "Live Law",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS19yelVFWjhENVBvRk1KRGw0VnNrdG91Z2NWRXdjbXNzZXJwNHlxdVlUb1lGcHpvWUV0T2ROUTRNNUtmY2lGc3YwQ3RyMnhZRWdmLTJ1R1BTZDU1cDlabk1pdERCN2U3alNrdGw5RVBmcy1iMEdjWHItcHl0M2d4MVpDTzRDQkNMM3JRb2ZSRE5YNVk1VDd0Uy0xcmM3VFBtS2ZmNWk0a1NIR3ZBT0ozcVFoNkxZaHBGem1LbkZCaEU0cUt4ejlwVXhwVGJ0SFQ4OTFLTFdOYTfSAd4BQVVfeXFMTi1oOXZDNnJVSFF3bzRHNFNRYWZTekpKZU5MamZZSFJDZ2dpRHFwYWhPbXRFNURFS0tXU2pPOWdMamZpQTI4TWVLYnJmQ0E3NVNSR2ZkZVFtY0JEQWNIejZ4ZV9Ba1NKdEtmbGJjMXJyOFpyVDE4ZlZNVGNOTVBsS3VuOEU5dDlKMkVnem1SNHVwdDVxbi1qbUx4MHlkd1ZyS0RROG9NTTlJQUxrNkgtY3lZWTFKOGtrUWdzS251cVRXYldDOEFiYVNhQm5ETUVMSHR0T3dlV0ItWDhIVGxR?oc=5"
   },
   {
     "title_te": "SC యొక్క 'చిన్న జన్మ' తీర్పు తర్వాత UP గ్యాంగ్‌స్టర్స్ చట్టం అమలులో కొనసాగుతుందా: హైకోర్టు సూచన...",
