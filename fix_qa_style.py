@@ -19,7 +19,10 @@ def make_exam_qa(category: str, title_te: str, title_en: str, source: str):
     low = f"{title_te} {title_en}".lower()
     cat_en = CAT_EN.get(category, "Current Affairs")
 
-    if any(k in low for k in ["అవార్డు", "పురస్కారం", "నోబెల్", "పద్మ", "award", "prize", "puraskar", "nobel"]):
+    if any(k in low for k in ["పతకం", "టైటిల్", "ప్రపంచకప్", "ఛాంపియన్", "ఖేలో", "medal", "title", "world cup", "trophy", "khelo"]):
+        q_te = f"[{category}] ఇటీవల క్రీడా రంగంలో నమోదైన ముఖ్య విజయం ఏది?"
+        q_en = f"[{cat_en}] Which notable sports victory or title was recently achieved?"
+    elif any(k in low for k in ["అవార్డు", "పురస్కారం", "నోబెల్", "పద్మ", "award", "prize", "puraskar", "nobel"]):
         q_te = f"[{category}] ఇటీవల వార్తల్లో నిలిచిన పురస్కార ప్రకటన దేనికి సంబంధించినది?"
         q_en = f"[{cat_en}] Which achievement or institution is associated with the award recently in the news?"
     elif any(k in low for k in ["ప్రాజెక్టు", "సాగునీటి", "రహదారి", "మెట్రో", "రైల్వే", "project", "highway", "railway", "metro"]):
@@ -37,9 +40,6 @@ def make_exam_qa(category: str, title_te: str, title_en: str, source: str):
     elif any(k in low for k in ["ఆర్బీఐ", "సెబీ", "జీడీపీ", "జీఎస్టీ", "రెపో", "rbi", "sebi", "gdp", "gst", "repo"]):
         q_te = f"[{category}] ఇటీవల ఆర్థిక, నియంత్రణ రంగంలో ప్రకటించిన ముఖ్య నిర్ణయం ఏది?"
         q_en = f"[{cat_en}] Which key economic or regulatory update was recently announced?"
-    elif any(k in low for k in ["పతకం", "టైటిల్", "ప్రపంచకప్", "ఛాంపియన్", "ఖేలో", "medal", "title", "world cup", "trophy", "khelo"]):
-        q_te = f"[{category}] ఇటీవల క్రీడా రంగంలో నమోదైన ముఖ్య విజయం ఏది?"
-        q_en = f"[{cat_en}] Which notable sports victory or title was recently achieved?"
     elif any(k in low for k in ["రామ్సర్", "రామ్‌సర్", "చీతా", "అభయారణ్యం", "జీఐ ట్యాగ్", "ramsar", "cheetah", "sanctuary", "gi tag"]):
         q_te = f"[{category}] ఇటీవల పర్యావరణ, జీవవైవిధ్య రంగంలో వార్తల్లో నిలిచిన అంశం ఏది?"
         q_en = f"[{cat_en}] Which environment or biodiversity milestone was recently in the news?"
