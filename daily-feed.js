@@ -1,5 +1,19 @@
 window.LOCAL_DAILY_NEWS = [
   {
+    "category": "విద్య & ఉద్యోగాలు",
+    "title_te": "భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ ప్రకారం UPSC మరియు రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను ఏర్పాటు చేస్తారు",
+    "title_en": "Under which Article are UPSC and State Public Service Commissions established",
+    "summary_te": "మూలం: PIB",
+    "summary_en": "Source: PIB",
+    "examQ": "భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ ప్రకారం UPSC, TGPSC, APPSC లను ఏర్పాటు చేస్తారు?",
+    "examA": "ఆర్టికల్ 315 (మూలం: PIB)",
+    "examQEn": "Under which Article are UPSC, TGPSC, and APPSC established?",
+    "examAEn": "Article 315 (Source: PIB)",
+    "date": "2026-12-28",
+    "source": "PIB",
+    "link": "https://pib.gov.in"
+  },
+  {
     "title_te": "సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు",
     "title_en": "Who comprises the Supreme Court Collegium that recommends judicial appointments",
     "summary_te": "మూలం: Frontline Magazine",
