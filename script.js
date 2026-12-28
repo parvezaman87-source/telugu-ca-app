@@ -69,6 +69,7 @@ var fontScale = 1;
 var activeTab = "news";
 var activeDateFilter = "all";
 var activeCategory = "అన్నీ";
+var activeQuizCategory = "అన్నీ";
 var activePaper = "all";
 
 try {
@@ -364,7 +365,9 @@ function cleanAnswerText(raw) {
 
 function getQuizItems() {
   var isEn = appLang === "en";
-  var all = getAllNews();
+  var all = getAllNews().filter(function (it) {
+    return activeQuizCategory === "అన్నీ" || it.category === activeQuizCategory;
+  });
   var usedQ = {};
   var picked = [];
 
@@ -426,9 +429,41 @@ function getQuizItems() {
   return customQuiz.concat(generated);
 }
 
+function ensureQuizCategoryFilter() {
+  var box = document.getElementById("quiz-list");
+  if (!box || !box.parentNode) return;
+  var isEn = appLang === "en";
+  var sel = document.getElementById("quiz-category-select");
+  if (!sel) {
+    var wrap = document.createElement("div");
+    wrap.style.cssText = "display:flex;align-items:center;gap:8px;margin-bottom:12px;flex-wrap:wrap;";
+    sel = document.createElement("select");
+    sel.id = "quiz-category-select";
+    sel.className = "filter-btn";
+    sel.style.cssText = "min-width:190px;";
+    sel.onchange = function () {
+      activeQuizCategory = sel.value;
+      renderQuiz();
+    };
+    wrap.appendChild(sel);
+    box.parentNode.insertBefore(wrap, box);
+  }
+  sel.innerHTML = "";
+  ["అన్నీ"].concat(VALID_CATS).forEach(function (cat) {
+    var opt = document.createElement("option");
+    opt.value = cat;
+    opt.textContent = cat === "అన్నీ"
+      ? (isEn ? "All Categories" : "అన్ని విభాగాలు")
+      : (isEn ? (BADGE_EN_MAP[cat] || cat) : cat);
+    if (activeQuizCategory === cat) opt.selected = true;
+    sel.appendChild(opt);
+  });
+}
+
 function renderQuiz() {
   var box = document.getElementById("quiz-list");
   if (!box) return;
+  ensureQuizCategoryFilter();
   var list = getQuizItems();
   var answered = {};
   var score = 0;
