@@ -1,4 +1,4 @@
-﻿const CACHE_NAME = "te-current-affairs-v76";
+﻿const CACHE_NAME = "te-current-affairs-v77";
 
 const APP_FILES = [
   "./",

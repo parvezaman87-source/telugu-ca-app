@@ -1,3 +1,4 @@
+import re
 import json
 from pathlib import Path
 
@@ -186,29 +187,29 @@ def make_exam_qa(category: str, title_te: str, title_en: str, source: str):
         if any(k in low for k in keys):
             return (
                 f"[{category}] {q_te}",
-                f"{a_te} — సందర్భం: {title_te} (మూలం: {source})",
+                f"{a_te} (మూలం: {source})",
                 f"[{cat_en}] {q_en}",
-                f"{a_en} — Context: {title_en} (Source: {source})",
+                f"{a_en} (Source: {source})",
             )
 
     if any(k in low for k in ["హైకోర్టు", "high court"]):
         q_te = f"[{category}] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?"
-        a_te = f"ఆర్టికల్ 226 — సందర్భం: {title_te} (మూలం: {source})"
+        a_te = f"ఆర్టికల్ 226 (మూలం: {source})"
         q_en = f"[{cat_en}] Under which Article of the Constitution do High Courts issue writs?"
-        a_en = f"Article 226 — Context: {title_en} (Source: {source})"
+        a_en = f"Article 226 (Source: {source})"
         return q_te, a_te, q_en, a_en
 
     if any(k in low for k in ["niti aayog", "నీతి ఆయోగ్"]):
         q_te = f"[{category}] భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు?"
-        a_te = f"భారత ప్రధానమంత్రి — సందర్భం: {title_te} (మూలం: {source})"
+        a_te = f"భారత ప్రధానమంత్రి (మూలం: {source})"
         q_en = f"[{cat_en}] Who serves as the ex-officio Chairperson of NITI Aayog?"
-        a_en = f"The Prime Minister of India — Context: {title_en} (Source: {source})"
+        a_en = f"The Prime Minister of India (Source: {source})"
         return q_te, a_te, q_en, a_en
 
     q_te = f"[{category}] {source} కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?"
-    a_te = f"{title_te} (మూలం: {source})"
+    a_te = f"{category} పరీక్షా అంశం (మూలం: {source})"
     q_en = f"[{cat_en}] What key development was reported by {source}?"
-    a_en = f"{title_en} (Source: {source})"
+    a_en = f"{cat_en} exam note (Source: {source})"
     return q_te, a_te, q_en, a_en
 
 if __name__ == "__main__":
@@ -222,6 +223,12 @@ if __name__ == "__main__":
             it.get("title_en", it.get("title", "")),
             it.get("source", "PIB"),
         )
+        clean_head_te = re.sub(r"^\[[^\]]+\]\s*", "", q_te).split("?")[0].strip()
+        clean_head_en = re.sub(r"^\[[^\]]+\]\s*", "", q_en).split("?")[0].strip()
+        it["title_te"] = f"{it.get('category', 'జాతీయం')} పరీక్షా నోట్: {clean_head_te}"
+        it["title_en"] = f"{CAT_EN.get(it.get('category', 'జాతీయం'), 'Current Affairs')} Exam Note: {clean_head_en}"
+        if "title" in it:
+            it["title"] = it["title_te"]
         it["examQ"] = q_te
         it["examA"] = a_te
         it["examQEn"] = q_en
