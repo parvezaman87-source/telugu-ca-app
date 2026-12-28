@@ -14,32 +14,18 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHRSU1VTdG92cVF2bEhGWmFlMTZGeTJEYldSSWtOSUI1dWpGejJ6aHkzQ09XM1pyU3UtOFdqWEJELTc4SURfelZFYkRlTW1Hb19COFJMQ3Z6SGcyamxkWHpWVW5leFNpNXk3QXRzUFlwRHY3VUVjUHo4b3pDbTZyMTkxUDBSZGtTSG5PQUpkcEJucENmMTMycmFKWkh2Y3FQYVhaMXBFcjlmdlRjS0c1NFZNSDVHM3c2VDJLaEFyaVdLZVFjTE9aSTlrcHpLOWh6OFRDeE9vYTgtWGk5UVVCOUVMRGI4TncyVGRDeUpR?oc=5"
   },
   {
-    "title_te": "UPSC రిక్రూట్‌మెంట్ 2026: కేంద్ర ప్రభుత్వ పోస్టులకు డైరెక్ట్ రిక్రూట్‌మెంట్ కోసం దరఖాస్తులు తెరవబడతాయి; చివరి తేదీ మరియు ఎలా దరఖాస్తు చేయాలో తనిఖీ చేయండి",
-    "title_en": "UPSC Recruitment 2026: Applications open for direct recruitment to central government posts; Check last date and how to apply",
-    "summary_te": "మూలం: Education Times",
-    "summary_en": "Source: Education Times",
-    "examQ": "[విద్య & ఉద్యోగాలు] ఇటీవల అధికారిక వార్తల్లో నిలిచిన ముఖ్య కరెంట్ అఫైర్స్ అంశం ఏది?",
-    "examA": "UPSC రిక్రూట్‌మెంట్ 2026: కేంద్ర ప్రభుత్వ పోస్టులకు డైరెక్ట్ రిక్రూట్‌మెంట్ కోసం దరఖాస్తులు తెరవబడతాయి; చివరి తేదీ మరియు ఎలా దరఖాస్తు చేయాలో తనిఖీ చేయండి (మూలం: Education Times)",
-    "examQEn": "[Education & Jobs] Which key official current affairs development was recently reported?",
-    "examAEn": "UPSC Recruitment 2026: Applications open for direct recruitment to central government posts; Check last date and how to apply (Source: Education Times)",
+    "title_te": "2026లో భారతదేశం యొక్క రెజ్లింగ్: చారిత్రాత్మక ప్రపంచ ఛాంపియన్‌షిప్ స్వర్ణం, ఆసియా క్రీడల కీర్తి మరియు ఫెడరేషన్‌తో సుదీర్ఘ షోడౌన్",
+    "title_en": "India’s Wrestling in 2026: Historic World Championship Gold, Asian Games Glory and a Prolonged Showdown with the Federation",
+    "summary_te": "మూలం: Hindusthan Samachar English",
+    "summary_en": "Source: Hindusthan Samachar English",
+    "examQ": "[క్రీడలు] ఇటీవల క్రీడా రంగంలో నమోదైన ముఖ్య విజయం ఏది?",
+    "examA": "2026లో భారతదేశం యొక్క రెజ్లింగ్: చారిత్రాత్మక ప్రపంచ ఛాంపియన్‌షిప్ స్వర్ణం, ఆసియా క్రీడల కీర్తి మరియు ఫెడరేషన్‌తో సుదీర్ఘ షోడౌన్ (మూలం: Hindusthan Samachar English)",
+    "examQEn": "[Sports] Which notable sports victory or title was recently achieved?",
+    "examAEn": "India’s Wrestling in 2026: Historic World Championship Gold, Asian Games Glory and a Prolonged Showdown with the Federation (Source: Hindusthan Samachar English)",
     "date": "2026-12-28",
-    "category": "విద్య & ఉద్యోగాలు",
-    "source": "Education Times",
-    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOM3dwNWdzcWh5RUp1eEN1cEEwR0tmQk8tTGw1bjY4a1doSUFKdjI2M0xPcWd4em9OMUdNcERoOW5MR1ZCaTAzM3NmSVd1bDZGVmtCYndDWURnVlJKbWg0Z2tVRWp1bk9fY1Q1ZjIwalZ5UUNvY3ZlUm1zaGxtWUswd2F5aXVSU04tN1Jja2F4TGt6R2V0NjBfLUp5ZWgwWmtrNmQwcTBpN1VVS2tCTTg1bEVCVjVwSFdPT3dXdS1kbk56ZkJ1d1h3OW5GMVZiWVhpdVpOZFNxaldqU2J6TW5aWnV0bVRhcV9WTGJRaHlQX1BZLTBvczV0bmU2RDc1Y0JzU3RJTjdTS25Ia1dNNHpBVGFjNNIBmAJBVV95cUxONC1idzhmNUhBenVYX1BCMThTem1CZkxVUGtrdVhMbWhqb1hYREN6ekVObk5jaTZTMk5sZmwtdHpNejJEOG95UWJkUWJvS2hrZnU4V2pHZWZxQW9yQXlZZGs2OWlRMkp1bUUxM2pDM2tpTDEtQ1JzNHpiOGwxSmk5d1hlQ1dKQlhyQ3dCZ0UtWG9NYWljMUx2bHljcFdFcHp3enhmYlV3UjFGUjZnTHo5UXpRMjBLblFsRGVvTF83RlFJNUJFVW10RVVmRzR3TlF1OHVESTdLRFI5ek0tZ1ZlTS1vY3NXVFpZOWpraXhqS3dqS1NHc1VQOGFSWUVwZ0V0S09OQXg2anRtVXNjVV9mRElpMmJzSVEw?oc=5"
-  },
-  {
-    "title_te": "RRB గ్రూప్ D రిక్రూట్‌మెంట్ 2026: జనవరి 5 నుండి 35,600 ఖాళీలు, దరఖాస్తుల కోసం సూచిక నోటీసు",
-    "title_en": "RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, applications from January 5",
-    "summary_te": "మూలం: The Times of India",
-    "summary_en": "Source: The Times of India",
-    "examQ": "[విద్య & ఉద్యోగాలు] ఇటీవల అధికారిక వార్తల్లో నిలిచిన ముఖ్య కరెంట్ అఫైర్స్ అంశం ఏది?",
-    "examA": "RRB గ్రూప్ D రిక్రూట్‌మెంట్ 2026: జనవరి 5 నుండి 35,600 ఖాళీలు, దరఖాస్తుల కోసం సూచిక నోటీసు (మూలం: The Times of India)",
-    "examQEn": "[Education & Jobs] Which key official current affairs development was recently reported?",
-    "examAEn": "RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, applications from January 5 (Source: The Times of India)",
-    "date": "2026-12-28",
-    "category": "విద్య & ఉద్యోగాలు",
-    "source": "The Times of India",
-    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQTd0QzJLNldDTjZSa05GanhVZnJqclRjSVB3MmktekFfZVVidGlONGYxaVNmNUhKeWphbzNOeGJUTFFEWWZlRVpIR0J5UDZRVTJ2a05uSGhCRGJTS05BLUNEejViNHJMYkpsWWN4QkZDbi1adlFvZmJSN1cwcGlkbVFlUENhZUlzX2tGMkJCSGZkaTZYa2lITllZSWdIQndKX2ZQRDBTQ2w5anRneEE3MzAwMTJmT0g0a0o0bUlrWDU3SXJCSzBRLVZHcTdaSERSb1FEMGtMRGdNZFhaUXBZdTNvTEJNSkp6WW5xenI3cVd0RWVpZjVpNzF6My0tcVVBR040anpn0gGLAkFVX3lxTE5WM283Q2U2RDhqQW8wSGs3VUlJSDZNdDdJN2pBRGROTWZTV0pEbHRNU3BjUFRrYWdhbENuM1hubnBsbW1kMXBKMHRFQkpuR1pVZTVoYVF2cV9Kb0IxTHpDcU5KQTJkYzhwZldHR0RkakRRd0V2ak45RFlCVFFfWGFiWFNodGI3dERtMFh5WjlVRUFHR1ZxX0t4UDFDckJxMDZCY2lwUW05ZGNvOFV3SGlXcXRCOVVHSlJrUEZFMlV2cmRuUE5fSG1oaGtjNkRPVXJ3cDNlS0hHSWJzRVpJOXdXMzNVaTFmc2RYZ202MlVBSjBZZWtMMkktdmx0QWVEdGZmZk1QWENyZjI0QQ?oc=5"
+    "category": "క్రీడలు",
+    "source": "Hindusthan Samachar English",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbzg4SFVEQVlsTjBxWndYYkM5cU56cXRLcXZIVGQxLXJxSk9MZUJDN0I2QjEtaGwtbDY3eDBKTTdIVWhhUXBWNGtoYnVkSWQ2X2thZVBjZTFyWTVMekdRUUw0QWNiTjJ2cS1FZWpZOGxiUkpNWG5EbjkxeTFzcE5IMDNjZEdUYXVCNi1uX3dtNWZneU0?oc=5"
   },
   {
     "title_te": "ద్రవ్యోల్బణం ఆందోళనల మధ్య RBI రెపో రేటును 50 బేసిస్ పాయింట్లు పెంచింది. EMIలు పెరగవచ్చు",
@@ -84,20 +70,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUlXOVpjdlROT09tT3NwbVI4SlJ5YXhyN3FTeHppWUsxVk9CZHVBU2VickRlS0V5UDctcFhDRnlSaHZ0MEw2TjFkZ2pWZmhfQXJZaHhkWDgzMk53ZEYxZlM2ZFQySThIVzQxWkRnR0hOMGJtVUN6MnJVSExXZmR0SUhRd1NUaEpWT2tZdVVKMWt1R0d3RXIyS3pCYXUyQndwdXdfT09Xd2lGLXc?oc=5"
   },
   {
-    "title_te": "భారతదేశం మయామిలో మొదటి ACITI లీడర్స్ సమ్మిట్‌ను నిర్వహించింది (డిసెంబర్ 15, 2026)",
-    "title_en": "India Hosts First ACITI Leaders’ Summit in Miami (December 15, 2026)",
-    "summary_te": "మూలం: Ministry of External Affairs",
-    "summary_en": "Source: Ministry of External Affairs",
-    "examQ": "[అంతర్జాతీయం] ఇటీవల అధికారిక వార్తల్లో నిలిచిన ముఖ్య కరెంట్ అఫైర్స్ అంశం ఏది?",
-    "examA": "భారతదేశం మయామిలో మొదటి ACITI లీడర్స్ సమ్మిట్‌ను నిర్వహించింది (డిసెంబర్ 15, 2026) (మూలం: Ministry of External Affairs)",
-    "examQEn": "[International] Which key official current affairs development was recently reported?",
-    "examAEn": "India Hosts First ACITI Leaders’ Summit in Miami (December 15, 2026) (Source: Ministry of External Affairs)",
-    "date": "2026-12-28",
-    "category": "అంతర్జాతీయం",
-    "source": "Ministry of External Affairs",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmFPejFMM0J6dUEzMGNoSFdhTUV6ODFnMjhxb0taWWx2NzM0aVVKOWplZTNfRmlXSGFKaUoyMzd0U25yWVlUZ0FlWm1XQjZxWW9BR3dHOHAzQURGRlFBcW54Z3R5X1EzRGZPMEpjSVVpNHUzWnYzRm9Xc1hfYV9EeGVMQmRHbGhNZmQ5T004V2RXQ3p1VGZfQ0thcXhnUXJpeWVWQTZXT0RwMWZ2WlRQOUp3?oc=5"
-  },
-  {
     "title_te": "స్వయంగా సీఎస్‌ హాజరు కావాలి: హైకోర్టు",
     "title_en": "CS should appear in person: High Court",
     "summary_te": "మూలం: Disha daily",
@@ -110,6 +82,48 @@ window.LOCAL_DAILY_NEWS = [
     "category": "తెలంగాణ",
     "source": "Disha daily",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZmYxaEhBNGNEX3dPWGlZNFlEeWhBRWYyQ25BenJmUVRvS2Q1dlJSOVJvNHlVT1JPRGFPOC1YWF8yUHgwdjVTcGw1aXZuZF9nUXl4QkRiMzI3SExuZUd4d0Jrc2ZWY2tYLUptZjdFSlNRNnhKRmZlTktfUVQ3TmxMaExvUjVLbUlkeUxVMGMzTVhRMXZCX2FnV0ZGeW1PVnVubXlMNjV1ZTFEeHpob1k2eldB?oc=5"
+  },
+  {
+    "title_te": "UPSC రిక్రూట్‌మెంట్ 2026: కేంద్ర ప్రభుత్వ పోస్టులకు డైరెక్ట్ రిక్రూట్‌మెంట్ కోసం దరఖాస్తులు తెరవబడతాయి; చివరి తేదీ మరియు ఎలా దరఖాస్తు చేయాలో తనిఖీ చేయండి",
+    "title_en": "UPSC Recruitment 2026: Applications open for direct recruitment to central government posts; Check last date and how to apply",
+    "summary_te": "మూలం: Education Times",
+    "summary_en": "Source: Education Times",
+    "examQ": "[విద్య & ఉద్యోగాలు] ఇటీవల అధికారిక వార్తల్లో నిలిచిన ముఖ్య కరెంట్ అఫైర్స్ అంశం ఏది?",
+    "examA": "UPSC రిక్రూట్‌మెంట్ 2026: కేంద్ర ప్రభుత్వ పోస్టులకు డైరెక్ట్ రిక్రూట్‌మెంట్ కోసం దరఖాస్తులు తెరవబడతాయి; చివరి తేదీ మరియు ఎలా దరఖాస్తు చేయాలో తనిఖీ చేయండి (మూలం: Education Times)",
+    "examQEn": "[Education & Jobs] Which key official current affairs development was recently reported?",
+    "examAEn": "UPSC Recruitment 2026: Applications open for direct recruitment to central government posts; Check last date and how to apply (Source: Education Times)",
+    "date": "2026-12-28",
+    "category": "విద్య & ఉద్యోగాలు",
+    "source": "Education Times",
+    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOM3dwNWdzcWh5RUp1eEN1cEEwR0tmQk8tTGw1bjY4a1doSUFKdjI2M0xPcWd4em9OMUdNcERoOW5MR1ZCaTAzM3NmSVd1bDZGVmtCYndDWURnVlJKbWg0Z2tVRWp1bk9fY1Q1ZjIwalZ5UUNvY3ZlUm1zaGxtWUswd2F5aXVSU04tN1Jja2F4TGt6R2V0NjBfLUp5ZWgwWmtrNmQwcTBpN1VVS2tCTTg1bEVCVjVwSFdPT3dXdS1kbk56ZkJ1d1h3OW5GMVZiWVhpdVpOZFNxaldqU2J6TW5aWnV0bVRhcV9WTGJRaHlQX1BZLTBvczV0bmU2RDc1Y0JzU3RJTjdTS25Ia1dNNHpBVGFjNNIBmAJBVV95cUxONC1idzhmNUhBenVYX1BCMThTem1CZkxVUGtrdVhMbWhqb1hYREN6ekVObk5jaTZTMk5sZmwtdHpNejJEOG95UWJkUWJvS2hrZnU4V2pHZWZxQW9yQXlZZGs2OWlRMkp1bUUxM2pDM2tpTDEtQ1JzNHpiOGwxSmk5d1hlQ1dKQlhyQ3dCZ0UtWG9NYWljMUx2bHljcFdFcHp3enhmYlV3UjFGUjZnTHo5UXpRMjBLblFsRGVvTF83RlFJNUJFVW10RVVmRzR3TlF1OHVESTdLRFI5ek0tZ1ZlTS1vY3NXVFpZOWpraXhqS3dqS1NHc1VQOGFSWUVwZ0V0S09OQXg2anRtVXNjVV9mRElpMmJzSVEw?oc=5"
+  },
+  {
+    "title_te": "RRB గ్రూప్ D రిక్రూట్‌మెంట్ 2026: జనవరి 5 నుండి 35,600 ఖాళీలు, దరఖాస్తుల కోసం సూచిక నోటీసు",
+    "title_en": "RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, applications from January 5",
+    "summary_te": "మూలం: The Times of India",
+    "summary_en": "Source: The Times of India",
+    "examQ": "[విద్య & ఉద్యోగాలు] ఇటీవల అధికారిక వార్తల్లో నిలిచిన ముఖ్య కరెంట్ అఫైర్స్ అంశం ఏది?",
+    "examA": "RRB గ్రూప్ D రిక్రూట్‌మెంట్ 2026: జనవరి 5 నుండి 35,600 ఖాళీలు, దరఖాస్తుల కోసం సూచిక నోటీసు (మూలం: The Times of India)",
+    "examQEn": "[Education & Jobs] Which key official current affairs development was recently reported?",
+    "examAEn": "RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, applications from January 5 (Source: The Times of India)",
+    "date": "2026-12-28",
+    "category": "విద్య & ఉద్యోగాలు",
+    "source": "The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQTd0QzJLNldDTjZSa05GanhVZnJqclRjSVB3MmktekFfZVVidGlONGYxaVNmNUhKeWphbzNOeGJUTFFEWWZlRVpIR0J5UDZRVTJ2a05uSGhCRGJTS05BLUNEejViNHJMYkpsWWN4QkZDbi1adlFvZmJSN1cwcGlkbVFlUENhZUlzX2tGMkJCSGZkaTZYa2lITllZSWdIQndKX2ZQRDBTQ2w5anRneEE3MzAwMTJmT0g0a0o0bUlrWDU3SXJCSzBRLVZHcTdaSERSb1FEMGtMRGdNZFhaUXBZdTNvTEJNSkp6WW5xenI3cVd0RWVpZjVpNzF6My0tcVVBR040anpn0gGLAkFVX3lxTE5WM283Q2U2RDhqQW8wSGs3VUlJSDZNdDdJN2pBRGROTWZTV0pEbHRNU3BjUFRrYWdhbENuM1hubnBsbW1kMXBKMHRFQkpuR1pVZTVoYVF2cV9Kb0IxTHpDcU5KQTJkYzhwZldHR0RkakRRd0V2ak45RFlCVFFfWGFiWFNodGI3dERtMFh5WjlVRUFHR1ZxX0t4UDFDckJxMDZCY2lwUW05ZGNvOFV3SGlXcXRCOVVHSlJrUEZFMlV2cmRuUE5fSG1oaGtjNkRPVXJ3cDNlS0hHSWJzRVpJOXdXMzNVaTFmc2RYZ202MlVBSjBZZWtMMkktdmx0QWVEdGZmZk1QWENyZjI0QQ?oc=5"
+  },
+  {
+    "title_te": "భారతదేశం మయామిలో మొదటి ACITI లీడర్స్ సమ్మిట్‌ను నిర్వహించింది (డిసెంబర్ 15, 2026)",
+    "title_en": "India Hosts First ACITI Leaders’ Summit in Miami (December 15, 2026)",
+    "summary_te": "మూలం: Ministry of External Affairs",
+    "summary_en": "Source: Ministry of External Affairs",
+    "examQ": "[అంతర్జాతీయం] ఇటీవల అధికారిక వార్తల్లో నిలిచిన ముఖ్య కరెంట్ అఫైర్స్ అంశం ఏది?",
+    "examA": "భారతదేశం మయామిలో మొదటి ACITI లీడర్స్ సమ్మిట్‌ను నిర్వహించింది (డిసెంబర్ 15, 2026) (మూలం: Ministry of External Affairs)",
+    "examQEn": "[International] Which key official current affairs development was recently reported?",
+    "examAEn": "India Hosts First ACITI Leaders’ Summit in Miami (December 15, 2026) (Source: Ministry of External Affairs)",
+    "date": "2026-12-28",
+    "category": "అంతర్జాతీయం",
+    "source": "Ministry of External Affairs",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmFPejFMM0J6dUEzMGNoSFdhTUV6ODFnMjhxb0taWWx2NzM0aVVKOWplZTNfRmlXSGFKaUoyMzd0U25yWVlUZ0FlWm1XQjZxWW9BR3dHOHAzQURGRlFBcW54Z3R5X1EzRGZPMEpjSVVpNHUzWnYzRm9Xc1hfYV9EeGVMQmRHbGhNZmQ5T004V2RXQ3p1VGZfQ0thcXhnUXJpeWVWQTZXT0RwMWZ2WlRQOUp3?oc=5"
   },
   {
     "title_te": "బ్రిక్స్ సమ్మిట్‌లో న్యూఢిల్లీ డిక్లరేషన్‌ను ఏకగ్రీవంగా ఆమోదించడాన్ని గోయల్ అభినందించారు",
@@ -2784,19 +2798,5 @@ window.LOCAL_DAILY_NEWS = [
     "examA": "UPSC / SSC Bit: Suresh Raina receives Atal Ratna award at IITDO anniversary event (మూలం: PIB)",
     "examQEn": "[Awards] Which achievement or institution is associated with the award recently in the news?",
     "examAEn": "UPSC / SSC Bit: Suresh Raina receives Atal Ratna award at IITDO anniversary event (Source: PIB)"
-  },
-  {
-    "id": 20261228030,
-    "category": "అవార్డులు",
-    "lang": "en",
-    "date": "28 December 2026",
-    "title": "UPSC / SSC Bit: Divyam awards honour wheelchair, physically disabled cricketers",
-    "summary": "మూలం: The Times of India",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNW1PRVh2MV95ekUybWl3bFJJOW1Da1FteEFQRVp0NmhQeGh5TGc0R1ZQRkJLWEVxbF9YS1ZXY3VvdTBxWVM4SVBsZ183eUZqekh0djlpaXcyeDVVM0gtSGtVMkdCS3Flb2dvQjVzTkJWZlp3RVZ1bXlhemkyQVV0dzJzU0w0OFkwSnJGc2doZV95WUF3ODhhcEhUWkYxLTVVZ2Q4T1laa2hLYjFMREdPZGQ2Vmk0LVJVRmZBTEgxWGhsaFhZRFcxbEh4aDRzSVdrSzFjLWFxaTduaFJh0gHiAUFVX3lxTFBHcnVTWlBCTzlicGRXdFI3RUhBVzlTX3NHdmxpdEgwREZwTTk3cm01MTVfWjJncjMwaUJfSEpRa2N2OExub3pXQ0hPVnZWV1J4bVZKeGJxYl9VbVZLbzZsLUVncGFUQkpSM09uektvQ1o5VHpoX09WZ1U4dFFDNFBoTEcwcmROQTAtT3JFZExtN0VCNUotWlRNSDd6N1pvcVYzNnlLU2t0RTV0ZmhuOXczZkRuM3htNlJmTnp5alBHa3hhY1dubGZFWjRqdVEyQWtIWnVqZjczYWdFSVlDOUx0R3c?oc=5",
-    "isCustom": true,
-    "examQ": "[అవార్డులు] ఇటీవల వార్తల్లో నిలిచిన పురస్కార ప్రకటన దేనికి సంబంధించినది?",
-    "examA": "UPSC / SSC Bit: Divyam awards honour wheelchair, physically disabled cricketers (మూలం: PIB)",
-    "examQEn": "[Awards] Which achievement or institution is associated with the award recently in the news?",
-    "examAEn": "UPSC / SSC Bit: Divyam awards honour wheelchair, physically disabled cricketers (Source: PIB)"
   }
 ];
