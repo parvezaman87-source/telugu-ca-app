@@ -28,20 +28,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS19yelVFWjhENVBvRk1KRGw0VnNrdG91Z2NWRXdjbXNzZXJwNHlxdVlUb1lGcHpvWUV0T2ROUTRNNUtmY2lGc3YwQ3RyMnhZRWdmLTJ1R1BTZDU1cDlabk1pdERCN2U3alNrdGw5RVBmcy1iMEdjWHItcHl0M2d4MVpDTzRDQkNMM3JRb2ZSRE5YNVk1VDd0Uy0xcmM3VFBtS2ZmNWk0a1NIR3ZBT0ozcVFoNkxZaHBGem1LbkZCaEU0cUt4ejlwVXhwVGJ0SFQ4OTFLTFdOYTfSAd4BQVVfeXFMTi1oOXZDNnJVSFF3bzRHNFNRYWZTekpKZU5MamZZSFJDZ2dpRHFwYWhPbXRFNURFS0tXU2pPOWdMamZpQTI4TWVLYnJmQ0E3NVNSR2ZkZVFtY0JEQWNIejZ4ZV9Ba1NKdEtmbGJjMXJyOFpyVDE4ZlZNVGNOTVBsS3VuOEU5dDlKMkVnem1SNHVwdDVxbi1qbUx4MHlkd1ZyS0RROG9NTTlJQUxrNkgtY3lZWTFKOGtrUWdzS251cVRXYldDOEFiYVNhQm5ETUVMSHR0T3dlV0ItWDhIVGxR?oc=5"
   },
   {
-    "title_te": "వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్‌ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు",
-    "title_en": "Under which Constitutional Article is the Goods and Services Tax (GST) Council constituted",
-    "summary_te": "మూలం: Live Law",
-    "summary_en": "Source: Live Law",
-    "examQ": "[రాజ్యాంగం & పాలన] వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్‌ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు?",
-    "examA": "ఆర్టికల్ 279A (101వ రాజ్యాంగ సవరణ) (మూలం: Live Law)",
-    "examQEn": "[Polity & Governance] Under which Constitutional Article is the Goods and Services Tax (GST) Council constituted?",
-    "examAEn": "Article 279A (101st Constitutional Amendment Act, 2016) (Source: Live Law)",
-    "date": "2026-12-28",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "Live Law",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU2N6SHVJWHZMRW90N3ZyR0FGTHNXV3BQQVpJbnkxVkRvekNYaFJFR3dCWUdqVnA0X3lTYmE3NjkxRjFVWGhkRDJrcW1kLUk3ejlramVnbVg2SGZYaEFCbjlmUmRTVThWWkxoeXVWTUhLeEtYaWd3V1ZnSkZDRGFhbFdyUjF1cmZKRVN0S0pLOTIwOTlMODRMd1NDVGRkb0oyTkJCR1RubUtQcms2bHNJSGdsTFFBNEo3Q0lObS1R0gHDAUFVX3lxTE5vQ0xwM2lkSXBianBOTVd5d2dEUzBvSy1FeTdXSEF1QXc2ZVpuWWVJTFFpVWxDSTBEWE1DUlNGRVl3QUdoc3ZqSklDMGRNbWpwcko3WkxqUFBIT19Oampid1VUbFZHalhJbndHTnZKbHFWeTZTMHdSbWhPc3RYREN1V213enFrLWEybFdMbjNsNlkyU2RkNUN5WjRZeVZBZ185TTVPdzViWkFHenBieUZ3bDRkMFFvZjBXMG1mZXN0U01sMA?oc=5"
-  },
-  {
     "title_te": "రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి",
     "title_en": "What is the minimum number of judges required on a Supreme Court Constitution Bench",
     "summary_te": "మూలం: Live Law",
@@ -84,20 +70,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUpkSmk3Mk50ZTdleU5EME9qWFBIZno1d2RTdFRVcjRPUHJVT191eU1QeUk0OHZUWk1OV0ItZ0lseDJwOHhGVGwwWjk4cUw3ZjFkT0FzVzJhUDRVeEtpUmFEdnlmSkZ2MXVFUWRIOXRfdTJLdE96YjVZdXllamtlWDRVZjhydVl4ZzBKaURCb0ZrUjJBbGJxODJrR3BsZHB5MnIwZ180MmROR1R4TXF2alpnSUotcGV0RmhORGNmQdIBxgFBVV95cUxNQzhpMXJjT1pJQkc4ZGV4TURzVjNHZDRCTG1vVTh4N2tkVklzWE83MFZIeFJhNmw4ZnNnR1psbElMeHl2dHJJUDhackhkWjV3LUVyV3ppWnlsdmEybVdrbXFpOGo5d1pOckZERmRDaV84ekZya3JzM1I1dVZ6S2JjdFFoT0FiQ3U2c2h2SVJ5ZFl5ZzdieDhvMnVROVljM256azhnMENqRHRpYnowWFN1czlWSVhDeExFVnVPdVVUUXhpM3VGSGc?oc=5"
   },
   {
-    "title_te": "అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది",
-    "title_en": "In which year was the Ramsar Convention on Wetlands of International Importance signed",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "[పర్యావరణం & భౌగోళికం] అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
-    "examA": "1971 (ఇరాన్‌లోని రామ్‌సర్ నగరంలో) (మూలం: The Hindu)",
-    "examQEn": "[Environment & Geography] In which year was the Ramsar Convention on Wetlands of International Importance signed?",
-    "examAEn": "1971 (in Ramsar, Iran) (Source: The Hindu)",
-    "date": "2026-12-28",
-    "category": "పర్యావరణం & భౌగోళికం",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeFRRNW1EYVBHaE9NR29WdTNkWE51UDNBRnBvbkFOQkE2emhoanI2SDBUb2pwbW81WXlkZDRKeUNGRGRHclg3bWZrNmJ0QVh5Zkt2Qm1SYmNXV05DMmZ6T1pFd1RZazU2T2xjdFdPNkxFOTF5eUx4blRQMHEtZkU3WURiTTZTY1RKTlI5WjdzckJhQ190MVU0Sm5qUk1DTzdrXzBWdkFkVTBkRWVPQXM1YmdLZlZmTThWRDRjdk04alhaVEUxd0dxRktR0gHQAUFVX3lxTE5ITFpIbE52UzB4cDJrOUVMcnEwV3V0Uk55R0N6WmpoenpvdjdFdHJuOEIwSjNzeGdQS2o2N3hRSDhWUm1wRFE1VHVoOXppOENGMHBYeG9VUEJ0YjY1MlhUYWNWRGJtbHpTVlE2ZTdEdW91MkJMMkFTYWg0azBFaEM2dTBQWmE5T0hieE8yTWsxSTJwbGM1QjV3VzJFcmNjOVNVMkZvNHVaTHlaa2l1eUhoRHo3WEZJbUxSSUlSVGRwcW95dG16VDRYNDMxUVdiRXU?oc=5"
-  },
-  {
     "title_te": "భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది",
     "title_en": "In which year was Project Tiger launched in India for tiger conservation",
     "summary_te": "మూలం: The Hindu",
@@ -112,20 +84,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWENnU0ZMaktzU0ZkUGZreFZkQU1iR0NEX3lzcVRXS2VGNmEyMkFibVRwVDQtNXFUMlhMVkktZE9BZ1lWbExvNFJwNHRqMnQwcUFPRzFhVnF0MEZ4aUFMRXN0bzg1Szd2UFVBNTZUcWYzaDEwSVZuekw3enk1RUgxaTBUbVRfZHdjelpyQVFpWEVva1N0SHc2SVFVczY4cG5ISW5CamNlcEtKbWo2ZmfSAbQBQVVfeXFMT1lTZWFzcGI0Sml5QXJSbWFsRTBlQ2gtbHFtVGZkVmRUZzRwb2ZKckRKVk5qc0FFSF9WRUdsdmt3RHMtSnN6ZTZlMzVIel9fYjVQQmNHV3I3bXphSEhIV0ZsbDFqdEFqY0p6UERpdHZua0lFeVFmVWJrajhoempNbXlNQ0x2dkNwXzBtRTE1ZU5EeUcxZDhFWFp4OE84a2hrTlozekdWN1ZmVVUxenRRQk5SN0l2?oc=5"
   },
   {
-    "title_te": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
-    "title_en": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
-    "summary_te": "మూలం: Press Information Bureau",
-    "summary_en": "Source: Press Information Bureau",
-    "examQ": "[అవార్డులు] ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
-    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: Press Information Bureau)",
-    "examQEn": "[Awards] Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
-    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: Press Information Bureau)",
-    "date": "2026-12-28",
-    "category": "అవార్డులు",
-    "source": "Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RZVRBR2kwQm5YQUwxazBFMXdVY0hPMVdTQm5ndVFCWU40dkpTeG1sZXBiNUJkYUxKRTE5aUwxUnFiVm9BT1hwb2FGR2pJQzd5ZG5CZU5SaTlnUWJ2YVlfMUlyOUlCb29Z?oc=5"
-  },
-  {
     "title_te": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత",
     "title_en": "What is the tenure or upper age limit of a State Public Service Commission member",
     "summary_te": "మూలం: Livemint",
@@ -138,20 +96,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆర్థికం",
     "source": "Livemint",
     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWDB1eTU1Qm0tWk13QXBHRVNFQTRzS0RYTUNIdjhXVi13bEJ2TE03STRNNkhoTmFoTXBGNHZ4SEJfR0c2bmRuSGdtMXU2OENuMzZYYnlvX1lqM2ttNlhvbFY1ZDJXc0hpNGczYWktQXUzUXhDXzRDbEwtaGF0NU9HQ1dZaDNxMEtxTzBzUzE5SFA2RmtTR1hfVTRVTEpnRy1JUUs3alpwZnJRR0tybzVUT1cwUHVjRVlhYmVrejRpQnFUWk51eXVIbXhNS3h0a0NSMHl6ZklQcTlGeElHNlFsVjNEdGIyZTBtMHFJdXU0OHEyUTBITmxUbXZPQm9FbWNQYzZZZ9IBigJBVV95cUxOSWpITVZ5V2V6UmNqUmNJY1ZtalF2cExJc0VUcUNHMFQ2NktEbFVEdklFUnNGMXhfMmpiSnZ5elRRaDQzOVhEMDQxRGJpVWJjaWpyMTRJRnptOUt6N3hNX1pud1c1OGU3M3R6NnI0cklrVHU0aWRQNi04QnFmaEFacU5rbGRPNUJMcmFlTnJoQ2IyNVNFSFBfdHhmbzFYdVlTMGJTdWJCN1lrTFVaNjF3dmRoWE05WXQ4QmJ0V01JbktjeUhZaXF2eUtieHZUanlpVWF0NktXS3p2NnhsTkoxNTQzRThRWlI2cVhMTzEzNFRxT1Z0Sm40ZnlGZ3Awcy1rMUZqSGZyS0Nadw?oc=5"
-  },
-  {
-    "title_te": "ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది",
-    "title_en": "How does an RBI repo rate hike to curb inflation affect commercial bank lending rates",
-    "summary_te": "మూలం: Livemint",
-    "summary_en": "Source: Livemint",
-    "examQ": "[ఆర్థికం] ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది?",
-    "examA": "బ్యాంకుల రుణ వ్యయం పెరిగి గృహ, వాహన రుణాల వడ్డీ రేట్లు మరియు EMIలు పెరుగుతాయి (మూలం: Livemint)",
-    "examQEn": "[Economy] How does an RBI repo rate hike to curb inflation affect commercial bank lending rates?",
-    "examAEn": "Borrowing costs rise for banks, pushing up loan interest rates and EMIs (Source: Livemint)",
-    "date": "2026-12-28",
-    "category": "ఆర్థికం",
-    "source": "Livemint",
-    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOV0NrNDNHREgtRFltWng3NTZSUlJxX2Z1TDV2cko1bVB0VFNFTHl2a3F1cGpNVmFKX1NtYVR2bm00MWZvZk1nX0ZHMW9ZVXZOazlxNVpjQVphQzZuN3ROZmVXcFVKV2g5SUdpYmpWU0VNUFBWUnNoUWpWV3Z2MkQyXzBjaUh5S2FGQkJieWQ4RHFWUjUzbmZWalVMbDQ5SzVXOEgyQkZ3NzREYzhqQkhwMm1sSDJaRkF0LXpaVWtHc0kxcjR2LUdkTWRHZlZKN1dFVlVWek1TdG5kTVgzUHJwNFlhXzdOQkpzMk1KcHo1OVFTa1huY21idDhqTFVKbjhILXlqVmR1VHVuZ0ZLRGN0ZtIBlgJBVV95cUxORFd3UHRLdVZDZ3pHZ3lDd0NKNE1sVUhNOFRWemRhQTN5Z3RsMkE4ZXN2SXZVeXdpYVV2Q0FZN3ZURERGOGtKc2ZuZjNWeGJScW1ueGczeXR1Qnd0Q2IxSHYwT0FqbFhOMHVpSHI5cmQ2N01Sa3dHVDRuSmttanFhMXBndllHYjI1c1VxNGdVSzJfZXBFbGZBXzdLcWRQc2p5WUxzQndHYU53LWZnMGlRZ0ZwdmF2Q2FKcS1MN0p3UnI4WlFRRVNLcUtuLUQ1b2Z3dE95UHlmMHBtVEpiaWk1bXBySG5IU0lCRWJMQzZtNFFfUTd5WV8zRlZFbWgwZW1GVFdGUWlQVWltYlE1NkhySk5CbW1FQQ?oc=5"
   },
   {
     "title_te": "భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది",
@@ -180,20 +124,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "సైన్స్ & టెక్",
     "source": "The Hindu",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbi1wVGlFbjFRVXZldmVubWFBeUl5dU1oZTlzRm5lMWgtN2JYVFI0NlN5eWxDcXppUHlIcksxUThPVnBrSEpLaWhEM2h4cW1NMWNaNlp2czNSZm1QUUNWSFZnelFUSVVCOGxsUWhOSlhvTThoNEQyeFFQRF80NHBlQzhrOVpfRGdwaG94OEJVYU1xT2ZxemcyTHIzMmhCd1o3T0VrbGVUbnNOaF9wdEdQUUYxSGxxRkRoWlFBRXlNLUZKZHpYdER4aVB4M19kYnZYRWZUTmdNdDTSAd8BQVVfeXFMTU1kaUJvVmhPQ1dIejRyczlIR0tTdm44UDhrQW9TVG9NdTljcmVVaUJmYzVYdnV0OTVIQXlaZmZjZjU1NWpwcnZqcDFiZ0kwS0VyTVpUaUYzQzlyUDNKTXFfTDdVTk03RkhVMnpiOWEwWE1xRjdvOTkwWkxqLS15V1padzhpVDhZSngxbDZUcEpGYVllMFpSbjFtT1ViSVpueVk2TW84UkVOVnpaWGl1eTIyWC12ODBKWGVzdUpWTm91Zll6RThQeFF6WS05OEFQNGNYRWJZR0tZV2xJYzdRaw?oc=5"
-  },
-  {
-    "title_te": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత",
-    "title_en": "What is the tenure or upper age limit of a State Public Service Commission member",
-    "summary_te": "మూలం: Business Standard",
-    "summary_en": "Source: Business Standard",
-    "examQ": "[అంతర్జాతీయం] రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
-    "examA": "6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది) (మూలం: Business Standard)",
-    "examQEn": "[International] What is the tenure or upper age limit of a State Public Service Commission member?",
-    "examAEn": "6 years or 62 years of age (whichever is earlier) (Source: Business Standard)",
-    "date": "2026-12-28",
-    "category": "అంతర్జాతీయం",
-    "source": "Business Standard",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTkRydnVuSHlWZEdoa2FVX0hjamNfSnhwcnFmUDljaWd6MWlEbWc0NkM4SG1iNEpFaHJNWlhTRzFZNlhGbllHX1FSenh6cU1WU2lKeFlQMmZQU21JUUdMR0RYX2sxUzZRXzUzbFp1NWdSTHNfY01lQVVQcW1sMk51NkY2blVVdGx5bWxoTVlZbFJLZDJfSnpHQXdRRHhDaEFZblY3UC11XzIwSlMzTll0ZDFWdnp0Vlc1MXdJcHlPWC1KN18xQURjekR5aDAwUE1WYl9YcTl30gHbAUFVX3lxTE9uTHFnYXR3NVgybklHZzRNb3ZpMkVlVU11V0ZkS0RVdDVSSVlHaHJrSHZvd0pGQ3h6SUFqM084TjU5SXZLSU11T3ZiV2xqNy1UdjJwbnBPM2FmWEJkTG91R1BYWm1XN1ZHaWxqbHprMnVGSGhXOTVnS3dmSV9IVDBic18wVTktS0hIYjFlZHJqLVBPU3VmZnBzNmhOdHZEWXl0dTBDZENBUjJBd0ZWb2JtQnJmeV9fYjNud2o4NjQteHN1OGhvRXNYbXBjRkVzZllfaDhFVlJEZWxhcw?oc=5"
   },
   {
     "title_te": "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు",
@@ -236,6 +166,62 @@ window.LOCAL_DAILY_NEWS = [
     "category": "తెలంగాణ",
     "source": "Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOFlJN3FZbnVwMFFpYmw4MmU5ZktqcnNUbUplN05aUmk2TzBNa0ZnRk5Vc0pxZDJNMEhERDEzVTUtZl9mWU1Sa2VjRHZNQ28yUGR2QjlWODY4Wk1aSUFhb2N5NHhXekpCb0dyZU9NTWxKQWlWVXVaOEZwMl94bDdFLTJSQ09XaHJUaV9TcjhEZWc4cGVBbDcyNkxhZ1I2Q2c3eEVqd3BWTVpzRXltRk1rS3d5M01NQnNCMHVnTWtlaHpLYTlXS2dCQzNBYXo?oc=5"
+  },
+  {
+    "title_te": "వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్‌ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు",
+    "title_en": "Under which Constitutional Article is the Goods and Services Tax (GST) Council constituted",
+    "summary_te": "మూలం: Live Law",
+    "summary_en": "Source: Live Law",
+    "examQ": "[రాజ్యాంగం & పాలన] వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్‌ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు?",
+    "examA": "ఆర్టికల్ 279A (101వ రాజ్యాంగ సవరణ) (మూలం: Live Law)",
+    "examQEn": "[Polity & Governance] Under which Constitutional Article is the Goods and Services Tax (GST) Council constituted?",
+    "examAEn": "Article 279A (101st Constitutional Amendment Act, 2016) (Source: Live Law)",
+    "date": "2026-12-28",
+    "category": "రాజ్యాంగం & పాలన",
+    "source": "Live Law",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU2N6SHVJWHZMRW90N3ZyR0FGTHNXV3BQQVpJbnkxVkRvekNYaFJFR3dCWUdqVnA0X3lTYmE3NjkxRjFVWGhkRDJrcW1kLUk3ejlramVnbVg2SGZYaEFCbjlmUmRTVThWWkxoeXVWTUhLeEtYaWd3V1ZnSkZDRGFhbFdyUjF1cmZKRVN0S0pLOTIwOTlMODRMd1NDVGRkb0oyTkJCR1RubUtQcms2bHNJSGdsTFFBNEo3Q0lObS1R0gHDAUFVX3lxTE5vQ0xwM2lkSXBianBOTVd5d2dEUzBvSy1FeTdXSEF1QXc2ZVpuWWVJTFFpVWxDSTBEWE1DUlNGRVl3QUdoc3ZqSklDMGRNbWpwcko3WkxqUFBIT19Oampid1VUbFZHalhJbndHTnZKbHFWeTZTMHdSbWhPc3RYREN1V213enFrLWEybFdMbjNsNlkyU2RkNUN5WjRZeVZBZ185TTVPdzViWkFHenBieUZ3bDRkMFFvZjBXMG1mZXN0U01sMA?oc=5"
+  },
+  {
+    "title_te": "అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది",
+    "title_en": "In which year was the Ramsar Convention on Wetlands of International Importance signed",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "[పర్యావరణం & భౌగోళికం] అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
+    "examA": "1971 (ఇరాన్‌లోని రామ్‌సర్ నగరంలో) (మూలం: The Hindu)",
+    "examQEn": "[Environment & Geography] In which year was the Ramsar Convention on Wetlands of International Importance signed?",
+    "examAEn": "1971 (in Ramsar, Iran) (Source: The Hindu)",
+    "date": "2026-12-28",
+    "category": "పర్యావరణం & భౌగోళికం",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeFRRNW1EYVBHaE9NR29WdTNkWE51UDNBRnBvbkFOQkE2emhoanI2SDBUb2pwbW81WXlkZDRKeUNGRGRHclg3bWZrNmJ0QVh5Zkt2Qm1SYmNXV05DMmZ6T1pFd1RZazU2T2xjdFdPNkxFOTF5eUx4blRQMHEtZkU3WURiTTZTY1RKTlI5WjdzckJhQ190MVU0Sm5qUk1DTzdrXzBWdkFkVTBkRWVPQXM1YmdLZlZmTThWRDRjdk04alhaVEUxd0dxRktR0gHQAUFVX3lxTE5ITFpIbE52UzB4cDJrOUVMcnEwV3V0Uk55R0N6WmpoenpvdjdFdHJuOEIwSjNzeGdQS2o2N3hRSDhWUm1wRFE1VHVoOXppOENGMHBYeG9VUEJ0YjY1MlhUYWNWRGJtbHpTVlE2ZTdEdW91MkJMMkFTYWg0azBFaEM2dTBQWmE5T0hieE8yTWsxSTJwbGM1QjV3VzJFcmNjOVNVMkZvNHVaTHlaa2l1eUhoRHo3WEZJbUxSSUlSVGRwcW95dG16VDRYNDMxUVdiRXU?oc=5"
+  },
+  {
+    "title_te": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
+    "title_en": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
+    "summary_te": "మూలం: Press Information Bureau",
+    "summary_en": "Source: Press Information Bureau",
+    "examQ": "[అవార్డులు] ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
+    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: Press Information Bureau)",
+    "examQEn": "[Awards] Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
+    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: Press Information Bureau)",
+    "date": "2026-12-28",
+    "category": "అవార్డులు",
+    "source": "Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RZVRBR2kwQm5YQUwxazBFMXdVY0hPMVdTQm5ndVFCWU40dkpTeG1sZXBiNUJkYUxKRTE5aUwxUnFiVm9BT1hwb2FGR2pJQzd5ZG5CZU5SaTlnUWJ2YVlfMUlyOUlCb29Z?oc=5"
+  },
+  {
+    "title_te": "ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది",
+    "title_en": "How does an RBI repo rate hike to curb inflation affect commercial bank lending rates",
+    "summary_te": "మూలం: Livemint",
+    "summary_en": "Source: Livemint",
+    "examQ": "[ఆర్థికం] ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది?",
+    "examA": "బ్యాంకుల రుణ వ్యయం పెరిగి గృహ, వాహన రుణాల వడ్డీ రేట్లు మరియు EMIలు పెరుగుతాయి (మూలం: Livemint)",
+    "examQEn": "[Economy] How does an RBI repo rate hike to curb inflation affect commercial bank lending rates?",
+    "examAEn": "Borrowing costs rise for banks, pushing up loan interest rates and EMIs (Source: Livemint)",
+    "date": "2026-12-28",
+    "category": "ఆర్థికం",
+    "source": "Livemint",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOV0NrNDNHREgtRFltWng3NTZSUlJxX2Z1TDV2cko1bVB0VFNFTHl2a3F1cGpNVmFKX1NtYVR2bm00MWZvZk1nX0ZHMW9ZVXZOazlxNVpjQVphQzZuN3ROZmVXcFVKV2g5SUdpYmpWU0VNUFBWUnNoUWpWV3Z2MkQyXzBjaUh5S2FGQkJieWQ4RHFWUjUzbmZWalVMbDQ5SzVXOEgyQkZ3NzREYzhqQkhwMm1sSDJaRkF0LXpaVWtHc0kxcjR2LUdkTWRHZlZKN1dFVlVWek1TdG5kTVgzUHJwNFlhXzdOQkpzMk1KcHo1OVFTa1huY21idDhqTFVKbjhILXlqVmR1VHVuZ0ZLRGN0ZtIBlgJBVV95cUxORFd3UHRLdVZDZ3pHZ3lDd0NKNE1sVUhNOFRWemRhQTN5Z3RsMkE4ZXN2SXZVeXdpYVV2Q0FZN3ZURERGOGtKc2ZuZjNWeGJScW1ueGczeXR1Qnd0Q2IxSHYwT0FqbFhOMHVpSHI5cmQ2N01Sa3dHVDRuSmttanFhMXBndllHYjI1c1VxNGdVSzJfZXBFbGZBXzdLcWRQc2p5WUxzQndHYU53LWZnMGlRZ0ZwdmF2Q2FKcS1MN0p3UnI4WlFRRVNLcUtuLUQ1b2Z3dE95UHlmMHBtVEpiaWk1bXBySG5IU0lCRWJMQzZtNFFfUTd5WV8zRlZFbWgwZW1GVFdGUWlQVWltYlE1NkhySk5CbW1FQQ?oc=5"
   },
   {
     "title_te": "వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్‌ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు",
