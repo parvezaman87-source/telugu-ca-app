@@ -14,34 +14,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHRSU1VTdG92cVF2bEhGWmFlMTZGeTJEYldSSWtOSUI1dWpGejJ6aHkzQ09XM1pyU3UtOFdqWEJELTc4SURfelZFYkRlTW1Hb19COFJMQ3Z6SGcyamxkWHpWVW5leFNpNXk3QXRzUFlwRHY3VUVjUHo4b3pDbTZyMTkxUDBSZGtTSG5PQUpkcEJucENmMTMycmFKWkh2Y3FQYVhaMXBFcjlmdlRjS0c1NFZNSDVHM3c2VDJLaEFyaVdLZVFjTE9aSTlrcHpLOWh6OFRDeE9vYTgtWGk5UVVCOUVMRGI4TncyVGRDeUpR?oc=5"
   },
   {
-    "title_te": "రాష్ట్రీయ బాల్ పురస్కార్ 2019 విజేతలతో ప్ర‌ధాన మంత్రి సంభాషించారు",
-    "title_en": "PM interacts with winners of Rashtriya Bal Puraskar 2019",
-    "summary_te": "మూలం: PIB",
-    "summary_en": "Source: PIB",
-    "examQ": "[అవార్డులు] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: రాష్ట్రీయ బాల్ పురస్కార్ 2019 విజేతలతో ప్ర‌ధాన మంత్రి సంభాషించారు?",
-    "examA": "రాష్ట్రీయ బాల్ పురస్కార్ 2019 విజేతలతో ప్ర‌ధాన మంత్రి సంభాషించారు (మూలం: PIB)",
-    "examQEn": "[అవార్డులు] Exam Bit — Identify the official fact: PM interacts with winners of Rashtriya Bal Puraskar 2019?",
-    "examAEn": "PM interacts with winners of Rashtriya Bal Puraskar 2019 (Source: PIB)",
-    "date": "2026-12-28",
-    "category": "అవార్డులు",
-    "source": "PIB",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkpTWFhhQ0YweV9yUERhdXNfTktqd3RJV19lazlKMVpsSW9SZE9GaVZWcW1hYmZSN1NNeWNIX2V0c0VoTUc1aXZRVkRicHN3NnNCS0dLX21FNFFNRmt5WXJPdVlLYXhkR19uc1c3X3AwS2RfU0l4a19fVlExekp4aU90S1pOMHV1RW1ZOC1MVExTSmlzelFqaHVwMzFleXQyaEE?oc=5"
-  },
-  {
-    "title_te": "12 ఒడియాలు పద్మ అవార్డులతో సత్కరించారు",
-    "title_en": "12 Odias honoured with Padma awards",
-    "summary_te": "మూలం: PIB",
-    "summary_en": "Source: PIB",
-    "examQ": "[అవార్డులు] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: 12 ఒడియాలు పద్మ అవార్డులతో సత్కరించారు?",
-    "examA": "12 ఒడియాలు పద్మ అవార్డులతో సత్కరించారు (మూలం: PIB)",
-    "examQEn": "[అవార్డులు] Exam Bit — Identify the official fact: 12 Odias honoured with Padma awards?",
-    "examAEn": "12 Odias honoured with Padma awards (Source: PIB)",
-    "date": "2026-12-28",
-    "category": "అవార్డులు",
-    "source": "PIB",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa195YTFkU0tYMi1fREl0QzdJaEREd2dydUQ2QWt4cmpxakRzaXFSdm85TzhONjdfUmpqZUZCTXlTS1RScjRjdTZ5VU5XdzhIbEhoNEVMYnFOeXJZSF93UDdqZUNCckRtOHFJWU01d3RIN01ndGVRbWhkbENkbjQ2dzltSlpJeC1Tc3ZsZzZraUY0aXVUbFVxcURFMkhnUV9Wb0JLc1ZfN2JkUWfSAbgBQVVfeXFMTUd3bnpkcmNDVGFZbFdnazNXeTktRFVhQVkzcnNkODlFVm91YlR2TXhkSmlGY1RWSGwycUVYY2c3bWhtWjdiQVJjWVBiNWhZZW13eTcyZWNMazFKdlFWWjg5ZG4zTzRZc0lOOFFNdEgxbjJrdnQ2Rk1oWWUyUGlUT0hXRWVMeTdTUjFKRmotc0JfaWRNME0yN3pCSVl0VDE5UVNZVmNrRWNBZkxnRU1iVF9kVWczQW9QeQ?oc=5"
-  },
-  {
     "title_te": "హాకీ, రెజ్లింగ్, క్రికెట్ మరియు గోల్ఫ్‌లలో చారిత్రాత్మకమైన గోల్డ్ రష్ తర్వాత భారతదేశపు ఆసియా క్రీడల హీరోలను ప్రధాని మోదీ ప్రశంసించారు.",
     "title_en": "PM Modi hails India’s Asian Games heroes after historic Gold rush in hockey, wrestling, cricket and golf",
     "summary_te": "మూలం: The Hindu",
@@ -138,6 +110,34 @@ window.LOCAL_DAILY_NEWS = [
     "category": "తెలంగాణ",
     "source": "PIB",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZmYxaEhBNGNEX3dPWGlZNFlEeWhBRWYyQ25BenJmUVRvS2Q1dlJSOVJvNHlVT1JPRGFPOC1YWF8yUHgwdjVTcGw1aXZuZF9nUXl4QkRiMzI3SExuZUd4d0Jrc2ZWY2tYLUptZjdFSlNRNnhKRmZlTktfUVQ3TmxMaExvUjVLbUlkeUxVMGMzTVhRMXZCX2FnV0ZGeW1PVnVubXlMNjV1ZTFEeHpob1k2eldB?oc=5"
+  },
+  {
+    "title_te": "రాష్ట్రీయ బాల్ పురస్కార్ 2019 విజేతలతో ప్ర‌ధాన మంత్రి సంభాషించారు",
+    "title_en": "PM interacts with winners of Rashtriya Bal Puraskar 2019",
+    "summary_te": "మూలం: PIB",
+    "summary_en": "Source: PIB",
+    "examQ": "[అవార్డులు] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: రాష్ట్రీయ బాల్ పురస్కార్ 2019 విజేతలతో ప్ర‌ధాన మంత్రి సంభాషించారు?",
+    "examA": "రాష్ట్రీయ బాల్ పురస్కార్ 2019 విజేతలతో ప్ర‌ధాన మంత్రి సంభాషించారు (మూలం: PIB)",
+    "examQEn": "[అవార్డులు] Exam Bit — Identify the official fact: PM interacts with winners of Rashtriya Bal Puraskar 2019?",
+    "examAEn": "PM interacts with winners of Rashtriya Bal Puraskar 2019 (Source: PIB)",
+    "date": "2026-12-28",
+    "category": "అవార్డులు",
+    "source": "PIB",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkpTWFhhQ0YweV9yUERhdXNfTktqd3RJV19lazlKMVpsSW9SZE9GaVZWcW1hYmZSN1NNeWNIX2V0c0VoTUc1aXZRVkRicHN3NnNCS0dLX21FNFFNRmt5WXJPdVlLYXhkR19uc1c3X3AwS2RfU0l4a19fVlExekp4aU90S1pOMHV1RW1ZOC1MVExTSmlzelFqaHVwMzFleXQyaEE?oc=5"
+  },
+  {
+    "title_te": "12 ఒడియాలు పద్మ అవార్డులతో సత్కరించారు",
+    "title_en": "12 Odias honoured with Padma awards",
+    "summary_te": "మూలం: PIB",
+    "summary_en": "Source: PIB",
+    "examQ": "[అవార్డులు] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: 12 ఒడియాలు పద్మ అవార్డులతో సత్కరించారు?",
+    "examA": "12 ఒడియాలు పద్మ అవార్డులతో సత్కరించారు (మూలం: PIB)",
+    "examQEn": "[అవార్డులు] Exam Bit — Identify the official fact: 12 Odias honoured with Padma awards?",
+    "examAEn": "12 Odias honoured with Padma awards (Source: PIB)",
+    "date": "2026-12-28",
+    "category": "అవార్డులు",
+    "source": "PIB",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa195YTFkU0tYMi1fREl0QzdJaEREd2dydUQ2QWt4cmpxakRzaXFSdm85TzhONjdfUmpqZUZCTXlTS1RScjRjdTZ5VU5XdzhIbEhoNEVMYnFOeXJZSF93UDdqZUNCckRtOHFJWU01d3RIN01ndGVRbWhkbENkbjQ2dzltSlpJeC1Tc3ZsZzZraUY0aXVUbFVxcURFMkhnUV9Wb0JLc1ZfN2JkUWfSAbgBQVVfeXFMTUd3bnpkcmNDVGFZbFdnazNXeTktRFVhQVkzcnNkODlFVm91YlR2TXhkSmlGY1RWSGwycUVYY2c3bWhtWjdiQVJjWVBiNWhZZW13eTcyZWNMazFKdlFWWjg5ZG4zTzRZc0lOOFFNdEgxbjJrdnQ2Rk1oWWUyUGlUT0hXRWVMeTdTUjFKRmotc0JfaWRNME0yN3pCSVl0VDE5UVNZVmNrRWNBZkxnRU1iVF9kVWczQW9QeQ?oc=5"
   },
   {
     "title_te": "మిషన్ శక్తి: భారతదేశం యొక్క 'అంతరిక్ష క్షిపణి' సాంకేతికతను హైదరాబాద్‌లోని DRDO అభివృద్ధి చేసింది",
