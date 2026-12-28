@@ -222,29 +222,29 @@ def make_exam_qa(category: str, title_te: str, title_en: str, source: str):
     for keys, q_te, a_te, q_en, a_en in TOPIC_RULES:
         if any(k in low for k in keys):
             return (
-                f"[{category}] {q_te}",
+                q_te,
                 f"{a_te} (మూలం: {source})",
-                f"[{cat_en}] {q_en}",
+                q_en,
                 f"{a_en} (Source: {source})",
             )
 
     if any(k in low for k in ["హైకోర్టు", "high court"]):
-        q_te = f"[{category}] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?"
+        q_te = f"రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?"
         a_te = f"ఆర్టికల్ 226 (మూలం: {source})"
-        q_en = f"[{cat_en}] Under which Article of the Constitution do High Courts issue writs?"
+        q_en = f"Under which Article of the Constitution do High Courts issue writs?"
         a_en = f"Article 226 (Source: {source})"
         return q_te, a_te, q_en, a_en
 
     if any(k in low for k in ["niti aayog", "నీతి ఆయోగ్"]):
-        q_te = f"[{category}] భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు?"
+        q_te = f"భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు?"
         a_te = f"భారత ప్రధానమంత్రి (మూలం: {source})"
-        q_en = f"[{cat_en}] Who serves as the ex-officio Chairperson of NITI Aayog?"
+        q_en = f"Who serves as the ex-officio Chairperson of NITI Aayog?"
         a_en = f"The Prime Minister of India (Source: {source})"
         return q_te, a_te, q_en, a_en
 
-    q_te = f"[{category}] {source} కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?"
+    q_te = f"{source} కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?"
     a_te = f"{category} పరీక్షా అంశం (మూలం: {source})"
-    q_en = f"[{cat_en}] What key development was reported by {source}?"
+    q_en = f"What key development was reported by {source}?"
     a_en = f"{cat_en} exam note (Source: {source})"
     return q_te, a_te, q_en, a_en
 
