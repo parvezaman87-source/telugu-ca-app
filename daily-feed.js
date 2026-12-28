@@ -98,6 +98,20 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWENnU0ZMaktzU0ZkUGZreFZkQU1iR0NEX3lzcVRXS2VGNmEyMkFibVRwVDQtNXFUMlhMVkktZE9BZ1lWbExvNFJwNHRqMnQwcUFPRzFhVnF0MEZ4aUFMRXN0bzg1Szd2UFVBNTZUcWYzaDEwSVZuekw3enk1RUgxaTBUbVRfZHdjelpyQVFpWEVva1N0SHc2SVFVczY4cG5ISW5CamNlcEtKbWo2ZmfSAbQBQVVfeXFMT1lTZWFzcGI0Sml5QXJSbWFsRTBlQ2gtbHFtVGZkVmRUZzRwb2ZKckRKVk5qc0FFSF9WRUdsdmt3RHMtSnN6ZTZlMzVIel9fYjVQQmNHV3I3bXphSEhIV0ZsbDFqdEFqY0p6UERpdHZua0lFeVFmVWJrajhoempNbXlNQ0x2dkNwXzBtRTE1ZU5EeUcxZDhFWFp4OE84a2hrTlozekdWN1ZmVVUxenRRQk5SN0l2?oc=5"
   },
   {
+    "title_te": "వివిధ రంగాల్లో విశేష ప్రతిభ కనబరిచిన చిన్నారులకు ప్రధానమంత్రి రాష్ట్రీయ బాల్ పురస్కార్‌ను ఎవరు ప్రదానం చేస్తారు",
+    "title_en": "Who confers the Pradhan Mantri Rashtriya Bal Puraskar on young achievers",
+    "summary_te": "మూలం: Press Information Bureau",
+    "summary_en": "Source: Press Information Bureau",
+    "examQ": "వివిధ రంగాల్లో విశేష ప్రతిభ కనబరిచిన చిన్నారులకు ప్రధానమంత్రి రాష్ట్రీయ బాల్ పురస్కార్‌ను ఎవరు ప్రదానం చేస్తారు?",
+    "examA": "భారత రాష్ట్రపతి (వీర్ బాల్ దివస్ సందర్భంగా) (మూలం: Press Information Bureau)",
+    "examQEn": "Who confers the Pradhan Mantri Rashtriya Bal Puraskar on young achievers?",
+    "examAEn": "The President of India (on Veer Bal Diwas) (Source: Press Information Bureau)",
+    "date": "2026-12-28",
+    "category": "క్రీడలు",
+    "source": "Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9peWg1Z05LYjMwTzJCZzRsUTZUM1RRXzNEdE1nQlVHYmlDX0x0ejI4aW82VUVETHVacUZWbjM3ZHR1ZWZ4V3ZOUUU5YTdnTmNTWGNOYmlNc0xJZTJMTDJxcWd2ZU5RckZNMHRjQ1N4MzZ1TmNEN3ZsRTVGQTV6dw?oc=5"
+  },
+  {
     "title_te": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత",
     "title_en": "What is the tenure or upper age limit of a State Public Service Commission member",
     "summary_te": "మూలం: Livemint",
