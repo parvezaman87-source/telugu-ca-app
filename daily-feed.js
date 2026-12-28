@@ -70,6 +70,20 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLWFuaGVQZ0hIY2ZQbDlZRjNJWXlveHAzckJHLUY5Z09IQmtHc3pLWUJfOElvQ2tsdXhpRURwZEplOXRQUFY3bGgwRGplVmZNMWE3bGMxdnJUYWJuVE5uNDJJYWxrSEVMTVRKaW16bWNaLUxOcEJMMXl2R3ctMUR5d2Ezbl9Pd19UYUw1ZnlUcGplNUZOdEdfMTlfWWRyeXdXbFhRRkpjX09IQVJsbWJ4di1iVnhxc2UwZ2p4ZlJDaUkzTkJzdm9vTmlUbkR5WDjSAdQBQVVfeXFMTzF0cWdqM3dhaFlQSmhkUFlQLVlsYzBKeUJ3bmM3VGFLWS0tamdLakJXSEN3ajEzWnZpc21LSkVEdy1PMzhzWHNicnRaUUQ0S2t3OGNOdzJGWU1qQVdheWhGZWxoX0ZRRzh6UUVpT0hXY2p0VW5sR3NiRkxnczlGYzFQb25wT1BZVDZWSExTUGRTN1drM1RfWlRxYkl6ZTUzM0NyMVZGTklUYldrdWJYWmFEU1R2SkVDYWxwVFEzbkE3bTVKR2hDVXpMUEtWR3A5djlaRTE?oc=5"
   },
   {
+    "title_te": "ఇస్రో 2029 నాటికి నాలుగు ఫంక్షనల్ లాంచ్ ప్యాడ్‌లను కలిగి ఉంటుంది: చైర్మన్ నారాయణన్",
+    "title_en": "ISRO to have four functional launch pads by 2029: Chairman Narayanan",
+    "summary_te": "మూలం: PIB",
+    "summary_en": "Source: PIB",
+    "examQ": "[సైన్స్ & టెక్] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: ఇస్రో 2029 నాటికి నాలుగు ఫంక్షనల్ లాంచ్ ప్యాడ్‌లను కలిగి ఉంటుంది: చైర్మన్ నారాయణన్?",
+    "examA": "ఇస్రో 2029 నాటికి నాలుగు ఫంక్షనల్ లాంచ్ ప్యాడ్‌లను కలిగి ఉంటుంది: చైర్మన్ నారాయణన్ (మూలం: PIB)",
+    "examQEn": "[సైన్స్ & టెక్] Exam Bit — Identify the official fact: ISRO to have four functional launch pads by 2029: Chairman Narayanan?",
+    "examAEn": "ISRO to have four functional launch pads by 2029: Chairman Narayanan (Source: PIB)",
+    "date": "2026-12-28",
+    "category": "సైన్స్ & టెక్",
+    "source": "PIB",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY2c5dklmdHFpTVotN016Ymx3aFRLMGxsQkFtVFNNaGFUNXhOQXMtVXNvZENzQzZLb3dVaGNkM0k3RUZkVTBRZVZMTGpTbGhZZndhTjV6RmtpMXAyOS1sYmZJckNTVHAzQjZZZHdtejVJbnBza0FnNzMxdWlGQmt5MFVKd2FVZ1Z0TWhiMjdGSkJ4LTQwdHIxOXdIQVZMeXNHa2NianVSX195QUNsQW1BUm5yZ1J5Zl82TnozNUdKVmloVVlMZUtPaTVDVGFXT2_SAdQBQVVfeXFMT1hfVkF0b3piTUhXcFZsNjNKbG9HSE5UdlUtQzZLdk5GVDhzZEUyb1ZjalU4aUt3dG96SXM4QVpwR2JoeURZSnZ0ZTJDZkFtSXM3SXNOcExMNnhhYnlpOVljQ1BRQmN2SEJ6d2dCTjhRMDhNV01DR1dObUZ0UHlmNi0yVE5QcUNlM0RMV2RNMlhZX1dpRVdsMmNrVEpUQzZzcFZNejI3UHljNHkteW9rOWl6OGJXbUlGZkNnandlT3l3dE4waHNOVjNlUEs2aGhpSHI5eHE?oc=5"
+  },
+  {
     "title_te": "G20 సమ్మిట్ సందర్భంగా PM యొక్క వ్యాఖ్యలు: సెషన్ 1- “వృద్ధి మరియు నియంత్రణ”",
     "title_en": "PM’s Remarks during G20 Summit: Session 1- “Growth and Deregulation”",
     "summary_te": "మూలం: The Hindu",
@@ -2639,16 +2653,6 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: 235 టెక్నికల్‌ పోస్టులు.. TGPSC నోటిఫికేషన్‌ విడుదల",
     "summary": "మూలం: NewsMeter Telugu",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWEFxLWI1UU0zYk02QlhNb1BneEh2N3YxQVJtUExVVFRlMGNwOWNGN0w0UXh4d3hVeWZfX21NdlV5ZFR6YS1RMzBqajhIaGMtY2ZuYXNHOW10Nzhtcm5ydTlRdGV2cWFKR3FMRkhPa0hxMzA5VTBERGFicXA3Y2hWNFhxM1Bzc0lDcDZoaXNfVXdScjRUcXhHa2YzWnVweTJzUHh6OFVMN0pWSHd3RjZ0d0lrTWk5SHozenVWc2RJaEM?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261228038,
-    "category": "విద్య & ఉద్యోగాలు",
-    "lang": "te",
-    "date": "28 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్‌ విడుదల - 235 ఉద్యోగ ఖాళీలు, పూర్తి వివరాలివే | Hindustan Times Telugu",
-    "summary": "మూలం: Hindustan Times",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2NpMHpnSU5JNlg4U2ZuZ3h2RFk2aElpY05CcGFwbXZtbGxtbU1lRHZNX0xFQzFLLWUzVUU0QXUwNTNjMDVNcURJM2Z5VTFzVklUdXRNTnlDUTNrMHRVNnR4eGdaZElLSVhCQVozSEJBLWxCTnVyM2JWVjh3VXNHbVVteUMxOE1RaFdvUDhYVUx4dXRDbFhRbmV6R3NFZDFrQlB1WElkZ3U3YVZDWndGWUZPaEEtUExBRmViWVlHX1JKNVVMcDY2SEdyYWRvTzU1WWtMak43RV9VYTZPenfSAeMBQVVfeXFMT1lmY2xhZW1uOVJBcE9oSkUxYTc2ZnVpd1RjeGw2X3d3WEVjYllCd1NnOUotaUpsVDVYN3puVFhXTUZySGQ2RjlPNjZEQkJUYnNaSGZHdTh5UWh0MnotZFhnRTJXRmJUQmJlLUxZYzRsaGRNSkl3WXNRR1FCNmRBWnNxV2JXdndMdG9yTE1qbkZNSXlTMkdMeXA0bTJTUlI2YTJITXVVeTZPYkpMQnRUTGZwN3RSUkNnR2x2bzBZNTVPQnEzdUVYVXhmVjhUdGJOai1pUGJWV2ZCT3EtaTFPQl92ODA?oc=5",
     "isCustom": true
   }
 ];
