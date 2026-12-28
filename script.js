@@ -367,6 +367,33 @@ function getRelatedDistractors(qText, correct, isEn) {
   var q = String(qText || "").toLowerCase();
   var banks = [
     {
+      match: /పాలమూరు|palamuru|prlis/,
+      te: [
+        "గోదావరి నది",
+        "తుంగభద్ర నది",
+        "పెన్నా నది"
+      ],
+      en: [
+        "Godavari River",
+        "Tungabhadra River",
+        "Penna River"
+      ]
+    },
+    {
+      match: /కాళేశ్వరం|kaleshwaram|పోలవరం|polavaram/,
+      te: [
+        "కృష్ణా నది",
+        "తుంగభద్ర నది",
+        "పెన్నా నది"
+      ],
+      en: [
+        "Krishna River",
+        "Tungabhadra River",
+        "Penna River"
+      ]
+    },
+
+    {
       match: /ఎంత మంది న్యాయమూర్తులు|minimum number of judges|రాజ్యాంగ ధర్మాసనం|constitution bench/,
       te: [
         "కనీసం 3 మంది న్యాయమూర్తులు (ఆర్టికల్ 143)",

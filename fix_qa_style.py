@@ -17,6 +17,28 @@ CAT_EN = {
 
 TOPIC_RULES = [
     (
+        ["పాలమూరు", "palamuru", "prlis"],
+        "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) ఏ నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు?",
+        "కృష్ణా నది",
+        "From which river does the Palamuru-Rangareddy Lift Irrigation Scheme (PRLIS) lift flood water?",
+        "Krishna River",
+    ),
+    (
+        ["కాళేశ్వరం", "kaleshwaram", "మేడిగడ్డ", "medigadda"],
+        "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) ఏ నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం?",
+        "గోదావరి నది",
+        "On which river is the multi-stage Kaleshwaram Lift Irrigation Project (KLIP) built?",
+        "Godavari River",
+    ),
+    (
+        ["పోలవరం", "polavaram"],
+        "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు ఏ నదిపై ఉంది?",
+        "గోదావరి నది",
+        "On which river is the Polavaram Irrigation Project (declared a National Project under the AP Reorganisation Act, 2014) located?",
+        "Godavari River",
+    ),
+
+    (
         ["కొలీజియం", "collegium"],
         "సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు?",
         "భారత ప్రధాన న్యాయమూర్తి (CJI) మరియు నలుగురు సీనియర్ సుప్రీంకోర్టు న్యాయమూర్తులు",
