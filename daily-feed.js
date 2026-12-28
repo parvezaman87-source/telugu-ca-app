@@ -14,20 +14,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHRSU1VTdG92cVF2bEhGWmFlMTZGeTJEYldSSWtOSUI1dWpGejJ6aHkzQ09XM1pyU3UtOFdqWEJELTc4SURfelZFYkRlTW1Hb19COFJMQ3Z6SGcyamxkWHpWVW5leFNpNXk3QXRzUFlwRHY3VUVjUHo4b3pDbTZyMTkxUDBSZGtTSG5PQUpkcEJucENmMTMycmFKWkh2Y3FQYVhaMXBFcjlmdlRjS0c1NFZNSDVHM3c2VDJLaEFyaVdLZVFjTE9aSTlrcHpLOWh6OFRDeE9vYTgtWGk5UVVCOUVMRGI4TncyVGRDeUpR?oc=5"
   },
   {
-    "title_te": "RRB గ్రూప్ D రిక్రూట్‌మెంట్ 2026: జనవరి 5 నుండి 35,600 ఖాళీలు, దరఖాస్తుల కోసం సూచిక నోటీసు",
-    "title_en": "RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, applications from January 5",
-    "summary_te": "మూలం: The Times of India",
-    "summary_en": "Source: The Times of India",
-    "examQ": "[విద్య & ఉద్యోగాలు] ఖాళీని పూరించండి: జనవరి ______ నుండి 35,600 ఖాళీలు, దరఖాస్తుల కోసం సూచిక నోటీసు",
-    "examA": "5 — జనవరి 5 నుండి 35,600 ఖాళీలు, దరఖాస్తుల కోసం సూచిక నోటీసు (మూలం: The Times of India)",
-    "examQEn": "[Education & Jobs] Identify the exact figure in: Indicative notice out for 35,600 vacancies, applications from January 5",
-    "examAEn": "5 — Indicative notice out for 35,600 vacancies, applications from January 5 (Source: The Times of India)",
-    "date": "2026-12-28",
-    "category": "విద్య & ఉద్యోగాలు",
-    "source": "The Times of India",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVjNvN0NlNkQ4akFvMEhrN1VJSUg2TXQ3STdqQURkTk1mU1dKRGx0TVNwY1BUa2FnYWxDbjNYbm5wbG1tZDFwSjB0RUJKbkdaVWU1aGFRdnFfSm9CMUx6Q3FOSkEyZGM4cGZXR0dEZGpEUXdFdmpOOURZQlRRX1hhYlhTaHRiN3REbTBYeVo5VUVBR0dWcV9LeFAxQ3JCcTA2QmNpcFFtOWRjbzhVd0hpV3F0QjlVR0pSa1BGRTJVdnJkblBOX0htaGhrYzZET1Vyd3AzZUtIR0lic0VaSTl3VzMzVWkxZnNkWGdtNjJVQUowWWVrTDJJLXZsdEFlRHRmZmZNUFhDcmYyNEHSAYsCQVVfeXFMTlYzbzdDZTZEOGpBbzBIazdVSUlINk10N0k3akFEZE5NZlNXSkRsdE1TcGNQVGthZ2FsQ24zWG5ucGxtbWQxcEowdEVCSm5HWlVlNWhhUXZxX0pvQjFMekNxTkpBMmRjOHBmV0dHRGRqRFF3RXZqTjlEWUJUUV9YYWJYU2h0Yjd0RG0wWHlaOVVFQUdHVnFfS3hQMUNyQnEwNkJjaXBRbTlkY284VXdIaVdxdEI5VUdKUmtQRkUyVXZyZG5QTl9IbWhoa2M2RE9VcndwM2VLSEdJYnNFWkk5d1czM1VpMWZzZFhnbTYyVUFKMFlla0wySS12bHRBZUR0ZmZmTVBYQ3JmMjRB?oc=5"
-  },
-  {
     "title_te": "హాకీ, రెజ్లింగ్, క్రికెట్ మరియు గోల్ఫ్‌లలో చారిత్రాత్మకమైన గోల్డ్ రష్ తర్వాత భారతదేశపు ఆసియా క్రీడల హీరోలను ప్రధాని మోదీ ప్రశంసించారు.",
     "title_en": "PM Modi hails India’s Asian Games heroes after historic Gold rush in hockey, wrestling, cricket and golf",
     "summary_te": "మూలం: DD News",
@@ -56,32 +42,32 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOY2JYd2M4WllSMlQwV2dTZTVjSTZDTEtpQ1g1NDRPOGR2bXlRN2RZSVB0SlhtdGlJZ1kzZURrNVE1dHdBSndlV0xuSVZzdDhjRUp0Q2pVQnhMU0FEc25Dd1ZZSktIakwwZk00S0c3dlp3U2wtRGgtUlZ4cDEtNjFnR0ZmaUExaVZHM0pNVVo2NV80WkEzaWlmU2dpLXQwMFA0eGMzOEpOUURoOGljWG5JeUhtXzhpNC1Bd3otXzJaWmhxb2lPSmI2T3F1c05Wd2dRc1g0ZTNwQXJmX1BiM193bXhTcDBqWWlKUlBnRFBCTEVMaVUtT1dsOThiNU1LanhsWnBxa1FlMk56aExrN0IzVEtpSjFCSDFKYmVz0gGjAkFVX3lxTFBRbWxYV2FadUVDQ2xpWmdVZWVTeGFhVzdOai1ESFNnaHlsZWVxVjR3TVZHU190NXFrM3JNWWxkbmwzeHpSallWMmRnNXR1aVdlYUlhWnFFQVJ4ZWZTM29QUURtdHFDRFc4QmxOTHBDYTg2MVk5ek5wdjlfU0s2bWw4T2VEdTNtSndfX3pmb29IUWwxdHNQd25lQTMzQXpjbXRQNnpBWnVLeDNZQ3lNZS11c1BoQjMxNzBtX0txUUxfYzlRYzl0NTJqNzQwMjZhR09sMm10MG44NHVySlFDOTFWbGp6OG9PX3FKQkhzSUhlNWZmeTNQdzRFUUtOYXpHeV9nU2dnaEQ1eDd2LTNzQW1mMTdIS3lXMlpuSXBKUG5QUEwzMA?oc=5"
   },
   {
-    "title_te": "RBI రెపో రేటు పెంపు తర్వాత గృహ రుణాలు మరింత ఖరీదైనవి: ఏ బ్యాంకులు తక్కువ వడ్డీ రేట్లను అందిస్తాయి?",
-    "title_en": "Home loans get costlier after RBI repo rate hike: Which banks offer the lowest interest rates?",
-    "summary_te": "మూలం: Livemint",
-    "summary_en": "Source: Livemint",
-    "examQ": "[ఆర్థికం] 'RBI రెపో రేటు పెంపు తర్వాత గృహ రుణాలు మరింత ఖరీదైనవి: ఏ బ్యాంకులు' వార్తకు సంబంధించిన ముఖ్య అంశం ఏది?",
-    "examA": "RBI రెపో రేటు పెంపు తర్వాత గృహ రుణాలు మరింత ఖరీదైనవి: ఏ బ్యాంకులు తక్కువ వడ్డీ రేట్లను అందిస్తాయి? (మూలం: Livemint)",
-    "examQEn": "[Economy] What is the key exam takeaway from: Home loans get costlier after RBI repo rate hike: Which banks offer the low?",
-    "examAEn": "Home loans get costlier after RBI repo rate hike: Which banks offer the lowest interest rates? (Source: Livemint)",
+    "title_te": "YES బ్యాంక్ RBI టెర్మినల్ రెపో రేటు అంచనాను 6.5%కి పెంచింది, ఫెడ్ కఠినతరం మధ్య మరో రెండు పెంపులను చూస్తుంది",
+    "title_en": "YES bank raises RBI terminal repo rate forecast to 6.5%, sees two more hikes amid Fed tightening",
+    "summary_te": "మూలం: cfo.economictimes.indiatimes.com",
+    "summary_en": "Source: cfo.economictimes.indiatimes.com",
+    "examQ": "[ఆర్థికం] ఖాళీని పూరించండి: YES బ్యాంక్ RBI టెర్మినల్ రెపో రేటు అంచనాను ______కి పెంచింది, ఫెడ్ కఠినతరం మధ్య మరో రెండు పెంపులను చూస్తుంది",
+    "examA": "6.5% — YES బ్యాంక్ RBI టెర్మినల్ రెపో రేటు అంచనాను 6.5%కి పెంచింది, ఫెడ్ కఠినతరం మధ్య మరో రెండు పెంపులను చూస్తుంది (మూలం: cfo.economictimes.indiatimes.com)",
+    "examQEn": "[Economy] Identify the exact figure in: YES bank raises RBI terminal repo rate forecast to 6.5%, sees two more hikes amid Fed tightening",
+    "examAEn": "6.5% — YES bank raises RBI terminal repo rate forecast to 6.5%, sees two more hikes amid Fed tightening (Source: cfo.economictimes.indiatimes.com)",
     "date": "2026-12-28",
     "category": "ఆర్థికం",
-    "source": "Livemint",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQVFITUxNRkNzMzM1dk9WYmhBUlJTQ1AwVkJkeGxCWlB2SEJVc2o3VmJWVVpTcTFsRG1zNW0zOE5RUXFkbm1EZ1h3Y29fc05hRW01WjFzLXZ0UUlzanN6STlTWF9OM1FyR0E5Sk82bE5PWWFGQ24xZDU5bHREV0dvdTZPRGh4el9qV1oxWkh6aDExNm4tekE5bXQwLXhHR2drTGlKY20tTmg1R0JiYTl1Vlhrdk5takZCcW40QzcyRnRVeHhqNTQxM2tUYnpxbFByandLMkIteHpqN3PSAeABQVVfeXFMTWRpWmhoTWdHT2lZOVdyOUFnc3BNN3N3MFpxVzljVTQzR3dGall1eDEwYjBDNFNXV0c1RnRsVmFpSlNXQ185aDk1RF9UYnNtR3FrcHhQV0h0RWNBdHRRNFJwOVhlMjI0NzlVbzhrWGVwX0xwejZ2eGhaQ2c1cWNBQTMtUEdxdkFsU1ZfcjNPQmtLdzlYQ2dNMnJCU2tFU2sxc05fT0JzT0l0UzQ5ZVFSUExVQVJ0Tk1QcGdEbnI1VTFSWFpDQkJRYy1Yal9lUEkwbGVaT1k5ZUs1VS1BNV80WG8?oc=5"
+    "source": "cfo.economictimes.indiatimes.com",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONkxPZ1Z4WHlNa013aUUxZWhTazRJajZQb3prRlRpMDRPUE16TnF0SEJsbWRhNUhidE12MFpyNXEtM00wUlpQMWxxd0hqQVNBejF5MjFGaEh5Rk8xRGx2V3NWTWVrb2ZTMnM2d1lsN284T1ctbG9Sbld6R0VqUGNXVnRTMWhJcW1vREJVcG01OVlTVVdtNWpXV2xiVGxxNEJ3dVgwdnBJZVZ4OHdDX1ZHNGlMYnFzNHM4RjdwNkhQM2pkOC0xWTJkVEtYMFl1YjJnNnlsQTNJUHpOZ295UzRQTl9Bem9iMkhyN0RFbXlB0gHzAUFVX3lxTE1nN3JsVzN4ajBKWjhQQkFXeHhuWXVhV2hPbHZjWHdaTTFRdENUNkQ0UDY0VHlYWkNBUlh2MWlsX2lOeW1ISm9DVVdkaUpBSnAzeEZ2SnpDTXVQMGJoaDNaakZOUkdjTUxqVGJnamw3X3pPWGV3QkIxcnJISnVvcjUyRll1WC1zeW40NjRhV3pMazA1VU10S2NnYzF0R3ktdGFmeXh1R0xmRUxGQnRzZjFXbTZfLVlQUUxMM3hYY0VrUDhRbmItUjJfempSZnlRMUpoNWlsdVB5NzY1NEhaay1UOGVmc1A3cXJmX0JBcVdJcVE4VQ?oc=5"
   },
   {
-    "title_te": "2027లో మీ లోన్ EMI పెరుగుతుందా? ద్రవ్యోల్బణం ఆందోళనల మధ్య RBI రేట్లు కఠినతరం చేస్తుంది",
-    "title_en": "Will Your Loan EMI Increase in 2027? RBI May Tighten Rates Amid Inflation Concerns",
-    "summary_te": "మూలం: Dynamite News",
-    "summary_en": "Source: Dynamite News",
-    "examQ": "[ఆర్థికం] ఖాళీని పూరించండి: ______లో మీ లోన్ EMI పెరుగుతుందా? ద్రవ్యోల్బణం ఆందోళనల మధ్య RBI రేట్లు కఠినతరం చేస్తుంది",
-    "examA": "2027 — 2027లో మీ లోన్ EMI పెరుగుతుందా? ద్రవ్యోల్బణం ఆందోళనల మధ్య RBI రేట్లు కఠినతరం చేస్తుంది (మూలం: Dynamite News)",
-    "examQEn": "[Economy] Identify the exact figure in: Will Your Loan EMI Increase in 2027? RBI May Tighten Rates Amid Inflation Concerns",
-    "examAEn": "2027 — Will Your Loan EMI Increase in 2027? RBI May Tighten Rates Amid Inflation Concerns (Source: Dynamite News)",
+    "title_te": "RBI రెపో రేటును 5.50%కి పెంచడం వల్ల భారతదేశ ఆర్థిక వ్యవస్థ మరియు భవిష్యత్తు ద్రవ్యోల్బణం అంటే ఏమిటి?",
+    "title_en": "What does RBI's repo rate hike to 5.50% mean for India's economy and future inflation?",
+    "summary_te": "మూలం: ET Government",
+    "summary_en": "Source: ET Government",
+    "examQ": "[ఆర్థికం] ఖాళీని పూరించండి: RBI రెపో రేటును ______కి పెంచడం వల్ల భారతదేశ ఆర్థిక వ్యవస్థ మరియు భవిష్యత్తు ద్రవ్యోల్బణం అంటే ఏమిటి?",
+    "examA": "5.50% — RBI రెపో రేటును 5.50%కి పెంచడం వల్ల భారతదేశ ఆర్థిక వ్యవస్థ మరియు భవిష్యత్తు ద్రవ్యోల్బణం అంటే ఏమిటి? (మూలం: ET Government)",
+    "examQEn": "[Economy] Identify the exact figure in: What does RBI's repo rate hike to 5.50% mean for India's economy and future inflation?",
+    "examAEn": "5.50% — What does RBI's repo rate hike to 5.50% mean for India's economy and future inflation? (Source: ET Government)",
     "date": "2026-12-28",
     "category": "ఆర్థికం",
-    "source": "Dynamite News",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONk9udnVhZjFEX1hEWkdUbFFQQ0NnMnYxQy1RUDJyeVhFbnR4cWxOdnY1ekwydWNBTF9kMUo3UjNMSGFoOVdXcVQtc1kyTGZHOU9MNHhQMmNDSTdudXdOT292elBzOEVEa0hKcjNGUEdNcXVMMHFUSmRLSFE0Qlp0dUllbHlYUV9jSEtIcHpPbDdhN0VGcXd5c2530gGfAUFVX3lxTFBQRFY4eklNUzZYMVlMVnBSOUI4YVJjcHEzTktpRzZfRXIyZ2pZdTRiYm14d2VNeWxoZERreXVHY0ttdnFfcmFxa2dMd1JIUUN6enk2UkxBX0l2Ym5pekVlVEplemQzZmdjY1Z2UUtuMkZOM2tYVUlTM0ZiVk9iWUJKT0ZCdGxvazV5amNEaUJYbVo4eE14UE1ZaUUtQmhMUQ?oc=5"
+    "source": "ET Government",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSk9KQ3A4RFlob1VXYms2NDc1VWZIa0lXNW1TS1EwR3o3aTBVY0h4YTRtaWliSmVhNnFpQzlQNXJzTXZSYm9wSnN4Qmwzd3lub2lEMm80djI5TnFIZWFETTcyR3FQYjF2UzgzOUNMTE9ZYkYzZzgzWUJrVFJ6Q0ZWeUtmR2pIbGVDSTF0U3BoWTRQRVRwSWVTeDlsdjA3cldqWThxVTZIY3R4ZklnV25iZHF1bkI3QlQtR1owWnh4YjhmaW1uVHhSUmxkNlJWdWVaUDVTMGZtUUZkUkdpbUHSAeMBQVVfeXFMT0lpTzFNbzdEbWp0eDh6XzQtWjBMTkxiMHFweXEtYndVNk9sazdUZjI0alpMY1EtRG9mM28taGl3MzNNcHF3RG5YYWFPQUU1OS1qdV9WRDRBQnJWOHdvdzlPWEppX0FNbkVtakxTU3dHTVpBaXdBTmxFRVpjX0RKZTlBVWtpa3Jackp0cTRKMUEyaXVSdERCUFlSU0hIOFpmVEhoLWFqTXZlb3RZcFFaaGlqM296ZWRRZUtFTHVHQUoyNTUxM2RNT0dUdVFTV3UzNTR0RFdxcU1lY1dROGN4YkVBdzQ?oc=5"
   },
   {
     "title_te": "ఆహార ద్రవ్యోల్బణం ఆందోళనలను RBI బులెటిన్ ఫ్లాగ్ చేయడంతో గృహ, కార్ లోన్ EMIలు మరింత పెరగవచ్చు",
@@ -96,20 +82,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆర్థికం",
     "source": "ETV Bharat",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLWFuaGVQZ0hIY2ZQbDlZRjNJWXlveHAzckJHLUY5Z09IQmtHc3pLWUJfOElvQ2tsdXhpRURwZEplOXRQUFY3bGgwRGplVmZNMWE3bGMxdnJUYWJuVE5uNDJJYWxrSEVMTVRKaW16bWNaLUxOcEJMMXl2R3ctMUR5d2Ezbl9Pd19UYUw1ZnlUcGplNUZOdEdfMTlfWWRyeXdXbFhRRkpjX09IQVJsbWJ4di1iVnhxc2UwZ2p4ZlJDaUkzTkJzdm9vTmlUbkR5WDjSAdQBQVVfeXFMTzF0cWdqM3dhaFlQSmhkUFlQLVlsYzBKeUJ3bmM3VGFLWS0tamdLakJXSEN3ajEzWnZpc21LSkVEdy1PMzhzWHNicnRaUUQ0S2t3OGNOdzJGWU1qQVdheWhGZWxoX0ZRRzh6UUVpT0hXY2p0VW5sR3NiRkxnczlGYzFQb25wT1BZVDZWSExTUGRTN1drM1RfWlRxYkl6ZTUzM0NyMVZGTklUYldrdWJYWmFEU1R2SkVDYWxwVFEzbkE3bTVKR2hDVXpMUEtWR3A5djlaRTE?oc=5"
-  },
-  {
-    "title_te": "ISRO మార్చి 2026 నాటికి ఏడు మిషన్లను ప్లాన్ చేస్తుంది; కీలక ప్రయోగాలలో సిబ్బంది లేని గగన్‌యాన్",
-    "title_en": "ISRO plans seven missions by March 2026; uncrewed Gaganyaan among key launches",
-    "summary_te": "మూలం: Telangana Today",
-    "summary_en": "Source: Telangana Today",
-    "examQ": "[సైన్స్ & టెక్] ఖాళీని పూరించండి: ISRO మార్చి ______ నాటికి ఏడు మిషన్లను ప్లాన్ చేస్తుంది; కీలక ప్రయోగాలలో సిబ్బంది లేని గగన్‌యాన్",
-    "examA": "2026 — ISRO మార్చి 2026 నాటికి ఏడు మిషన్లను ప్లాన్ చేస్తుంది; కీలక ప్రయోగాలలో సిబ్బంది లేని గగన్‌యాన్ (మూలం: Telangana Today)",
-    "examQEn": "[Science & Tech] Identify the exact figure in: ISRO plans seven missions by March 2026; uncrewed Gaganyaan among key launches",
-    "examAEn": "2026 — ISRO plans seven missions by March 2026; uncrewed Gaganyaan among key launches (Source: Telangana Today)",
-    "date": "2026-12-28",
-    "category": "సైన్స్ & టెక్",
-    "source": "Telangana Today",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORmo5RGFMSVc5OVczblZoTi1CbmRzd0VQaVVVNU01NHBkM05nZU1yYUlXeF9PM25hLWtwTUNISEFUaDBHRGZUQVZtTXhwTXk5dmFfRjRMMkMwVEh5ejlHOTNOYmRHMHUtUXU2aVVLaGxEdFEyYlZzRm9xR2FSYm1GVWQ2TC1vVkFTUUpqLVFiMER4cmdXS2k1T1ItcDJLbUdHUnB5UDBsOA?oc=5"
   },
   {
     "title_te": "G20 సమ్మిట్ సందర్భంగా PM యొక్క వ్యాఖ్యలు: సెషన్ 1- “వృద్ధి మరియు నియంత్రణ”",
@@ -138,6 +110,48 @@ window.LOCAL_DAILY_NEWS = [
     "category": "తెలంగాణ",
     "source": "Disha daily",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZmYxaEhBNGNEX3dPWGlZNFlEeWhBRWYyQ25BenJmUVRvS2Q1dlJSOVJvNHlVT1JPRGFPOC1YWF8yUHgwdjVTcGw1aXZuZF9nUXl4QkRiMzI3SExuZUd4d0Jrc2ZWY2tYLUptZjdFSlNRNnhKRmZlTktfUVQ3TmxMaExvUjVLbUlkeUxVMGMzTVhRMXZCX2FnV0ZGeW1PVnVubXlMNjV1ZTFEeHpob1k2eldB?oc=5"
+  },
+  {
+    "title_te": "RRB గ్రూప్ D రిక్రూట్‌మెంట్ 2026: జనవరి 5 నుండి 35,600 ఖాళీలు, దరఖాస్తుల కోసం సూచిక నోటీసు",
+    "title_en": "RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, applications from January 5",
+    "summary_te": "మూలం: The Times of India",
+    "summary_en": "Source: The Times of India",
+    "examQ": "[విద్య & ఉద్యోగాలు] ఖాళీని పూరించండి: జనవరి ______ నుండి 35,600 ఖాళీలు, దరఖాస్తుల కోసం సూచిక నోటీసు",
+    "examA": "5 — జనవరి 5 నుండి 35,600 ఖాళీలు, దరఖాస్తుల కోసం సూచిక నోటీసు (మూలం: The Times of India)",
+    "examQEn": "[Education & Jobs] Identify the exact figure in: Indicative notice out for 35,600 vacancies, applications from January 5",
+    "examAEn": "5 — Indicative notice out for 35,600 vacancies, applications from January 5 (Source: The Times of India)",
+    "date": "2026-12-28",
+    "category": "విద్య & ఉద్యోగాలు",
+    "source": "The Times of India",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVjNvN0NlNkQ4akFvMEhrN1VJSUg2TXQ3STdqQURkTk1mU1dKRGx0TVNwY1BUa2FnYWxDbjNYbm5wbG1tZDFwSjB0RUJKbkdaVWU1aGFRdnFfSm9CMUx6Q3FOSkEyZGM4cGZXR0dEZGpEUXdFdmpOOURZQlRRX1hhYlhTaHRiN3REbTBYeVo5VUVBR0dWcV9LeFAxQ3JCcTA2QmNpcFFtOWRjbzhVd0hpV3F0QjlVR0pSa1BGRTJVdnJkblBOX0htaGhrYzZET1Vyd3AzZUtIR0lic0VaSTl3VzMzVWkxZnNkWGdtNjJVQUowWWVrTDJJLXZsdEFlRHRmZmZNUFhDcmYyNEHSAYsCQVVfeXFMTlYzbzdDZTZEOGpBbzBIazdVSUlINk10N0k3akFEZE5NZlNXSkRsdE1TcGNQVGthZ2FsQ24zWG5ucGxtbWQxcEowdEVCSm5HWlVlNWhhUXZxX0pvQjFMekNxTkpBMmRjOHBmV0dHRGRqRFF3RXZqTjlEWUJUUV9YYWJYU2h0Yjd0RG0wWHlaOVVFQUdHVnFfS3hQMUNyQnEwNkJjaXBRbTlkY284VXdIaVdxdEI5VUdKUmtQRkUyVXZyZG5QTl9IbWhoa2M2RE9VcndwM2VLSEdJYnNFWkk5d1czM1VpMWZzZFhnbTYyVUFKMFlla0wySS12bHRBZUR0ZmZmTVBYQ3JmMjRB?oc=5"
+  },
+  {
+    "title_te": "RBI రెపో రేటు పెంపు తర్వాత గృహ రుణాలు మరింత ఖరీదైనవి: ఏ బ్యాంకులు తక్కువ వడ్డీ రేట్లను అందిస్తాయి?",
+    "title_en": "Home loans get costlier after RBI repo rate hike: Which banks offer the lowest interest rates?",
+    "summary_te": "మూలం: Livemint",
+    "summary_en": "Source: Livemint",
+    "examQ": "[ఆర్థికం] 'RBI రెపో రేటు పెంపు తర్వాత గృహ రుణాలు మరింత ఖరీదైనవి: ఏ బ్యాంకులు' వార్తకు సంబంధించిన ముఖ్య అంశం ఏది?",
+    "examA": "RBI రెపో రేటు పెంపు తర్వాత గృహ రుణాలు మరింత ఖరీదైనవి: ఏ బ్యాంకులు తక్కువ వడ్డీ రేట్లను అందిస్తాయి? (మూలం: Livemint)",
+    "examQEn": "[Economy] What is the key exam takeaway from: Home loans get costlier after RBI repo rate hike: Which banks offer the low?",
+    "examAEn": "Home loans get costlier after RBI repo rate hike: Which banks offer the lowest interest rates? (Source: Livemint)",
+    "date": "2026-12-28",
+    "category": "ఆర్థికం",
+    "source": "Livemint",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQVFITUxNRkNzMzM1dk9WYmhBUlJTQ1AwVkJkeGxCWlB2SEJVc2o3VmJWVVpTcTFsRG1zNW0zOE5RUXFkbm1EZ1h3Y29fc05hRW01WjFzLXZ0UUlzanN6STlTWF9OM1FyR0E5Sk82bE5PWWFGQ24xZDU5bHREV0dvdTZPRGh4el9qV1oxWkh6aDExNm4tekE5bXQwLXhHR2drTGlKY20tTmg1R0JiYTl1Vlhrdk5takZCcW40QzcyRnRVeHhqNTQxM2tUYnpxbFByandLMkIteHpqN3PSAeABQVVfeXFMTWRpWmhoTWdHT2lZOVdyOUFnc3BNN3N3MFpxVzljVTQzR3dGall1eDEwYjBDNFNXV0c1RnRsVmFpSlNXQ185aDk1RF9UYnNtR3FrcHhQV0h0RWNBdHRRNFJwOVhlMjI0NzlVbzhrWGVwX0xwejZ2eGhaQ2c1cWNBQTMtUEdxdkFsU1ZfcjNPQmtLdzlYQ2dNMnJCU2tFU2sxc05fT0JzT0l0UzQ5ZVFSUExVQVJ0Tk1QcGdEbnI1VTFSWFpDQkJRYy1Yal9lUEkwbGVaT1k5ZUs1VS1BNV80WG8?oc=5"
+  },
+  {
+    "title_te": "ISRO మార్చి 2026 నాటికి ఏడు మిషన్లను ప్లాన్ చేస్తుంది; కీలక ప్రయోగాలలో సిబ్బంది లేని గగన్‌యాన్",
+    "title_en": "ISRO plans seven missions by March 2026; uncrewed Gaganyaan among key launches",
+    "summary_te": "మూలం: Telangana Today",
+    "summary_en": "Source: Telangana Today",
+    "examQ": "[సైన్స్ & టెక్] ఖాళీని పూరించండి: ISRO మార్చి ______ నాటికి ఏడు మిషన్లను ప్లాన్ చేస్తుంది; కీలక ప్రయోగాలలో సిబ్బంది లేని గగన్‌యాన్",
+    "examA": "2026 — ISRO మార్చి 2026 నాటికి ఏడు మిషన్లను ప్లాన్ చేస్తుంది; కీలక ప్రయోగాలలో సిబ్బంది లేని గగన్‌యాన్ (మూలం: Telangana Today)",
+    "examQEn": "[Science & Tech] Identify the exact figure in: ISRO plans seven missions by March 2026; uncrewed Gaganyaan among key launches",
+    "examAEn": "2026 — ISRO plans seven missions by March 2026; uncrewed Gaganyaan among key launches (Source: Telangana Today)",
+    "date": "2026-12-28",
+    "category": "సైన్స్ & టెక్",
+    "source": "Telangana Today",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORmo5RGFMSVc5OVczblZoTi1CbmRzd0VQaVVVNU01NHBkM05nZU1yYUlXeF9PM25hLWtwTUNISEFUaDBHRGZUQVZtTXhwTXk5dmFfRjRMMkMwVEh5ejlHOTNOYmRHMHUtUXU2aVVLaGxEdFEyYlZzRm9xR2FSYm1GVWQ2TC1vVkFTUUpqLVFiMER4cmdXS2k1T1ItcDJLbUdHUnB5UDBsOA?oc=5"
   },
   {
     "title_te": "2026లో భారతదేశం యొక్క రెజ్లింగ్: చారిత్రాత్మక ప్రపంచ ఛాంపియన్‌షిప్ స్వర్ణం, ఆసియా క్రీడల కీర్తి మరియు ఫెడరేషన్‌తో సుదీర్ఘ షోడౌన్",
@@ -2784,19 +2798,5 @@ window.LOCAL_DAILY_NEWS = [
     "examA": "RRB / SSC Bit: Tilak Varma targets ICC Men's Cricket World Cup 2027 berth (మూలం: PIB)",
     "examQEn": "[Sports] Which notable sports victory or title was recently achieved?",
     "examAEn": "RRB / SSC Bit: Tilak Varma targets ICC Men's Cricket World Cup 2027 berth (Source: PIB)"
-  },
-  {
-    "id": 20261228024,
-    "category": "క్రీడలు",
-    "lang": "en",
-    "date": "28 December 2026",
-    "title": "RRB / SSC Bit: IND vs NZ, Final, ICC Men's T20 World Cup 2026 - Match Info",
-    "summary": "మూలం: Cricbuzz",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMlFzMlBaQkZkckZFQ2oyYmV6dEZIVExDUEg2OHl5NDNOMWs4dWRNY0U3NFRYSFRQYjI2bjl2NlFFVEIyRk1hQUlHd1Y0cXpLdUs2LWZXU2VJU3g2RHJoZ1J4eWpBdGF6SjdIRFRGLWo3d3pLNDQ0dHBzNTA0QWd6YzhnUHJiMGlYblBqVmVNemFTOGVfVGhHZ0J5Yw?oc=5",
-    "isCustom": true,
-    "examQ": "[క్రీడలు] ఇటీవల క్రీడా రంగంలో నమోదైన ముఖ్య విజయం ఏది?",
-    "examA": "RRB / SSC Bit: IND vs NZ, Final, ICC Men's T20 World Cup 2026 - Match Info (మూలం: PIB)",
-    "examQEn": "[Sports] Which notable sports victory or title was recently achieved?",
-    "examAEn": "RRB / SSC Bit: IND vs NZ, Final, ICC Men's T20 World Cup 2026 - Match Info (Source: PIB)"
   }
 ];
