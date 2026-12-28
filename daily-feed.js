@@ -14,6 +14,48 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS19yelVFWjhENVBvRk1KRGw0VnNrdG91Z2NWRXdjbXNzZXJwNHlxdVlUb1lGcHpvWUV0T2ROUTRNNUtmY2lGc3YwQ3RyMnhZRWdmLTJ1R1BTZDU1cDlabk1pdERCN2U3alNrdGw5RVBmcy1iMEdjWHItcHl0M2d4MVpDTzRDQkNMM3JRb2ZSRE5YNVk1VDd0Uy0xcmM3VFBtS2ZmNWk0a1NIR3ZBT0ozcVFoNkxZaHBGem1LbkZCaEU0cUt4ejlwVXhwVGJ0SFQ4OTFLTFdOYTfSAd4BQVVfeXFMTi1oOXZDNnJVSFF3bzRHNFNRYWZTekpKZU5MamZZSFJDZ2dpRHFwYWhPbXRFNURFS0tXU2pPOWdMamZpQTI4TWVLYnJmQ0E3NVNSR2ZkZVFtY0JEQWNIejZ4ZV9Ba1NKdEtmbGJjMXJyOFpyVDE4ZlZNVGNOTVBsS3VuOEU5dDlKMkVnem1SNHVwdDVxbi1qbUx4MHlkd1ZyS0RROG9NTTlJQUxrNkgtY3lZWTFKOGtrUWdzS251cVRXYldDOEFiYVNhQm5ETUVMSHR0T3dlV0ItWDhIVGxR?oc=5"
   },
   {
+    "title_te": "క్వాంటమ్ ప్రూఫింగ్ ఇండియన్ ఫైనాన్స్: RBI యొక్క SETU 2029 గడువును అధిగమించగలదా?",
+    "title_en": "Quantum-proofing Indian finance: Can RBI’s SETU bridge the 2029 deadline?",
+    "summary_te": "మూలం: Livemint",
+    "summary_en": "Source: Livemint",
+    "examQ": "[ఆర్థికం] భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది?",
+    "examA": "నేషనల్ క్వాంటం మిషన్ (NQM) — సందర్భం: క్వాంటమ్ ప్రూఫింగ్ ఇండియన్ ఫైనాన్స్: RBI యొక్క SETU 2029 గడువును అధిగమించగలదా? (మూలం: Livemint)",
+    "examQEn": "[Economy] Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM) — Context: Quantum-proofing Indian finance: Can RBI’s SETU bridge the 2029 deadline? (Source: Livemint)",
+    "date": "2026-12-28",
+    "category": "ఆర్థికం",
+    "source": "Livemint",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORnh4MC04V2NCVXhzbC1pellvRTBtUk1FU0w5Nld0QUxOUjU3N2JCN1NDZS1aUUtSclFZN18yMUNnZG02bTAxQTJIbGlGcG4zeTJHWGZxMDJQVWZMZVpSa1FiZzZ1UzdHeFdqLWVBVXFwNkFxVldQS0VydmM4ZEtJcllsRGs0OVNuX3pvQUZ4QlpmZ3FTanRabFJrMzFxRlYxaVZrSzRndC1pR0p2cWkwemVUUdIBuAFBVV95cUxPeEp1MkFXTTE0S1dlbldVREl4aHBieUtZNTVlbWJ5dnNObUhPbHl6OFMxUXllVGwxRE5oVDlrU3FfeU5rTjZuaFNsWDVaWld6Zm93Vm9pNmFweGRGUkNXMWhqSGE4YWF1RFQ2QjJ0SDZyVE1zYWQzSXEwemFrVnNWSTFreFdUaUhDbzI5ZXNYTHBwQktzX1QwbHpLWl8ySG9aNXM2SThUOG82Z3hCYzJma1drUDZmUVR0?oc=5"
+  },
+  {
+    "title_te": "మోసం నివారణ: RBI 10 డిజిటల్ చెల్లింపు సర్క్యులర్‌లను ఒకే నియంత్రణ ఫ్రేమ్‌వర్క్ కిందకు తీసుకువస్తుంది; FASTag, UPI, QR కోడ్‌లు కవర్ చేయబడ్డాయి",
+    "title_en": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
+    "summary_te": "మూలం: Livemint",
+    "summary_en": "Source: Livemint",
+    "examQ": "[ఆర్థికం] భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది?",
+    "examA": "భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం కింద) — సందర్భం: మోసం నివారణ: RBI 10 డిజిటల్ చెల్లింపు సర్క్యులర్‌లను ఒకే నియంత్రణ ఫ్రేమ్‌వర్క్ కిందకు తీసుకువస్తుంది; FASTag, UPI, QR కోడ్‌లు కవర్ చేయబడ్డాయి (మూలం: Livemint)",
+    "examQEn": "[Economy] Which statutory authority oversees national highway development and tolling in India?",
+    "examAEn": "National Highways Authority of India (NHAI, established under the 1988 Act) — Context: Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered (Source: Livemint)",
+    "date": "2026-12-28",
+    "category": "ఆర్థికం",
+    "source": "Livemint",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcGdxTkxHSDZERmhwRGJyR3ZPVTFtWUdja2VsOF9EQXJISGVSbVJfWXVRckI1UU5laUYwcVFGQmNmLXJOeTZucEsycmxtS3dBRmtYaGVFODUtMzVZNjVfSnVyekFvcktTbUlZbXhhTGtLZGpvbF9qNmpsNjFRekRZOXNkR0JLNzBIOTN3Y0EtQ3ZtaU1Dd0REZmxMLXFZZGxsYVpnYzFUWjlwNXlDd0RDYjJpZmdqWGh6ZkJDdmxsd05BdU5pYXRTR0Q3MWtNYzNEYXBQLTBwZ2JvTGJlazNzeXRuUXdpR0Z1eS1UUEVwV0VSNElDTTl2dEhEZXlpNEd5NWt4SGg2X28yd214Z3ZVUtIBlgJBVV95cUxNQ0VZMHhYUmpZMnJmMGVaLWlaTUlYNzhod0tqQ1ZybTNLQVdrM3k3U2lqU0JHM2JOSzc1Q2d0bFE3U0NtSTdSbkhiNjRzQlRfZFZMRDc0V1BVTVI1bmJCWF8yMGF0emRxekVBM1hzdU1jMUtkZWotNzdXcXhiRFZOYzA2UURVODVLQk1fT1BFSmc5RUpsN1NzdDVfQ0dweHVwblZYR19SdC1IUWxmdTd6b2NVd25KT1did0dpZWh1Q2xqMHJpQmJTQ2lnUGpsbjR5cjc0dWNRY0pNVzJjV0xhWEdpdDBFdmtHRV82UVFnRHg5MmhVcGY4dlhNLU9oR0Fka0Q3ZUxxM3gxUC0xLVNoOFczeEF1QQ?oc=5"
+  },
+  {
+    "title_te": "ప్రభుత్వం ఎలా ఉంది? దాని బహుళ-లేన్ ఫ్రీ ఫ్లో సిస్టమ్‌లో టోల్ ఎగవేత సవాలును అరికట్టడం? | వివరించారు",
+    "title_en": "How is the Govt. curbing toll evasion challenge in its multi-lane free flow system? | Explained",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "[సైన్స్ & టెక్] భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది?",
+    "examA": "భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం కింద) — సందర్భం: ప్రభుత్వం ఎలా ఉంది? దాని బహుళ-లేన్ ఫ్రీ ఫ్లో సిస్టమ్‌లో టోల్ ఎగవేత సవాలును అరికట్టడం? | వివరించారు (మూలం: The Hindu)",
+    "examQEn": "[Science & Tech] Which statutory authority oversees national highway development and tolling in India?",
+    "examAEn": "National Highways Authority of India (NHAI, established under the 1988 Act) — Context: How is the Govt. curbing toll evasion challenge in its multi-lane free flow system? | Explained (Source: The Hindu)",
+    "date": "2026-12-28",
+    "category": "సైన్స్ & టెక్",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbi1wVGlFbjFRVXZldmVubWFBeUl5dU1oZTlzRm5lMWgtN2JYVFI0NlN5eWxDcXppUHlIcksxUThPVnBrSEpLaWhEM2h4cW1NMWNaNlp2czNSZm1QUUNWSFZnelFUSVVCOGxsUWhOSlhvTThoNEQyeFFQRF80NHBlQzhrOVpfRGdwaG94OEJVYU1xT2ZxemcyTHIzMmhCd1o3T0VrbGVUbnNOaF9wdEdQUUYxSGxxRkRoWlFBRXlNLUZKZHpYdER4aVB4M19kYnZYRWZUTmdNdDTSAd8BQVVfeXFMTU1kaUJvVmhPQ1dIejRyczlIR0tTdm44UDhrQW9TVG9NdTljcmVVaUJmYzVYdnV0OTVIQXlaZmZjZjU1NWpwcnZqcDFiZ0kwS0VyTVpUaUYzQzlyUDNKTXFfTDdVTk03RkhVMnpiOWEwWE1xRjdvOTkwWkxqLS15V1padzhpVDhZSngxbDZUcEpGYVllMFpSbjFtT1ViSVpueVk2TW84UkVOVnpaWGl1eTIyWC12ODBKWGVzdUpWTm91Zll6RThQeFF6WS05OEFQNGNYRWJZR0tZV2xJYzdRaw?oc=5"
+  },
+  {
     "title_te": "చెన్నైలోని కొలత్తూరులో 245 ఇళ్లను తొలగించాలన్న మద్రాసు హైకోర్టు ఆదేశాలపై సుప్రీంకోర్టు స్టే విధించింది.",
     "title_en": "Supreme Court Stays Madras High Court Order For Removal Of 245 Houses In Chennai's Kolathur",
     "summary_te": "మూలం: Live Law",
