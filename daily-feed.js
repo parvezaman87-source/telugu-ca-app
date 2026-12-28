@@ -14,20 +14,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTHRSU1VTdG92cVF2bEhGWmFlMTZGeTJEYldSSWtOSUI1dWpGejJ6aHkzQ09XM1pyU3UtOFdqWEJELTc4SURfelZFYkRlTW1Hb19COFJMQ3Z6SGcyamxkWHpWVW5leFNpNXk3QXRzUFlwRHY3VUVjUHo4b3pDbTZyMTkxUDBSZGtTSG5PQUpkcEJucENmMTMycmFKWkh2Y3FQYVhaMXBFcjlmdlRjS0c1NFZNSDVHM3c2VDJLaEFyaVdLZVFjTE9aSTlrcHpLOWh6OFRDeE9vYTgtWGk5UVVCOUVMRGI4TncyVGRDeUpR?oc=5"
   },
   {
-    "title_te": "ఒక చిన్న మిజోరాం గ్రామం నుండి హాకీ ఇండియా లీగ్ వరకు: మెరీనా లాల్‌రామ్‌ఘాకి జూనియర్ ప్రపంచ కప్ అనుభవాన్ని APL పైపర్‌లకు బలంగా మార్చడానికి ప్రయత్నిస్తుంది",
-    "title_en": "From a Small Mizoram Village to the Hockey India League: Marina Lalramnghaki Seeks to Turn Junior World Cup Experience into Strength for APL Pipers",
-    "summary_te": "మూలం: Hindusthan Samachar English",
-    "summary_en": "Source: Hindusthan Samachar English",
-    "examQ": "[క్రీడలు] Hindusthan Samachar English కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "ఒక చిన్న మిజోరాం గ్రామం నుండి హాకీ ఇండియా లీగ్ వరకు: మెరీనా లాల్‌రామ్‌ఘాకి జూనియర్ ప్రపంచ కప్ అనుభవాన్ని APL పైపర్‌లకు బలంగా మార్చడానికి ప్రయత్నిస్తుంది (మూలం: Hindusthan Samachar English)",
-    "examQEn": "[Sports] What key development was reported by Hindusthan Samachar English?",
-    "examAEn": "From a Small Mizoram Village to the Hockey India League: Marina Lalramnghaki Seeks to Turn Junior World Cup Experience into Strength for APL Pipers (Source: Hindusthan Samachar English)",
-    "date": "2026-12-28",
-    "category": "క్రీడలు",
-    "source": "Hindusthan Samachar English",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWVBvS1RfdkJDMWRnUUktcm8zdmRRSmlEVU03dVlEWERjTWRQaWt0dEIyYnptRFdmVFBlRnJ1Q0IwbEhrcFYxZWVRYjVnM05nbDRzQXZaZDNqVkJNSVhwN1FiRVdTeEJLQWljYk5ZZkJJZkJ0X0VHcndBR01uOVFfV0lVaDBqSzV1VkVSaFJhOGlpOWM?oc=5"
-  },
-  {
     "title_te": "హాకీ, రెజ్లింగ్, క్రికెట్ మరియు గోల్ఫ్‌లలో చారిత్రాత్మకమైన గోల్డ్ రష్ తర్వాత భారతదేశపు ఆసియా క్రీడల హీరోలను ప్రధాని మోదీ ప్రశంసించారు.",
     "title_en": "PM Modi hails India’s Asian Games heroes after historic Gold rush in hockey, wrestling, cricket and golf",
     "summary_te": "మూలం: DD News",
@@ -70,20 +56,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLWFuaGVQZ0hIY2ZQbDlZRjNJWXlveHAzckJHLUY5Z09IQmtHc3pLWUJfOElvQ2tsdXhpRURwZEplOXRQUFY3bGgwRGplVmZNMWE3bGMxdnJUYWJuVE5uNDJJYWxrSEVMTVRKaW16bWNaLUxOcEJMMXl2R3ctMUR5d2Ezbl9Pd19UYUw1ZnlUcGplNUZOdEdfMTlfWWRyeXdXbFhRRkpjX09IQVJsbWJ4di1iVnhxc2UwZ2p4ZlJDaUkzTkJzdm9vTmlUbkR5WDjSAdQBQVVfeXFMTzF0cWdqM3dhaFlQSmhkUFlQLVlsYzBKeUJ3bmM3VGFLWS0tamdLakJXSEN3ajEzWnZpc21LSkVEdy1PMzhzWHNicnRaUUQ0S2t3OGNOdzJGWU1qQVdheWhGZWxoX0ZRRzh6UUVpT0hXY2p0VW5sR3NiRkxnczlGYzFQb25wT1BZVDZWSExTUGRTN1drM1RfWlRxYkl6ZTUzM0NyMVZGTklUYldrdWJYWmFEU1R2SkVDYWxwVFEzbkE3bTVKR2hDVXpMUEtWR3A5djlaRTE?oc=5"
   },
   {
-    "title_te": "RBI రెపో రేటును 50 bps నుండి 6%కి పెంచింది: మీ రుణాలు, EMIలు మరియు పొదుపుల కోసం దీని అర్థం ఏమిటి | వివరించారు",
-    "title_en": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "[ఆర్థికం] ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది?",
-    "examA": "బ్యాంకుల రుణ వ్యయం పెరిగి గృహ, వాహన రుణాల వడ్డీ రేట్లు మరియు EMIలు పెరుగుతాయి — సందర్భం: RBI రెపో రేటును 50 bps నుండి 6%కి పెంచింది: మీ రుణాలు, EMIలు మరియు పొదుపుల కోసం దీని అర్థం ఏమిటి | వివరించారు (మూలం: The Hindu)",
-    "examQEn": "[Economy] How does an RBI repo rate hike to curb inflation affect commercial bank lending rates?",
-    "examAEn": "Borrowing costs rise for banks, pushing up loan interest rates and EMIs — Context: RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained (Source: The Hindu)",
-    "date": "2026-12-28",
-    "category": "ఆర్థికం",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOVRBQTBFd2VVZzJ3NjZBTEtQb0dXb01aRWhnVkt1bkpod3hxQmktamxCNl9qam82TUItRDBKcjVnMWJwRDlDVEk0cTBiZlZ2cWREWTZoMWhNSU82ZUx3ZjF4cTJnd2V0Sm1BUGdDaW9pSDF4VmxuTkNrQ280UzZNU1A0Y25abFUzSEFlOGRJUzg1RV9rRm5ZczJSTlVneldiTlg5ZEpLd1VpTDRTeGZyUUJVSGlIckVGMUd5RUxUbkI5blRFVTRpdkFWSDlwTjhLZmw2dzNfNW0wNkhsaFYyamZBblh3aHPSAe4BQVVfeXFMUGg0cDNWalgwQkdGYzRaNkpsRENhTlc3NElpN2d0RkZwUkhUeWdzVE1hVnQyakM4MEE2TDRFOWxaWTFVWUxoOEVhOWFoYno0OFcwWnFiNTMyZVRtWGVfb1BWSy1yNzdTaGltU1IxNW1GNmJkblljRTZWeUNoY2VjTDlPLVJHSWFRdlJaUm5JeVJrbEx6OTRxaXdQMHRiTG5DMmJIdF84QVVfSVlab1dlOEFzRURLWmY5RlVyaGNDc1pwSEYtSk1FcEhZZzRLa25ldDc5c3FfXzBwMllzRng2ZXVuMFNCem1Qdi1wUmwwZw?oc=5"
-  },
-  {
     "title_te": "మియామిలో జరిగే 21వ G20 సమ్మిట్‌కు హాజరుకానున్న ప్రధాని మోదీ; వృద్ధి, శక్తి మరియు ఆవిష్కరణలపై భారతదేశ ప్రాధాన్యతలను హైలైట్ చేయండి",
     "title_en": "PM Modi to attend 21st G20 Summit in Miami; highlight India’s priorities on growth, energy and innovation",
     "summary_te": "మూలం: News On AIR",
@@ -124,6 +96,48 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆంధ్రప్రదేశ్",
     "source": "Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWElyVXpObHlmTTctRnEzdG5mM3czei0wQnJwVG9KSlFyZVl5ZWdzNmFseTFaWkQ1RnQ5bThuNE9DM1Q5aXYwSTVKZTNoVG80UnpCT0RiMmlDcXdwQTlXOVJ0NXdqb2FsUkNEU0R3Y1pPYUZCNVJQeGRDUGJ6TkFmRGdyekdSRGlYY29ZRzhyNWdYNVBDWDd2UkthWGc4T19yMTFMX0Q5RW5vY2xqb0ZLdDdYVktmbmk0RkZsRUtpOEFxck5aUlRQS2d4azA?oc=5"
+  },
+  {
+    "title_te": "తెలంగాణ వివాహ కానుక పథకం కింద రూ.10,000.. అర్హతలు, దరఖాస్తు విధానం ఇలా..",
+    "title_en": "Rs.10,000 under the Telangana wedding gift scheme.",
+    "summary_te": "మూలం: NewsMeter Telugu",
+    "summary_en": "Source: NewsMeter Telugu",
+    "examQ": "[తెలంగాణ] NewsMeter Telugu కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "తెలంగాణ వివాహ కానుక పథకం కింద రూ.10,000.. అర్హతలు, దరఖాస్తు విధానం ఇలా.. (మూలం: NewsMeter Telugu)",
+    "examQEn": "[Telangana] What key development was reported by NewsMeter Telugu?",
+    "examAEn": "Rs.10,000 under the Telangana wedding gift scheme. (Source: NewsMeter Telugu)",
+    "date": "2026-12-28",
+    "category": "తెలంగాణ",
+    "source": "NewsMeter Telugu",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeC1faklEaVVCM1liTF9lVVVZU2hRYzBWZTItQjBtd0xZb1VEalBNTmQ3eC1MMDd2RVpkTXYtUmJCYWtkQ3hzZDh4eU9jWWVDQXZzNUhjNWJoREtremNxa0FUS3RfN3JOWG50c08wSXktSkloZ1V5OXFEcTZxTkYwT0t5VVhMdmIzbHU1YTV6T2RVcll3WDZGMldmUzJ3Rmt1VXFlcXlYblVaR0JLcHhXekdRMTl2WmhOeWN0bUF6V3daZ05vR0lzQzhiZ2p4clBuSzlURWhrRkZpQQ?oc=5"
+  },
+  {
+    "title_te": "ఒక చిన్న మిజోరాం గ్రామం నుండి హాకీ ఇండియా లీగ్ వరకు: మెరీనా లాల్‌రామ్‌ఘాకి జూనియర్ ప్రపంచ కప్ అనుభవాన్ని APL పైపర్‌లకు బలంగా మార్చడానికి ప్రయత్నిస్తుంది",
+    "title_en": "From a Small Mizoram Village to the Hockey India League: Marina Lalramnghaki Seeks to Turn Junior World Cup Experience into Strength for APL Pipers",
+    "summary_te": "మూలం: Hindusthan Samachar English",
+    "summary_en": "Source: Hindusthan Samachar English",
+    "examQ": "[క్రీడలు] Hindusthan Samachar English కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "ఒక చిన్న మిజోరాం గ్రామం నుండి హాకీ ఇండియా లీగ్ వరకు: మెరీనా లాల్‌రామ్‌ఘాకి జూనియర్ ప్రపంచ కప్ అనుభవాన్ని APL పైపర్‌లకు బలంగా మార్చడానికి ప్రయత్నిస్తుంది (మూలం: Hindusthan Samachar English)",
+    "examQEn": "[Sports] What key development was reported by Hindusthan Samachar English?",
+    "examAEn": "From a Small Mizoram Village to the Hockey India League: Marina Lalramnghaki Seeks to Turn Junior World Cup Experience into Strength for APL Pipers (Source: Hindusthan Samachar English)",
+    "date": "2026-12-28",
+    "category": "క్రీడలు",
+    "source": "Hindusthan Samachar English",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWVBvS1RfdkJDMWRnUUktcm8zdmRRSmlEVU03dVlEWERjTWRQaWt0dEIyYnptRFdmVFBlRnJ1Q0IwbEhrcFYxZWVRYjVnM05nbDRzQXZaZDNqVkJNSVhwN1FiRVdTeEJLQWljYk5ZZkJJZkJ0X0VHcndBR01uOVFfV0lVaDBqSzV1VkVSaFJhOGlpOWM?oc=5"
+  },
+  {
+    "title_te": "RBI రెపో రేటును 50 bps నుండి 6%కి పెంచింది: మీ రుణాలు, EMIలు మరియు పొదుపుల కోసం దీని అర్థం ఏమిటి | వివరించారు",
+    "title_en": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "[ఆర్థికం] ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది?",
+    "examA": "బ్యాంకుల రుణ వ్యయం పెరిగి గృహ, వాహన రుణాల వడ్డీ రేట్లు మరియు EMIలు పెరుగుతాయి — సందర్భం: RBI రెపో రేటును 50 bps నుండి 6%కి పెంచింది: మీ రుణాలు, EMIలు మరియు పొదుపుల కోసం దీని అర్థం ఏమిటి | వివరించారు (మూలం: The Hindu)",
+    "examQEn": "[Economy] How does an RBI repo rate hike to curb inflation affect commercial bank lending rates?",
+    "examAEn": "Borrowing costs rise for banks, pushing up loan interest rates and EMIs — Context: RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained (Source: The Hindu)",
+    "date": "2026-12-28",
+    "category": "ఆర్థికం",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOVRBQTBFd2VVZzJ3NjZBTEtQb0dXb01aRWhnVkt1bkpod3hxQmktamxCNl9qam82TUItRDBKcjVnMWJwRDlDVEk0cTBiZlZ2cWREWTZoMWhNSU82ZUx3ZjF4cTJnd2V0Sm1BUGdDaW9pSDF4VmxuTkNrQ280UzZNU1A0Y25abFUzSEFlOGRJUzg1RV9rRm5ZczJSTlVneldiTlg5ZEpLd1VpTDRTeGZyUUJVSGlIckVGMUd5RUxUbkI5blRFVTRpdkFWSDlwTjhLZmw2dzNfNW0wNkhsaFYyamZBblh3aHPSAe4BQVVfeXFMUGg0cDNWalgwQkdGYzRaNkpsRENhTlc3NElpN2d0RkZwUkhUeWdzVE1hVnQyakM4MEE2TDRFOWxaWTFVWUxoOEVhOWFoYno0OFcwWnFiNTMyZVRtWGVfb1BWSy1yNzdTaGltU1IxNW1GNmJkblljRTZWeUNoY2VjTDlPLVJHSWFRdlJaUm5JeVJrbEx6OTRxaXdQMHRiTG5DMmJIdF84QVVfSVlab1dlOEFzRURLWmY5RlVyaGNDc1pwSEYtSk1FcEhZZzRLa25ldDc5c3FfXzBwMllzRng2ZXVuMFNCem1Qdi1wUmwwZw?oc=5"
   },
   {
     "title_te": "ఏపీలో నంది అవార్డుల ప్రదానోత్సవం",
@@ -2784,19 +2798,5 @@ window.LOCAL_DAILY_NEWS = [
     "examA": "UPSC / SSC Bit: India's climate finance taxonomy could reshape how budget money flows (మూలం: PIB)",
     "examQEn": "[Economy] What key development was reported by PIB?",
     "examAEn": "UPSC / SSC Bit: India's climate finance taxonomy could reshape how budget money flows (Source: PIB)"
-  },
-  {
-    "id": 20261228043,
-    "category": "ఆర్థికం",
-    "lang": "en",
-    "date": "28 December 2026",
-    "title": "UPSC / SSC Bit: Tax reforms gather pace as investors look to Budget 2027 for LTCG and STT relief",
-    "summary": "మూలం: Rediff.com",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUy1rYU1NSGZiVFBIbDd6NUkwQlA1bnI4amY1bWtoVEZKRTh4bHJQNmVDUVVtQmx2SjNyeExSb251WjVfbVRHZ09aYm1oYW9WZmQ0UXlfVlYwbV94TlpKRWhSQzFFTG5PSjVmeVIzRnVpS005MVl1V1N3ZUZuZzNTZ3JTR25LTk9FN3I2bllEZFA4X1RRclpYQ1B3bnBSeDhUdFdMS042azRYd0UwNWU4Slp6UU01YnpLUzFqTW15eG5IR1VUd2FXTTFn0gHMAUFVX3lxTFA2ZENGTDBaRGFtRUhPRWFTcG9SdUllM3RWTjZpLXZKMHhJajJnN1JhakFCXzN5Z0hpQ011YkdWOHRzYk9IM1ZRX1VxaFpjaFUzZWVlQWhrbjY5TWtON1Q2VFoxdmVsUW14MGZKVzBUZ19BR1I5Sjl0cUJUZUZ2VTBxTWU4Q3ZJVXFYQ1NEbG5OWjZTSEJXalFhQjFSSFJHMml0YTcxUm5YWHdMSUtlVnpzcEhIOVJfVlN2RTNseVpjZXBuSmo3ZTlFZ0pqUA?oc=5",
-    "isCustom": true,
-    "examQ": "[ఆర్థికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "UPSC / SSC Bit: Tax reforms gather pace as investors look to Budget 2027 for LTCG and STT relief (మూలం: PIB)",
-    "examQEn": "[Economy] What key development was reported by PIB?",
-    "examAEn": "UPSC / SSC Bit: Tax reforms gather pace as investors look to Budget 2027 for LTCG and STT relief (Source: PIB)"
   }
 ];
