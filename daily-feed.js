@@ -84,20 +84,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUlXOVpjdlROT09tT3NwbVI4SlJ5YXhyN3FTeHppWUsxVk9CZHVBU2VickRlS0V5UDctcFhDRnlSaHZ0MEw2TjFkZ2pWZmhfQXJZaHhkWDgzMk53ZEYxZlM2ZFQySThIVzQxWkRnR0hOMGJtVUN6MnJVSExXZmR0SUhRd1NUaEpWT2tZdVVKMWt1R0d3RXIyS3pCYXUyQndwdXdfT09Xd2lGLXc?oc=5"
   },
   {
-    "title_te": "బ్లాక్‌చెయిన్ టెక్నాలజీ ద్వారా ఎరువుల సబ్సిడీ పంపిణీని అమలు చేయడానికి GNFC లిమిటెడ్‌తో NITI ఆయోగ్ భాగస్వాములు",
-    "title_en": "NITI Aayog partners with GNFC Ltd to implement Fertilizer Subsidy Disbursement through Blockchain Technology",
-    "summary_te": "మూలం: Press Information Bureau",
-    "summary_en": "Source: Press Information Bureau",
-    "examQ": "[జాతీయం] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: బ్లాక్‌చెయిన్ టెక్నాలజీ ద్వారా ఎరువుల సబ్సిడీ పంపిణీని అమలు చేయడానికి GNFC లిమిటెడ్‌తో NITI ఆయోగ్ భాగస్వాములు?",
-    "examA": "బ్లాక్‌చెయిన్ టెక్నాలజీ ద్వారా ఎరువుల సబ్సిడీ పంపిణీని అమలు చేయడానికి GNFC లిమిటెడ్‌తో NITI ఆయోగ్ భాగస్వాములు (మూలం: Press Information Bureau)",
-    "examQEn": "[జాతీయం] Exam Bit — Identify the official fact: NITI Aayog partners with GNFC Ltd to implement Fertilizer Subsidy Disbursement through Blockchain Technology?",
-    "examAEn": "NITI Aayog partners with GNFC Ltd to implement Fertilizer Subsidy Disbursement through Blockchain Technology (Source: Press Information Bureau)",
-    "date": "2026-12-28",
-    "category": "జాతీయం",
-    "source": "Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ndWFiTXdpTzNTY3o4bVozOS1nRkpvVllqaVhqSVM0bng1M2VSci0yVjZpaXROY19icmdoYVhvVWxKbEpPUC1hcXNNTElkamtTMFdUUDBkWjBFRVIwRkt4elZDaFVYN000Rmc?oc=5"
-  },
-  {
     "title_te": "ఎఫ్‌డీసీ తీసిన షార్ట్‌ ఫిలింకు అవార్డు",
     "title_en": "Award for short film made by FDC",
     "summary_te": "మూలం: Andhrajyothy",
@@ -124,6 +110,20 @@ window.LOCAL_DAILY_NEWS = [
     "category": "తెలంగాణ",
     "source": "Disha daily",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZmYxaEhBNGNEX3dPWGlZNFlEeWhBRWYyQ25BenJmUVRvS2Q1dlJSOVJvNHlVT1JPRGFPOC1YWF8yUHgwdjVTcGw1aXZuZF9nUXl4QkRiMzI3SExuZUd4d0Jrc2ZWY2tYLUptZjdFSlNRNnhKRmZlTktfUVQ3TmxMaExvUjVLbUlkeUxVMGMzTVhRMXZCX2FnV0ZGeW1PVnVubXlMNjV1ZTFEeHpob1k2eldB?oc=5"
+  },
+  {
+    "title_te": "బ్లాక్‌చెయిన్ టెక్నాలజీ ద్వారా ఎరువుల సబ్సిడీ పంపిణీని అమలు చేయడానికి GNFC లిమిటెడ్‌తో NITI ఆయోగ్ భాగస్వాములు",
+    "title_en": "NITI Aayog partners with GNFC Ltd to implement Fertilizer Subsidy Disbursement through Blockchain Technology",
+    "summary_te": "మూలం: Press Information Bureau",
+    "summary_en": "Source: Press Information Bureau",
+    "examQ": "[జాతీయం] పరీక్షా బిట్ — ఏ అంశానికి సంబంధించినది: బ్లాక్‌చెయిన్ టెక్నాలజీ ద్వారా ఎరువుల సబ్సిడీ పంపిణీని అమలు చేయడానికి GNFC లిమిటెడ్‌తో NITI ఆయోగ్ భాగస్వాములు?",
+    "examA": "బ్లాక్‌చెయిన్ టెక్నాలజీ ద్వారా ఎరువుల సబ్సిడీ పంపిణీని అమలు చేయడానికి GNFC లిమిటెడ్‌తో NITI ఆయోగ్ భాగస్వాములు (మూలం: Press Information Bureau)",
+    "examQEn": "[జాతీయం] Exam Bit — Identify the official fact: NITI Aayog partners with GNFC Ltd to implement Fertilizer Subsidy Disbursement through Blockchain Technology?",
+    "examAEn": "NITI Aayog partners with GNFC Ltd to implement Fertilizer Subsidy Disbursement through Blockchain Technology (Source: Press Information Bureau)",
+    "date": "2026-12-28",
+    "category": "జాతీయం",
+    "source": "Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ndWFiTXdpTzNTY3o4bVozOS1nRkpvVllqaVhqSVM0bng1M2VSci0yVjZpaXROY19icmdoYVhvVWxKbEpPUC1hcXNNTElkamtTMFdUUDBkWjBFRVIwRkt4elZDaFVYN000Rmc?oc=5"
   },
   {
     "title_te": "షెడ్డు వేస్తే రూ.500 కోట్లు ఇచ్చేస్తారా? ఎస్బీఐపై హైకోర్టు తీవ్ర ఆగ్రహం",
