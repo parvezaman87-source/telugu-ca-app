@@ -126,6 +126,20 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbi1wVGlFbjFRVXZldmVubWFBeUl5dU1oZTlzRm5lMWgtN2JYVFI0NlN5eWxDcXppUHlIcksxUThPVnBrSEpLaWhEM2h4cW1NMWNaNlp2czNSZm1QUUNWSFZnelFUSVVCOGxsUWhOSlhvTThoNEQyeFFQRF80NHBlQzhrOVpfRGdwaG94OEJVYU1xT2ZxemcyTHIzMmhCd1o3T0VrbGVUbnNOaF9wdEdQUUYxSGxxRkRoWlFBRXlNLUZKZHpYdER4aVB4M19kYnZYRWZUTmdNdDTSAd8BQVVfeXFMTU1kaUJvVmhPQ1dIejRyczlIR0tTdm44UDhrQW9TVG9NdTljcmVVaUJmYzVYdnV0OTVIQXlaZmZjZjU1NWpwcnZqcDFiZ0kwS0VyTVpUaUYzQzlyUDNKTXFfTDdVTk03RkhVMnpiOWEwWE1xRjdvOTkwWkxqLS15V1padzhpVDhZSngxbDZUcEpGYVllMFpSbjFtT1ViSVpueVk2TW84UkVOVnpaWGl1eTIyWC12ODBKWGVzdUpWTm91Zll6RThQeFF6WS05OEFQNGNYRWJZR0tZV2xJYzdRaw?oc=5"
   },
   {
+    "title_te": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత",
+    "title_en": "What is the tenure or upper age limit of a State Public Service Commission member",
+    "summary_te": "మూలం: Business Standard",
+    "summary_en": "Source: Business Standard",
+    "examQ": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
+    "examA": "6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది) (మూలం: Business Standard)",
+    "examQEn": "What is the tenure or upper age limit of a State Public Service Commission member?",
+    "examAEn": "6 years or 62 years of age (whichever is earlier) (Source: Business Standard)",
+    "date": "2026-12-28",
+    "category": "అంతర్జాతీయం",
+    "source": "Business Standard",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTkRydnVuSHlWZEdoa2FVX0hjamNfSnhwcnFmUDljaWd6MWlEbWc0NkM4SG1iNEpFaHJNWlhTRzFZNlhGbllHX1FSenh6cU1WU2lKeFlQMmZQU21JUUdMR0RYX2sxUzZRXzUzbFp1NWdSTHNfY01lQVVQcW1sMk51NkY2blVVdGx5bWxoTVlZbFJLZDJfSnpHQXdRRHhDaEFZblY3UC11XzIwSlMzTll0ZDFWdnp0Vlc1MXdJcHlPWC1KN18xQURjekR5aDAwUE1WYl9YcTl30gHbAUFVX3lxTE9uTHFnYXR3NVgybklHZzRNb3ZpMkVlVU11V0ZkS0RVdDVSSVlHaHJrSHZvd0pGQ3h6SUFqM084TjU5SXZLSU11T3ZiV2xqNy1UdjJwbnBPM2FmWEJkTG91R1BYWm1XN1ZHaWxqbHprMnVGSGhXOTVnS3dmSV9IVDBic18wVTktS0hIYjFlZHJqLVBPU3VmZnBzNmhOdHZEWXl0dTBDZENBUjJBd0ZWb2JtQnJmeV9fYjNud2o4NjQteHN1OGhvRXNYbXBjRkVzZllfaDhFVlJEZWxhcw?oc=5"
+  },
+  {
     "title_te": "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు",
     "title_en": "Who serves as the ex-officio Chairperson of NITI Aayog",
     "summary_te": "మూలం: Business Standard",
