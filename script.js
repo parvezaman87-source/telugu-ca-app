@@ -1087,3 +1087,35 @@ switchTab("news");
 loadDailyFeed();
 
    
+
+
+(function () {
+  function normCatStrict(v) {
+    return String(v || "")
+      .replace(/[\u200b-\u200d\ufeff]/g, "")
+      .replace(/\u0c05\u0c02\u0c24\u0c30\u0c4d\u0c25\u0c3e\u0c24\u0c40\u0c2f\u0c02/g, "\u0c05\u0c02\u0c24\u0c30\u0c4d\u0c1c\u0c3e\u0c24\u0c40\u0c2f\u0c02")
+      .trim();
+  }
+  function enforceVisibleCategory() {
+    var box = document.getElementById("news-list");
+    if (!box) return;
+    var cur = normCatStrict(typeof activeCategory !== "undefined" ? activeCategory : "");
+    var isAll = !cur || cur === "\u0c05\u0c28\u0c4d\u0c28\u0c40" || cur.toLowerCase() === "all";
+    var cards = box.querySelectorAll(".card");
+    cards.forEach(function (card) {
+      if (isAll) {
+        card.style.display = "";
+        return;
+      }
+      var badge = card.querySelector(".badge");
+      var badgeTxt = normCatStrict(badge ? badge.textContent : "");
+      card.style.display = (badgeTxt === cur) ? "" : "none";
+    });
+  }
+  document.addEventListener("click", function () {
+    setTimeout(enforceVisibleCategory, 20);
+  });
+  window.addEventListener("load", function () {
+    setTimeout(enforceVisibleCategory, 80);
+  });
+})();
