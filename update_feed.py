@@ -11,6 +11,7 @@ FEED_FILE = Path(r"C:\Users\Aman\OneDrive\Desktop\telugu-ca-app\daily-feed.js")
 TE_RE = re.compile(r"[\u0C00-\u0C7F]")
 
 STRICT_BLOCK = [
+    "దరఖాస్తు విధానం", "విధానం ఇలా", "ఇలా చేయండి", "తెలుసుకోండి", "అర్హతలు,", "how to apply", "apply online", "step by step", "check eligibility", "direct link", "download admit card",
     "ఎదురుదెబ్బ", "హాజరు కావాలి", "హాజరు", "హెల్త్‌కేర్", "హెల్త్ కేర్", "ఆస్పత్రి", "ఆసుపత్రి", "కంపెనీ", "నోటీసులు", "పిటిషన్", "వ్యాజ్యం", "కోర్టు ధిక్కరణ", "ధిక్కరణ", "setback", "summoned", "personal appearance", "contempt", "private", "hospital", "healthcare", "petitioner", "plea", "hc directs", "hc slams", "hc pulls up", "hc issues notice",
     "short film", "షార్ట్ ఫిలిం", "ఫిలిం",
     "husband", "fiance", "fiancé", "wedding", "భర్త", "పెళ్లి",
