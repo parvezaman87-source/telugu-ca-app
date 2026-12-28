@@ -4,10 +4,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Summary of Constitution Bench Judgments in 2025 by the Supreme Court of India",
     "summary_te": "మూలం: SCC Online",
     "summary_en": "Source: SCC Online",
-    "examQ": "[రాజ్యాంగం & పాలన] ఖాళీని పూరించండి: భారత సుప్రీంకోర్టు ద్వారా ______లో రాజ్యాంగ బెంచ్ తీర్పుల సారాంశం",
-    "examA": "2025 — భారత సుప్రీంకోర్టు ద్వారా 2025లో రాజ్యాంగ బెంచ్ తీర్పుల సారాంశం (మూలం: SCC Online)",
-    "examQEn": "[Polity & Governance] Identify the exact term/figure in: Summary of Constitution Bench Judgments in 2025 by the Supreme Court of India",
-    "examAEn": "2025 — Summary of Constitution Bench Judgments in 2025 by the Supreme Court of India (Source: SCC Online)",
+    "examQ": "[రాజ్యాంగం & పాలన] రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి?",
+    "examA": "కనీసం 5 మంది న్యాయమూర్తులు (ఆర్టికల్ 145(3)) — సందర్భం: భారత సుప్రీంకోర్టు ద్వారా 2025లో రాజ్యాంగ బెంచ్ తీర్పుల సారాంశం (మూలం: SCC Online)",
+    "examQEn": "[Polity & Governance] What is the minimum number of judges required on a Supreme Court Constitution Bench?",
+    "examAEn": "At least 5 judges (under Article 145(3) of the Constitution) — Context: Summary of Constitution Bench Judgments in 2025 by the Supreme Court of India (Source: SCC Online)",
     "date": "2026-12-28",
     "category": "రాజ్యాంగం & పాలన",
     "source": "SCC Online",
@@ -18,10 +18,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Supreme Court Collegium and the Cost of Short Tenures",
     "summary_te": "మూలం: Frontline Magazine",
     "summary_en": "Source: Frontline Magazine",
-    "examQ": "[రాజ్యాంగం & పాలన] 'సుప్రీం కోర్ట్ కొలీజియం మరియు చిన్న పదవీకాల ఖర్చు' వార్తలోని ప్రధాన నిర్ణయం ఏది?",
-    "examA": "సుప్రీం కోర్ట్ కొలీజియం మరియు చిన్న పదవీకాల ఖర్చు (మూలం: Frontline Magazine)",
-    "examQEn": "[Polity & Governance] What is the key exam point in: Supreme Court Collegium and the Cost of Short Tenures?",
-    "examAEn": "Supreme Court Collegium and the Cost of Short Tenures (Source: Frontline Magazine)",
+    "examQ": "[రాజ్యాంగం & పాలన] సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు?",
+    "examA": "భారత ప్రధాన న్యాయమూర్తి (CJI) మరియు నలుగురు సీనియర్ సుప్రీంకోర్టు న్యాయమూర్తులు — సందర్భం: సుప్రీం కోర్ట్ కొలీజియం మరియు చిన్న పదవీకాల ఖర్చు (మూలం: Frontline Magazine)",
+    "examQEn": "[Polity & Governance] Who comprises the Supreme Court Collegium that recommends judicial appointments?",
+    "examAEn": "The Chief Justice of India (CJI) and the four senior-most Supreme Court judges — Context: Supreme Court Collegium and the Cost of Short Tenures (Source: Frontline Magazine)",
     "date": "2026-12-28",
     "category": "రాజ్యాంగం & పాలన",
     "source": "Frontline Magazine",
@@ -32,10 +32,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Supreme Court Constitution Bench Roundup 2026",
     "summary_te": "మూలం: Live Law",
     "summary_en": "Source: Live Law",
-    "examQ": "[రాజ్యాంగం & పాలన] ఖాళీని పూరించండి: సుప్రీంకోర్టు రాజ్యాంగ బెంచ్ రౌండప్ ______",
-    "examA": "2026 — సుప్రీంకోర్టు రాజ్యాంగ బెంచ్ రౌండప్ 2026 (మూలం: Live Law)",
-    "examQEn": "[Polity & Governance] Identify the exact term/figure in: Supreme Court Constitution Bench Roundup 2026",
-    "examAEn": "2026 — Supreme Court Constitution Bench Roundup 2026 (Source: Live Law)",
+    "examQ": "[రాజ్యాంగం & పాలన] రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి?",
+    "examA": "కనీసం 5 మంది న్యాయమూర్తులు (ఆర్టికల్ 145(3)) — సందర్భం: సుప్రీంకోర్టు రాజ్యాంగ బెంచ్ రౌండప్ 2026 (మూలం: Live Law)",
+    "examQEn": "[Polity & Governance] What is the minimum number of judges required on a Supreme Court Constitution Bench?",
+    "examAEn": "At least 5 judges (under Article 145(3) of the Constitution) — Context: Supreme Court Constitution Bench Roundup 2026 (Source: Live Law)",
     "date": "2026-12-28",
     "category": "రాజ్యాంగం & పాలన",
     "source": "Live Law",
@@ -46,10 +46,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "SCO Review 2026: Constitution Bench Decisions",
     "summary_te": "మూలం: Supreme Court Observer",
     "summary_en": "Source: Supreme Court Observer",
-    "examQ": "[రాజ్యాంగం & పాలన] ఖాళీని పూరించండి: ______ సమీక్ష 2026: రాజ్యాంగ బెంచ్ నిర్ణయాలు",
-    "examA": "SCO — SCO సమీక్ష 2026: రాజ్యాంగ బెంచ్ నిర్ణయాలు (మూలం: Supreme Court Observer)",
-    "examQEn": "[Polity & Governance] Identify the exact term/figure in: SCO Review 2026: Constitution Bench Decisions",
-    "examAEn": "SCO — SCO Review 2026: Constitution Bench Decisions (Source: Supreme Court Observer)",
+    "examQ": "[రాజ్యాంగం & పాలన] రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి?",
+    "examA": "కనీసం 5 మంది న్యాయమూర్తులు (ఆర్టికల్ 145(3)) — సందర్భం: SCO సమీక్ష 2026: రాజ్యాంగ బెంచ్ నిర్ణయాలు (మూలం: Supreme Court Observer)",
+    "examQEn": "[Polity & Governance] What is the minimum number of judges required on a Supreme Court Constitution Bench?",
+    "examAEn": "At least 5 judges (under Article 145(3) of the Constitution) — Context: SCO Review 2026: Constitution Bench Decisions (Source: Supreme Court Observer)",
     "date": "2026-12-28",
     "category": "రాజ్యాంగం & పాలన",
     "source": "Supreme Court Observer",
@@ -60,10 +60,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link",
     "summary_te": "మూలం: Adda247",
     "summary_en": "Source: Adda247",
-    "examQ": "[విద్య & ఉద్యోగాలు] ఖాళీని పూరించండి: ______ అసిస్టెంట్ ఆన్‌లైన్‌లో దరఖాస్తు చేసుకోండి 2026 ఇప్పుడు ప్రారంభమవుతుంది, అధికారిక నోటిఫికేషన్ PDFని తనిఖీ చేయండి మరియు లింక్‌ను వర్తించండి",
-    "examA": "UIIC — UIIC అసిస్టెంట్ ఆన్‌లైన్‌లో దరఖాస్తు చేసుకోండి 2026 ఇప్పుడు ప్రారంభమవుతుంది, అధికారిక నోటిఫికేషన్ PDFని తనిఖీ చేయండి మరియు లింక్‌ను వర్తించండి (మూలం: Adda247)",
-    "examQEn": "[Education & Jobs] Identify the exact term/figure in: UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link",
-    "examAEn": "UIIC — UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link (Source: Adda247)",
+    "examQ": "[విద్య & ఉద్యోగాలు] Adda247 కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UIIC అసిస్టెంట్ ఆన్‌లైన్‌లో దరఖాస్తు చేసుకోండి 2026 ఇప్పుడు ప్రారంభమవుతుంది, అధికారిక నోటిఫికేషన్ PDFని తనిఖీ చేయండి మరియు లింక్‌ను వర్తించండి (మూలం: Adda247)",
+    "examQEn": "[Education & Jobs] What key development was reported by Adda247?",
+    "examAEn": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link (Source: Adda247)",
     "date": "2026-12-28",
     "category": "విద్య & ఉద్యోగాలు",
     "source": "Adda247",
@@ -74,10 +74,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Indian Navy SSC Officer Recruitment 2026: Notification Out for 270 Vacancies, Apply Online from January 1",
     "summary_te": "మూలం: Jagran Josh",
     "summary_en": "Source: Jagran Josh",
-    "examQ": "[విద్య & ఉద్యోగాలు] ఖాళీని పూరించండి: ఇండియన్ నేవీ ______ ఆఫీసర్ రిక్రూట్‌మెంట్ 2026: 270 ఖాళీల కోసం నోటిఫికేషన్ విడుదల, జనవరి 1 నుండి ఆన్‌లైన్‌లో దరఖాస్తు చేసుకోండి",
-    "examA": "SSC — ఇండియన్ నేవీ SSC ఆఫీసర్ రిక్రూట్‌మెంట్ 2026: 270 ఖాళీల కోసం నోటిఫికేషన్ విడుదల, జనవరి 1 నుండి ఆన్‌లైన్‌లో దరఖాస్తు చేసుకోండి (మూలం: Jagran Josh)",
-    "examQEn": "[Education & Jobs] Identify the exact term/figure in: Indian Navy SSC Officer Recruitment 2026: Notification Out for 270 Vacancies, Apply Online from January 1",
-    "examAEn": "SSC — Indian Navy SSC Officer Recruitment 2026: Notification Out for 270 Vacancies, Apply Online from January 1 (Source: Jagran Josh)",
+    "examQ": "[విద్య & ఉద్యోగాలు] Jagran Josh కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "ఇండియన్ నేవీ SSC ఆఫీసర్ రిక్రూట్‌మెంట్ 2026: 270 ఖాళీల కోసం నోటిఫికేషన్ విడుదల, జనవరి 1 నుండి ఆన్‌లైన్‌లో దరఖాస్తు చేసుకోండి (మూలం: Jagran Josh)",
+    "examQEn": "[Education & Jobs] What key development was reported by Jagran Josh?",
+    "examAEn": "Indian Navy SSC Officer Recruitment 2026: Notification Out for 270 Vacancies, Apply Online from January 1 (Source: Jagran Josh)",
     "date": "2026-12-28",
     "category": "విద్య & ఉద్యోగాలు",
     "source": "Jagran Josh",
@@ -88,10 +88,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, applications from January 5",
     "summary_te": "మూలం: The Times of India",
     "summary_en": "Source: The Times of India",
-    "examQ": "[విద్య & ఉద్యోగాలు] ఖాళీని పూరించండి: జనవరి ______ నుండి 35,600 ఖాళీలు, దరఖాస్తుల కోసం సూచిక నోటీసు",
-    "examA": "5 — జనవరి 5 నుండి 35,600 ఖాళీలు, దరఖాస్తుల కోసం సూచిక నోటీసు (మూలం: The Times of India)",
-    "examQEn": "[Education & Jobs] Identify the exact term/figure in: Indicative notice out for 35,600 vacancies, applications from January 5",
-    "examAEn": "5 — Indicative notice out for 35,600 vacancies, applications from January 5 (Source: The Times of India)",
+    "examQ": "[విద్య & ఉద్యోగాలు] The Times of India కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "RRB గ్రూప్ D రిక్రూట్‌మెంట్ 2026: జనవరి 5 నుండి 35,600 ఖాళీలు, దరఖాస్తుల కోసం సూచిక నోటీసు (మూలం: The Times of India)",
+    "examQEn": "[Education & Jobs] What key development was reported by The Times of India?",
+    "examAEn": "RRB Group D Recruitment 2026: Indicative notice out for 35,600 vacancies, applications from January 5 (Source: The Times of India)",
     "date": "2026-12-28",
     "category": "విద్య & ఉద్యోగాలు",
     "source": "The Times of India",
@@ -102,10 +102,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "India UPSC Recruitment 2027: 17 Scientific and Veterinary Officer Vacancies, Apply from 14 January",
     "summary_te": "మూలం: Howl.link",
     "summary_en": "Source: Howl.link",
-    "examQ": "[విద్య & ఉద్యోగాలు] ఖాళీని పూరించండి: భారతదేశం ______ రిక్రూట్‌మెంట్ 2027: 17 సైంటిఫిక్ మరియు వెటర్నరీ ఆఫీసర్ ఖాళీలు, జనవరి 14 నుండి దరఖాస్తు చేసుకోండి",
-    "examA": "UPSC — భారతదేశం UPSC రిక్రూట్‌మెంట్ 2027: 17 సైంటిఫిక్ మరియు వెటర్నరీ ఆఫీసర్ ఖాళీలు, జనవరి 14 నుండి దరఖాస్తు చేసుకోండి (మూలం: Howl.link)",
-    "examQEn": "[Education & Jobs] Identify the exact term/figure in: India UPSC Recruitment 2027: 17 Scientific and Veterinary Officer Vacancies, Apply from 14 January",
-    "examAEn": "UPSC — India UPSC Recruitment 2027: 17 Scientific and Veterinary Officer Vacancies, Apply from 14 January (Source: Howl.link)",
+    "examQ": "[విద్య & ఉద్యోగాలు] Howl.link కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "భారతదేశం UPSC రిక్రూట్‌మెంట్ 2027: 17 సైంటిఫిక్ మరియు వెటర్నరీ ఆఫీసర్ ఖాళీలు, జనవరి 14 నుండి దరఖాస్తు చేసుకోండి (మూలం: Howl.link)",
+    "examQEn": "[Education & Jobs] What key development was reported by Howl.link?",
+    "examAEn": "India UPSC Recruitment 2027: 17 Scientific and Veterinary Officer Vacancies, Apply from 14 January (Source: Howl.link)",
     "date": "2026-12-28",
     "category": "విద్య & ఉద్యోగాలు",
     "source": "Howl.link",
@@ -116,10 +116,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Ramsar sites (Wetlands) in India: Memorize faster",
     "summary_te": "మూలం: ClearIAS",
     "summary_en": "Source: ClearIAS",
-    "examQ": "[పర్యావరణం & భౌగోళికం] 'భారతదేశంలోని రామ్‌సర్ సైట్‌లు (వెట్‌ల్యాండ్స్): వేగంగా గుర్తుంచుకోండి' వార్తలోని ప్రధాన నిర్ణయం ఏది?",
-    "examA": "భారతదేశంలోని రామ్‌సర్ సైట్‌లు (వెట్‌ల్యాండ్స్): వేగంగా గుర్తుంచుకోండి (మూలం: ClearIAS)",
-    "examQEn": "[Environment & Geography] What is the key exam point in: Ramsar sites (Wetlands) in India: Memorize faster?",
-    "examAEn": "Ramsar sites (Wetlands) in India: Memorize faster (Source: ClearIAS)",
+    "examQ": "[పర్యావరణం & భౌగోళికం] అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
+    "examA": "1971 (ఇరాన్‌లోని రామ్‌సర్ నగరంలో) — సందర్భం: భారతదేశంలోని రామ్‌సర్ సైట్‌లు (వెట్‌ల్యాండ్స్): వేగంగా గుర్తుంచుకోండి (మూలం: ClearIAS)",
+    "examQEn": "[Environment & Geography] In which year was the Ramsar Convention on Wetlands of International Importance signed?",
+    "examAEn": "1971 (in Ramsar, Iran) — Context: Ramsar sites (Wetlands) in India: Memorize faster (Source: ClearIAS)",
     "date": "2026-12-28",
     "category": "పర్యావరణం & భౌగోళికం",
     "source": "ClearIAS",
@@ -130,10 +130,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "How India Went From The Wetland Watchlist To 101 Ramsar Sites",
     "summary_te": "మూలం: Swarajya",
     "summary_en": "Source: Swarajya",
-    "examQ": "[పర్యావరణం & భౌగోళికం] ఖాళీని పూరించండి: భారతదేశం వెట్‌ల్యాండ్ వాచ్‌లిస్ట్ నుండి ______ రామ్‌సర్ సైట్‌లకు ఎలా వెళ్లింది",
-    "examA": "101 — భారతదేశం వెట్‌ల్యాండ్ వాచ్‌లిస్ట్ నుండి 101 రామ్‌సర్ సైట్‌లకు ఎలా వెళ్లింది (మూలం: Swarajya)",
-    "examQEn": "[Environment & Geography] Identify the exact term/figure in: How India Went From The Wetland Watchlist To 101 Ramsar Sites",
-    "examAEn": "101 — How India Went From The Wetland Watchlist To 101 Ramsar Sites (Source: Swarajya)",
+    "examQ": "[పర్యావరణం & భౌగోళికం] అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
+    "examA": "1971 (ఇరాన్‌లోని రామ్‌సర్ నగరంలో) — సందర్భం: భారతదేశం వెట్‌ల్యాండ్ వాచ్‌లిస్ట్ నుండి 101 రామ్‌సర్ సైట్‌లకు ఎలా వెళ్లింది (మూలం: Swarajya)",
+    "examQEn": "[Environment & Geography] In which year was the Ramsar Convention on Wetlands of International Importance signed?",
+    "examAEn": "1971 (in Ramsar, Iran) — Context: How India Went From The Wetland Watchlist To 101 Ramsar Sites (Source: Swarajya)",
     "date": "2026-12-28",
     "category": "పర్యావరణం & భౌగోళికం",
     "source": "Swarajya",
@@ -144,10 +144,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Ramsar Sites in India",
     "summary_te": "మూలం: Press Information Bureau",
     "summary_en": "Source: Press Information Bureau",
-    "examQ": "[పర్యావరణం & భౌగోళికం] 'భారతదేశంలోని రామ్సర్ సైట్లు' వార్తలోని ప్రధాన నిర్ణయం ఏది?",
-    "examA": "భారతదేశంలోని రామ్సర్ సైట్లు (మూలం: Press Information Bureau)",
-    "examQEn": "[Environment & Geography] What is the key exam point in: Ramsar Sites in India?",
-    "examAEn": "Ramsar Sites in India (Source: Press Information Bureau)",
+    "examQ": "[పర్యావరణం & భౌగోళికం] అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
+    "examA": "1971 (ఇరాన్‌లోని రామ్‌సర్ నగరంలో) — సందర్భం: భారతదేశంలోని రామ్సర్ సైట్లు (మూలం: Press Information Bureau)",
+    "examQEn": "[Environment & Geography] In which year was the Ramsar Convention on Wetlands of International Importance signed?",
+    "examAEn": "1971 (in Ramsar, Iran) — Context: Ramsar Sites in India (Source: Press Information Bureau)",
     "date": "2026-12-28",
     "category": "పర్యావరణం & భౌగోళికం",
     "source": "Press Information Bureau",
@@ -158,10 +158,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Ramsar Sites in India 2027, State Wise List, Total 103 Sites, Latest Update",
     "summary_te": "మూలం: Vajiram & Ravi",
     "summary_en": "Source: Vajiram & Ravi",
-    "examQ": "[పర్యావరణం & భౌగోళికం] ఖాళీని పూరించండి: భారతదేశంలో రామ్‌సర్ సైట్‌లు ______ రాష్ట్రాల వారీగా జాబితా, మొత్తం 103 సైట్‌లు, తాజా నవీకరణ",
-    "examA": "2027, — భారతదేశంలో రామ్‌సర్ సైట్‌లు 2027, రాష్ట్రాల వారీగా జాబితా, మొత్తం 103 సైట్‌లు, తాజా నవీకరణ (మూలం: Vajiram & Ravi)",
-    "examQEn": "[Environment & Geography] Identify the exact term/figure in: Ramsar Sites in India 2027, State Wise List, Total 103 Sites, Latest Update",
-    "examAEn": "2027, — Ramsar Sites in India 2027, State Wise List, Total 103 Sites, Latest Update (Source: Vajiram & Ravi)",
+    "examQ": "[పర్యావరణం & భౌగోళికం] అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
+    "examA": "1971 (ఇరాన్‌లోని రామ్‌సర్ నగరంలో) — సందర్భం: భారతదేశంలో రామ్‌సర్ సైట్‌లు 2027, రాష్ట్రాల వారీగా జాబితా, మొత్తం 103 సైట్‌లు, తాజా నవీకరణ (మూలం: Vajiram & Ravi)",
+    "examQEn": "[Environment & Geography] In which year was the Ramsar Convention on Wetlands of International Importance signed?",
+    "examAEn": "1971 (in Ramsar, Iran) — Context: Ramsar Sites in India 2027, State Wise List, Total 103 Sites, Latest Update (Source: Vajiram & Ravi)",
     "date": "2026-12-28",
     "category": "పర్యావరణం & భౌగోళికం",
     "source": "Vajiram & Ravi",
@@ -172,10 +172,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Veer Bal Diwas to be observed nationally on December 26; President to confer Pradhan Mantri Rashtriya Bal Puraskar",
     "summary_te": "మూలం: DD News",
     "summary_en": "Source: DD News",
-    "examQ": "[అవార్డులు] ఖాళీని పూరించండి: వీర్ బల్ దివాస్ డిసెంబర్ ______న జాతీయ స్థాయిలో నిర్వహించబడుతుంది; ప్రధాన మంత్రి రాష్ట్రీయ బాల పురస్కార్‌ను ప్రదానం చేయనున్న రాష్ట్రపతి",
-    "examA": "26 — వీర్ బల్ దివాస్ డిసెంబర్ 26న జాతీయ స్థాయిలో నిర్వహించబడుతుంది; ప్రధాన మంత్రి రాష్ట్రీయ బాల పురస్కార్‌ను ప్రదానం చేయనున్న రాష్ట్రపతి (మూలం: DD News)",
-    "examQEn": "[Awards] Identify the exact term/figure in: Veer Bal Diwas to be observed nationally on December 26; President to confer Pradhan Mantri Rashtriya Bal Puraskar",
-    "examAEn": "26 — Veer Bal Diwas to be observed nationally on December 26; President to confer Pradhan Mantri Rashtriya Bal Puraskar (Source: DD News)",
+    "examQ": "[అవార్డులు] వివిధ రంగాల్లో విశేష ప్రతిభ కనబరిచిన చిన్నారులకు ప్రధానమంత్రి రాష్ట్రీయ బాల్ పురస్కార్‌ను ఎవరు ప్రదానం చేస్తారు?",
+    "examA": "భారత రాష్ట్రపతి (వీర్ బాల్ దివస్ సందర్భంగా) — సందర్భం: వీర్ బల్ దివాస్ డిసెంబర్ 26న జాతీయ స్థాయిలో నిర్వహించబడుతుంది; ప్రధాన మంత్రి రాష్ట్రీయ బాల పురస్కార్‌ను ప్రదానం చేయనున్న రాష్ట్రపతి (మూలం: DD News)",
+    "examQEn": "[Awards] Who confers the Pradhan Mantri Rashtriya Bal Puraskar on young achievers?",
+    "examAEn": "The President of India (on Veer Bal Diwas) — Context: Veer Bal Diwas to be observed nationally on December 26; President to confer Pradhan Mantri Rashtriya Bal Puraskar (Source: DD News)",
     "date": "2026-12-28",
     "category": "అవార్డులు",
     "source": "DD News",
@@ -186,10 +186,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Complete list of Pradhan Mantri Rashtriya Bal Puraskar 2025",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "[అవార్డులు] ఖాళీని పూరించండి: ప్రధాన మంత్రి రాష్ట్రీయ బాల పురస్కార్ ______ పూర్తి జాబితా",
-    "examA": "2025 — ప్రధాన మంత్రి రాష్ట్రీయ బాల పురస్కార్ 2025 పూర్తి జాబితా (మూలం: The Hindu)",
-    "examQEn": "[Awards] Identify the exact term/figure in: Complete list of Pradhan Mantri Rashtriya Bal Puraskar 2025",
-    "examAEn": "2025 — Complete list of Pradhan Mantri Rashtriya Bal Puraskar 2025 (Source: The Hindu)",
+    "examQ": "[అవార్డులు] వివిధ రంగాల్లో విశేష ప్రతిభ కనబరిచిన చిన్నారులకు ప్రధానమంత్రి రాష్ట్రీయ బాల్ పురస్కార్‌ను ఎవరు ప్రదానం చేస్తారు?",
+    "examA": "భారత రాష్ట్రపతి (వీర్ బాల్ దివస్ సందర్భంగా) — సందర్భం: ప్రధాన మంత్రి రాష్ట్రీయ బాల పురస్కార్ 2025 పూర్తి జాబితా (మూలం: The Hindu)",
+    "examQEn": "[Awards] Who confers the Pradhan Mantri Rashtriya Bal Puraskar on young achievers?",
+    "examAEn": "The President of India (on Veer Bal Diwas) — Context: Complete list of Pradhan Mantri Rashtriya Bal Puraskar 2025 (Source: The Hindu)",
     "date": "2026-12-28",
     "category": "అవార్డులు",
     "source": "The Hindu",
@@ -200,10 +200,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "20 children awarded with Pradhan Mantri Rashtriya Bal Puraskar",
     "summary_te": "మూలం: Deccan Herald",
     "summary_en": "Source: Deccan Herald",
-    "examQ": "[అవార్డులు] ఖాళీని పూరించండి: ______ మంది పిల్లలకు ప్రధాన మంత్రి రాష్ట్రీయ బాల పురస్కారం లభించింది",
-    "examA": "20 — 20 మంది పిల్లలకు ప్రధాన మంత్రి రాష్ట్రీయ బాల పురస్కారం లభించింది (మూలం: Deccan Herald)",
-    "examQEn": "[Awards] Identify the exact term/figure in: 20 children awarded with Pradhan Mantri Rashtriya Bal Puraskar",
-    "examAEn": "20 — 20 children awarded with Pradhan Mantri Rashtriya Bal Puraskar (Source: Deccan Herald)",
+    "examQ": "[అవార్డులు] వివిధ రంగాల్లో విశేష ప్రతిభ కనబరిచిన చిన్నారులకు ప్రధానమంత్రి రాష్ట్రీయ బాల్ పురస్కార్‌ను ఎవరు ప్రదానం చేస్తారు?",
+    "examA": "భారత రాష్ట్రపతి (వీర్ బాల్ దివస్ సందర్భంగా) — సందర్భం: 20 మంది పిల్లలకు ప్రధాన మంత్రి రాష్ట్రీయ బాల పురస్కారం లభించింది (మూలం: Deccan Herald)",
+    "examQEn": "[Awards] Who confers the Pradhan Mantri Rashtriya Bal Puraskar on young achievers?",
+    "examAEn": "The President of India (on Veer Bal Diwas) — Context: 20 children awarded with Pradhan Mantri Rashtriya Bal Puraskar (Source: Deccan Herald)",
     "date": "2026-12-28",
     "category": "అవార్డులు",
     "source": "Deccan Herald",
@@ -214,10 +214,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Vaibhav Suryavanshi wins Pradhan Mantri Rashtriya Bal Puraskar",
     "summary_te": "మూలం: Olympics",
     "summary_en": "Source: Olympics",
-    "examQ": "[అవార్డులు] 'వైభవ్ సూర్యవంశీ ప్రధాన మంత్రి రాష్ట్రీయ బాల పురస్కారాన్ని గెలుచుకున్నా' వార్తలోని ప్రధాన నిర్ణయం ఏది?",
-    "examA": "వైభవ్ సూర్యవంశీ ప్రధాన మంత్రి రాష్ట్రీయ బాల పురస్కారాన్ని గెలుచుకున్నారు (మూలం: Olympics)",
-    "examQEn": "[Awards] What is the key exam point in: Vaibhav Suryavanshi wins Pradhan Mantri Rashtriya Bal Puraskar?",
-    "examAEn": "Vaibhav Suryavanshi wins Pradhan Mantri Rashtriya Bal Puraskar (Source: Olympics)",
+    "examQ": "[అవార్డులు] వివిధ రంగాల్లో విశేష ప్రతిభ కనబరిచిన చిన్నారులకు ప్రధానమంత్రి రాష్ట్రీయ బాల్ పురస్కార్‌ను ఎవరు ప్రదానం చేస్తారు?",
+    "examA": "భారత రాష్ట్రపతి (వీర్ బాల్ దివస్ సందర్భంగా) — సందర్భం: వైభవ్ సూర్యవంశీ ప్రధాన మంత్రి రాష్ట్రీయ బాల పురస్కారాన్ని గెలుచుకున్నారు (మూలం: Olympics)",
+    "examQEn": "[Awards] Who confers the Pradhan Mantri Rashtriya Bal Puraskar on young achievers?",
+    "examAEn": "The President of India (on Veer Bal Diwas) — Context: Vaibhav Suryavanshi wins Pradhan Mantri Rashtriya Bal Puraskar (Source: Olympics)",
     "date": "2026-12-28",
     "category": "అవార్డులు",
     "source": "Olympics",
@@ -228,10 +228,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Asian Games gold, World Cup fifth-place finish, record Asian Champions Trophy title: Indian women's hockey team scales new heights in 2026",
     "summary_te": "మూలం: ANI News",
     "summary_en": "Source: ANI News",
-    "examQ": "[క్రీడలు] ఖాళీని పూరించండి: ఆసియా క్రీడల స్వర్ణం, ప్రపంచ కప్ ఐదవ స్థానం, రికార్డు ఆసియా ఛాంపియన్స్ ట్రోఫీ టైటిల్: భారత మహిళల హాకీ జట్టు ______లో కొత్త శిఖరాలను అందుకుంది",
-    "examA": "2026 — ఆసియా క్రీడల స్వర్ణం, ప్రపంచ కప్ ఐదవ స్థానం, రికార్డు ఆసియా ఛాంపియన్స్ ట్రోఫీ టైటిల్: భారత మహిళల హాకీ జట్టు 2026లో కొత్త శిఖరాలను అందుకుంది (మూలం: ANI News)",
-    "examQEn": "[Sports] Identify the exact term/figure in: Asian Games gold, World Cup fifth-place finish, record Asian Champions Trophy title: Indian women's hockey team scales new heights in 2026",
-    "examAEn": "2026 — Asian Games gold, World Cup fifth-place finish, record Asian Champions Trophy title: Indian women's hockey team scales new heights in 2026 (Source: ANI News)",
+    "examQ": "[క్రీడలు] ఆసియా క్రీడలను (Asian Games) సాధారణంగా ఎన్ని సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు?",
+    "examA": "ప్రతి 4 సంవత్సరాలకు ఒకసారి — సందర్భం: ఆసియా క్రీడల స్వర్ణం, ప్రపంచ కప్ ఐదవ స్థానం, రికార్డు ఆసియా ఛాంపియన్స్ ట్రోఫీ టైటిల్: భారత మహిళల హాకీ జట్టు 2026లో కొత్త శిఖరాలను అందుకుంది (మూలం: ANI News)",
+    "examQEn": "[Sports] How often are the Asian Games normally held?",
+    "examAEn": "Once every 4 years — Context: Asian Games gold, World Cup fifth-place finish, record Asian Champions Trophy title: Indian women's hockey team scales new heights in 2026 (Source: ANI News)",
     "date": "2026-12-28",
     "category": "క్రీడలు",
     "source": "ANI News",
@@ -242,10 +242,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Asian Games 2026 Highlights, Day 15: Kumkum, Pranavi make history; Aman, India cricket and hockey strike gold; Antim takes silver, Deepak bronze",
     "summary_te": "మూలం: Sportstar",
     "summary_en": "Source: Sportstar",
-    "examQ": "[క్రీడలు] ఖాళీని పూరించండి: ఆసియా క్రీడలు ______ ముఖ్యాంశాలు, 15వ రోజు: కుంకుమ్, ప్రణవి చరిత్ర సృష్టించారు; అమన్, భారతదేశం క్రికెట్ మరియు హాకీ సమ్మె స్వర్ణం; యాంటిమ్ రజతం, దీపక్ కాంస్యం సాధించారు",
-    "examA": "2026 — ఆసియా క్రీడలు 2026 ముఖ్యాంశాలు, 15వ రోజు: కుంకుమ్, ప్రణవి చరిత్ర సృష్టించారు; అమన్, భారతదేశం క్రికెట్ మరియు హాకీ సమ్మె స్వర్ణం; యాంటిమ్ రజతం, దీపక్ కాంస్యం సాధించారు (మూలం: Sportstar)",
-    "examQEn": "[Sports] Identify the exact term/figure in: Asian Games 2026 Highlights, Day 15: Kumkum, Pranavi make history; Aman, India cricket and hockey strike gold; Antim takes silver, Deepak bronze",
-    "examAEn": "2026 — Asian Games 2026 Highlights, Day 15: Kumkum, Pranavi make history; Aman, India cricket and hockey strike gold; Antim takes silver, Deepak bronze (Source: Sportstar)",
+    "examQ": "[క్రీడలు] ఆసియా క్రీడలను (Asian Games) సాధారణంగా ఎన్ని సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు?",
+    "examA": "ప్రతి 4 సంవత్సరాలకు ఒకసారి — సందర్భం: ఆసియా క్రీడలు 2026 ముఖ్యాంశాలు, 15వ రోజు: కుంకుమ్, ప్రణవి చరిత్ర సృష్టించారు; అమన్, భారతదేశం క్రికెట్ మరియు హాకీ సమ్మె స్వర్ణం; యాంటిమ్ రజతం, దీపక్ కాంస్యం సాధించారు (మూలం: Sportstar)",
+    "examQEn": "[Sports] How often are the Asian Games normally held?",
+    "examAEn": "Once every 4 years — Context: Asian Games 2026 Highlights, Day 15: Kumkum, Pranavi make history; Aman, India cricket and hockey strike gold; Antim takes silver, Deepak bronze (Source: Sportstar)",
     "date": "2026-12-28",
     "category": "క్రీడలు",
     "source": "Sportstar",
@@ -256,10 +256,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "India’s Wrestling in 2026: Historic World Championship Gold, Asian Games Glory and a Prolonged Showdown with the Federation",
     "summary_te": "మూలం: Hindusthan Samachar English",
     "summary_en": "Source: Hindusthan Samachar English",
-    "examQ": "[క్రీడలు] ఖాళీని పూరించండి: ______లో భారతదేశం యొక్క రెజ్లింగ్: చారిత్రాత్మక ప్రపంచ ఛాంపియన్‌షిప్ స్వర్ణం, ఆసియా క్రీడల కీర్తి మరియు ఫెడరేషన్‌తో సుదీర్ఘ షోడౌన్",
-    "examA": "2026 — 2026లో భారతదేశం యొక్క రెజ్లింగ్: చారిత్రాత్మక ప్రపంచ ఛాంపియన్‌షిప్ స్వర్ణం, ఆసియా క్రీడల కీర్తి మరియు ఫెడరేషన్‌తో సుదీర్ఘ షోడౌన్ (మూలం: Hindusthan Samachar English)",
-    "examQEn": "[Sports] Identify the exact term/figure in: India’s Wrestling in 2026: Historic World Championship Gold, Asian Games Glory and a Prolonged Showdown with the Federation",
-    "examAEn": "2026 — India’s Wrestling in 2026: Historic World Championship Gold, Asian Games Glory and a Prolonged Showdown with the Federation (Source: Hindusthan Samachar English)",
+    "examQ": "[క్రీడలు] ఆసియా క్రీడలను (Asian Games) సాధారణంగా ఎన్ని సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు?",
+    "examA": "ప్రతి 4 సంవత్సరాలకు ఒకసారి — సందర్భం: 2026లో భారతదేశం యొక్క రెజ్లింగ్: చారిత్రాత్మక ప్రపంచ ఛాంపియన్‌షిప్ స్వర్ణం, ఆసియా క్రీడల కీర్తి మరియు ఫెడరేషన్‌తో సుదీర్ఘ షోడౌన్ (మూలం: Hindusthan Samachar English)",
+    "examQEn": "[Sports] How often are the Asian Games normally held?",
+    "examAEn": "Once every 4 years — Context: India’s Wrestling in 2026: Historic World Championship Gold, Asian Games Glory and a Prolonged Showdown with the Federation (Source: Hindusthan Samachar English)",
     "date": "2026-12-28",
     "category": "క్రీడలు",
     "source": "Hindusthan Samachar English",
@@ -270,10 +270,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Asian Games 2026",
     "summary_te": "మూలం: Press Information Bureau",
     "summary_en": "Source: Press Information Bureau",
-    "examQ": "[క్రీడలు] ఖాళీని పూరించండి: ఆసియా క్రీడలు ______",
-    "examA": "2026 — ఆసియా క్రీడలు 2026 (మూలం: Press Information Bureau)",
-    "examQEn": "[Sports] Identify the exact term/figure in: Asian Games 2026",
-    "examAEn": "2026 — Asian Games 2026 (Source: Press Information Bureau)",
+    "examQ": "[క్రీడలు] ఆసియా క్రీడలను (Asian Games) సాధారణంగా ఎన్ని సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు?",
+    "examA": "ప్రతి 4 సంవత్సరాలకు ఒకసారి — సందర్భం: ఆసియా క్రీడలు 2026 (మూలం: Press Information Bureau)",
+    "examQEn": "[Sports] How often are the Asian Games normally held?",
+    "examAEn": "Once every 4 years — Context: Asian Games 2026 (Source: Press Information Bureau)",
     "date": "2026-12-28",
     "category": "క్రీడలు",
     "source": "Press Information Bureau",
@@ -284,10 +284,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "RBI repo rate may rise to 6.5% in 2027: Axis MF shares how mutual fund investors should position their debt portfolios",
     "summary_te": "మూలం: Livemint",
     "summary_en": "Source: Livemint",
-    "examQ": "[ఆర్థికం] ఖాళీని పూరించండి: ______లో ఆర్‌బిఐ రెపో రేటు 6.5 శాతానికి పెరగవచ్చు: మ్యూచువల్ ఫండ్ ఇన్వెస్టర్లు తమ డెట్ పోర్ట్‌ఫోలియోలను ఎలా ఉంచాలో యాక్సిస్ ఎంఎఫ్ షేర్ చేస్తుంది",
-    "examA": "2027 — 2027లో ఆర్‌బిఐ రెపో రేటు 6.5 శాతానికి పెరగవచ్చు: మ్యూచువల్ ఫండ్ ఇన్వెస్టర్లు తమ డెట్ పోర్ట్‌ఫోలియోలను ఎలా ఉంచాలో యాక్సిస్ ఎంఎఫ్ షేర్ చేస్తుంది (మూలం: Livemint)",
-    "examQEn": "[Economy] Identify the exact term/figure in: RBI repo rate may rise to 6.5% in 2027: Axis MF shares how mutual fund investors should position their debt portfolios",
-    "examAEn": "2027 — RBI repo rate may rise to 6.5% in 2027: Axis MF shares how mutual fund investors should position their debt portfolios (Source: Livemint)",
+    "examQ": "[ఆర్థికం] ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది?",
+    "examA": "బ్యాంకుల రుణ వ్యయం పెరిగి గృహ, వాహన రుణాల వడ్డీ రేట్లు మరియు EMIలు పెరుగుతాయి — సందర్భం: 2027లో ఆర్‌బిఐ రెపో రేటు 6.5 శాతానికి పెరగవచ్చు: మ్యూచువల్ ఫండ్ ఇన్వెస్టర్లు తమ డెట్ పోర్ట్‌ఫోలియోలను ఎలా ఉంచాలో యాక్సిస్ ఎంఎఫ్ షేర్ చేస్తుంది (మూలం: Livemint)",
+    "examQEn": "[Economy] How does an RBI repo rate hike to curb inflation affect commercial bank lending rates?",
+    "examAEn": "Borrowing costs rise for banks, pushing up loan interest rates and EMIs — Context: RBI repo rate may rise to 6.5% in 2027: Axis MF shares how mutual fund investors should position their debt portfolios (Source: Livemint)",
     "date": "2026-12-28",
     "category": "ఆర్థికం",
     "source": "Livemint",
@@ -298,10 +298,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "RBI Monetary Policy Date and Time: Check December 4 Repo Rate Decision Schedule and Rate Hike Expectations",
     "summary_te": "మూలం: Kotak Neo",
     "summary_en": "Source: Kotak Neo",
-    "examQ": "[ఆర్థికం] ఖాళీని పూరించండి: ______ ద్రవ్య విధానం తేదీ మరియు సమయం: డిసెంబర్ 4 రెపో రేటు నిర్ణయం షెడ్యూల్ మరియు రేట్ల పెంపు అంచనాలను తనిఖీ చేయండి",
-    "examA": "RBI — RBI ద్రవ్య విధానం తేదీ మరియు సమయం: డిసెంబర్ 4 రెపో రేటు నిర్ణయం షెడ్యూల్ మరియు రేట్ల పెంపు అంచనాలను తనిఖీ చేయండి (మూలం: Kotak Neo)",
-    "examQEn": "[Economy] Identify the exact term/figure in: RBI Monetary Policy Date and Time: Check December 4 Repo Rate Decision Schedule and Rate Hike Expectations",
-    "examAEn": "RBI — RBI Monetary Policy Date and Time: Check December 4 Repo Rate Decision Schedule and Rate Hike Expectations (Source: Kotak Neo)",
+    "examQ": "[ఆర్థికం] ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
+    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 — సందర్భం: RBI ద్రవ్య విధానం తేదీ మరియు సమయం: డిసెంబర్ 4 రెపో రేటు నిర్ణయం షెడ్యూల్ మరియు రేట్ల పెంపు అంచనాలను తనిఖీ చేయండి (మూలం: Kotak Neo)",
+    "examQEn": "[Economy] Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
+    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 — Context: RBI Monetary Policy Date and Time: Check December 4 Repo Rate Decision Schedule and Rate Hike Expectations (Source: Kotak Neo)",
     "date": "2026-12-28",
     "category": "ఆర్థికం",
     "source": "Kotak Neo",
@@ -312,10 +312,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "RBI Bulletin",
     "summary_te": "మూలం: Reserve Bank of India",
     "summary_en": "Source: Reserve Bank of India",
-    "examQ": "[ఆర్థికం] ఖాళీని పూరించండి: ______ బులెటిన్",
-    "examA": "RBI — RBI బులెటిన్ (మూలం: Reserve Bank of India)",
-    "examQEn": "[Economy] Identify the exact term/figure in: RBI Bulletin",
-    "examAEn": "RBI — RBI Bulletin (Source: Reserve Bank of India)",
+    "examQ": "[ఆర్థికం] Reserve Bank of India కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "RBI బులెటిన్ (మూలం: Reserve Bank of India)",
+    "examQEn": "[Economy] What key development was reported by Reserve Bank of India?",
+    "examAEn": "RBI Bulletin (Source: Reserve Bank of India)",
     "date": "2026-12-28",
     "category": "ఆర్థికం",
     "source": "Reserve Bank of India",
@@ -326,10 +326,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "After RBI's 50-basis-point hike, are India's interest rates closer to a peak than another rise?",
     "summary_te": "మూలం: ET Government",
     "summary_en": "Source: ET Government",
-    "examQ": "[ఆర్థికం] ఖాళీని పూరించండి: ______ యొక్క 50-బేసిస్ పాయింట్ల పెంపు తర్వాత, భారతదేశ వడ్డీ రేట్లు మరొక పెరుగుదల కంటే గరిష్ట స్థాయికి దగ్గరగా ఉన్నాయా?",
-    "examA": "RBI — RBI యొక్క 50-బేసిస్ పాయింట్ల పెంపు తర్వాత, భారతదేశ వడ్డీ రేట్లు మరొక పెరుగుదల కంటే గరిష్ట స్థాయికి దగ్గరగా ఉన్నాయా? (మూలం: ET Government)",
-    "examQEn": "[Economy] Identify the exact term/figure in: After RBI's 50-basis-point hike, are India's interest rates closer to a peak than another rise?",
-    "examAEn": "RBI — After RBI's 50-basis-point hike, are India's interest rates closer to a peak than another rise? (Source: ET Government)",
+    "examQ": "[ఆర్థికం] ET Government కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "RBI యొక్క 50-బేసిస్ పాయింట్ల పెంపు తర్వాత, భారతదేశ వడ్డీ రేట్లు మరొక పెరుగుదల కంటే గరిష్ట స్థాయికి దగ్గరగా ఉన్నాయా? (మూలం: ET Government)",
+    "examQEn": "[Economy] What key development was reported by ET Government?",
+    "examAEn": "After RBI's 50-basis-point hike, are India's interest rates closer to a peak than another rise? (Source: ET Government)",
     "date": "2026-12-28",
     "category": "ఆర్థికం",
     "source": "ET Government",
@@ -340,10 +340,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "ISRO's GSLV-F18 successfully places NVS-03 satellite into orbit to strengthen NavIC",
     "summary_te": "మూలం: The Economic Times",
     "summary_en": "Source: The Economic Times",
-    "examQ": "[సైన్స్ & టెక్] ఖాళీని పూరించండి: NavICని బలోపేతం చేసేందుకు ______ యొక్క GSLV-F18 విజయవంతంగా NVS-03 ఉపగ్రహాన్ని కక్ష్యలోకి ప్రవేశపెట్టింది",
-    "examA": "ISRO — NavICని బలోపేతం చేసేందుకు ISRO యొక్క GSLV-F18 విజయవంతంగా NVS-03 ఉపగ్రహాన్ని కక్ష్యలోకి ప్రవేశపెట్టింది (మూలం: The Economic Times)",
-    "examQEn": "[Science & Tech] Identify the exact term/figure in: ISRO's GSLV-F18 successfully places NVS-03 satellite into orbit to strengthen NavIC",
-    "examAEn": "ISRO — ISRO's GSLV-F18 successfully places NVS-03 satellite into orbit to strengthen NavIC (Source: The Economic Times)",
+    "examQ": "[సైన్స్ & టెక్] భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ (NavIC) ను ఏ అంతరిక్ష సంస్థ నిర్వహిస్తోంది?",
+    "examA": "భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) — సందర్భం: NavICని బలోపేతం చేసేందుకు ISRO యొక్క GSLV-F18 విజయవంతంగా NVS-03 ఉపగ్రహాన్ని కక్ష్యలోకి ప్రవేశపెట్టింది (మూలం: The Economic Times)",
+    "examQEn": "[Science & Tech] Which agency operates India's regional navigation satellite system NavIC?",
+    "examAEn": "Indian Space Research Organisation (ISRO) — Context: ISRO's GSLV-F18 successfully places NVS-03 satellite into orbit to strengthen NavIC (Source: The Economic Times)",
     "date": "2026-12-28",
     "category": "సైన్స్ & టెక్",
     "source": "The Economic Times",
@@ -354,10 +354,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "India tests 5.56-km quantum link, ISRO eyes secure communication from space",
     "summary_te": "మూలం: India Today",
     "summary_en": "Source: India Today",
-    "examQ": "[సైన్స్ & టెక్] ఖాళీని పూరించండి: భారతదేశం ______.56-కిమీ క్వాంటం లింక్‌ని పరీక్షిస్తుంది, అంతరిక్షం నుండి ISRO కమ్యూనికేషన్‌ను సురక్షితం చేస్తుంది",
-    "examA": "5 — భారతదేశం 5.56-కిమీ క్వాంటం లింక్‌ని పరీక్షిస్తుంది, అంతరిక్షం నుండి ISRO కమ్యూనికేషన్‌ను సురక్షితం చేస్తుంది (మూలం: India Today)",
-    "examQEn": "[Science & Tech] Identify the exact term/figure in: India tests 5.56-km quantum link, ISRO eyes secure communication from space",
-    "examAEn": "5 — India tests 5.56-km quantum link, ISRO eyes secure communication from space (Source: India Today)",
+    "examQ": "[సైన్స్ & టెక్] భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది?",
+    "examA": "నేషనల్ క్వాంటం మిషన్ (NQM) — సందర్భం: భారతదేశం 5.56-కిమీ క్వాంటం లింక్‌ని పరీక్షిస్తుంది, అంతరిక్షం నుండి ISRO కమ్యూనికేషన్‌ను సురక్షితం చేస్తుంది (మూలం: India Today)",
+    "examQEn": "[Science & Tech] Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM) — Context: India tests 5.56-km quantum link, ISRO eyes secure communication from space (Source: India Today)",
     "date": "2026-12-28",
     "category": "సైన్స్ & టెక్",
     "source": "India Today",
@@ -368,10 +368,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "India’s Space–Quantum Ambitions: From Capability to Strategy",
     "summary_te": "మూలం: orfonline.org",
     "summary_en": "Source: orfonline.org",
-    "examQ": "[సైన్స్ & టెక్] 'భారతదేశం యొక్క స్పేస్-క్వాంటం ఆశయాలు: సామర్థ్యం నుండి వ్యూహం వరకు' వార్తలోని ప్రధాన నిర్ణయం ఏది?",
-    "examA": "భారతదేశం యొక్క స్పేస్-క్వాంటం ఆశయాలు: సామర్థ్యం నుండి వ్యూహం వరకు (మూలం: orfonline.org)",
-    "examQEn": "[Science & Tech] What is the key exam point in: India’s Space–Quantum Ambitions: From Capability to Strategy?",
-    "examAEn": "India’s Space–Quantum Ambitions: From Capability to Strategy (Source: orfonline.org)",
+    "examQ": "[సైన్స్ & టెక్] భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది?",
+    "examA": "నేషనల్ క్వాంటం మిషన్ (NQM) — సందర్భం: భారతదేశం యొక్క స్పేస్-క్వాంటం ఆశయాలు: సామర్థ్యం నుండి వ్యూహం వరకు (మూలం: orfonline.org)",
+    "examQEn": "[Science & Tech] Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM) — Context: India’s Space–Quantum Ambitions: From Capability to Strategy (Source: orfonline.org)",
     "date": "2026-12-28",
     "category": "సైన్స్ & టెక్",
     "source": "orfonline.org",
@@ -382,10 +382,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "ISRO Experts Highlight AI and Quantum Technology for Future Indian Satellites",
     "summary_te": "మూలం: The Quantum Insider",
     "summary_en": "Source: The Quantum Insider",
-    "examQ": "[సైన్స్ & టెక్] ఖాళీని పూరించండి: ______ నిపుణులు భవిష్యత్ భారత ఉపగ్రహాల కోసం AI మరియు క్వాంటం టెక్నాలజీని హైలైట్ చేస్తారు",
-    "examA": "ISRO — ISRO నిపుణులు భవిష్యత్ భారత ఉపగ్రహాల కోసం AI మరియు క్వాంటం టెక్నాలజీని హైలైట్ చేస్తారు (మూలం: The Quantum Insider)",
-    "examQEn": "[Science & Tech] Identify the exact term/figure in: ISRO Experts Highlight AI and Quantum Technology for Future Indian Satellites",
-    "examAEn": "ISRO — ISRO Experts Highlight AI and Quantum Technology for Future Indian Satellites (Source: The Quantum Insider)",
+    "examQ": "[సైన్స్ & టెక్] భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది?",
+    "examA": "నేషనల్ క్వాంటం మిషన్ (NQM) — సందర్భం: ISRO నిపుణులు భవిష్యత్ భారత ఉపగ్రహాల కోసం AI మరియు క్వాంటం టెక్నాలజీని హైలైట్ చేస్తారు (మూలం: The Quantum Insider)",
+    "examQEn": "[Science & Tech] Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM) — Context: ISRO Experts Highlight AI and Quantum Technology for Future Indian Satellites (Source: The Quantum Insider)",
     "date": "2026-12-28",
     "category": "సైన్స్ & టెక్",
     "source": "The Quantum Insider",
@@ -396,10 +396,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "India Hosts First ACITI Leaders’ Summit in Miami (December 15, 2026)",
     "summary_te": "మూలం: Ministry of External Affairs",
     "summary_en": "Source: Ministry of External Affairs",
-    "examQ": "[అంతర్జాతీయం] ఖాళీని పూరించండి: భారతదేశం మయామిలో మొదటి ______ లీడర్స్ సమ్మిట్‌ను నిర్వహించింది (డిసెంబర్ 15, 2026)",
-    "examA": "ACITI — భారతదేశం మయామిలో మొదటి ACITI లీడర్స్ సమ్మిట్‌ను నిర్వహించింది (డిసెంబర్ 15, 2026) (మూలం: Ministry of External Affairs)",
-    "examQEn": "[International] Identify the exact term/figure in: India Hosts First ACITI Leaders’ Summit in Miami (December 15, 2026)",
-    "examAEn": "ACITI — India Hosts First ACITI Leaders’ Summit in Miami (December 15, 2026) (Source: Ministry of External Affairs)",
+    "examQ": "[అంతర్జాతీయం] Ministry of External Affairs కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "భారతదేశం మయామిలో మొదటి ACITI లీడర్స్ సమ్మిట్‌ను నిర్వహించింది (డిసెంబర్ 15, 2026) (మూలం: Ministry of External Affairs)",
+    "examQEn": "[International] What key development was reported by Ministry of External Affairs?",
+    "examAEn": "India Hosts First ACITI Leaders’ Summit in Miami (December 15, 2026) (Source: Ministry of External Affairs)",
     "date": "2026-12-28",
     "category": "అంతర్జాతీయం",
     "source": "Ministry of External Affairs",
@@ -410,10 +410,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "BRICS Summit reflected India’s strong convening power amid global divisions: Jaishankar",
     "summary_te": "మూలం: DD News",
     "summary_en": "Source: DD News",
-    "examQ": "[అంతర్జాతీయం] ఖాళీని పూరించండి: ప్రపంచ విభజనల మధ్య భారతదేశం యొక్క బలమైన సమావేశ శక్తిని ______ సమ్మిట్ ప్రతిబింబిస్తుంది: జైశంకర్",
-    "examA": "BRICS — ప్రపంచ విభజనల మధ్య భారతదేశం యొక్క బలమైన సమావేశ శక్తిని BRICS సమ్మిట్ ప్రతిబింబిస్తుంది: జైశంకర్ (మూలం: DD News)",
-    "examQEn": "[International] Identify the exact term/figure in: BRICS Summit reflected India’s strong convening power amid global divisions: Jaishankar",
-    "examAEn": "BRICS — BRICS Summit reflected India’s strong convening power amid global divisions: Jaishankar (Source: DD News)",
+    "examQ": "[అంతర్జాతీయం] బ్రిక్స్ (BRICS) కూటమిలోని ఐదు స్థాపక సభ్య దేశాలు ఏవి?",
+    "examA": "బ్రెజిల్, రష్యా, భారత్, చైనా, దక్షిణాఫ్రికా — సందర్భం: ప్రపంచ విభజనల మధ్య భారతదేశం యొక్క బలమైన సమావేశ శక్తిని BRICS సమ్మిట్ ప్రతిబింబిస్తుంది: జైశంకర్ (మూలం: DD News)",
+    "examQEn": "[International] Which five countries form the original BRICS grouping?",
+    "examAEn": "Brazil, Russia, India, China, and South Africa — Context: BRICS Summit reflected India’s strong convening power amid global divisions: Jaishankar (Source: DD News)",
     "date": "2026-12-28",
     "category": "అంతర్జాతీయం",
     "source": "DD News",
@@ -424,10 +424,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "US and India announce trade deal at G20 summit",
     "summary_te": "మూలం: Al Jazeera",
     "summary_en": "Source: Al Jazeera",
-    "examQ": "[అంతర్జాతీయం] ఖాళీని పూరించండి: జీ______ సదస్సులో అమెరికా, భారత్ వాణిజ్య ఒప్పందాన్ని ప్రకటించాయి",
-    "examA": "20 — జీ20 సదస్సులో అమెరికా, భారత్ వాణిజ్య ఒప్పందాన్ని ప్రకటించాయి (మూలం: Al Jazeera)",
-    "examQEn": "[International] Identify the exact term/figure in: US and India announce trade deal at G20 summit",
-    "examAEn": "20 — US and India announce trade deal at G20 summit (Source: Al Jazeera)",
+    "examQ": "[అంతర్జాతీయం] అంతర్జాతీయ ఆర్థిక సహకారానికి సంబంధించిన G20 కూటమిలో యూరోపియన్ యూనియన్‌తో పాటు ఏ ప్రాంతీయ కూటమి సభ్యత్వం పొందింది?",
+    "examA": "ఆఫ్రికన్ యూనియన్ (AU) — సందర్భం: జీ20 సదస్సులో అమెరికా, భారత్ వాణిజ్య ఒప్పందాన్ని ప్రకటించాయి (మూలం: Al Jazeera)",
+    "examQEn": "[International] Alongside the European Union, which regional bloc is a permanent member of the G20?",
+    "examAEn": "African Union (AU) — Context: US and India announce trade deal at G20 summit (Source: Al Jazeera)",
     "date": "2026-12-28",
     "category": "అంతర్జాతీయం",
     "source": "Al Jazeera",
@@ -438,10 +438,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Global leaders praise BRICS Summit under India’s chairmanship",
     "summary_te": "మూలం: News On AIR",
     "summary_en": "Source: News On AIR",
-    "examQ": "[అంతర్జాతీయం] 'భారతదేశం అధ్యక్షతన జరిగిన బ్రిక్స్ సదస్సును ప్రపంచ నాయకులు ప్రశంసించార' వార్తలోని ప్రధాన నిర్ణయం ఏది?",
-    "examA": "భారతదేశం అధ్యక్షతన జరిగిన బ్రిక్స్ సదస్సును ప్రపంచ నాయకులు ప్రశంసించారు (మూలం: News On AIR)",
-    "examQEn": "[International] What is the key exam point in: Global leaders praise BRICS Summit under India’s chairmanship?",
-    "examAEn": "Global leaders praise BRICS Summit under India’s chairmanship (Source: News On AIR)",
+    "examQ": "[అంతర్జాతీయం] బ్రిక్స్ (BRICS) కూటమిలోని ఐదు స్థాపక సభ్య దేశాలు ఏవి?",
+    "examA": "బ్రెజిల్, రష్యా, భారత్, చైనా, దక్షిణాఫ్రికా — సందర్భం: భారతదేశం అధ్యక్షతన జరిగిన బ్రిక్స్ సదస్సును ప్రపంచ నాయకులు ప్రశంసించారు (మూలం: News On AIR)",
+    "examQEn": "[International] Which five countries form the original BRICS grouping?",
+    "examAEn": "Brazil, Russia, India, China, and South Africa — Context: Global leaders praise BRICS Summit under India’s chairmanship (Source: News On AIR)",
     "date": "2026-12-28",
     "category": "అంతర్జాతీయం",
     "source": "News On AIR",
@@ -452,10 +452,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "NITI Aayog Launches Tenth Edition of “Trade Watch Quarterly”",
     "summary_te": "మూలం: Press Information Bureau",
     "summary_en": "Source: Press Information Bureau",
-    "examQ": "[జాతీయం] 'నీతి ఆయోగ్ “ట్రేడ్ వాచ్ క్వార్టర్లీ” పదో ఎడిషన్‌ను ప్రారంభించింది' వార్తలోని ప్రధాన నిర్ణయం ఏది?",
-    "examA": "నీతి ఆయోగ్ “ట్రేడ్ వాచ్ క్వార్టర్లీ” పదో ఎడిషన్‌ను ప్రారంభించింది (మూలం: Press Information Bureau)",
-    "examQEn": "[National] What is the key exam point in: NITI Aayog Launches Tenth Edition of “Trade Watch Quarterly”?",
-    "examAEn": "NITI Aayog Launches Tenth Edition of “Trade Watch Quarterly” (Source: Press Information Bureau)",
+    "examQ": "[జాతీయం] భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు?",
+    "examA": "భారత ప్రధానమంత్రి — సందర్భం: నీతి ఆయోగ్ “ట్రేడ్ వాచ్ క్వార్టర్లీ” పదో ఎడిషన్‌ను ప్రారంభించింది (మూలం: Press Information Bureau)",
+    "examQEn": "[National] Who serves as the ex-officio Chairperson of NITI Aayog?",
+    "examAEn": "The Prime Minister of India — Context: NITI Aayog Launches Tenth Edition of “Trade Watch Quarterly” (Source: Press Information Bureau)",
     "date": "2026-12-28",
     "category": "జాతీయం",
     "source": "Press Information Bureau",
@@ -466,10 +466,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "NITI Aayog organises National Workshop on SDG Budgeting in Kolkata under the State Support Mission, in collaboration with the Government of West Bengal and UNDP",
     "summary_te": "మూలం: Press Information Bureau",
     "summary_en": "Source: Press Information Bureau",
-    "examQ": "[జాతీయం] ఖాళీని పూరించండి: ______ ఆయోగ్ పశ్చిమ బెంగాల్ ప్రభుత్వం మరియు UNDP సహకారంతో స్టేట్ సపోర్ట్ మిషన్ కింద కోల్‌కతాలో SDG బడ్జెట్‌పై జాతీయ వర్క్‌షాప్‌ను నిర్వహించింది.",
-    "examA": "NITI — NITI ఆయోగ్ పశ్చిమ బెంగాల్ ప్రభుత్వం మరియు UNDP సహకారంతో స్టేట్ సపోర్ట్ మిషన్ కింద కోల్‌కతాలో SDG బడ్జెట్‌పై జాతీయ వర్క్‌షాప్‌ను నిర్వహించింది. (మూలం: Press Information Bureau)",
-    "examQEn": "[National] Identify the exact term/figure in: NITI Aayog organises National Workshop on SDG Budgeting in Kolkata under the State Support Mission, in collaboration with the Government of West Bengal and UNDP",
-    "examAEn": "NITI — NITI Aayog organises National Workshop on SDG Budgeting in Kolkata under the State Support Mission, in collaboration with the Government of West Bengal and UNDP (Source: Press Information Bureau)",
+    "examQ": "[జాతీయం] భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు?",
+    "examA": "భారత ప్రధానమంత్రి — సందర్భం: NITI ఆయోగ్ పశ్చిమ బెంగాల్ ప్రభుత్వం మరియు UNDP సహకారంతో స్టేట్ సపోర్ట్ మిషన్ కింద కోల్‌కతాలో SDG బడ్జెట్‌పై జాతీయ వర్క్‌షాప్‌ను నిర్వహించింది. (మూలం: Press Information Bureau)",
+    "examQEn": "[National] Who serves as the ex-officio Chairperson of NITI Aayog?",
+    "examAEn": "The Prime Minister of India — Context: NITI Aayog organises National Workshop on SDG Budgeting in Kolkata under the State Support Mission, in collaboration with the Government of West Bengal and UNDP (Source: Press Information Bureau)",
     "date": "2026-12-28",
     "category": "జాతీయం",
     "source": "Press Information Bureau",
@@ -480,10 +480,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "NITI Aayog Launches Report on “The Role and Future of Dredging in Maritime Infrastructure Development”",
     "summary_te": "మూలం: Press Information Bureau",
     "summary_en": "Source: Press Information Bureau",
-    "examQ": "[జాతీయం] 'నీతి ఆయోగ్ \"సముద్ర మౌలిక సదుపాయాల అభివృద్ధిలో డ్రెడ్జింగ్ పాత్ర మరియు ' వార్తలోని ప్రధాన నిర్ణయం ఏది?",
-    "examA": "నీతి ఆయోగ్ \"సముద్ర మౌలిక సదుపాయాల అభివృద్ధిలో డ్రెడ్జింగ్ పాత్ర మరియు భవిష్యత్తు\"పై నివేదికను ప్రారంభించింది. (మూలం: Press Information Bureau)",
-    "examQEn": "[National] What is the key exam point in: NITI Aayog Launches Report on “The Role and Future of Dredging in Maritime Infra?",
-    "examAEn": "NITI Aayog Launches Report on “The Role and Future of Dredging in Maritime Infrastructure Development” (Source: Press Information Bureau)",
+    "examQ": "[జాతీయం] భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు?",
+    "examA": "భారత ప్రధానమంత్రి — సందర్భం: నీతి ఆయోగ్ \"సముద్ర మౌలిక సదుపాయాల అభివృద్ధిలో డ్రెడ్జింగ్ పాత్ర మరియు భవిష్యత్తు\"పై నివేదికను ప్రారంభించింది. (మూలం: Press Information Bureau)",
+    "examQEn": "[National] Who serves as the ex-officio Chairperson of NITI Aayog?",
+    "examAEn": "The Prime Minister of India — Context: NITI Aayog Launches Report on “The Role and Future of Dredging in Maritime Infrastructure Development” (Source: Press Information Bureau)",
     "date": "2026-12-28",
     "category": "జాతీయం",
     "source": "Press Information Bureau",
@@ -494,10 +494,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle",
     "summary_te": "మూలం: Press Information Bureau",
     "summary_en": "Source: Press Information Bureau",
-    "examQ": "[జాతీయం] ఖాళీని పూరించండి: ______ హై ఎండ్యూరెన్స్ అటానమస్ అండర్ వాటర్ వెహికల్ యొక్క డీప్ డైవ్ ట్రయల్స్‌ను విజయవంతంగా నిర్వహిస్తుంది",
-    "examA": "DRDO — DRDO హై ఎండ్యూరెన్స్ అటానమస్ అండర్ వాటర్ వెహికల్ యొక్క డీప్ డైవ్ ట్రయల్స్‌ను విజయవంతంగా నిర్వహిస్తుంది (మూలం: Press Information Bureau)",
-    "examQEn": "[National] Identify the exact term/figure in: DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle",
-    "examAEn": "DRDO — DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle (Source: Press Information Bureau)",
+    "examQ": "[జాతీయం] Press Information Bureau కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "DRDO హై ఎండ్యూరెన్స్ అటానమస్ అండర్ వాటర్ వెహికల్ యొక్క డీప్ డైవ్ ట్రయల్స్‌ను విజయవంతంగా నిర్వహిస్తుంది (మూలం: Press Information Bureau)",
+    "examQEn": "[National] What key development was reported by Press Information Bureau?",
+    "examAEn": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle (Source: Press Information Bureau)",
     "date": "2026-12-28",
     "category": "జాతీయం",
     "source": "Press Information Bureau",
@@ -508,10 +508,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "3 day tour plan during Christmas holidays.. from Hyderabad, Vizag, Vijayawada within budget!",
     "summary_te": "మూలం: News18 Telugu",
     "summary_en": "Source: News18 Telugu",
-    "examQ": "[ఆంధ్రప్రదేశ్] ఖాళీని పూరించండి: క్రిస్మస్ సెలవుల్లో ______ రోజుల టూర్ ప్లాన్.. హైదరాబాద్, వైజాగ్, విజయవాడ నుంచి బడ్జెట్‌లోనే!",
-    "examA": "3 — క్రిస్మస్ సెలవుల్లో 3 రోజుల టూర్ ప్లాన్.. హైదరాబాద్, వైజాగ్, విజయవాడ నుంచి బడ్జెట్‌లోనే! (మూలం: News18 Telugu)",
-    "examQEn": "[Andhra Pradesh] Identify the exact term/figure in: 3 day tour plan during Christmas holidays.. from Hyderabad, Vizag, Vijayawada within budget!",
-    "examAEn": "3 — 3 day tour plan during Christmas holidays.. from Hyderabad, Vizag, Vijayawada within budget! (Source: News18 Telugu)",
+    "examQ": "[ఆంధ్రప్రదేశ్] News18 Telugu కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "క్రిస్మస్ సెలవుల్లో 3 రోజుల టూర్ ప్లాన్.. హైదరాబాద్, వైజాగ్, విజయవాడ నుంచి బడ్జెట్‌లోనే! (మూలం: News18 Telugu)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by News18 Telugu?",
+    "examAEn": "3 day tour plan during Christmas holidays.. from Hyderabad, Vizag, Vijayawada within budget! (Source: News18 Telugu)",
     "date": "2026-12-28",
     "category": "ఆంధ్రప్రదేశ్",
     "source": "News18 Telugu",
@@ -522,10 +522,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "AP Jobs | Notification release for the posts of Royalty Inspector in AP.. January 18 as the last date",
     "summary_te": "మూలం: Namasthe Telangana",
     "summary_en": "Source: Namasthe Telangana",
-    "examQ": "[ఆంధ్రప్రదేశ్] ఖాళీని పూరించండి: ______ Jobs | ఏపీలో రాయల్టీ ఇన్‌స్పెక్టర్‌ పోస్టులకు నోటిఫికేషన్‌ విడుదల.. జనవరి 18 చివరితేదీ",
-    "examA": "AP — AP Jobs | ఏపీలో రాయల్టీ ఇన్‌స్పెక్టర్‌ పోస్టులకు నోటిఫికేషన్‌ విడుదల.. జనవరి 18 చివరితేదీ (మూలం: Namasthe Telangana)",
-    "examQEn": "[Andhra Pradesh] Identify the exact term/figure in: AP Jobs | Notification release for the posts of Royalty Inspector in AP.. January 18 as the last date",
-    "examAEn": "AP — AP Jobs | Notification release for the posts of Royalty Inspector in AP.. January 18 as the last date (Source: Namasthe Telangana)",
+    "examQ": "[ఆంధ్రప్రదేశ్] Namasthe Telangana కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "AP Jobs | ఏపీలో రాయల్టీ ఇన్‌స్పెక్టర్‌ పోస్టులకు నోటిఫికేషన్‌ విడుదల.. జనవరి 18 చివరితేదీ (మూలం: Namasthe Telangana)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by Namasthe Telangana?",
+    "examAEn": "AP Jobs | Notification release for the posts of Royalty Inspector in AP.. January 18 as the last date (Source: Namasthe Telangana)",
     "date": "2026-12-28",
     "category": "ఆంధ్రప్రదేశ్",
     "source": "Namasthe Telangana",
@@ -536,9 +536,9 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Gas Cylinder: This is the latest update on Deepam scheme in Andhra Pradesh",
     "summary_te": "మూలం: Telugu Post",
     "summary_en": "Source: Telugu Post",
-    "examQ": "[ఆంధ్రప్రదేశ్] 'Gas Cylinder : ఆంధ్రప్రదేశ్ లో దీపం పథకం పై లేటెస్ట్ అప్ డేట్ ఇదే' వార్తలోని ప్రధాన నిర్ణయం ఏది?",
+    "examQ": "[ఆంధ్రప్రదేశ్] Telugu Post కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
     "examA": "Gas Cylinder : ఆంధ్రప్రదేశ్ లో దీపం పథకం పై లేటెస్ట్ అప్ డేట్ ఇదే (మూలం: Telugu Post)",
-    "examQEn": "[Andhra Pradesh] What is the key exam point in: Gas Cylinder: This is the latest update on Deepam scheme in Andhra Pradesh?",
+    "examQEn": "[Andhra Pradesh] What key development was reported by Telugu Post?",
     "examAEn": "Gas Cylinder: This is the latest update on Deepam scheme in Andhra Pradesh (Source: Telugu Post)",
     "date": "2026-12-28",
     "category": "ఆంధ్రప్రదేశ్",
@@ -550,10 +550,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "AP Defense Project: A huge defense project for AP.. Reliance jet engine hub with Rolls Royce.. Key proposal for the government!",
     "summary_te": "మూలం: 10TV Telugu",
     "summary_en": "Source: 10TV Telugu",
-    "examQ": "[ఆంధ్రప్రదేశ్] ఖాళీని పూరించండి: ______ Defence Project: ఏపీకి భారీ డిఫెన్స్ ప్రాజెక్టు.. రోల్స్ రాయిస్‌తో కలిసి రిలయన్స్ జెట్ ఇంజిన్ల హబ్.. ప్రభుత్వానికి కీలక ప్రతిపాదన!",
-    "examA": "AP — AP Defence Project: ఏపీకి భారీ డిఫెన్స్ ప్రాజెక్టు.. రోల్స్ రాయిస్‌తో కలిసి రిలయన్స్ జెట్ ఇంజిన్ల హబ్.. ప్రభుత్వానికి కీలక ప్రతిపాదన! (మూలం: 10TV Telugu)",
-    "examQEn": "[Andhra Pradesh] Identify the exact term/figure in: AP Defense Project: A huge defense project for AP.. Reliance jet engine hub with Rolls Royce.. Key proposal for the government!",
-    "examAEn": "AP — AP Defense Project: A huge defense project for AP.. Reliance jet engine hub with Rolls Royce.. Key proposal for the government! (Source: 10TV Telugu)",
+    "examQ": "[ఆంధ్రప్రదేశ్] 10TV Telugu కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "AP Defence Project: ఏపీకి భారీ డిఫెన్స్ ప్రాజెక్టు.. రోల్స్ రాయిస్‌తో కలిసి రిలయన్స్ జెట్ ఇంజిన్ల హబ్.. ప్రభుత్వానికి కీలక ప్రతిపాదన! (మూలం: 10TV Telugu)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by 10TV Telugu?",
+    "examAEn": "AP Defense Project: A huge defense project for AP.. Reliance jet engine hub with Rolls Royce.. Key proposal for the government! (Source: 10TV Telugu)",
     "date": "2026-12-28",
     "category": "ఆంధ్రప్రదేశ్",
     "source": "10TV Telugu",
@@ -564,10 +564,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Good news for the residents of North Telangana.. 137 km. Board approval for railway line",
     "summary_te": "మూలం: AP7AM",
     "summary_en": "Source: AP7AM",
-    "examQ": "[తెలంగాణ] ఖాళీని పూరించండి: ఉత్తర తెలంగాణ వాసులకు శుభవార్త.. ______ కి.మీ. రైల్వే లైన్‌కు బోర్డు ఆమోదం",
-    "examA": "137 — ఉత్తర తెలంగాణ వాసులకు శుభవార్త.. 137 కి.మీ. రైల్వే లైన్‌కు బోర్డు ఆమోదం (మూలం: AP7AM)",
-    "examQEn": "[Telangana] Identify the exact term/figure in: Good news for the residents of North Telangana.. 137 km. Board approval for railway line",
-    "examAEn": "137 — Good news for the residents of North Telangana.. 137 km. Board approval for railway line (Source: AP7AM)",
+    "examQ": "[తెలంగాణ] AP7AM కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "ఉత్తర తెలంగాణ వాసులకు శుభవార్త.. 137 కి.మీ. రైల్వే లైన్‌కు బోర్డు ఆమోదం (మూలం: AP7AM)",
+    "examQEn": "[Telangana] What key development was reported by AP7AM?",
+    "examAEn": "Good news for the residents of North Telangana.. 137 km. Board approval for railway line (Source: AP7AM)",
     "date": "2026-12-28",
     "category": "తెలంగాణ",
     "source": "AP7AM",
@@ -578,9 +578,9 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Next month, Prime Minister Modi will give Telangana a gift of huge projects to Warangal!",
     "summary_te": "మూలం: BigTvLive",
     "summary_en": "Source: BigTvLive",
-    "examQ": "[తెలంగాణ] 'వచ్చే నెలలో తెలంగాణకు ప్రధాని మోడీ.. వరంగల్‌కు భారీ ప్రాజెక్టుల కానుక!' వార్తలోని ప్రధాన నిర్ణయం ఏది?",
+    "examQ": "[తెలంగాణ] BigTvLive కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
     "examA": "వచ్చే నెలలో తెలంగాణకు ప్రధాని మోడీ.. వరంగల్‌కు భారీ ప్రాజెక్టుల కానుక! (మూలం: BigTvLive)",
-    "examQEn": "[Telangana] What is the key exam point in: Next month, Prime Minister Modi will give Telangana a gift of huge projects to W?",
+    "examQEn": "[Telangana] What key development was reported by BigTvLive?",
     "examAEn": "Next month, Prime Minister Modi will give Telangana a gift of huge projects to Warangal! (Source: BigTvLive)",
     "date": "2026-12-28",
     "category": "తెలంగాణ",
@@ -592,10 +592,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "16 posts of judges are vacant in Telangana High Court",
     "summary_te": "మూలం: Eenadu",
     "summary_en": "Source: Eenadu",
-    "examQ": "[తెలంగాణ] ఖాళీని పూరించండి: తెలంగాణ హైకోర్టులో ______ న్యాయమూర్తుల పోస్టులు ఖాళీ",
-    "examA": "16 — తెలంగాణ హైకోర్టులో 16 న్యాయమూర్తుల పోస్టులు ఖాళీ (మూలం: Eenadu)",
-    "examQEn": "[Telangana] Identify the exact term/figure in: 16 posts of judges are vacant in Telangana High Court",
-    "examAEn": "16 — 16 posts of judges are vacant in Telangana High Court (Source: Eenadu)",
+    "examQ": "[తెలంగాణ] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
+    "examA": "ఆర్టికల్ 226 — సందర్భం: తెలంగాణ హైకోర్టులో 16 న్యాయమూర్తుల పోస్టులు ఖాళీ (మూలం: Eenadu)",
+    "examQEn": "[Telangana] Under which Article of the Constitution do High Courts issue writs?",
+    "examAEn": "Article 226 — Context: 16 posts of judges are vacant in Telangana High Court (Source: Eenadu)",
     "date": "2026-12-28",
     "category": "తెలంగాణ",
     "source": "Eenadu",
@@ -606,10 +606,10 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "'Heirs have no right over the property donated to the temple'... Telangana High Court's key verdict",
     "summary_te": "మూలం: NewsMeter Telugu",
     "summary_en": "Source: NewsMeter Telugu",
-    "examQ": "[తెలంగాణ] ''ఆలయానికి దానంగా ఇచ్చిన ఆస్తిపై వారసులకు హక్కుండదు'.. తెలంగాణ హైకోర్టు' వార్తలోని ప్రధాన నిర్ణయం ఏది?",
-    "examA": "'ఆలయానికి దానంగా ఇచ్చిన ఆస్తిపై వారసులకు హక్కుండదు'.. తెలంగాణ హైకోర్టు కీలక తీర్పు (మూలం: NewsMeter Telugu)",
-    "examQEn": "[Telangana] What is the key exam point in: 'Heirs have no right over the property donated to the temple'... Telangana High ?",
-    "examAEn": "'Heirs have no right over the property donated to the temple'... Telangana High Court's key verdict (Source: NewsMeter Telugu)",
+    "examQ": "[తెలంగాణ] రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
+    "examA": "ఆర్టికల్ 226 — సందర్భం: 'ఆలయానికి దానంగా ఇచ్చిన ఆస్తిపై వారసులకు హక్కుండదు'.. తెలంగాణ హైకోర్టు కీలక తీర్పు (మూలం: NewsMeter Telugu)",
+    "examQEn": "[Telangana] Under which Article of the Constitution do High Courts issue writs?",
+    "examAEn": "Article 226 — Context: 'Heirs have no right over the property donated to the temple'... Telangana High Court's key verdict (Source: NewsMeter Telugu)",
     "date": "2026-12-28",
     "category": "తెలంగాణ",
     "source": "NewsMeter Telugu",
@@ -623,7 +623,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "TGPSC / SI Bit: Telangana: ఖర్జూర సాగులో ఇదో వెరైటీ.. సాగు చేస్తున్న తెలంగాణ రైతు అనుభవాలు ఇవే..",
     "summary": "మూలం: TV9 Telugu",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTW5iYlR6RG5WcVAzS093RmsxaW5FdjFiMXFCVDBHU0FrVjFEbzlIZVg5M3NMQk9wZEQyZzdhc29XNXdueTdWM2tVcjQyUnNvOFlxOElOUWNMOE9MTXhKTEtLZXJtdlk0U1o0OTNlZmFMVk5KcEJ2X01kb0hrLXlycklib0h1aU5iUjVVRXJ3WU1fVFM0U3QxVjVhdFFmclkxMW0wTzJsMHdYUTVtcUlUdjNBcHRVaWFoTGpCczhSUHNSUkhhVWppT0F4b196eURYVWhIdHpzb19QdDjSAeABQVVfeXFMTnhidmhseG5FLUJ6eWstTTlxMWc3dmdldE9GVm5GcDBVSVVrc1czUkZwWTZaX1lJa3VwUkdRTGJ1a21VQXlIVzg1LW8yaEZYZkZPZFBEdVNGVWYzNGVMLW94d0pGZWRBS1J1dlp5NTl4QzY1SHRDVlp1c2RCSW9CWDJQVmI5bV9xb2pMb01sLTdZVWN4eUFiM0FtandkTVVGUHlxeEotNjRQWEFNMk8wY0F0cGk3QWdUUTRxQjBmQ2czak8xRWIzSnpsRUdNcjBPTWlTUE5UbTZRZFRxRGF5eGE?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[తెలంగాణ] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "TGPSC / SI Bit: Telangana: ఖర్జూర సాగులో ఇదో వెరైటీ.. సాగు చేస్తున్న తెలంగాణ రైతు అనుభవాలు ఇవే.. (మూలం: PIB)",
+    "examQEn": "[Telangana] What key development was reported by PIB?",
+    "examAEn": "TGPSC / SI Bit: Telangana: ఖర్జూర సాగులో ఇదో వెరైటీ.. సాగు చేస్తున్న తెలంగాణ రైతు అనుభవాలు ఇవే.. (Source: PIB)"
   },
   {
     "id": 20261228004,
@@ -633,7 +637,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "TGPSC / SI Bit: తెలంగాణ అసెంబ్లీలో ఎల్‌నినోపై చర్చ.. పంటల బీమా అమలుకు మంత్రి తుమ్మల హామీ",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFVnNjM2dVZnUDRQQTFqNW9TTm9URjV3eENyTnRvMFp4RG9ER1RDS3MwcWZScHMwekVPV2RjR2FzOXdXcy1VREhpQTY2eW85QXFvT1VPQXZkamREOGhCYVhUSElkX1Uwb1FzRlk3VURoVjFpc3ZSc1lHLUVndWsydXBldWJxVXFKVEZRUFpKNV95eHdacjd1QXpGVy05OGl2UlNWUG1Ib2R1MDlkYkRPYWhNT1ZRQQ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[తెలంగాణ] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "TGPSC / SI Bit: తెలంగాణ అసెంబ్లీలో ఎల్‌నినోపై చర్చ.. పంటల బీమా అమలుకు మంత్రి తుమ్మల హామీ (మూలం: PIB)",
+    "examQEn": "[Telangana] What key development was reported by PIB?",
+    "examAEn": "TGPSC / SI Bit: తెలంగాణ అసెంబ్లీలో ఎల్‌నినోపై చర్చ.. పంటల బీమా అమలుకు మంత్రి తుమ్మల హామీ (Source: PIB)"
   },
   {
     "id": 20261228006,
@@ -643,7 +651,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "TGPSC / SI Bit: Hyderabad | సమ్మర్‌ రాకముందే హైదరాబాద్‌కు నీటి కష్టాలు.. మంజీరా బంద్‌.. సింగూరులో నీళ్లు నిల్‌!",
     "summary": "మూలం: Namasthe Telangana",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdy1kQ2RvTXlZcE5CSUJId25rWEdrV3N0akFMbU54bFM2aUIzM1YtU0dGblU5TVA2OHQ4S1pmSktRQ2hPckZzbU9KbE9uSk91djBqMUNLbzhGakk3dDdoREZlU2t6S0FDazBrN214NnY2U0ZiZUpldDhFRWdyQzhhb3BvM3FMUHVXWFpYaklhTGRPNHh6VjhFaHltNW9OdXpMM2RBYk9jd0YtaENiazlXcURJV2FKUQ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[తెలంగాణ] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "TGPSC / SI Bit: Hyderabad | సమ్మర్‌ రాకముందే హైదరాబాద్‌కు నీటి కష్టాలు.. మంజీరా బంద్‌.. సింగూరులో నీళ్లు నిల్‌! (మూలం: PIB)",
+    "examQEn": "[Telangana] What key development was reported by PIB?",
+    "examAEn": "TGPSC / SI Bit: Hyderabad | సమ్మర్‌ రాకముందే హైదరాబాద్‌కు నీటి కష్టాలు.. మంజీరా బంద్‌.. సింగూరులో నీళ్లు నిల్‌! (Source: PIB)"
   },
   {
     "id": 20261228008,
@@ -653,7 +665,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "TGPSC / SI Bit: హైదరాబాద్‌-విజయవాడ హైవేపై నాన్‌స్టాప్‌ ప్రయాణం.. టోల్‌ కోసం ఇక ఆగాల్సిన పనిలేదు",
     "summary": "మూలం: Samayam Telugu",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdXU0cTJZSFBfRy1mdE9kd3Q0WU5QaWtMb3ctNW9nUm1oR3JnaW5EMmg4RWszeDJZZkdqeHRCS0liSE9wMnpNQ180akh1bXRVY0RnVWo2Ry1UN1FXTEZlbHBiaS12bXRUUF8yTHZMQXF6N1FncF8wdVNuLUdfZDVUaXYwVTdNeFNkdndGcHpXU21adjhrdTRVeHNPbldqTjRwWVIwdUItV05Vd3lyT09CSkZScGhCaWNhcGdWcVg5d0pWblBBWHU0VnJJaWNsZlRwYmtfQzhKZ9IB3AFBVV95cUxNQUVYTXJLWllsRVVZc0Q4Y3V4MU9BUkprd0hZRHVYRDViMWhsM0x3WGR5MThxTnRKOHFFV0w0X3dkVW14Rl9UVjc4RzFzaDJDWERhT3l3QUlJREYzSUlQVW5hdmpOTVVYal9MNUZ0ZWRPN0p1MmtqbWo0RGRCSkVnYmhEX29UbVdqdno0SEI0Z0dodm5DSUpoQUhsRlpndzlBOWxBQkVFNkFwZmlTU3pVaF9QR1RzOGZKWVJlR3dldUUtbDNPcnI1aGRKYXFiODQ1SkI3YzhSS2FURmFK?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[తెలంగాణ] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "TGPSC / SI Bit: హైదరాబాద్‌-విజయవాడ హైవేపై నాన్‌స్టాప్‌ ప్రయాణం.. టోల్‌ కోసం ఇక ఆగాల్సిన పనిలేదు (మూలం: PIB)",
+    "examQEn": "[Telangana] What key development was reported by PIB?",
+    "examAEn": "TGPSC / SI Bit: హైదరాబాద్‌-విజయవాడ హైవేపై నాన్‌స్టాప్‌ ప్రయాణం.. టోల్‌ కోసం ఇక ఆగాల్సిన పనిలేదు (Source: PIB)"
   },
   {
     "id": 20261228009,
@@ -663,7 +679,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "APPSC / DSC Bit: అమరావతి రైతులకు శుభవార్త.. భూ సమీకరణలో కొత్త రూల్స్.. ఇకపై రూ.40వేలు, రూ.60వేలు ఇస్తారు",
     "summary": "మూలం: Samayam Telugu",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOWRxRGhRT3FfYmdkNHZnRGdjdkI4cktINmpNTkpFNHpEeVNseUQzYkVsVWNpYW0yUGZyMlMwdG1GNkZ6cE04Q3NXWVFCWlF2el81Y3JnT3dKTENoeGliUDd2Y25BNG8wRkh0dEJDZjY3S3A5MlM2b01yeGp0Q1Npb0Z2ODl6WFNYbkJKS0dfNTdjTnlnODZMUXFJeGFTdWVfOWdhcGVrYTBya3dVV001U01naklQYVNQWkhCc2FXY1dGbWdxRUhGOUEyQ3NOMGRJQmgzRlptbWtTRW5QQTg0ZUNHWlVZeWh1YXMzTXFqV2dmOFnSAfgBQVVfeXFMUGh5VDRNZFFORklPd1A1ei1EY3N2REw3QzFhS0RZdHdxRWF2RGhpR055MHhtWkhmZ05HUlliUXgxOXY1RnM4TnZTZWdGaGlQZ2loOHlPNW9YMm92YnpySTBNNm83RHJnSDlSLUNLMnNwaGhLaHhsZVlINnZJTzFvTldCUUd0R1pxVjNVaXdWVVdpTG5VNENaS1htb0J3ZGpmN215MFN5V1ZVWWsyTUM3cFBZV1ZsZG92VEc1R2F6akd2cWEydDdxOWI0YXZLNzdka2ZYR2QydEFHWUdjNkdiTUVTYlRvTFhHMkJSdjBSOHFnMjgxckhMbl8?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[ఆంధ్రప్రదేశ్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "APPSC / DSC Bit: అమరావతి రైతులకు శుభవార్త.. భూ సమీకరణలో కొత్త రూల్స్.. ఇకపై రూ.40వేలు, రూ.60వేలు ఇస్తారు (మూలం: PIB)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by PIB?",
+    "examAEn": "APPSC / DSC Bit: అమరావతి రైతులకు శుభవార్త.. భూ సమీకరణలో కొత్త రూల్స్.. ఇకపై రూ.40వేలు, రూ.60వేలు ఇస్తారు (Source: PIB)"
   },
   {
     "id": 20261228010,
@@ -673,7 +693,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "APPSC / DSC Bit: అమరావతిలో అంతర్జాతీయ స్థాయి ప్రాజెక్టులు!",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZzBaMlRmLWJDb2c0Y09fS1VmVm96LVFVeDBHVVhXczRyVVl2Mk13VHYwcnl6TkE0TWRQT3NqR0ViQVF4c0hRMF95ekxjQ09wTDhJZXNSQ3Q5UVBpa2xjSjhCVjV1QmdUenBHQTNTc21ZWV9jUVJkS2FqdGdwMmJlbjFxTzJ6M0cwQXpGZXBCM3d1YUY4eVhUY1JyNVJwck84aUlFSURLODFaczhkX29GWkxJbEtvVk1TQnF4WVpFY0YtakxDWnliMU92X1JyXzQ3?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[ఆంధ్రప్రదేశ్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "APPSC / DSC Bit: అమరావతిలో అంతర్జాతీయ స్థాయి ప్రాజెక్టులు! (మూలం: PIB)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by PIB?",
+    "examAEn": "APPSC / DSC Bit: అమరావతిలో అంతర్జాతీయ స్థాయి ప్రాజెక్టులు! (Source: PIB)"
   },
   {
     "id": 20261228012,
@@ -683,7 +707,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "APPSC / DSC Bit: స్కూల్‌ అసిస్టెంట్లకు జేఎల్‌ పదోన్నతి ఎందుకివ్వరు?",
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM09jbDBYRmZMTTNfaFJhVFpOMWFHZVliUXpjRjg3bkFNRHdsOHBmNy1fOE9sQWVsMS1YaEY1R2ZUYzJCZG9mZ3ozX0xINVBHakxiSXg5ZXdGdnZ0anVWRWFBanNaNmNWeFRYQUdQZWE4WW5qVjFzZnlrcmwzdVdieW1rYThSazBWUWUwUC0tb0VudTRsTUVGTVk3MzVfNVU?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[ఆంధ్రప్రదేశ్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "APPSC / DSC Bit: స్కూల్‌ అసిస్టెంట్లకు జేఎల్‌ పదోన్నతి ఎందుకివ్వరు? (మూలం: PIB)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by PIB?",
+    "examAEn": "APPSC / DSC Bit: స్కూల్‌ అసిస్టెంట్లకు జేఎల్‌ పదోన్నతి ఎందుకివ్వరు? (Source: PIB)"
   },
   {
     "id": 20261228013,
@@ -693,7 +721,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "APPSC / DSC Bit: PM condoles loss of lives in a mishap in Kurnool district, Andhra Pradesh",
     "summary": "మూలం: PM India",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOemh0RUYzbjYydWlqdzR5eVVLTERlSTZTanFhMnppQU05OWJjSjRBbFRlT0tLcXVsYlo0RXhtN0d0d2Y2cnhwdi1RRmFvNW5NRm9USjE1b1AwQVZrUE5wX0JhcmVSUnQxcjJUcHJVUmZVLUg3MzA5UWk4WXo4bzhjaVBDTU9MQzFoZjI0M24ydmNvVE9HZnVIMWQ5YkpPR19EQk0xZk9Gb2RqNFQ2b0l2a1J5Ym5DR1EzV1hhOFBGbkwtaWQwYkpCd0VpQkM?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[ఆంధ్రప్రదేశ్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "APPSC / DSC Bit: PM condoles loss of lives in a mishap in Kurnool district, Andhra Pradesh (మూలం: PIB)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by PIB?",
+    "examAEn": "APPSC / DSC Bit: PM condoles loss of lives in a mishap in Kurnool district, Andhra Pradesh (Source: PIB)"
   },
   {
     "id": 20261228014,
@@ -703,7 +735,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "APPSC / DSC Bit: Andhra Pradesh: ఏపీకి భారీ పెట్టుబడులే లక్ష్యం.. పరిశ్రమల కోసం ఐదు కీలక సంస్కరణలు",
     "summary": "మూలం: NewsBytes Telugu",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWFnUDk5Wk9laGxLWkk1U1ZoMzl3N1ZJUHhrUXQ1WEMzVGstdzNvWk93V3I0bTh2MzBRQWgzUW1RMUg3bkgxUWRsZ3V5UWhHQ2ZRN2Z2cXRlOEhoQnlYWWlWakZUaXFuenA4NFB1a2VVMHpUajE4U0JLSkEzX1lFUFM0bm9JS1R0aTEyVUZmMVVhRmVFaklmamdHVWRpSDFiZk5Xc3gxdUZ1a1kzVS10blh4Qkh6SXFYV0tMbA?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[ఆంధ్రప్రదేశ్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "APPSC / DSC Bit: Andhra Pradesh: ఏపీకి భారీ పెట్టుబడులే లక్ష్యం.. పరిశ్రమల కోసం ఐదు కీలక సంస్కరణలు (మూలం: PIB)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by PIB?",
+    "examAEn": "APPSC / DSC Bit: Andhra Pradesh: ఏపీకి భారీ పెట్టుబడులే లక్ష్యం.. పరిశ్రమల కోసం ఐదు కీలక సంస్కరణలు (Source: PIB)"
   },
   {
     "id": 20261228016,
@@ -713,7 +749,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "APPSC / DSC Bit: AP IAS-IPS: ఏపీలో 37 మంది ఐఏఎస్‌, 19 మంది ఐపీఎస్‌లకు పదోన్నతి",
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM1h1am11V0FXVWlRR2lQajl5S3NGR2dQTDN0QjU1UG9UbnhIb0phZU12eVZ1WnB1UHZ4d3RxNVFBLVZfSlN6YlFhXzU5RkFuWDExUEZVaHAzYnBEVG96VUtLUUFRX1pRM1NOMHRxWEdjMVpEb3ptZ2pSNktNZU4xc3RuaXZHOUNUWlVveEQ1cnh5eDRUQVZESmFUNExDd0FFSDVEd01jS3pQdks0cC1UTm1B0gGyAUFVX3lxTE0zWHVqbXVXQVdVaVFHaVBqOXlLc0ZHZ1BMM3RCNTVQb1RueEhvSmFlTXZ5VnVacHVQdnh3dHE1UUEtVl9KU3piUWFfNTlGQW5YMTFQRlVocDNicERUb3pVS0tRQVFfWlEzU04wdHFYR2MxWkRvem1nalI2S01lTjFzdG5pdkc5Q1RaVW94RDVyeHl4NFRBVkRKYVQ0TEN3QUVINUR3TWNLelB2SzRwLVRObUE?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[ఆంధ్రప్రదేశ్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "APPSC / DSC Bit: AP IAS-IPS: ఏపీలో 37 మంది ఐఏఎస్‌, 19 మంది ఐపీఎస్‌లకు పదోన్నతి (మూలం: PIB)",
+    "examQEn": "[Andhra Pradesh] What key development was reported by PIB?",
+    "examAEn": "APPSC / DSC Bit: AP IAS-IPS: ఏపీలో 37 మంది ఐఏఎస్‌, 19 మంది ఐపీఎస్‌లకు పదోన్నతి (Source: PIB)"
   },
   {
     "id": 20261228017,
@@ -723,7 +763,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: Quantum Computing: క్వాంటమ్‌ కంప్యూటింగ్‌లో స్థిరపడాలంటే?",
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjg5TkZIczhmdUh3eEptRmZkT2ZNZjA4WkJHaE50Ni1TSGplYmJqbGgzUDNvcWw2WDFOamNYalhmc2d3aTl3NDhsM3BQYU5qazdVZlVxckRYNTFRbkdIa2x3aDR5M1pxRHRGYVg4TFhfd21wVE1iNE5DNFkxb0ttLUpDRVlvbFl2QlZoMUp0UUs3eWRNVnJfd1ZXLTFvc2FhNWfSAaIBQVVfeXFMTzI4OU5GSHM4ZnVId3hKbUZmZE9mTWYwOFpCR2hOdDYtU0hqZWJiamxoM1Azb3FsNlgxTmpjWGpYZnNnd2k5dzQ4bDNwUGFOams3VWZVcXJEWDUxUW5HSGtsd2g0eTNacUR0RmFYOExYX3dtcFRNYjROQzRZMW9LbS1KQ0VZb2xZdkJWaDFKdFFLN3lkTVZyX3dWVy0xb3NhYTVn?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[సైన్స్ & టెక్] భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది?",
+    "examA": "నేషనల్ క్వాంటం మిషన్ (NQM) — సందర్భం: RRB / SSC Bit: Quantum Computing: క్వాంటమ్‌ కంప్యూటింగ్‌లో స్థిరపడాలంటే? (మూలం: PIB)",
+    "examQEn": "[Science & Tech] Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM) — Context: RRB / SSC Bit: Quantum Computing: క్వాంటమ్‌ కంప్యూటింగ్‌లో స్థిరపడాలంటే? (Source: PIB)"
   },
   {
     "id": 20261228018,
@@ -733,7 +777,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: సీబీఎన్ @ ఐటీ టు క్వాంటం",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcHgtbFhSQlVLWlRJN0wxc1g5cTJmeUZSVmlzNnRVNFhRS3h6WkFoZ0lxMjVNbVhIY3NBLTU1MHpLNGJBRkRvVmh5bDVIckFvQi1NdWdnMThxdnU2QkwtcWVBTjlZY1RTaGJuU1BmMUVVbWdtQmtCeFN5VFR2TWttaC1rN2lyRFhyLTRDby0ybEEwblRheG5GazBYZDBEd1psbnpzSkxIMmI5TGpXU0otVFdtLWhVc0U?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[సైన్స్ & టెక్] భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది?",
+    "examA": "నేషనల్ క్వాంటం మిషన్ (NQM) — సందర్భం: RRB / SSC Bit: సీబీఎన్ @ ఐటీ టు క్వాంటం (మూలం: PIB)",
+    "examQEn": "[Science & Tech] Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM) — Context: RRB / SSC Bit: సీబీఎన్ @ ఐటీ టు క్వాంటం (Source: PIB)"
   },
   {
     "id": 20261228019,
@@ -743,7 +791,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: DRDO HEAUV: ఆత్మనిర్భర్ భారత్‌కు బలం.. సముద్ర గర్భంలో స్వదేశీ అటానమస్ అండర్‌వాటర్ వెహికల్ పరీక్షలు సక్సెస్",
     "summary": "మూలం: NTV Telugu",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmlvSWtHdFBnTWd5Wl8wcUg1SXB2ZTVpSk1lT1N5ZzRSRzZocmt4WGpkSXlxc1ZTYjZZVlNTQmVZRWNQcXBtWnJBTnFuRXp1Ri1lM0p4LVRxbDhzSDhKejlPY05Iblo0RmRLUEhqcHhZZ2NnZUh0QWd4Z29lU1ZjUm94ZUlJdlRha3dOaGctMGRteFlMaGRkMGFLcmRoYXN1ajVLcl84OHd6NDN40gGyAUFVX3lxTFBEUlNfYUVsb3p5T2Fwd1lBLXV3WnJuRHZYY1laRnZ2VkI0OXdpQWp3WENlcUs2eUhfZlp0REltS3Nsbm9YYTJyZzRCWU9WMnNwcWlYT3pxX25QRE5GZklCRnZQMXJ6QUF2ME9keE5wTlNqNFkxal9jSWNEdnA2MlB2cm5lREhZcExYVkpUdVJ0VG1Oek5LWUhKN2s0eUFwSTNJRGlCS1ExY19adjQtOHU4TEE?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[సైన్స్ & టెక్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "RRB / SSC Bit: DRDO HEAUV: ఆత్మనిర్భర్ భారత్‌కు బలం.. సముద్ర గర్భంలో స్వదేశీ అటానమస్ అండర్‌వాటర్ వెహికల్ పరీక్షలు సక్సెస్ (మూలం: PIB)",
+    "examQEn": "[Science & Tech] What key development was reported by PIB?",
+    "examAEn": "RRB / SSC Bit: DRDO HEAUV: ఆత్మనిర్భర్ భారత్‌కు బలం.. సముద్ర గర్భంలో స్వదేశీ అటానమస్ అండర్‌వాటర్ వెహికల్ పరీక్షలు సక్సెస్ (Source: PIB)"
   },
   {
     "id": 20261228020,
@@ -753,7 +805,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: అమరావతి క్వాంటమ్ వ్యాలీ ద్వారా ఏటా రూ.5,000 కోట్ల ఎగుమతులే లక్ష్యం: మంత్రి లోకేశ్",
     "summary": "మూలం: ETV Bharat",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMnlKU0plbEU1NTVLZDNZck04a2Rib0FWV0ZLX1NlWUp4T0pMZ2lUU0h5dzlTZm11cThfUXAzdlJjUUYwRGxwcURveHdWeGt2UGNFd0NhVUJjTHZ5a1lYX0tfMjUzMUtVOXBIMXJXTWxwcDRfaW9PZmZiRDNlNXUycU5GS181aFRUeUI5aXlqSkMySlh6OVRlWXZMMjNnTlJ3S0c0Y19EQmxfMGZXY1VSZHg1UTcwWjFKLS0yTUNZYjdRcGEyRkZFUDZaY3VEWWRTSVFZWFZGcUlTRGVQVkJfVVZfMNIB6AFBVV95cUxQeG8zRlpSbC12Z3F5ampVSWMzTHpoSVpITmluLWZjVW9hTG1xRVlrQ00zbUp5X2lLWWJSYTBoMXNoVENVNmxmS0RCY2xkWWVXcFZUaEthbEt2ZGkxdzNUVng2SEFneVdEbjlRZWFDc0dUUWc1Q2ExZ0NnYXFzRkU5NG9aVFQ2b2FjWlp4Qm9pb3RNM1dDMGJVZTA4eDVvS1N0NGtkS3JlNVVtUS1tMVdzanczNGZHX2FRRGlfRmxDaHNwS3lOWUszVmh5U1JBLTFOdC03emRQVm5NQk9vRUF2ODJ3TURlOVJ1?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[సైన్స్ & టెక్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "RRB / SSC Bit: అమరావతి క్వాంటమ్ వ్యాలీ ద్వారా ఏటా రూ.5,000 కోట్ల ఎగుమతులే లక్ష్యం: మంత్రి లోకేశ్ (మూలం: PIB)",
+    "examQEn": "[Science & Tech] What key development was reported by PIB?",
+    "examAEn": "RRB / SSC Bit: అమరావతి క్వాంటమ్ వ్యాలీ ద్వారా ఏటా రూ.5,000 కోట్ల ఎగుమతులే లక్ష్యం: మంత్రి లోకేశ్ (Source: PIB)"
   },
   {
     "id": 20261228021,
@@ -763,7 +819,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: Gaganyaan Mission 2027: గగన్‌యాన్‌ మిషన్‌కు ఇస్రో తాత్కాలిక బ్రేకులు",
     "summary": "మూలం: NewsBytes Telugu",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNHVPYWxCeVhpLW9rVWZBeDlyZTRvWnVIaGJOZnZ4YVd2X2ZFVnFmYU1qU1ZJaVFfR04zM1BTN1pCRXJDYlJiR0J4eEc3TERsY281NDF1MHg1WFZLVDNyTndKaEpNSzQ0SEpnaFI5TDhaeHRPbUs0LWRPZXRuZ2FKNElkNlJxelhjS1FUekNDWEZlX0pLa3RiQVp3?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[సైన్స్ & టెక్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "RRB / SSC Bit: Gaganyaan Mission 2027: గగన్‌యాన్‌ మిషన్‌కు ఇస్రో తాత్కాలిక బ్రేకులు (మూలం: PIB)",
+    "examQEn": "[Science & Tech] What key development was reported by PIB?",
+    "examAEn": "RRB / SSC Bit: Gaganyaan Mission 2027: గగన్‌యాన్‌ మిషన్‌కు ఇస్రో తాత్కాలిక బ్రేకులు (Source: PIB)"
   },
   {
     "id": 20261228022,
@@ -773,7 +833,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: అమరావతి టు అమెరికా ఏపీలో క్వాంటమ్ విప్లవం దేశంలోనే తొలిసారిగా క్వాంటమ్ ఉత్పత్తుల ఎగుమతి",
     "summary": "మూలం: TV9 Telugu",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd19sQ0FveFJTd19MOHRHcUVSVzlpWktwdUttYjQ5U1BXb1RZdG9DWS1fUDhKWEtQbTRBY0xCVEhXWFByT0U0QmtrUzBxNmZTN25VWnZjZFVBMExJWDhZV1JHOGN1M19NTnhfdnVtRkIyNG8yREcxY0FEZ1ZlaWFwMG1ocXh1NlVwREUzZGxIVEJfTG5iOThlNFRGWW5TNXhJODJnUGJRN1M5NUJ5NUVqckFMMDRqenk4azFSNDljMGdMekxGUzd3UEhxNzBGQ0pnUUFv0gHYAUFVX3lxTE5majlBZWdBeG56cHNISlE1X2x0V3hUd2w3U2ZvZkNIWUpGak5RLWJGT3VXMGxQRHVvamkwSVl3Y3F1cFJkYzZSMEtibWdoeUFmSlFyLWxQRERFZV9DQTRXcmVjQ05YM0NKSVd4N2RvM2pIZUpYU21IakUxdDVhWFFuRnJpWlplUXFhOGRRdlJ6bS1RclAzbVhWYzZJWE8yc3lmQTZZOVdlN1h2X0lvQTNyUlZMam1WMmpocF9uUFNINnJDRUt4RERSa2o3SVgxODRjSjBGa1RGcg?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[సైన్స్ & టెక్] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "RRB / SSC Bit: అమరావతి టు అమెరికా ఏపీలో క్వాంటమ్ విప్లవం దేశంలోనే తొలిసారిగా క్వాంటమ్ ఉత్పత్తుల ఎగుమతి (మూలం: PIB)",
+    "examQEn": "[Science & Tech] What key development was reported by PIB?",
+    "examAEn": "RRB / SSC Bit: అమరావతి టు అమెరికా ఏపీలో క్వాంటమ్ విప్లవం దేశంలోనే తొలిసారిగా క్వాంటమ్ ఉత్పత్తుల ఎగుమతి (Source: PIB)"
   },
   {
     "id": 20261228024,
@@ -783,7 +847,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: అమరావతిలో క్వాంటం విప్లవం.. ప్రపంచ టెక్నాలజీ రంగంలో ఏపీ కొత్త అడుగు!",
     "summary": "మూలం: Disha daily",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0ROX0g5SzlraDRPR1ZHcVdGMXU1NlFoZ1NodnM1aE9XVDRnV2lmdlBWWThWT2d2Q3pHcHc0VVRNa3Y1dkwtR2dsRFFTYld0d19EWWpabDVzSmNnUVVhX3BlN201SVlhcHl0aTFSTjFmQ3lFeTh1RDk2Z3NwREtETkZFT0RKb1lmLVR2RU9jTzlWcF8xU1FNSF8xbUh6Zzc4dmMwOVBvVm8?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[సైన్స్ & టెక్] భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది?",
+    "examA": "నేషనల్ క్వాంటం మిషన్ (NQM) — సందర్భం: RRB / SSC Bit: అమరావతిలో క్వాంటం విప్లవం.. ప్రపంచ టెక్నాలజీ రంగంలో ఏపీ కొత్త అడుగు! (మూలం: PIB)",
+    "examQEn": "[Science & Tech] Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM) — Context: RRB / SSC Bit: అమరావతిలో క్వాంటం విప్లవం.. ప్రపంచ టెక్నాలజీ రంగంలో ఏపీ కొత్త అడుగు! (Source: PIB)"
   },
   {
     "id": 20261228025,
@@ -793,7 +861,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Reforming India’s Tribunal System",
     "summary": "మూలం: Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQRExNVk5hcWxUdVkyWW1wbGI0bFhUdWZRSUFnMUlMTFluMHpZM3hnNVU0Z2ZLVkZnU216NXhlSXQzNmV5SnJOOGgyQnJfWTREdHgzdGZhVXQwb3ZHVVhrNnRESGVXdUdaVE9qdnZEMDJQaW5oNUgw?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Reforming India’s Tribunal System (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Reforming India’s Tribunal System (Source: PIB)"
   },
   {
     "id": 20261228026,
@@ -803,7 +875,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Supreme Court in 2026: On finding finality in questions of urgency",
     "summary": "మూలం: The Hindu",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY0dYRk0tYmFEbUFISWl2NlhwaXZhOF9ONlprTTN5QnNzQkJZb1hLX3lLYXFqbmxibm1aYWlsemhTV3dVMF9NbTA5TURHSzhmNGFUa05YV3dwRlh3ZmpCTndpN1JkNW5mRDZINS1GUi1XblFUbDhJUFhHWXJYcnlRdU9RbnNvTVFhQlA4NXhIM09mOGVKUU85VUF6TVZFLWlpYTgxTzlWcFZtTHBMdmJXdVhmejZYdTNoaWl0Zl9mMHZiZ9IByAFBVV95cUxNT2ZabjBOczlMUGhVcy02N1RtYU5kVTl0OGFaME9xWXJHVWdTbnRJblNmUWRMVHZxc2VvbUZHQjFHQmRnT3pfZE5oX2ZXT1p2ODJ0NldjOW9OdkNzbjZOem1Hd0hYQnBnRGtBTTRqc0NJbVBSWlhmQ1BCbjR3S3BoNmxfZTVxcndNU2xTZHM2cEU5YWx5TU42QVY2b1RXYmZOQUFfWExGRnpSeTZ5d28xRHdrUkxqdzZlSVFrYlBfT0JSM1dSSkQ4SQ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Supreme Court in 2026: On finding finality in questions of urgency (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Supreme Court in 2026: On finding finality in questions of urgency (Source: PIB)"
   },
   {
     "id": 20261228027,
@@ -813,7 +889,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?",
     "summary": "మూలం: BBC",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help? (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help? (Source: PIB)"
   },
   {
     "id": 20261228028,
@@ -823,7 +903,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: NCLAT Cannot Invalidate Resolution Plan Without Hearing Successful Resolution Applicant: Supreme Court",
     "summary": "మూలం: LawBeat",
     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcmRXTVhwODdFakN0SjZwb3ZXdVJvMWpoWlRZUk5OcVJwLXl0YVB5SzFiVnJGUDJjNEdXWTNkRWF6S1V0UThES3hmT0ZTbGRmQTl3RWl2OEZUTWdjUWdiWUc5cERjM0JHbjVVRmU4SVZXYm4zRDlBQmRwbjBmSy1OYjBsMFR1T2NDVkJyc3hhT0pDdXItbTNMNGlNQkFlb3g0ZXRBOFZKSGVSbktTZE5UdmNLbVBWOXVsM2NaaUNCSFNCZnk2bFhFbFdXTkMzalFUTWRZWkVNZFVHZnZWcFhDS1owZmtIWWPSAewBQVVfeXFMT0VSSHVUN1JuczMzOFBNZG83c1lITXNjb0wyRzFHYTVjS3VrNktYSTRyUXhkQUlIYnd0VmNCcW5OczFYN3VTd1huTmtTSkhuMElLcmo0WFlZRk9iTVd4ZFFMdzIteWJCb3NHLTdyUDZFaC1ERXJ3U19aSnEwRWZ4bDVPWTBuQ1l5dW9LQ1ZwNGpPbWxPb2RacENoZmJNT3dfVXRVM3dWY0lxUTZtWVpyUFl4bnNQYnU4UmZmdmMzYzJuREN3TnF2ZE9JYWhDOTliRFozZ042a3hsSnR1UzlvYjNGRGhMOFZwbjBJeVc?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: NCLAT Cannot Invalidate Resolution Plan Without Hearing Successful Resolution Applicant: Supreme Court (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: NCLAT Cannot Invalidate Resolution Plan Without Hearing Successful Resolution Applicant: Supreme Court (Source: PIB)"
   },
   {
     "id": 20261228029,
@@ -833,7 +917,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Former Supreme Court Justice Pankaj Mithal appointed Lokayukta of Uttar Pradesh",
     "summary": "మూలం: Bar and Bench",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTF9iUFpMUWJIMFNWT210M0pTbVV5UGhmNWd2em1yZTdDZzRkS2hsWG5ZQl9qQTZUOS0xbFRoY3B0dmVKV2prQnhxTHE2ZUpVa2dIbHMzRjVzSjNkdmp1Q3plekV5NUVYZWFPXzgtU1ViWmFORm0ybXB6QUZsMkFSTHVMVjBTQm54YjRXUVhIXzBFazg5Z292SGhpY1lfNG9FOXNHS1MyOVJQSGZIUktiN2NZS1otYS1DVEQyYmxRM1rSAc4BQVVfeXFMT1FCYlNnM1VlUWM2S2pyRENkSTJPTkpTRU5TSTYxa0FROGhKcktFeUdHNVdabVZTdTk4R08xc1laaGNjLTNodjBMVlZDLUtJQUlHMEEwNlRnMGJjZ1k0RXhTeXBzYUxvUHZFV2R1UE5pZzFmNFA4SjdDTGt1UWdIbno1MnJpem9VaWxjTVl1ZXpNWktLcUlHbGRkME1MODhFdjY2Q29YeDZjYUJIMzBSZnc4RWxEYUVXMWVjamVNZDZkWUxaU3JJUWNtRUhZNGc?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Former Supreme Court Justice Pankaj Mithal appointed Lokayukta of Uttar Pradesh (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Former Supreme Court Justice Pankaj Mithal appointed Lokayukta of Uttar Pradesh (Source: PIB)"
   },
   {
     "id": 20261228030,
@@ -843,7 +931,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Government diktat no ground to drop criminal prosecution: Supreme Court bins Allahabad HC order | India News",
     "summary": "మూలం: Hindustan Times",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSVRCdWVJN3VKdF9pa0tQN0pBdXRsQXdZTWxqYkJNZG04c1VRS1hVVk85RFRZS3h6dkt6aHcyYWtNbzl1STZWdXI0Z04taVdpYWY1d25zb0NXUjRGV1lVRDc0bWRrTEZfQ1kyU3BvbUNFYjh0ZEt1ank5VExuSVllcVo5WjRNc3NucFBZMVc4RTB0eVdoYWlQX01mQ0VTU0h3VmVoWWlYcnlJTkNUR09HZXAyMHpzSWZkVzR2bXFXWGFHY3RqcG5SbTdkdndVemZDTHM0QVJFdXBrN196eTQ1REZmUXpna3hraDBzMGJR0gHzAUFVX3lxTE9nNlNiejA1eGw2a2NOU21Cd0gzXzBrTklhTkhrV3hJeHN3WjRTR19iYzRKUWdDRnh3X3BQRlAwMGE4N1RUWGxZcTA4N0c5R0poSU51UFFtWmFDTWdabllnWXl0RGFndzJMRWhHZ3VjaFpQV0xMeHl1Y0MwQ0RKeDJ5emwxd19vYU9EVDJTaFRvTXRYYmFVMno3cXpSV2xYRE5PdFdZbEstaVR1eXNtVDU5N2F2TkxmTXpGOG90WGF1YXRjYzRMTmNjbVVJTjRQX1dzRFZodWtPYVYxQ0J3QXJGYXk4ZHFpdFg3UTNuX0R4Y01Xaw?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Government diktat no ground to drop criminal prosecution: Supreme Court bins Allahabad HC order | India News (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Government diktat no ground to drop criminal prosecution: Supreme Court bins Allahabad HC order | India News (Source: PIB)"
   },
   {
     "id": 20261228031,
@@ -853,7 +945,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Supreme Court's significant judgments and interventions in 2026",
     "summary": "మూలం: ETLegalWorld",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdVdDWFV5NG91Wk1reC1vNWtwQ21XRW1XY3E2dWM3LTRacEg5T3Vhc0lQOFNwTENIRTc2YmpVeS10WUU4VFlLMzhpT21UN3phTlJlZTg3djhGb19lcEhkMVY5UjJRZEl0cTliR3kyVkRqQWk0Wmd2dEx3eTlweXh5WGNKOUVxaHF2bVp1SEMyMFVQREtDQmFqSWtNYWg3OWxDWGx2ZVpBSWFOSDNORXNwU3RSMV9WY1RHSTNEbWh6LVp1YzRUTDE4TWhBVdIB0AFBVV95cUxPUFNVR1ZQSUljTnRfbUh1YmxyNmJNSlRXRllONDNqa2hjbkpwazZqdkdVWGJkOWJzNEpZY0FleEs1VkNoZHhBSXg4N2g2d1dzdlNMWEZycnhpeXRVSml5QzE5cHdETEpCMHYtclNYTURnRThaNlhGVW9fMUZTUEc1TmNHYV9hZHE2Yi1aVmlWMUFWWk1aNmFqbm5uRDBaN2NTTDVsb3pWdmhKaVpsX0dSXzZWOWtId1RqV2pzZjZhakxWWkxNc01BVEJIZU9YR0lo?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Supreme Court's significant judgments and interventions in 2026 (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Supreme Court's significant judgments and interventions in 2026 (Source: PIB)"
   },
   {
     "id": 20261228032,
@@ -863,7 +959,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Kolathur Residents Get Supreme Court Shield From Coercive Steps Till January 6",
     "summary": "మూలం: LawChakra",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jWDFIOVc4empWc0JlX2JqN0RYaVkyb1ZQMW1leHFTLXZtVzAyX2lVUDFnd1pMcGZ2c0ZqWkRyTFl6QlYxNDE1UEJ0bUJNSEVQWHFVYnR1MGxfWVpuQ1dCSHEzSVptaDRo?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Kolathur Residents Get Supreme Court Shield From Coercive Steps Till January 6 (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Kolathur Residents Get Supreme Court Shield From Coercive Steps Till January 6 (Source: PIB)"
   },
   {
     "id": 20261228033,
@@ -873,7 +973,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Judicial review of delimitation: the law and the limits",
     "summary": "మూలం: Supreme Court Observer",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUk5KU0o2M2UyTXZNaEZualpwa18tNVRweDFpd2hmTDNxbFJNUk1hRjNJMmFMMEhGTm1GY2pTNVR5cjB2OEZueF92cGZIa1RzbUVMTHNlOGpsMjNyT0lKeFBSb21weW90bEZmZmpaOWlxaTctZHFXUG15SDNQMERscC1lRDNWanRJa0JJWkFVYm15dFU?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[రాజ్యాంగం & పాలన] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Judicial review of delimitation: the law and the limits (మూలం: PIB)",
+    "examQEn": "[Polity & Governance] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Judicial review of delimitation: the law and the limits (Source: PIB)"
   },
   {
     "id": 20261228034,
@@ -883,7 +987,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: In 2026 | Women's quota laws clear Parliament, setting stage for nationwide delimitation exercise in 2027",
     "summary": "మూలం: The New Indian Express",
     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb2JBM2NVU2k4VjQybXNYcEN2c2tTMTN2MkFtVlFMdVNJZWN3d0RlS2dKSmFDcEdMc1J6blRmWlhmWmc4aUFYOG9hZnY1WkRBZ241ME1DLVpaTW9FWmE1Z01nS0h5YWs1VE9MRFh4LXNTQ2NIcjkyRnNzcDNHZ2lJWjhMU0JUQVNlY01DcUJxNUx6cnhYQXl6NThOaFZuMTl0TF9MOXZzLXpFM1l1UlRiNGZwOTB3aGp5TE5OMVVzVDR4QmV3V1BhdXpsUXRPTlBGeEFZbFItMXF0UWduZklxQmFQWVc5Y0nSAfQBQVVfeXFMTnJSWk5VdjhWNUc2WWl0WU1Oa0I0UTFpRmtjelR2clh1dmZxT1VHbE16NzA2Rm5WN0FaQTBJWHJlRDI1NUtkWndUeXVWWnlSWnJNdXdXbmM4WlFFX0d1YkVhLWgxTVJXWTY4SlhzTXh4eV85aEdhaGR6MmhOMURKcEs3X1lvN3o2QzMwOE1zWjRZckxudDNWZDUzbkhGS2hKY3FHNmFKcDA1dUEwODlFRGZfamVrcWRqNU15YzRtWWhvTWdCenB5SVoyUll5Sk04cDlWRmVpTzlMZnhFTmtIOXpQZ3ZvdXJuLVo5RHhHQmNIN2ZteA?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[రాజ్యాంగం & పాలన] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: In 2026 | Women's quota laws clear Parliament, setting stage for nationwide delimitation exercise in 2027 (మూలం: PIB)",
+    "examQEn": "[Polity & Governance] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: In 2026 | Women's quota laws clear Parliament, setting stage for nationwide delimitation exercise in 2027 (Source: PIB)"
   },
   {
     "id": 20261228035,
@@ -893,7 +1001,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Can the Supreme Court Strike Down Gerrymandered Seats?",
     "summary": "మూలం: Frontline Magazine",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSjhlTW9JTGFDTlNuTjVocDRLYlZuVGQ5X0t4djZSNXRha0psanB4eEVHazU1ZkFkbjZFbHJNbFdqM1J3d3FaNlVndEl5ZktjVjNRYWZwbjVTNHFUdlRmU3dQVkZtSnQ5TjRPZzdONG81YmZRRC05ZkpEdmIzaDFUTlJhX0s3Y0dWSHAySVVfb0NNV3BZTzFxU040ai1WaXdFQi1EWWtnS1VIcUI0d3Izd2plN1FTUm9DYkxlX2xUd3BfUWlRN2FfS0NWUWZqNzTSAdYBQVVfeXFMTy0tRWJ4SmtKWldQaUJGQ1prR0otR1RRVEg4dHRrZnRRM0dOTWxlNHU4UjV4M1JuSlAzR1FlM3B4MlZxa0pWNU9OTmJCa0FnU05Zc2pBYVJzSVRMZ3B4REdBSjdrQzliN2dobXpJaFZFdEoxZHNkSnl5anBfaVlvSnRKb2ZnbEJIXzczVlZZVklsNlBKeDRrdjY2RWUtMU5yaXJqT3RWZFNqUVd0dEhfbzkxMjlOUHNMdHA1ZE41aE5UcnZfUElNVXFSemxEVHlwVU81NjNTQQ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[రాజ్యాంగం & పాలన] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Can the Supreme Court Strike Down Gerrymandered Seats? (మూలం: PIB)",
+    "examQEn": "[Polity & Governance] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Can the Supreme Court Strike Down Gerrymandered Seats? (Source: PIB)"
   },
   {
     "id": 20261228036,
@@ -903,7 +1015,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: India wants a bigger parliament – but who wins, who loses?",
     "summary": "మూలం: BBC",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oOFpqQ2U5Rkg5S003MU9rMzZtTUFLS3ZLWm5WOXA5U0VPZDlSeEpaRklOTy1vcV9OYVdlS3NvTXYxbVFhbG5QcTlsbGtBYnNuc0FlNldEOEtDbjA?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[రాజ్యాంగం & పాలన] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: India wants a bigger parliament – but who wins, who loses? (మూలం: PIB)",
+    "examQEn": "[Polity & Governance] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: India wants a bigger parliament – but who wins, who loses? (Source: PIB)"
   },
   {
     "id": 20261228037,
@@ -913,7 +1029,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Supreme Court Sets Up Five-Judge Constitution Bench Headed By Justice MM Sundresh To Test Election...",
     "summary": "మూలం: LawBeat",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXZpelk2OEV0YWVCN0Fpb0pQMXJxRG5VSmJTQkNqbGpYcnJyUUxoQ3Q5U2hoY01FeFVUbVNteTlJWkdKcV9vMUFEZ0xYNE82YWtCQ09xbXJ6REtjOGVXdmVBZHhPQXlXaTBHWW41TlRMMWVlSWdiRTduN21vX2pvVUFyQTB5MnFtRVplel8wMlFKblYyaVRhQXFYMGpvNWc2YXkwRXN3SlM0am52bWNzRnBOdkVfbC1rN09jaEFvdWQyeGFpNjQxZlJmRlh2bHVIeVo4NnA1TkFYWmhzcGZuMzZ3UVBZeVZKS1hR0gHwAUFVX3lxTE15UE5QZE12NTVnMlVtdlQtXzNYY3RQT2JwSk1UNDRneU81YWNwUm5DaElfRUFIYU0yRlREUjVQUnB1UjVJTC1jNDBKM1N6SU55ZTRjb0RBbzB5OVotaXFfcGlUdUxCWm94NG16WmR1YmNnVzdqTGJwNVRnZG1naExkcDdRQ1RYUWhwQWxKbnZySnhwM0w2OS1VVndKcFZBYVZtVWFuQ2hQRlhXZXNEWW1kVENEMGdxZVNlUUxjMS1DdDEwSFBfLUdHZ05CNHNGRVladkZRbjZ1UHRzdl9EYm5mYlhyckRaZVh0cWd2OXU2TQ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[రాజ్యాంగం & పాలన] రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి?",
+    "examA": "కనీసం 5 మంది న్యాయమూర్తులు (ఆర్టికల్ 145(3)) — సందర్భం: UPSC / SSC Bit: Supreme Court Sets Up Five-Judge Constitution Bench Headed By Justice MM Sundresh To Test Election... (మూలం: PIB)",
+    "examQEn": "[Polity & Governance] What is the minimum number of judges required on a Supreme Court Constitution Bench?",
+    "examAEn": "At least 5 judges (under Article 145(3) of the Constitution) — Context: UPSC / SSC Bit: Supreme Court Sets Up Five-Judge Constitution Bench Headed By Justice MM Sundresh To Test Election... (Source: PIB)"
   },
   {
     "id": 20261228039,
@@ -923,7 +1043,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: India to increase Lok Sabha seats by 50%: What will be its implications?",
     "summary": "మూలం: Al Jazeera",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVkNGOVB6MEk4cDdRenZOd29pTko0dXRBRFR5R3FPSy14V016M0NZU1hacDQ5X0x4QlpaeGhQZlU5RHdRMlg5ZnpQaDNDemhxQWVQZmR0QkUzQ0VXaVJTbHJPLTVUUXlmbHQtUjFjbG1OWDJFNFdwR1gtdF9wMEhGa1Atdnd3ZXNjdWJCWnJaQ3pTbl9wUnJoRkxLTHdYS1dXdzJrS2RUc2R0WlY2WGlfVG1CSUtyd9IBuwFBVV95cUxPNkdreTdvX3dwZzJwQ25pM3FKVzhPdmVTUjhEQVlKbVdXVWpzTUZfaFRjeFhMT3ZJZm44d0RXZG9oU1dJdUNYeWhrQkNWMXNiX3Q2cjFSR2dCeHFLel9YSGhZWDhrd3VOUGprblhJcUhSeWxxWERKejR4YVNhTU9Tc2NXLXZWdTNZTThwaldoUDJpUTF6dEpudmU2RVBDYm1BNnpQXzNNOE9QMTJhdWwxU0E3alRIN3J1NjBZ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[రాజ్యాంగం & పాలన] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: India to increase Lok Sabha seats by 50%: What will be its implications? (మూలం: PIB)",
+    "examQEn": "[Polity & Governance] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: India to increase Lok Sabha seats by 50%: What will be its implications? (Source: PIB)"
   },
   {
     "id": 20261228040,
@@ -933,7 +1057,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Budget 2027: Could India Ever Abolish Income Tax? The Idea That Keeps Coming Back",
     "summary": "మూలం: NDTV Profit",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS2ZrUlRyVENQTzE5ZFdlZnlqWGRHQy1HNkwwZ3l4OTdPQzd4NThlcloxdGpZSWI3a3p4aU53d2NUQXFDdU4xdnM1Y1FXb0NtLTBWSlZjbjhaLVE0UXEzVmVIZkpMSEI5Z05ZLTRUYU5PRHJOeENYOHpOVVFlYi03b0Y5QUktbXJQdjVoMFFGR0hRWElyYWU5VW1RSGc0V01oUDJKNHNBR2M1cEc5Qm81U1h4WjBLX3NOUHE2WXRQNGtZQdIBygFBVV95cUxQc0RPdXE0SVZDU0xVS2RhNkFnekM0YUtvRE8zVXhleno0LUk1VmpfMF81bzV6NnV4U2xOZm9qQWpNRTU0UzdIUzZFeDNaeTlEWGRUU3BqX1drZnpZMU8wa2UzbXE0RndhS0pzdlVxM3BXU0x2TV9wZ1Iya2ctUG1aV2xBZVNKZC10VWoyM0RRVmZpTWhFZVJMVEU0VmxTVzFHR0xGZnVkT3V1RE9kNTdjMFpoLVBYSkg1eG9uYjlDRV9hMkpBaGwyNC1n?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[ఆర్థికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Budget 2027: Could India Ever Abolish Income Tax? The Idea That Keeps Coming Back (మూలం: PIB)",
+    "examQEn": "[Economy] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Budget 2027: Could India Ever Abolish Income Tax? The Idea That Keeps Coming Back (Source: PIB)"
   },
   {
     "id": 20261228041,
@@ -943,7 +1071,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Mint TOTM | Budget 2027: India is set to bet big on welfare and EVs",
     "summary": "మూలం: Livemint",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWGNUT3F3eHNqaGdHTGpvVFlxcmNOTkhVelVyQm5vMmVmbzBnMzdBaTgxR0FZR1Mxd2hNS1NqQXdrTm1kY0hLUTFPbWtUa21tVFJ2S3J0QlY0RmhnRzRWMkE4eEczY29lbUJ4eVRHSV9qdTEzR1NEU3FBZlpRcWRUT1dUcm9vWGpzU0RBdFpfV2F1dERUNEpiOER1LWZ3REl2T3llRnh2UlpKbWNVU18ySVdxNEptSUFqMzNvQ0I4XzZ6TUZoTWtDOHdQNV9qYjMyWGVJMjdYMNIB3AFBVV95cUxQbGhqSEs2dl9HQW5jQnVRYXVPQ0tFY3h6NS1XN0pTT0pGVGUtamQxNUxkUkFBZkxxSmllUGNVVmhocDN5OVlDMGZNVjRXVmRDSnRXaENzSkRwVDVkdEpieXRlUzd0dUJJTzlRSFJ5cWhqX2NvMmZ3c0dYUm14ODMyck95VFZfZ011c19nNHdLSkhNYjRlWUhINzc3MVFjdU1renlWS0FTR0RIcEx0UzBsQWdIeEdpUnRHUW1WWTFtSWd3UWo1VzdfeUtuLTN6TFBWWHdNOXRHSVlkVnRC?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[ఆర్థికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Mint TOTM | Budget 2027: India is set to bet big on welfare and EVs (మూలం: PIB)",
+    "examQEn": "[Economy] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Mint TOTM | Budget 2027: India is set to bet big on welfare and EVs (Source: PIB)"
   },
   {
     "id": 20261228042,
@@ -953,7 +1085,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: India's climate finance taxonomy could reshape how budget money flows",
     "summary": "మూలం: climate.economictimes.indiatimes.com",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON0RONHh6U1c4Q0RQR0NQcDF4M0k5U2VzclJKZmIzd3hLemhSM3kyQllaa2tHVVVYQUxaS2RndVVuUlIxeXVzSGNFNGxTT05jZXd2X3NOS2NUbUhad01jOG43R1pUR2pUN0d1amhJMFBtVmVVSWhzanQ2WVJENkZGUnB5UDVuSl9Ba3V0NGtla0FrWmo1MjU2WFFNcjBDbFJXY0NuS29aS2JxZkNZbDlhQjFIUFV0WFg4WG1tWl9nZDRQQzg3VGFvYXotRll6UjRDRU02UHFQTlNGenhWWUtYSnp30gHnAUFVX3lxTE1HRzNucFpoTUpVc3pHSGtKNE41d050VEtEb0VaTE9YY2xGT0k5Z2p2TDV3ejZ5YmtpRVZFSHY0eDRTRnR2Z1YwWmp2eUgtLWtCRWVQTWRvc2pneVJiUjlscWp3OHpLQzliYzc2Z0VVYTU1cjNVSHVKOEJ1c0pqWDB4bkxZai1ua0lCYWVvR0RCUnVLb0Jzc05Wbm9ENzZiMGw2NGdlN3ZJMUZkQ2tJVlBkWW4wSjVHa2Z5bXRGLUJ4RDB3eFA0WXJHMlYtZ1VSX3piVmFRN0JWdks5aVljcFFxaDhqZEszWQ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[ఆర్థికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: India's climate finance taxonomy could reshape how budget money flows (మూలం: PIB)",
+    "examQEn": "[Economy] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: India's climate finance taxonomy could reshape how budget money flows (Source: PIB)"
   },
   {
     "id": 20261228043,
@@ -963,7 +1099,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Tax reforms gather pace as investors look to Budget 2027 for LTCG and STT relief",
     "summary": "మూలం: Rediff.com",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUy1rYU1NSGZiVFBIbDd6NUkwQlA1bnI4amY1bWtoVEZKRTh4bHJQNmVDUVVtQmx2SjNyeExSb251WjVfbVRHZ09aYm1oYW9WZmQ0UXlfVlYwbV94TlpKRWhSQzFFTG5PSjVmeVIzRnVpS005MVl1V1N3ZUZuZzNTZ3JTR25LTk9FN3I2bllEZFA4X1RRclpYQ1B3bnBSeDhUdFdMS042azRYd0UwNWU4Slp6UU01YnpLUzFqTW15eG5IR1VUd2FXTTFn0gHMAUFVX3lxTFA2ZENGTDBaRGFtRUhPRWFTcG9SdUllM3RWTjZpLXZKMHhJajJnN1JhakFCXzN5Z0hpQ011YkdWOHRzYk9IM1ZRX1VxaFpjaFUzZWVlQWhrbjY5TWtON1Q2VFoxdmVsUW14MGZKVzBUZ19BR1I5Sjl0cUJUZUZ2VTBxTWU4Q3ZJVXFYQ1NEbG5OWjZTSEJXalFhQjFSSFJHMml0YTcxUm5YWHdMSUtlVnpzcEhIOVJfVlN2RTNseVpjZXBuSmo3ZTlFZ0pqUA?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[ఆర్థికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Tax reforms gather pace as investors look to Budget 2027 for LTCG and STT relief (మూలం: PIB)",
+    "examQEn": "[Economy] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Tax reforms gather pace as investors look to Budget 2027 for LTCG and STT relief (Source: PIB)"
   },
   {
     "id": 20261228044,
@@ -973,7 +1113,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Budget FY28: Government likely to adhere to fiscal consolidation",
     "summary": "మూలం: EY",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdm00SHVudDdyNjFZVzVQYmI3b0E3ZHBhanRaLTF5OEcyQ3c0SWJYazREQXNScTZnLXlNU2dpb19CZUc0c1ZGUGJ6NHFMMzloZVdMUUxTQ0FRVHowcEFtaWRKYkRfSjNDX2JzUFFNN1J4dTI4eHhFMUtISWNZX1dveVRKMDdIN1VIcTlyUDFRaDlZRS1oajgydG4xeVpITFRVd2RZcW4ySmwtcTc5WWFIUGF5OExPQQ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[ఆర్థికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Budget FY28: Government likely to adhere to fiscal consolidation (మూలం: PIB)",
+    "examQEn": "[Economy] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Budget FY28: Government likely to adhere to fiscal consolidation (Source: PIB)"
   },
   {
     "id": 20261228045,
@@ -983,7 +1127,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: India Union Budget 2027-28",
     "summary": "మూలం: kpmg.com",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6ZXl4Y3pSVWo4ZlRtN0l6eGJtV0g5ak0wdzVma2JUdDdxempuaVZONXRaTElHQmo3VklfWGhFTUpkU19Kai01WXo5b1dpQk50YWZWV1JYUHM2aFZNUGtWNkhpS285WXdydElrLTZxMGRhM0t0YWc?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[ఆర్థికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: India Union Budget 2027-28 (మూలం: PIB)",
+    "examQEn": "[Economy] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: India Union Budget 2027-28 (Source: PIB)"
   },
   {
     "id": 20261228046,
@@ -993,7 +1141,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Countdown to Budget 2027: CII wants ₹5-crore tax disputes fast-tracked, 37 TDS rates cut to two",
     "summary": "మూలం: Fortune India",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa2UzTlB1dDdIR1FCektuMXpydFI0amEycHgzSEZWZTRwY2RsTXpZc1lNS0kzUk9GNXMwSi1NRzdaZzM5eGFQVlR1am9uLVdKMU5Da0FhNjZMYTIwTjdxajBUN1dMZWxTODA0V2VsbThLNWpncWc5Wmd0YzBnZ2Roa3NjYkJzbjJIOWZpaXRMeWNEd1JHZnYzMFpYbUlxUGhGSnNQQ2xKaF90aWFKcFd6NTM3LW9HZHgtc09Jbmt0T0dLN3JGcGotSlFDc3pyQWtsRUJwY0oxbHFJQdIB5wFBVV95cUxQZlhjVG01bjBtaTRUUmZKOS1fRGs5b2lHTlEzWHBpeWVyUHZUVFBzanhHcmpjOGxFNi1QSXFVRlFaZ19nZmlxRTRtZmladWpZVEZaUzBYTDI0OG81aHRMSE1RN1Fad1NVRzF3eDBXR1Q0M1ZqZGJ3bWd2NGtjMGRSNEwyc3E4a2xlem11R0YyOC1TQ3pqMGU2Y0tCWnUxWDk4VFZJaklkeXlVb3Y5UXJ3bC16ZkZyaFFaY1J5azhwNEhMZEp6UHJmUmF3SDJWTU10V2F5VnZEUGxtWmRVc2h5cGtUSGFqRlE?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[ఆర్థికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Countdown to Budget 2027: CII wants ₹5-crore tax disputes fast-tracked, 37 TDS rates cut to two (మూలం: PIB)",
+    "examQEn": "[Economy] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Countdown to Budget 2027: CII wants ₹5-crore tax disputes fast-tracked, 37 TDS rates cut to two (Source: PIB)"
   },
   {
     "id": 20261228047,
@@ -1003,7 +1155,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Budget 2027: 10 expectations for the Indian economy and capital markets",
     "summary": "మూలం: The Economic Times",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQldKV3ZqSVN2ZXFCQzhsWlhZQVZjVnBpTXo4MkdRSXhrQlFwX0c2bHVVd1ZKaElxVUlwaDVPekZwY2lWTVA5elAxWkdIb2MzTjJyOXZHVU1xUGdfQ1dSY1dFMUN2TmpvY3NuM3J2QVJidlB4RG85bjVoZXFjWXY2RnhUc1ZkakpKTU16RjhCNl83S1N2TkZsYnRIczRpVFUtckZWX1pGLVlWY3NSYVVwalVqZnB5R1RwenMxOXVxUzNsejVsUk1HTW5nT1R6SHB6TEREbWE5NF9TbHZL0gHiAUFVX3lxTE85VjlnOTI0c2ZvWURCUG9MRGR4Q2RCb2VyV2NpeTQwLXpWTmJhWlVhcmdvdmZYNzZfV3JlUk13S3VlNk9rWlVvVTNqcUN4ckRwaFdXa05oQ3RTZHB1X1lnTjZJQUVYa3RUQmN1ZXJhNzYzZV9GZGV6MnctdEhpLThXNTlYcWtSNGo4OHFQS29hZlBtajZvRmhFYVhaLVNMOW5sNUhQNlMtVC0tMVgwY05LNk9KNXptTHgwRlFTdHktbDJKYzJFTmd1UHFndW9WcUpyV1N4a0VhZnRra1dzOHZVOXc?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[ఆర్థికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Budget 2027: 10 expectations for the Indian economy and capital markets (మూలం: PIB)",
+    "examQEn": "[Economy] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Budget 2027: 10 expectations for the Indian economy and capital markets (Source: PIB)"
   },
   {
     "id": 20261228048,
@@ -1013,7 +1169,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Veerangana Durgavati Tiger Reserve set to become third home for cheetahs in Madhya Pradesh",
     "summary": "మూలం: DD News",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkZZSzItc24wc3otbVY2RUI2SFIzY3hXWXpzVFZDeEdmUVFMUlc1c0x1VWNBYlg2ZmxqYkI1RWUzMkdPLUctSHFwTlp4X3VOcU8zZlRVWjFGb2pIenQwelB6OS0xX2NjQXBicDdxbUVqWGtjTFJCYTF1czFTWGNWYlVfaFViMHVqZy16OEZGNFNOaFczX2I1TnI5aTNvTEhGcmxaVmRTbnlZMWdDYzQ4YUlIYWJIZWM?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[పర్యావరణం & భౌగోళికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Veerangana Durgavati Tiger Reserve set to become third home for cheetahs in Madhya Pradesh (మూలం: PIB)",
+    "examQEn": "[Environment & Geography] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Veerangana Durgavati Tiger Reserve set to become third home for cheetahs in Madhya Pradesh (Source: PIB)"
   },
   {
     "id": 20261228049,
@@ -1023,7 +1183,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: New study finds Kailadevi Wildlife Sanctuary as a key stronghold for tiger recovery and wildlif",
     "summary": "మూలం: WWF India",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ3lDcmZ6MXZRYjBJYzFqMTk5SU96cHU4bHYwQ1lfRzE2NUpPNXF1WkFFTExnSmZWM3JtblpkNGJGSUxpNUxZQ2tYUEp6Mmp5cTZ1dWgzQjRUVlFjWFdQcHB4dVBqMVM5dTdScGZiazVGYVp1OTVzY2JTLUxzSVJ2cTdyVjQwYXZVdm9zOWxoR090M0JlaU5HaXNuN09SaTFwVHk4TlIxVWVWblJ5QWZtdnM4ZHpuQQ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[పర్యావరణం & భౌగోళికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: New study finds Kailadevi Wildlife Sanctuary as a key stronghold for tiger recovery and wildlif (మూలం: PIB)",
+    "examQEn": "[Environment & Geography] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: New study finds Kailadevi Wildlife Sanctuary as a key stronghold for tiger recovery and wildlif (Source: PIB)"
   },
   {
     "id": 20261228051,
@@ -1033,7 +1197,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Over 30 youths trained as nature guides in Manas National Park",
     "summary": "మూలం: EastMojo",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQnFsZ3FNcUVRdENxRlhoeDZialAwcnpLaWRnWG5qZ0I5RjRqR2lHUjRTOVh4S1F2VFZSWjZYV2VYWmRPaU1aMWJoaURqcjlMT3dFbEpSbWdZakM4cDJ0TGl1ckpvS0gzcXBoWGQwLWxla2J2LWJJSHdLNXhUYXZDVVhVb3BPY3NLU3dwaTJxZjF1cDU3M2ZYaXBGR2FCVzV3c0NZ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[పర్యావరణం & భౌగోళికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Over 30 youths trained as nature guides in Manas National Park (మూలం: PIB)",
+    "examQEn": "[Environment & Geography] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Over 30 youths trained as nature guides in Manas National Park (Source: PIB)"
   },
   {
     "id": 20261228052,
@@ -1043,7 +1211,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Guides, drivers and naturalists: the women transforming India’s tiger safaris",
     "summary": "మూలం: The Guardian",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTjdINm43RGJhTHZhRDV6X2lNZFhOWjkwaldXdlRxOVNQMWxFdkI0cTRlMWR5N255MU1mQ3lFanJWczBkUmxzR1Exa0hHX3NibTRhdEhzLXloZWRYQXRfRGRwVjFhcktqUE54SHNSTkpON3dXaFN1MTZWbUZpNkp0eHFxcG9YUjRocDRCZ3hJWHhvbGlkSHI3RXgyR3JxWFloMVBFVktVaHFUTmZDVzlUMw?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[పర్యావరణం & భౌగోళికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Guides, drivers and naturalists: the women transforming India’s tiger safaris (మూలం: PIB)",
+    "examQEn": "[Environment & Geography] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Guides, drivers and naturalists: the women transforming India’s tiger safaris (Source: PIB)"
   },
   {
     "id": 20261228053,
@@ -1053,7 +1225,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Valmiki Tiger Reserve, Location, Vegetation, Flora, Fauna, Latest News",
     "summary": "మూలం: Vajiram & Ravi",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53UTBkY0pSTE1UNVZ1clUwT3FEVXU2OWotbVd4SGFPekhVMXByeUFmdTdLTTB1LUhGMzlmaTNycm9ZOHh3c0ZpY2kzMlYzY2tiQnpDbFIzelhBeHBkek54TThyOE9ZTnp2UFMtYVBLbXYwSjhXZFptXw?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[పర్యావరణం & భౌగోళికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Valmiki Tiger Reserve, Location, Vegetation, Flora, Fauna, Latest News (మూలం: PIB)",
+    "examQEn": "[Environment & Geography] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Valmiki Tiger Reserve, Location, Vegetation, Flora, Fauna, Latest News (Source: PIB)"
   },
   {
     "id": 20261228054,
@@ -1063,7 +1239,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Union Environment Minister launches Inception Workshop for 6th Cycle of Management Effectiveness Evaluation of Tiger Reserves in India; Technical Manual for MEE-TR 2026 released",
     "summary": "మూలం: Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81M1VMRDdreUZDQVBPWFU3dUd1RVhVNWczblJ6QldwUEVjQW9OV1VDWTd6c0FiREJrQ1pfTGRHR0lPUmNoTzE2RERoR2Y5emk3UXEzOTd6RnJqcTFmcUhiLTBEZFE2WDAxdUpFNmg2UENFRXpiTE1MWnVGRQ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[పర్యావరణం & భౌగోళికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Union Environment Minister launches Inception Workshop for 6th Cycle of Management Effectiveness Evaluation of Tiger Reserves in India; Technical Manual for MEE-TR 2026 released (మూలం: PIB)",
+    "examQEn": "[Environment & Geography] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Union Environment Minister launches Inception Workshop for 6th Cycle of Management Effectiveness Evaluation of Tiger Reserves in India; Technical Manual for MEE-TR 2026 released (Source: PIB)"
   },
   {
     "id": 20261228055,
@@ -1073,7 +1253,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Madhav National Park Welcomes 2 Tigers After The Loss Of Its Resident Tigers In 1970’s",
     "summary": "మూలం: Curly Tales",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaEtORHo1SkUzT2l5dlYtYV9PdjQxTTF0aEVOLUE0S0JmMEZobk1ZMk94dUZ5SDFKOUFhQnQzaVZyaUV1c0hFdEMzZTlxaHNwb2JRbjRlSTRKdlhSeENvVG03cmJwVFhXRTg2YzFwNW5kRzFZci1uV3ZCM3pDaGczdldxQ2lockpveHUwalBFQ0tMVW1qUXhaZEMxa2JPVGdUc1NJRmEzS2pzRUFvMm9Ha1gwdkxKdGPSAbwBQVVfeXFMTWptdzZ1WXd5OVZ6VGtELUkzUlZwRzdxaUd2cE5vODNHZHk5QjNEUGlTSXdKeFBHcW9OVEZpV3VXWFdlbzlFYjhFajBKNlJHa3NTVHN3a1hqakxuS2I2SU9Zem1kdjE0eFZBNXE4MDZ3WWlTSnpVbDVkWEpjQ3h3RmRXQkFhMGZISG5HSC1zOFBfbmlNb2o1Z19rcVVQZ2k3ckF1bTh3LUVzeDVTS2Z5LXZob0d1QVcyYXBlcU0?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[పర్యావరణం & భౌగోళికం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Madhav National Park Welcomes 2 Tigers After The Loss Of Its Resident Tigers In 1970’s (మూలం: PIB)",
+    "examQEn": "[Environment & Geography] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Madhav National Park Welcomes 2 Tigers After The Loss Of Its Resident Tigers In 1970’s (Source: PIB)"
   },
   {
     "id": 20261228056,
@@ -1083,7 +1267,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "TGPSC / APPSC Bit: 235 టెక్నికల్‌ పోస్టులు.. TGPSC నోటిఫికేషన్‌ విడుదల",
     "summary": "మూలం: NewsMeter Telugu",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWEFxLWI1UU0zYk02QlhNb1BneEh2N3YxQVJtUExVVFRlMGNwOWNGN0w0UXh4d3hVeWZfX21NdlV5ZFR6YS1RMzBqajhIaGMtY2ZuYXNHOW10Nzhtcm5ydTlRdGV2cWFKR3FMRkhPa0hxMzA5VTBERGFicXA3Y2hWNFhxM1Bzc0lDcDZoaXNfVXdScjRUcXhHa2YzWnVweTJzUHh6OFVMN0pWSHd3RjZ0d0lrTWk5SHozenVWc2RJaEM?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[విద్య & ఉద్యోగాలు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "TGPSC / APPSC Bit: 235 టెక్నికల్‌ పోస్టులు.. TGPSC నోటిఫికేషన్‌ విడుదల (మూలం: PIB)",
+    "examQEn": "[Education & Jobs] What key development was reported by PIB?",
+    "examAEn": "TGPSC / APPSC Bit: 235 టెక్నికల్‌ పోస్టులు.. TGPSC నోటిఫికేషన్‌ విడుదల (Source: PIB)"
   },
   {
     "id": 20261228057,
@@ -1093,7 +1281,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "TGPSC / APPSC Bit: TGPSC Jobs: ITI, డిప్లొమా పూర్తి చేశారా?.. TGPSCలో 235 టెక్నికల్ పోస్టులు.. వెంటనే అప్లై చేయండి!",
     "summary": "మూలం: Sakshi Education",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlBoSThqNzJtZGNnT1hTSG9YaFVZcUxEbE5HWUg0bmNPQ3NZQU4wQjE3a1d1WnFUbFY1M2psOGloNGMwOHBGZnVPbGprVHRzelBzQmF2eWE5U1hBQ2VocjhDa0lhM0VnX0tzNDYxYm53c3pqREFrM3VkLUhENXprZEhCZWZGZ29ySnZwTWNpeURMUThyMDFZZ1Z1MXZjWVpmY3llRmlvVElLS0ZWY3VaSVI3UXYxMHMxSnRESmhaeUR5c0VVYWtmVS0zNHFySnBY?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[విద్య & ఉద్యోగాలు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "TGPSC / APPSC Bit: TGPSC Jobs: ITI, డిప్లొమా పూర్తి చేశారా?.. TGPSCలో 235 టెక్నికల్ పోస్టులు.. వెంటనే అప్లై చేయండి! (మూలం: PIB)",
+    "examQEn": "[Education & Jobs] What key development was reported by PIB?",
+    "examAEn": "TGPSC / APPSC Bit: TGPSC Jobs: ITI, డిప్లొమా పూర్తి చేశారా?.. TGPSCలో 235 టెక్నికల్ పోస్టులు.. వెంటనే అప్లై చేయండి! (Source: PIB)"
   },
   {
     "id": 20261228058,
@@ -1103,7 +1295,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "TGPSC / APPSC Bit: APPSC మైన్స్ అండ్ జియాలజీ సర్వీస్‌లో ఉద్యోగాలకు నోటిఫికేషన్.. నెలకు రూ.1.30 లక్షల జీతం",
     "summary": "మూలం: TV9 Telugu",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUGoybVZzWGNJR2otN0tiV0ZUM0R6aW9XUFZlNDBkaFQ0ZE9JZUpVa1ZsMlZHeWd0a1l6NTZqLXZVUVdjM1ZidFpQRUhob3Q5ZFlYemlBbmZYRFdPa19UZEJidy1XTXFlUzdIZHhMRm9xU19Kd2pmS3FXaDFaZG5Db05fd19yUllzemgzVXg1Mm1Md1RJWFN5S2VSYk8tZW9CTld4T3ZiRF9HeFlYVl9OR21OTlUxOWd1MGFQUFY2WkFwcVFTRTd6dWFxaDFzejI2aXI4RWZvc3k4QXg4ckhwa1R2anBuZ9IB6wFBVV95cUxNVzgyN1hGNEVSUERhZDVHTnRfN3E0eU5FMVRJZGlUTHpZWU5yN2luX0RWY0ljTkpRMGZwdXdpWm9JSGVaS0hYeW0xUDNYZ3BZT05JR180MVUxWFFSTThQQ0FMaGRRYV9mRGVaLWdFUVI2ekRZZ3prZ0pwd2IwcWtHUVd1RnhHWlVzaW56dnlYa2QtV0MwRGVPX2h1aDl4UzdvZ2RIcWxkQmhIOUplZHdsbksxSjU4ZGZkdVVjYm1kdkdzRWI1SnVmd1BCaHI5SUlkX3o5dWU3UHd2YVNSZ0otMXlvYUdvdGF1VURJ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[విద్య & ఉద్యోగాలు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "TGPSC / APPSC Bit: APPSC మైన్స్ అండ్ జియాలజీ సర్వీస్‌లో ఉద్యోగాలకు నోటిఫికేషన్.. నెలకు రూ.1.30 లక్షల జీతం (మూలం: PIB)",
+    "examQEn": "[Education & Jobs] What key development was reported by PIB?",
+    "examAEn": "TGPSC / APPSC Bit: APPSC మైన్స్ అండ్ జియాలజీ సర్వీస్‌లో ఉద్యోగాలకు నోటిఫికేషన్.. నెలకు రూ.1.30 లక్షల జీతం (Source: PIB)"
   },
   {
     "id": 20261228059,
@@ -1113,7 +1309,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "TGPSC / APPSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్‌ విడుదల - 235 ఉద్యోగ ఖాళీలు, పూర్తి వివరాలివే | Hindustan Times Telugu",
     "summary": "మూలం: Hindustan Times",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2NpMHpnSU5JNlg4U2ZuZ3h2RFk2aElpY05CcGFwbXZtbGxtbU1lRHZNX0xFQzFLLWUzVUU0QXUwNTNjMDVNcURJM2Z5VTFzVklUdXRNTnlDUTNrMHRVNnR4eGdaZElLSVhCQVozSEJBLWxCTnVyM2JWVjh3VXNHbVVteUMxOE1RaFdvUDhYVUx4dXRDbFhRbmV6R3NFZDFrQlB1WElkZ3U3YVZDWndGWUZPaEEtUExBRmViWVlHX1JKNVVMcDY2SEdyYWRvTzU1WWtMak43RV9VYTZPenfSAeMBQVVfeXFMT1lmY2xhZW1uOVJBcE9oSkUxYTc2ZnVpd1RjeGw2X3d3WEVjYllCd1NnOUotaUpsVDVYN3puVFhXTUZySGQ2RjlPNjZEQkJUYnNaSGZHdTh5UWh0MnotZFhnRTJXRmJUQmJlLUxZYzRsaGRNSkl3WXNRR1FCNmRBWnNxV2JXdndMdG9yTE1qbkZNSXlTMkdMeXA0bTJTUlI2YTJITXVVeTZPYkpMQnRUTGZwN3RSUkNnR2x2bzBZNTVPQnEzdUVYVXhmVjhUdGJOai1pUGJWV2ZCT3EtaTFPQl92ODA?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[విద్య & ఉద్యోగాలు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "TGPSC / APPSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్‌ విడుదల - 235 ఉద్యోగ ఖాళీలు, పూర్తి వివరాలివే | Hindustan Times Telugu (మూలం: PIB)",
+    "examQEn": "[Education & Jobs] What key development was reported by PIB?",
+    "examAEn": "TGPSC / APPSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్‌ విడుదల - 235 ఉద్యోగ ఖాళీలు, పూర్తి వివరాలివే | Hindustan Times Telugu (Source: PIB)"
   },
   {
     "id": 20261228060,
@@ -1123,7 +1323,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "TGPSC / APPSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్‌ విడుదల |",
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3dUpGWUk0WHBoV3VZTUVfRmg3cXdRZGZteEdOYzFWQXF3b1U4TkNVNndMZDhOMUxRZTF2SU84UldhQnJoaDFOYkYtN3Y3c0IzNU9na2FsZC1VZw?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[విద్య & ఉద్యోగాలు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "TGPSC / APPSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్‌ విడుదల | (మూలం: PIB)",
+    "examQEn": "[Education & Jobs] What key development was reported by PIB?",
+    "examAEn": "TGPSC / APPSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్‌ విడుదల | (Source: PIB)"
   },
   {
     "id": 20261228061,
@@ -1133,7 +1337,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "TGPSC / APPSC Bit: 235 టెక్నికల్‌ పోస్టులకు నోటిఫికేషన్‌",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOFlJN3FZbnVwMFFpYmw4MmU5ZktqcnNUbUplN05aUmk2TzBNa0ZnRk5Vc0pxZDJNMEhERDEzVTUtZl9mWU1Sa2VjRHZNQ28yUGR2QjlWODY4Wk1aSUFhb2N5NHhXekpCb0dyZU9NTWxKQWlWVXVaOEZwMl94bDdFLTJSQ09XaHJUaV9TcjhEZWc4cGVBbDcyNkxhZ1I2Q2c3eEVqd3BWTVpzRXltRk1rS3d5M01NQnNCMHVnTWtlaHpLYTlXS2dCQzNBYXo?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[విద్య & ఉద్యోగాలు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "TGPSC / APPSC Bit: 235 టెక్నికల్‌ పోస్టులకు నోటిఫికేషన్‌ (మూలం: PIB)",
+    "examQEn": "[Education & Jobs] What key development was reported by PIB?",
+    "examAEn": "TGPSC / APPSC Bit: 235 టెక్నికల్‌ పోస్టులకు నోటిఫికేషన్‌ (Source: PIB)"
   },
   {
     "id": 20261228062,
@@ -1143,7 +1351,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "TGPSC / APPSC Bit: APPSC Lecturers Notification: ఏపీలో 160 లెక్చరర్ ఉద్యోగాల నోటిఫికేషన్ విడుదల!",
     "summary": "మూలం: Vaartha Telugu",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeFlTeUcxTXRJbVNLc1hnRmhYUWloMnJLZ0xPWVdRUTVFTkJSbnBxY3ZTckxVWGpmbk5LSXRaWTl2MEpqVVFac3h6emp3MENLVW5XNl81TWZBVmhTNXNIMUNfSnhoX19OeURxLXVlQzFoWWVEamZTZEpKVWpPb0RZb0lvRHR2TDRCZHc3eFpQV3JWWVJKbGZHc0RfVdIBlgFBVV95cUxNR19rQXRaYWFtNjZrT0tDVmZlQzYwNElNY2d6UEtXcjhTNVlQQXNJZDZkbXFvQmtDb2NZT19vemxFaVduMk9IWWxMQlNDV0lvTHYyejk2dnVFdWQzNjNUM3NmQjhZNzVpaHhBbnk2ZXA3QzBwbmx6V2NxbnU5MHloUkN1cl9QeG1zOWlSeXBwRVhpTDRFM0E?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[విద్య & ఉద్యోగాలు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "TGPSC / APPSC Bit: APPSC Lecturers Notification: ఏపీలో 160 లెక్చరర్ ఉద్యోగాల నోటిఫికేషన్ విడుదల! (మూలం: PIB)",
+    "examQEn": "[Education & Jobs] What key development was reported by PIB?",
+    "examAEn": "TGPSC / APPSC Bit: APPSC Lecturers Notification: ఏపీలో 160 లెక్చరర్ ఉద్యోగాల నోటిఫికేషన్ విడుదల! (Source: PIB)"
   },
   {
     "id": 20261228063,
@@ -1153,7 +1365,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "TGPSC / APPSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్... 235 టెక్నికల్ పోస్టులు..",
     "summary": "మూలం: V6 Velugu",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY1FTMG92d2dCNUVPUEE0UDZsWUU2Q1VQbjJtRVY4anJEaVpXbXZXYkhSb2lnVXlNQ05NYXpCY1pJaUxVcHM0Qkt2OVBUZ01pa0pHUF9uUlBlTFo0ZHNGUEJrUEV1dHVRV2NlX0VQcE9mVTdhR1VvVzlQclpjX0ZhN093?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[విద్య & ఉద్యోగాలు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "TGPSC / APPSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్... 235 టెక్నికల్ పోస్టులు.. (మూలం: PIB)",
+    "examQEn": "[Education & Jobs] What key development was reported by PIB?",
+    "examAEn": "TGPSC / APPSC Bit: TGPSC నుంచి మరో నోటిఫికేషన్... 235 టెక్నికల్ పోస్టులు.. (Source: PIB)"
   },
   {
     "id": 20261228064,
@@ -1163,7 +1379,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: PM Modi hails India’s Asian Games heroes after historic Gold rush in hockey, wrestling, cricket and golf",
     "summary": "మూలం: DD News",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN1JfNEpYOU9vd3Z5al80ZGxkMUdOUWdVN0pkV1l4NjJtSFhNTE0yOG5vM2R2SEtEMHNidnpkVF92RTRyZDRkZnpoeWo0RlJ0M3Byd19uM1NtdzYtNmJMc0hNYy03YndIUjZ4bExRTDV5WGRIYWxCYjd2bC1oOHRPM1JlQ0VudEpXY3dhMGJhWWluQWRFajFCSHdWS0hFMXBQY29RVzNjaGlwMlNtb0had2Z1VnJCOVhReG5vRkJXcjMwX3FDOXc?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[క్రీడలు] ఆసియా క్రీడలను (Asian Games) సాధారణంగా ఎన్ని సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు?",
+    "examA": "ప్రతి 4 సంవత్సరాలకు ఒకసారి — సందర్భం: RRB / SSC Bit: PM Modi hails India’s Asian Games heroes after historic Gold rush in hockey, wrestling, cricket and golf (మూలం: PIB)",
+    "examQEn": "[Sports] How often are the Asian Games normally held?",
+    "examAEn": "Once every 4 years — Context: RRB / SSC Bit: PM Modi hails India’s Asian Games heroes after historic Gold rush in hockey, wrestling, cricket and golf (Source: PIB)"
   },
   {
     "id": 20261228065,
@@ -1173,7 +1393,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: How India topped the Asian Games boxing table",
     "summary": "మూలం: https://www.newsage.in/",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CVlpGNE9DWDE3SnExU0phb214UnRUcU5DN2JaT0xNNGwzeDBJcTIwaF9mMWNSenQzbkMwSW1ZbG1IWEdkaVpmLWN5Y0Q5UWkyRER3V3dxdFFhRGlwTDQwRmlhQW41cWdEY19FOWRLVkZaeFJjSGEzQ1V3?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[క్రీడలు] ఆసియా క్రీడలను (Asian Games) సాధారణంగా ఎన్ని సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు?",
+    "examA": "ప్రతి 4 సంవత్సరాలకు ఒకసారి — సందర్భం: RRB / SSC Bit: How India topped the Asian Games boxing table (మూలం: PIB)",
+    "examQEn": "[Sports] How often are the Asian Games normally held?",
+    "examAEn": "Once every 4 years — Context: RRB / SSC Bit: How India topped the Asian Games boxing table (Source: PIB)"
   },
   {
     "id": 20261228066,
@@ -1183,7 +1407,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: India women’s cricket 2026 review: Smriti Mandhana’s unbeaten start and landmark victories",
     "summary": "మూలం: Telangana Today",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMHVZQ0tRcldjdmVwZVdiT2lYNm5QSTBsVE1mUC1kVl91b1dON2F1NmxfbFc2ajNYZWtOeF9BVGQ1M0hDYk10ekhJWEJOS0ZBbFh3NjZESWNmS2lzQi1oSG1neG5NM0JnYWpVbFV5VDlkbkJIVVc0MHNRYTd6amlNd2h0d01IOHdqa25zWmd1aG1faUdkQ0JZUVFtTW1heERRUjJ4MzUzRmtpaXRyaDVjVElVWks?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[క్రీడలు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "RRB / SSC Bit: India women’s cricket 2026 review: Smriti Mandhana’s unbeaten start and landmark victories (మూలం: PIB)",
+    "examQEn": "[Sports] What key development was reported by PIB?",
+    "examAEn": "RRB / SSC Bit: India women’s cricket 2026 review: Smriti Mandhana’s unbeaten start and landmark victories (Source: PIB)"
   },
   {
     "id": 20261228067,
@@ -1193,7 +1421,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: Asian Games 2026: India signs off with 85 medals after Gold rush in cricket, hockey and kabaddi",
     "summary": "మూలం: DD News",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYzcyV1NDejVqM1JEZTRSRzQ1am9oRl95dlZ2b1ZWMEpnWFNobjNVeks5OEJSenlsMDMzd2Q0aGtxX1l1Nmk0azZ6TUx2QUtSTHBDdnhTVlRZem01SWhqX19JT1cyMFBybVExSzJZRHVjV2QzUmsyX3hHbU1WeF9LakMxVlprUmlNSktTS1pEck50MXViTTI0QW5tN0d0Vjd2NTE2RFl0dm85MHFiOGNrRVBsNWptWnpiRnBB?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[క్రీడలు] ఆసియా క్రీడలను (Asian Games) సాధారణంగా ఎన్ని సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు?",
+    "examA": "ప్రతి 4 సంవత్సరాలకు ఒకసారి — సందర్భం: RRB / SSC Bit: Asian Games 2026: India signs off with 85 medals after Gold rush in cricket, hockey and kabaddi (మూలం: PIB)",
+    "examQEn": "[Sports] How often are the Asian Games normally held?",
+    "examAEn": "Once every 4 years — Context: RRB / SSC Bit: Asian Games 2026: India signs off with 85 medals after Gold rush in cricket, hockey and kabaddi (Source: PIB)"
   },
   {
     "id": 20261228068,
@@ -1203,7 +1435,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: In 2026 | Kumkum, Dhiraj rise as Deepika struggles, compound archers make history",
     "summary": "మూలం: The New Indian Express",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOel94QnFyVG1acXVlQThHcUZWeFlkdmNpdDdubDI2eXlRTE1UUkg4VWVRLW04ZXdtM3hUVHdjUEtTUDVLVC04dzI1eFkyOWxjMjQ4cjhCallwOFJrX3RGTlJ4WGpUamNVSFdsLWJ5SUU5LVA3am1EZGxuSE52RnE2ODh2MWlxdEI1Zl9JSVNqY21QbVk5UmVnVzNZRS1RRDVIMFRPU2lFN1l1d2c2YmV1RXliN2l5NGpBT21kTHhhQkxHU1dDTFhkNm91dnNQUGxGaTU3dzV0SdIB5AFBVV95cUxPaS16MGZSVkJlS0ItaWhKX3JPYks3cGVWVjBnNjVMT29BVUFLVWpIUWxDNzdnbkNtZElGMlNYTXZlc3pxOE44bm9TZTFYYkh4T3RTZk5CUktQN0sxUTdLZ1FYelJ0MnN3YVJ5akxUSEowUlpWLXVmWGVTRWM1SUZuSy1IUlppeDFuSUphb195bF9CN0pTYmhQZHA2Vl9EMEFSQ3pTSmlVb2RqeFdjT2libEdRMGZiNXlEbDlUWjBmZnQzcmlVZDB0aWdHb2VoTFNQZHBtenlXYXF4b01WNUMyYm5tS24?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[క్రీడలు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "RRB / SSC Bit: In 2026 | Kumkum, Dhiraj rise as Deepika struggles, compound archers make history (మూలం: PIB)",
+    "examQEn": "[Sports] What key development was reported by PIB?",
+    "examAEn": "RRB / SSC Bit: In 2026 | Kumkum, Dhiraj rise as Deepika struggles, compound archers make history (Source: PIB)"
   },
   {
     "id": 20261228069,
@@ -1213,7 +1449,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: 2026's sporting heroes: Sooryavanshi's IPL madness, India's hockey gold after 44 years & historic T20 Worl",
     "summary": "మూలం: The Economic Times",
     "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQTHVqd0NNc0YwNXdjd2R6WVZWZDlma1QzRjdOWmhDNDZBNURhakF3OEVHWlZhc2VfYnJJYVJqZ0Vpcjd1dTRONXJJay13YUpiNGZtazJUSXhHVlRSU2pxaC1VbE5UaUJuR002dGpKbmcxNS13amM5cklpcGI5dEVEdFM3N0tDdGpXbUo1NGhaRUxfaENwQ29YODRfdy1zeGtPWFhZV0xQdC1UQVJTZDhMWnNsRWpndF9MVXRKXzBCQ19vYmlDeDJyZm5RQWxIM0V4c19ienp3QVBGY1F5V29qMzByMGs2WnE0ZE9PZWVFSk5iaDI2QTduU2RjRnliTmVscm5qMmxsX1FZbVJ3M2huYnpYRnlHVEVuSERwb2Q3aDhVRWMzWFdzalp2LTE4Z1Q3OVVPUlE5TWQ1dFJZM1kxdlln0gHHAkFVX3lxTE5MZFZrZm1zTmVNUEt6TDJSVjFKRnUya0tpRVBYY2ZjRmo4Y1dKczMtbjhJcnZyNzFZM3I1TXBSMFRndHFfTjE3QVU4YUJBTEs3bUVES3dhQmh1bEZPNXRnMmluaGM4aWpUejY2VmxXQ0VxQi1QaUEydERPb0E4dGJSREFNZnF1ekoxaW41SjdWc2lxTG91YUdCTXJXbTI1cm53OTdPTGd3NmJTeG9jSy02Q0JuZ3gwMHVKY2JSc0w1amRoUXRvQ3IxRW9KWHlJZC1QZDg5UDNYUTFCT0o1ZVRraHo4YmI3bHVrM1NGeEYzSkVLek54ZF9DajJaazV3M3I4Wmw2R3FUYkp2b0Fyc1h2NUFSbThTNkE3TG9TVm11dmQ0b2Rib0I4dndkandaM1hCQTVVbXNZSFBldmpnSE1vVUIyQTRrQQ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[క్రీడలు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "RRB / SSC Bit: 2026's sporting heroes: Sooryavanshi's IPL madness, India's hockey gold after 44 years & historic T20 Worl (మూలం: PIB)",
+    "examQEn": "[Sports] What key development was reported by PIB?",
+    "examAEn": "RRB / SSC Bit: 2026's sporting heroes: Sooryavanshi's IPL madness, India's hockey gold after 44 years & historic T20 Worl (Source: PIB)"
   },
   {
     "id": 20261228070,
@@ -1223,7 +1463,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: India’s 10 Biggest Sporting Achievements That Made 2026 A Historic Year",
     "summary": "మూలం: The Logical Indian",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qUEdJSDZ0dEZySXZKZFJzdlVBSTFCM1VaS3RvQklRRTBPX0NqajRNdlZmRVBsLUdnUHR0cTRHOWxSZDN1aHo2YzlPYUd3ZUNpaUlzNlpzU2pnSlhUOEZVU25nazRNVmxiakRQdXpGTVllTWFJZG1pdw?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[క్రీడలు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "RRB / SSC Bit: India’s 10 Biggest Sporting Achievements That Made 2026 A Historic Year (మూలం: PIB)",
+    "examQEn": "[Sports] What key development was reported by PIB?",
+    "examAEn": "RRB / SSC Bit: India’s 10 Biggest Sporting Achievements That Made 2026 A Historic Year (Source: PIB)"
   },
   {
     "id": 20261228071,
@@ -1233,7 +1477,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RRB / SSC Bit: India Sports Year-Ender 2026 Quiz: 10 Questions and Answers on Major Sporting Achievements",
     "summary": "మూలం: Jagran Josh",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTDZUZGNVdEd0akt6STZidHpqM2lSX2pqRkl6bTlJcC05UVJNb2J1VWwtbzYwWmFDRXVyRzNXSUNPcU12X184Z1JDdUdFQ25LY3pEX0oxZWVJMHAwZmZGdWQ3U0lnQ0JPM2hLU0d0TmFNNE1TMUpyU0QzMlZXcFlkQlREVUZNclZIa200VTRRRndzSUdDenfSAZwBQVVfeXFMTnpNOGItX290S1FIQ29tYTI2c0hvTWpXeW1tc0pCOXhBZ2REZXpSZnRkc01LajJqQUh4d2FNZHJ5Vm9jcFdRVzMtYnZFQ3ZxbjE1YjZlMUxEaUZJc1pFSGlvSHB3VnVjcHB2c3FvektJbGZ2VjAxSFF1TmdpOXZVd1EwMTRrOVlmOFd2Z2VvazVldURPb1dhdEF2cHNL?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[క్రీడలు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "RRB / SSC Bit: India Sports Year-Ender 2026 Quiz: 10 Questions and Answers on Major Sporting Achievements (మూలం: PIB)",
+    "examQEn": "[Sports] What key development was reported by PIB?",
+    "examAEn": "RRB / SSC Bit: India Sports Year-Ender 2026 Quiz: 10 Questions and Answers on Major Sporting Achievements (Source: PIB)"
   },
   {
     "id": 20261228072,
@@ -1243,7 +1491,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Did you know? Mahatma Gandhi was nominated for Nobel Peace Prize 5 times - Here’s why he never won",
     "summary": "మూలం: Livemint",
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOY0FLZ0xELWJIdVNfY3kxakFWOHpiNXJMQzI0WEJsS0RmRk9BM0NmRU5rZEQtSWkyMmlrN2lpa01KRTFkTWVLQWlJUFRLYmxhTzNweXFHcHo5cFJRYWZtUFVRcUlvcjBoakxQVFJpMkJ1QTN5bHRyelFkMkpPRTZUMmlzUUd0ejczOXhhMFlBYlZSbS1EcjBpRHl0YmZYVkh4cGdtZE5OMHF5cnYtNTV1UEFBbDdQTWVDLXVodTBLenU1TGUzQUtlNFRIQTRGSXpDeHlESFk4aDV3OURySmhKQ3JycXNQaVJjWC14VU43enVNeFnSAfgBQVVfeXFMTWlld0FlVl9ockZHQTFCeURNcDI1QlMyQ0RaZlFFZEVZc0F4VHc0WmdBWmo5RVVobnRhdHY3ZXhPaVFYMzg5UGljUlN5Mk0wbm14LUFEVWZZbjNMMTczX3dhNnNDSk8tdTZ6dzlpOUNQZ250ZXlnWFFYeFltaC1IbHNVZU1aczF1Z0hUVWFyNWFlOVJfMlpCXzRpMi1lX1BYUy1DNzhqcHZ5bnhzWm1sSl83SHlaMDZmaGd5NDNPdEhlUldNY0dVY1VySV96cVlTUFlnNDctLXZmNjY4Y1hhUlI2dHBDcVhLMHRnQUtGUlNYSWl1dmltME8?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అవార్డులు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Did you know? Mahatma Gandhi was nominated for Nobel Peace Prize 5 times - Here’s why he never won (మూలం: PIB)",
+    "examQEn": "[Awards] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Did you know? Mahatma Gandhi was nominated for Nobel Peace Prize 5 times - Here’s why he never won (Source: PIB)"
   },
   {
     "id": 20261228073,
@@ -1253,7 +1505,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Major National Awards and Honors in India",
     "summary": "మూలం: GK Today",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRTEI4UzgzSDh6eWEzOS1LbzM1WHZDMjhmamJtb3AxUEJVaDliNkM3TlptV05hNE5PdWd6cVVYNElzUlpsZ1cxd3E0elFmWnFmQ1NYLTFCUGhDWVlxc1c5MEdhM25Iamg4bVFEN21oaEpZa0E?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అవార్డులు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Major National Awards and Honors in India (మూలం: PIB)",
+    "examQEn": "[Awards] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Major National Awards and Honors in India (Source: PIB)"
   },
   {
     "id": 20261228074,
@@ -1263,7 +1519,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Kashmiri IFS officer wins five IGNFA awards",
     "summary": "మూలం: Rising Kashmir",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlNfYnc4dVlVaWN5X2sxa1lHYU5QMHdFaFlfdl8xcVVvUDZkSGJqNG9vNXRwV1VGdml6MmZySTBXQ0hxZW1NVDZmTlRLeGY3RUdXQXh2WTFrVWlxRjh1ZUpMakxkN1hHS2o1a3MwaUNCZXN2Y2RacnJQaUxJa0R2TDRPdllQRXNVN1FldWZiVHpfVVdzczFWSjltQWc1bElJZDR6aHZuUEFoeWFBalE?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అవార్డులు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Kashmiri IFS officer wins five IGNFA awards (మూలం: PIB)",
+    "examQEn": "[Awards] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Kashmiri IFS officer wins five IGNFA awards (Source: PIB)"
   },
   {
     "id": 20261228075,
@@ -1273,7 +1533,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Pandavani Folk Legend Teejan Bai Dies at 69",
     "summary": "మూలం: That Eric Alper",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN1Y2Qlpkcmh0ZVFtblI4TlltRGNTRndJajlsZHBRRFNpa3hkNGR3d0VqWVY1MW50WEt0S3V1WjJpcUtyOHNKZnZfRWZCS1dPZUd1LWNTaTRKQVViTFh0VmYwQmdwZ2ZBcDNqYkVETU5sZmZUZ3p6QjJZaWgwbmJBN042c1ctWDNyeXJqdnVR?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అవార్డులు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Pandavani Folk Legend Teejan Bai Dies at 69 (మూలం: PIB)",
+    "examQEn": "[Awards] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Pandavani Folk Legend Teejan Bai Dies at 69 (Source: PIB)"
   },
   {
     "id": 20261228076,
@@ -1283,7 +1547,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Rahul awed by Kerala's 98-year-old writer who still wakes up at 3 am",
     "summary": "మూలం: The New Indian Express",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMDNYVE51dmMtTkVlWG9WdHVScGNIVmtNSzNKclliUUl5dU16SFNoNm9TbERGTFpBNmpnTnpmUUkwODR3Vkt2eUgzcFYwWmUxYlhNZlpFQ1RubjBMSEgzYkR1cW1IUWFPaGJKamcxb1R1eTc5Vk0xMk15UW92d2dEZk9yejN4c0JzQTRxTzJSb2Fxa0Z1a0d5d0RWQl9nbWZVUmZlZFdXcGVlMTdmTkZuTlJtOGUyWVZUNnRBd3U3R2ZNM29u0gHSAUFVX3lxTE1qLWUzWVU0MHRjQUh2elFXY3Zxd2FEOVZHTWlsU1hUZlZBRV8xNTVIbEk4TThtTlZwR1k4TzA1cmJOd1dqTXlVVm5Rb3ZUcW5SV2h4TXhLcDhOMWZnZ3BYSjZ4WmVvRkV5YlJVeXZGV0g0MzVEM3ZhMVFvQVNIQ3JMUXpFMHVrWm9BZ3B0UFJnblppTmNpcnR5LVFPN0JEbU0tMWRwUC1rdlRGZW1fRS1PN2MyalpqV3pjWVNfX3JVaUNWNlVRQUVqdFQ4T1RQTTdNQQ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అవార్డులు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Rahul awed by Kerala's 98-year-old writer who still wakes up at 3 am (మూలం: PIB)",
+    "examQEn": "[Awards] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Rahul awed by Kerala's 98-year-old writer who still wakes up at 3 am (Source: PIB)"
   },
   {
     "id": 20261228077,
@@ -1293,7 +1561,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: India’s Nobel Prize paradox: A long gap for laureates and why Mahatma Gandhi remains the most famous non-winner",
     "summary": "మూలం: The Times of India",
     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPQXlua2UxSW1nVVdhWU55QVF0RlUwT0JDc2pDQlRGbzRMLXdmWi1YU3g2S1pBYi0xblBwY3RHT2luc2JtYTBab0NYLUxGTVJLN0ljRVRmZGJIN3pzWmhkV3Zib0NaMlRvY0hBdU5ucTBMX3JJakZTcGRVQ19DOEdUNDhzM08xZS16enZxcS0zWDBqbThES1BWWGRhX3dkUEZveVp1QjRNM1N6dUNUbVFHZTFVc1RVcDVNNzRyOTYzSjUySHBoYzd3ay10QjZVZnl1aXdSYVlqMGpwQTdrb01La0p2YXUxQ0phNV8wbkZackFHNnVfd3A2cHFOM3E1NEhnY1NOWFAyWG4?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అవార్డులు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: India’s Nobel Prize paradox: A long gap for laureates and why Mahatma Gandhi remains the most famous non-winner (మూలం: PIB)",
+    "examQEn": "[Awards] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: India’s Nobel Prize paradox: A long gap for laureates and why Mahatma Gandhi remains the most famous non-winner (Source: PIB)"
   },
   {
     "id": 20261228078,
@@ -1303,7 +1575,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Indias tryst with Nobel Prize",
     "summary": "మూలం: Daily Excelsior",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRLVpsOHNaS2dReGdrQkNlVzNidVdoMHdEZTNZYlpCaUNxTjFxd184NGdrM1lxNnZ0ZUNsODBpNlBzMTNWQU5BMm1VUk5YLUlLcWJXQi1mVnVkZWNhNVZYXzgzZk9mckhhVXduNDdR0gFyQVVfeXFMUDhDX09ON0hxWWlBUmtMbE1QcGRsUGhienJ3YkV2S0s2a0pCYUJxNDg4N0FXbUtjSENXNTBfOGhnc2N4SGNrTzRYeFNyWWsxM3h1ZFRrQXotQy1nWHBOT2NxaU5Fbl9KQUpmWWtPa0hoZmZB?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అవార్డులు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Indias tryst with Nobel Prize (మూలం: PIB)",
+    "examQEn": "[Awards] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Indias tryst with Nobel Prize (Source: PIB)"
   },
   {
     "id": 20261228079,
@@ -1313,7 +1589,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: 108th Birth Anniversary of Indira Gandhi",
     "summary": "మూలం: Drishti IAS",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXJQUnR6bUNwQlRGcWF3YnJVOTh4TVNwaVZaeWlfbzJscHV5SVltNmpaSlZJMkIyOVlhekRmTWdaOVZmLXdjZDNuTzhLaTVONDllSXVJdE45T2JiNjkyNmU0dEN5VFhpeWJJR3oyRFJnMEJRZjF0dGgyaUI0Nk54TzF3czZ5MFZUa0FnRFp3djJRaUdEYkZGMFRoZXMtZk5Lem1j?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అవార్డులు] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: 108th Birth Anniversary of Indira Gandhi (మూలం: PIB)",
+    "examQEn": "[Awards] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: 108th Birth Anniversary of Indira Gandhi (Source: PIB)"
   },
   {
     "id": 20261228080,
@@ -1323,7 +1603,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: International Environmental Negotiations Agenda",
     "summary": "మూలం: Geneva Environment Network",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxtZEVqNEFNQ281Wkl2MFNLbC1zMWdiZ2dVWFRjejRneW5lTkZoTGdoaGMyby1ZLWNzMDVtZEI1VTdTeXZ4T1NZaVIzM2pVeWVadUlVV2dLdUFfZnVSWGZMc0dQYmxocE81c3FCTjRkd3lRaUVoek5UZmVYTlZFcnhsVDZvNUR4V1hoNU04Tkg2UzlZbTVRTURLSHlkNjNhdmVSdS1KUTlyV0k?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అంతర్జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: International Environmental Negotiations Agenda (మూలం: PIB)",
+    "examQEn": "[International] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: International Environmental Negotiations Agenda (Source: PIB)"
   },
   {
     "id": 20261228081,
@@ -1333,7 +1617,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: COP31 to take place 9-20 November 2026 in Antalya, Türkiye",
     "summary": "మూలం: Welcome to the United Nations",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JaHNjckVTV3k3dlE2YnRMcEVvQW5VVFNuNjlvUEt1a3h4WkowRlVyaEUxeU9sT2FNYmN5WUFUc3JkaUN5UHNMSFZxY21pcFlkSkxJ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అంతర్జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: COP31 to take place 9-20 November 2026 in Antalya, Türkiye (మూలం: PIB)",
+    "examQEn": "[International] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: COP31 to take place 9-20 November 2026 in Antalya, Türkiye (Source: PIB)"
   },
   {
     "id": 20261228082,
@@ -1343,7 +1631,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: TPNW First Review Conference - ICAN",
     "summary": "మూలం: ICAN - International Campaign to Abolish Nuclear Weapons",
     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rNGJod3lwdXhXN3dGV1VfcjQ5Y241ckdUMTVrN0c3ekRXQy1EVVc1NFpvZTNuSWNFT2FPb3BiNzFveUhRQl9Ba0xMV2NKT1I0VlI1TWJFa0g?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అంతర్జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: TPNW First Review Conference - ICAN (మూలం: PIB)",
+    "examQEn": "[International] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: TPNW First Review Conference - ICAN (Source: PIB)"
   },
   {
     "id": 20261228083,
@@ -1353,7 +1645,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: ASEAN, About, Principles, Origin, 2025 Summit, ASEAN-India Relations",
     "summary": "మూలం: Vajiram & Ravi",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51ZnhCU2lIZ1lyUjFTVHdyUjh4Z0IwNVUxUjNHOHp6dDFaMzAwMWhtUUhQc09TZ3ZTMDhGSndFTXRFQ05mSm1KdlRGU1hhaFNoYlZsZzJ3?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అంతర్జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: ASEAN, About, Principles, Origin, 2025 Summit, ASEAN-India Relations (మూలం: PIB)",
+    "examQEn": "[International] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: ASEAN, About, Principles, Origin, 2025 Summit, ASEAN-India Relations (Source: PIB)"
   },
   {
     "id": 20261228084,
@@ -1363,7 +1659,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: U.N. Officials Hold Press Conference on the Prohibition of Nuclear Weapons Treaty - C",
     "summary": "మూలం: C-SPAN",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNamdSNEwxelhqY01YNWlCQkxPU1hPSTlDMUplMGVBTkI3ek1nQW8xUDRmdGpRQmF5RE52bk9YNnUweGEtV0o5VHpKeFBrOWFFaXVQYTZldnF3Wm9WV0RTd0ZWeWdpcFNTT3FuZmNXcW45X2J0ZFZ1dVBaUUVNYkRwWnlsZy0xNHBNNnBvcDV6SmtqbW9XTmZOTVlHTEwwRzFrMFotVEtENDVQc3Q0Q1pFWE9kYjBuLXNRLVZQX1V1Rk5WNnk1emRUR3F4ZTc?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అంతర్జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: U.N. Officials Hold Press Conference on the Prohibition of Nuclear Weapons Treaty - C (మూలం: PIB)",
+    "examQEn": "[International] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: U.N. Officials Hold Press Conference on the Prohibition of Nuclear Weapons Treaty - C (Source: PIB)"
   },
   {
     "id": 20261228085,
@@ -1373,7 +1673,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Why the World’s Climate Talks Broke Down—and What Happens Now",
     "summary": "మూలం: Time Magazine",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkk2YjJKUW9kUlZpZnVxdGp0QnVGTDZhWTBjQkJ3Qzg3UE9JV2tRbThWVjFTdDAxaVZaN1hlaXBJRkJlMzU4SDcxZ3BTWkJ1eVc5UGRxenduSFVLM2dzb1ZuaUNKYWdLNktENkJiNHhUUzZhY0lFNzg5bmRRWk1pam1R?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అంతర్జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Why the World’s Climate Talks Broke Down—and What Happens Now (మూలం: PIB)",
+    "examQEn": "[International] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Why the World’s Climate Talks Broke Down—and What Happens Now (Source: PIB)"
   },
   {
     "id": 20261228086,
@@ -1383,7 +1687,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: BRICS Summit 2026 in India: Trade, Investment & GIFT City Opportunities Explained",
     "summary": "మూలం: India Briefing",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLVJWR0IyVFltQWIxc3JLNnNVVm9GVUJOelQ2MnA3TzBtblI0Z1pGOUpmLTJSTW1rcHNhc2RlVGF6WDJmRERJZWNjVUQ4NnFsQ0VHdUxEeGExNnplcFBvMVppR2YycURIdmcwWEo4TWJ3eVd4aTlFOElaOGhrdUpCZ0RHdkFQYlNucXlScUVmSVJ2d3hOWmk2Ql9kNHFGUQ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అంతర్జాతీయం] బ్రిక్స్ (BRICS) కూటమిలోని ఐదు స్థాపక సభ్య దేశాలు ఏవి?",
+    "examA": "బ్రెజిల్, రష్యా, భారత్, చైనా, దక్షిణాఫ్రికా — సందర్భం: UPSC / SSC Bit: BRICS Summit 2026 in India: Trade, Investment & GIFT City Opportunities Explained (మూలం: PIB)",
+    "examQEn": "[International] Which five countries form the original BRICS grouping?",
+    "examAEn": "Brazil, Russia, India, China, and South Africa — Context: UPSC / SSC Bit: BRICS Summit 2026 in India: Trade, Investment & GIFT City Opportunities Explained (Source: PIB)"
   },
   {
     "id": 20261228087,
@@ -1393,7 +1701,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’",
     "summary": "మూలం: UN News",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vSW11ME9oTzNhclBhcnhSYUc1Um9lYnpDWDFKdjVtcno1R21ZLUYwY01UMjl1TGxVeGNWQzVQUktxOEF0QjZGLTBGWnNlQW53VC1xalU2SQ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[అంతర్జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’ (మూలం: PIB)",
+    "examQEn": "[International] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’ (Source: PIB)"
   },
   {
     "id": 20261228088,
@@ -1403,7 +1715,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: పశ్చిమ, తూర్పు కనుమలు కలిసేదెక్కడ?",
     "summary": "మూలం: Prajasakti",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObDJheU5wNTU4clh3Tm40R3REdEpydjJXWjhXTjlFUHZjYzFYUWFDclBzd1FldWVHRXlHNGdfTTJOZW5ZYmJ1Sk8wMXZ1Ml9SZnpXNVpVZktUSkZPU2Rzc1VtOEhkeHloWjVnaVh6Y3cyUXh1b0R3Y200UGRteWktaEZUdTZpdDdWVmtZT0k1YW51SmwyaE4xZFhYOXBiSHpVRndtZjVERFFGSFczUHYwcWNVMjBmWTBaZ0J5b0dUYjRXMGRoa1RfVjVUdTVJcDhqYXNMdk03dm5CZGstbHc?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: పశ్చిమ, తూర్పు కనుమలు కలిసేదెక్కడ? (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: పశ్చిమ, తూర్పు కనుమలు కలిసేదెక్కడ? (Source: PIB)"
   },
   {
     "id": 20261228089,
@@ -1413,7 +1729,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: ప్రజల భాగస్వామ్యంతోనే వికసిత్‌ భారత్‌..",
     "summary": "మూలం: Andhraprabha Daily",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmFUd1F3djllOHNMNDk2NEFadWVRLWZLOUttalp4TjhYMU0wT3dnSktNajhIMGtfcThpSXpvdkd1cDAzMTFueTFDR2RzVWM2alc0aGUwSFBEWE1oVlJleE1vdlRKRlBWSVlILXFySXkwbndHajU2dFhKY3ZWUUtRSUxQeEswcVh4Q0VqcjFxWmVFX1FvUm50aVlR?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: ప్రజల భాగస్వామ్యంతోనే వికసిత్‌ భారత్‌.. (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: ప్రజల భాగస్వామ్యంతోనే వికసిత్‌ భారత్‌.. (Source: PIB)"
   },
   {
     "id": 20261228090,
@@ -1423,7 +1743,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: పరిశోధనలను మార్కెట్‌ వరకు తీసుకురావడంలో.. ఏఆర్‌సీఐకి రెండో స్థానం",
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xTzN3bFB4SHpJZnpiZjdIenBoWjR4QVYzRW1MZGl4eFhSWTV6bUJTWmN6YTdsdThWMnB1MEctSHJCTlI5WHpwenl3aUJGQkJTZEFGZEJEWWs2QjAyTzZwUkQ1QUthQTY0OTd5VEN6UU1jOS1jQVHSAXZBVV95cUxNcU8zd2xQeEh6SWZ6YmY3SHpwaFo0eEFWM0VtTGRpeHhYUlk1em1CU1pjemE3bHU4VjJwdTBHLUhyQk5SOVh6cHp5d2lCRkJCU2RBRmRCRFlrNkIwMk82cFJENUFLYUE2NDk3eVRDelFNYzktY0FR?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: పరిశోధనలను మార్కెట్‌ వరకు తీసుకురావడంలో.. ఏఆర్‌సీఐకి రెండో స్థానం (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: పరిశోధనలను మార్కెట్‌ వరకు తీసుకురావడంలో.. ఏఆర్‌సీఐకి రెండో స్థానం (Source: PIB)"
   },
   {
     "id": 20261228091,
@@ -1433,7 +1757,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: పెండింగ్‌ పనుల పురోగతిపై చర్చ",
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rU2pKSGhyY3pzVDlIeXhkOXBSMmwyWXhfdkZxQzlVZTllekNUMnp1MlFrVTlyNmRQQ3J0MEtrdjdOUDRITjlocXRWUWdlM3NqMXpkUjQ0OV9CTXZVeWYxeF9n?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: పెండింగ్‌ పనుల పురోగతిపై చర్చ (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: పెండింగ్‌ పనుల పురోగతిపై చర్చ (Source: PIB)"
   },
   {
     "id": 20261228092,
@@ -1443,7 +1771,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: విజయవాడ రైల్వే స్టేషన్‌ ఆధునికీకరణ ఎప్పుడో - రూ.850 కోట్ల ప్రాజెక్టు టెండర్లకు బ్రేక్",
     "summary": "మూలం: ETV Bharat",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOanhoSUtNZHBVZnJ6Qkt1ejFSUjdnaXNkbWtNSVBWYmM5eENsNEZTa2FnRjhVOTBFaVNTbFVGWXQ4Y21aRkVrUzYtMElaUE4xZS1LME1kbktGWnJWNzVHbFJuOUM1M0N2ek5XdDJSX2wxcTZnTktJRGtmTmxaNF83R3lXX0taWnA5WDRrcmplS0hqUzh3ejRsaXJ2OUV2c3JmeV9z0gGoAUFVX3lxTE9IRk90SmRpcDFMdWJNcVJNcFhhenhHYzVvdVFqWjFlMHZrMW94M21GRGk5SUF5UkszbHhyWEZXaE9ob0JVbW5TUWxrTk91N2lBYzlldWhDbktvZDgwWDk4LWxuQ3RTdHRCaVBMYWk0VV96c1lmZHpHUThPVVlJaHp0Q2FENXRwa1FtVW1YU0tWQ3R1NTdhS1pnZVBaUXNNU2xxei1iblhHRw?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: విజయవాడ రైల్వే స్టేషన్‌ ఆధునికీకరణ ఎప్పుడో - రూ.850 కోట్ల ప్రాజెక్టు టెండర్లకు బ్రేక్ (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: విజయవాడ రైల్వే స్టేషన్‌ ఆధునికీకరణ ఎప్పుడో - రూ.850 కోట్ల ప్రాజెక్టు టెండర్లకు బ్రేక్ (Source: PIB)"
   },
   {
     "id": 20261228093,
@@ -1453,7 +1785,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: ఆంధ్రప్రదేశ్‌లో IPS అధికారులకు ప్రమోషన్లు.. అడిషనల్ డీజీపీ, డీఐజీ‌లుగా.. పెరిగిన జీతాలతో సహా ఉత్తర్వులు",
     "summary": "మూలం: Samayam Telugu",
     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOM3JnRXJ1ejBHejZ5M2ZaOHpSMUdpaE9rWktObFZVam50bHV0NmdNQkNEc2tCSGpNWHBQR0JRLUJmNlFyUTkyNFlha0xVR2tuM0dLTElKZHhTT1dhS0tEQ1Y0cnNaeVhjV09RVHVRWUpoMlk5bWx0MExzbjVhOGlveXBNWTlhU2tBM2VSaFd2Z0JMZm9VSnBQREVoNFFYby1odURERjFUZFQwLXk2b0dZOUQ5SW8zZU5HVUhPYmJXT3VoVV8yWlFYcFhKYXRvbHV1d0gwTDM0N1NyX05fVEp0SW9DaGpfZ2pyWVZ2UDhWRdIB9AFBVV95cUxNbUEweHlpNjRXLV91bHo4TTEwWXpUNDFTZkI4dzl6QW5pMWR0bzl1QVhaZnVMQlppcFRPNi1YcmpNRXVOYmdnbW53UUJfZlhwU1hPX29vNkZIelU5cHQxcjVRbFpBazdvSy1MVUtKbDNpVlh2RmtSdHMzVWFmSHluVzNtWTA1QTdGYnc3SkJ3WXJLX09neTRVUk50X0FyNEw1NGJ2NXlrQVdyc2w3OVd1aWZiU3dUVXFtZk1HOTQxQjhPQ2NmVFZsZElfdDhBUFJ0Ti1qVlR3bXhyQW83ejVoRWhqbHgwOWVtd09GU0V4NGhIcnNJ?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: ఆంధ్రప్రదేశ్‌లో IPS అధికారులకు ప్రమోషన్లు.. అడిషనల్ డీజీపీ, డీఐజీ‌లుగా.. పెరిగిన జీతాలతో సహా ఉత్తర్వులు (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: ఆంధ్రప్రదేశ్‌లో IPS అధికారులకు ప్రమోషన్లు.. అడిషనల్ డీజీపీ, డీఐజీ‌లుగా.. పెరిగిన జీతాలతో సహా ఉత్తర్వులు (Source: PIB)"
   },
   {
     "id": 20261228094,
@@ -1463,7 +1799,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: జనవరి 7న ఏపీ కేబినెట్ భేటీ.. కొత్త ఏడాదిలో తొలి మీటింగ్",
     "summary": "మూలం: Disha daily",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVGcxd29KQ2pidkRoV2lva1RmbmFXR2lGRFpyWlJLZHM0NmduS05MS3llQkxSV05RbGo5cndoU2lzMHM0TFBQeTR4WFRJOUNnanBtM2s5X183T1A2UVpscS1BdlpGN0Y1ZGFZMlNzVVAxM21qNGwxOFJ1enJxSFBnSU9rSUJhZ1NjZFE?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: జనవరి 7న ఏపీ కేబినెట్ భేటీ.. కొత్త ఏడాదిలో తొలి మీటింగ్ (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: జనవరి 7న ఏపీ కేబినెట్ భేటీ.. కొత్త ఏడాదిలో తొలి మీటింగ్ (Source: PIB)"
   },
   {
     "id": 20261228095,
@@ -1473,7 +1813,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: గ్రామకంఠాల అప్పీళ్లపై ఏపీ ప్రభుత్వం కీలక నిర్ణయం.. కమిటీ ఏర్పాటు చేస్తూ ఆదేశాలు..",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnJ0SU5GR1RsejRQcy03WnMyb29vUi1Mbk83dUNhZmkwMFhEQ2xUNWZlSkZlZkNXWlFNa0UxTnM2X1c5NkMxalZfZmZrRE5CSzBaY1cyNEEyTlhtbngwaGI1aUVvV0JpTDJfdFMwRS0yajhGbWJ3bmVqbjBfdi1kRmRYeUJrd2J6UDlqUkRCZDZFdmZHSGlrZVdtbnNscnREb0NtalhobkFPU3BDTXNpaXZhUlcyNzVUQmxFTXhtWGlKUUdpSjlMYXplOFN2eHQ3?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: గ్రామకంఠాల అప్పీళ్లపై ఏపీ ప్రభుత్వం కీలక నిర్ణయం.. కమిటీ ఏర్పాటు చేస్తూ ఆదేశాలు.. (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: గ్రామకంఠాల అప్పీళ్లపై ఏపీ ప్రభుత్వం కీలక నిర్ణయం.. కమిటీ ఏర్పాటు చేస్తూ ఆదేశాలు.. (Source: PIB)"
   },
   {
     "id": 20261228096,
@@ -1483,7 +1827,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: ‘కృష్ణా’ నిర్వహణ పనులకు రూ.10 కోట్లు",
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kREJOS2tMTzNDYmYtdjJqYVhnWVA0ckpULWM3QlYxRUdraUp3dWg1R0wya0JFSVI1Ylp0Q2dpb3g3elBXVnQ4S2NENjZpWURUVnhsUko2bndBQnRGNVVQeDRkV1hPLVhBSWFfVTN1WWjSAXBBVV95cUxNZERCTktrTE8zQ2JmLXYyamFYZ1lQNHJKVC1jN0JWMUVHa2lKd3VoNUdMMmtCRUlSNWJadENnaW94N3pQV1Z0OEtjRDY2aVlEVFZ4bFJKNm53QUJ0RjVVUHg0ZFdYTy1YQUlhX1UzdVlo?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: ‘కృష్ణా’ నిర్వహణ పనులకు రూ.10 కోట్లు (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: ‘కృష్ణా’ నిర్వహణ పనులకు రూ.10 కోట్లు (Source: PIB)"
   },
   {
     "id": 20261228097,
@@ -1493,7 +1841,11 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: Amaravati: కొత్త ఏడాదిలో తొలి ఏపీ కేబినెట్ భేటీ.. జనవరి 7న సమావేశం!",
     "summary": "మూలం: HMTV",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObThITllnajFQSVdRRkIza2M4STFFRWVISm1pU2lKS3RCajRuUEJ4Zml3Q0Z4Y1RsX0R5QmhjMWZETlA0blB6dThWTUhjRXhqaE02c2tTbXVVeTZzTENFV0xKTTZvd3pMZTJZM0FCOWJtclVxT3pzRF9ZTmswSjRLMGpXMlphMGtnaGhnNFFsX2ZRcEZHdHpQRGpMU294bFZPM0tyUDNoNDQyQUg3SlZkMTU1MzNjbE3SAbwBQVVfeXFMUGpDNzhuNzMyWHYxNDlYeVA0QVFzc2tPTTRCQ2o4VF81bXpXUEtudk5wenJLU3VrSU5teE9YYUo4VkFtX3pGSGhFWjA4SWg2M2RndDNuME1iRDMyTEgtMWdNYUtkRHJRaExWbTNzaFR5WlJhajJOdFpRQWhVTE8wME5feVpTcWhhSldsZDZ5TUZ3dDYxc0FISC1VMUZRX3I1NmV1SWg1Z2tleGF4ZWwzYzM1YTBBdC0zbHU3dWE?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: Amaravati: కొత్త ఏడాదిలో తొలి ఏపీ కేబినెట్ భేటీ.. జనవరి 7న సమావేశం! (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: Amaravati: కొత్త ఏడాదిలో తొలి ఏపీ కేబినెట్ భేటీ.. జనవరి 7న సమావేశం! (Source: PIB)"
   },
   {
     "id": 20261228098,
@@ -1503,6 +1855,10 @@ window.LOCAL_DAILY_NEWS = [
     "title": "UPSC / SSC Bit: AP Cabinet: కొత్త సంవత్సరంలో మొదటి కేబినెట్.. జనవరి 7న ఏపీ కేబినెట్ భేటీ..",
     "summary": "మూలం: NTV Telugu",
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSXRZYUpiOFhwLW9vb0k2TElCWi1PcDIyMno5eVJvOTJBZ3BXMzRwd0tRSUZnU0I3Qkt1XzhiOGhtY0VhdmZEM0ZRQm5FWWpodklUOWQwY0dvV1JnaFBmMU9wME1ZNnpzNUladnhKVjk5Z2pHaVJDME9mZjRZQ0VqWk9pTjNIZllCdmpzVWNxRWZzMzBRODlxUzNzTmJ1UdIBowFBVV95cUxNdW85MVNBeVlNZmlUY05rUUlIM3NHdE9YN2tsQUhnM0c2dnRqTlpCa1dqYWJEZV9JaEtXdGYzeVg3ZUxUWUJhblRwYW9ybnFrcVVNOU9LSEpiWXRiV25qZVl0akVFRWlhNHgzUDl6dUxwY2NVc1JlNmhPU1VzbXk0MUttVDhzMFBXcW9JVUZVQ3QxeE9NWXFYNmFLTHZIcUxYMGlv?oc=5",
-    "isCustom": true
+    "isCustom": true,
+    "examQ": "[జాతీయం] PIB కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+    "examA": "UPSC / SSC Bit: AP Cabinet: కొత్త సంవత్సరంలో మొదటి కేబినెట్.. జనవరి 7న ఏపీ కేబినెట్ భేటీ.. (మూలం: PIB)",
+    "examQEn": "[National] What key development was reported by PIB?",
+    "examAEn": "UPSC / SSC Bit: AP Cabinet: కొత్త సంవత్సరంలో మొదటి కేబినెట్.. జనవరి 7న ఏపీ కేబినెట్ భేటీ.. (Source: PIB)"
   }
 ];
