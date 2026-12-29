@@ -206,12 +206,7 @@ def update_daily_feed():
             q_te, a_te, q_en, a_en = make_exam_qa(feed_info["category"], title_te, title_en, actual_source)
             is_generic = "కథనం ప్రకారం ఇటీవల నమోదైన" in q_te or "key development was reported by" in q_en
             if is_generic:
-                if feed_info["category"] not in ("తెలంగాణ", "ఆంధ్రప్రదేశ్"):
-                    continue
-                q_te = f"'{title_te[:70]}' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?"
-                a_te = f"{title_te} (మూలం: {actual_source})"
-                q_en = f"What is the key exam takeaway from '{title_en[:75]}'?"
-                a_en = f"{title_en} (Source: {actual_source})"
+                continue
 
             items.insert(0, {
                 "title_te": title_te,
