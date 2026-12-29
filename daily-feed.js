@@ -1,5 +1,19 @@
 window.LOCAL_DAILY_NEWS = [
   {
+    "title_te": "గాయపడిన తల్లి సంరక్షణ కోసం CISF ఉద్యోగాన్ని కోల్పోయింది, ఢిల్లీ హైకోర్టు మహిళకు రెండవ అవకాశం ఇచ్చింది",
+    "title_en": "Missed CISF job to care for injured mother, Delhi High Court gives woman second chance",
+    "summary_te": "మూలం: The Indian Express",
+    "summary_en": "Source: The Indian Express",
+    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
+    "examA": "ఆర్టికల్ 226 (మూలం: The Indian Express)",
+    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
+    "examAEn": "Article 226 (Source: The Indian Express)",
+    "date": "2026-12-29",
+    "category": "విద్య & ఉద్యోగాలు",
+    "source": "The Indian Express",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXJfNUtvdHFLN1MySlU4YUpkRW1XcTN4REFIdEg1M1A4TFVmaEp0Sm10MnkyRlRTUWIxTHBYU1czOEFQek9EZkp4VWlUMm1hYkh0eGV5YzEyYjRVeUVDTkRSWktkdkhpU2dsSlVjd0R0V21PVHFZTWQ0X1B1R1Utb0FqOHhnV3Q3bUwtZmc2ckx2ZjI1QnZNTmZVMk5hOS1acm04MmtJUFRlajFLRWZ6dlY2WWRMQdIBvAFBVV95cUxNWHhIWTVEa2oxR3hQemlOM0RSai05MjA1Z05CLXB4d2RlSVFmOGVCaFlWMFFvMHhGMHI4STYtSUtxd0tpal9ZWE5HVkE2WnE1TklsRWlwMXlRel9KOVRUYVNKdHk3cFVLR1IwU1JHZFplV3hVeWNQYWdkWFlFbXMxVFhyNGV6VU9yRFZVVTIwUHhnZjJfdWQ1NzdmQXRIMnluNUx3STRLLTVleFhiWVhNTmsyQWU3OG1tZlcySQ?oc=5"
+  },
+  {
     "title_te": "జవాబుదారీతనం సరిదిద్దకపోతే మేఘాలయలో అక్రమ బొగ్గు తవ్వకాలు కొనసాగుతాయి: హైకోర్టు ప్యానెల్",
     "title_en": "Illegal coal mining in Meghalaya will continue unless accountability fixed: High Court panel",
     "summary_te": "మూలం: The Hindu",
@@ -23,7 +37,7 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
     "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023. — Context: Himachal CM Sukhvinder Sukhu’s adviser appointed State Election Commissioner. (Source: The Indian Express)",
     "date": "2026-12-29",
-    "category": "విద్య & ఉద్యోగాలు",
+    "category": "రాజ్యాంగం & పాలన",
     "source": "The Indian Express",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDM5bDVzYjlwcnM0ZmgwbXd6R1FtOVNEM1JTb2VOMVN4a3I5MWhvZmZZZkw0elBDSUlYazBRRzBrMlV5dkZEQnBXT09SbkJiaWVBUzUtczI5YXJuVXZLYkhuQnBnczItU3NRQmZ1S0JmNlk2SlV5VFJua3J3RjR2ZkgtZ0ZMbWxqZE5JMFNwTXRsMzFjM2VtOEp1dEJrWTFvczFOajZlZndDSmVIOEF6VWRUNFdqU0hNTEdXWS1jbWdJbDNoamtWdmVKTEVpbGxHMHY40gHaAUFVX3lxTE4yU2lSTWFTTGdCWWNRWTBHSDJERDluazJIaXlQV1Z5VzhnbzJMNDBxRWt5SEpVVV81Z3k4Tk1BajVTUzNERms1TGxGRlF1ajdzTjFYVUE1endMUElBb2lnT1VQQlZhY05VN21BQVdINUZTYkRYZUFEZXh4Y19vOWNqR0huOEdKekNzODhEaHFPc3Bab3hFeXZFUExxS1JEdFczTGNwX1dUd2RISWRNZmFZcm5mNmYwSDFpQ0NNU3BYVjQ2bkp6am9mS1V5Z2RRbmRGcl82d2s5cVBB?oc=5"
   },
@@ -56,20 +70,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWENnU0ZMaktzU0ZkUGZreFZkQU1iR0NEX3lzcVRXS2VGNmEyMkFibVRwVDQtNXFUMlhMVkktZE9BZ1lWbExvNFJwNHRqMnQwcUFPRzFhVnF0MEZ4aUFMRXN0bzg1Szd2UFVBNTZUcWYzaDEwSVZuekw3enk1RUgxaTBUbVRfZHdjelpyQVFpWEVva1N0SHc2SVFVczY4cG5ISW5CamNlcEtKbWo2ZmfSAbQBQVVfeXFMT1lTZWFzcGI0Sml5QXJSbWFsRTBlQ2gtbHFtVGZkVmRUZzRwb2ZKckRKVk5qc0FFSF9WRUdsdmt3RHMtSnN6ZTZlMzVIel9fYjVQQmNHV3I3bXphSEhIV0ZsbDFqdEFqY0p6UERpdHZua0lFeVFmVWJrajhoempNbXlNQ0x2dkNwXzBtRTE1ZU5EeUcxZDhFWFp4OE84a2hrTlozekdWN1ZmVVUxenRRQk5SN0l2?oc=5"
   },
   {
-    "title_te": "గ్రామకంఠాల అప్పీళ్లపై ఏపీ ప్రభుత్వం కీలక నిర్ణయం.. కమిటీ ఏర్పాటు చేస్తూ ఆదేశాలు..",
-    "title_en": "Important decision of AP government on the appeals of Gram Kanthas.. Forming a committee and giving orders.",
-    "summary_te": "మూలం: Andhrajyothy",
-    "summary_en": "Source: Andhrajyothy",
-    "examQ": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
-    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023. — సందర్భం: గ్రామకంఠాల అప్పీళ్లపై ఏపీ ప్రభుత్వం కీలక నిర్ణయం.. కమిటీ ఏర్పాటు చేస్తూ ఆదేశాలు. (మూలం: Andhrajyothy)",
-    "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
-    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023. — Context: Important decision of AP government on the appeals of Gram Kanthas.. Forming a committee and giving orders. (Source: Andhrajyothy)",
-    "date": "2026-12-29",
-    "category": "ఆంధ్రప్రదేశ్",
-    "source": "Andhrajyothy",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnJ0SU5GR1RsejRQcy03WnMyb29vUi1Mbk83dUNhZmkwMFhEQ2xUNWZlSkZlZkNXWlFNa0UxTnM2X1c5NkMxalZfZmZrRE5CSzBaY1cyNEEyTlhtbngwaGI1aUVvV0JpTDJfdFMwRS0yajhGbWJ3bmVqbjBfdi1kRmRYeUJrd2J6UDlqUkRCZDZFdmZHSGlrZVdtbnNscnREb0NtalhobkFPU3BDTXNpaXZhUlcyNzVUQmxFTXhtWGlKUUdpSjlMYXplOFN2eHQ3?oc=5"
-  },
-  {
     "title_te": "సెబీ 7 స్ట్రీమ్లలో 184 అసిస్టెంట్ మేనేజర్ పోస్టుల కోసం దరఖాస్తులను ఆహ్వానిస్తుంది",
     "title_en": "Sebi invites applications for 184 Assistant Manager posts across 7 streams",
     "summary_te": "మూలం: Business Standard",
@@ -96,20 +96,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "పర్యావరణం & భౌగోళికం",
     "source": "Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nVlhsT204MkhwNGxvczJLVl93R0EwMDhSOEdvdkxaRkJ2UTdUTGh5a211b0lZcGE2M1lYRlExeTJTeERRYXUzb1ZFUkZYYlFTVHJhOEZLVjBFdWpNWXM4M0dNWk5IZmNvV3hyMndR?oc=5"
-  },
-  {
-    "title_te": "కలకత్తా హైకోర్టు రక్షకునిపై యాసిడ్ విసిరిన వ్యక్తికి జీవిత ఖైదును సమర్థించింది, ఇది శాశ్వత నష్టాన్ని కలిగించింది...",
-    "title_en": "Calcutta High Court Upholds Life Sentence For Man Who Threw Acid At Rescuer, Causing Permanent Loss Of...",
-    "summary_te": "మూలం: Live Law",
-    "summary_en": "Source: Live Law",
-    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226. — సందర్భం: కలకత్తా హైకోర్టు రక్షకునిపై యాసిడ్ విసిరిన వ్యక్తికి జీవిత ఖైదును సమర్థించింది, ఇది శాశ్వత నష్టాన్ని కలిగించింది. (మూలం: Live Law)",
-    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226. — Context: Calcutta High Court Upholds Life Sentence For Man Who Threw Acid At Rescuer, Causing Permanent Loss Of. (Source: Live Law)",
-    "date": "2026-12-29",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "Live Law",
-    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQOV9keHkzRXp3MHpUTHZ1T0ZfLU5Hc01UOVRUVWNGUXdqeDY0cVV2aFFrc3NSR1RJRGlOcGROR0lPbVk1d25iT2k3RWtkWm1xRmNqQ1J5U2xPTGRMNXdkcFZlZkEtWGJvdk1uU1VFU0FhTFlEcHprb3VpeVd4TDJRRGVvUWNYUHVDNXpTbm5ubHhmaTRSRnU4d3JtVWFBRHF1U015ZVFlVXFBeGtrWGxBT0FYcWRzazVQWTVCa1hTeVBUUjBHMEZqREZDSkNrSTA5U3FITkpRakZ3eERmUWJuWXVtbzN0Um9lMXQ1N2tzUV9lTUhfYkVUSmZXcFJRQkVGdzBrYXM3cW1ScjNG0gGSAkFVX3lxTFBuMEEtaE5NcWJMSGt6cV9VRVNyZEYxQjRNRko5bjlkVDZWQkMyUlJiVWhscXJJZFVrcWF1Q3NRMFlXejR6eW5mTm0wYS1PQXN3cWhoTGliSXJrM1RzZWFod2dtM1BkcEdnWU8xcU1WNllnM05abFZDaTB1TU9RRU5uSkt1VTktNW8yTjFyTTdLVG5wNnBnMkVYQ2Zrc1I0dzkwNENMR016WjJqZ1l3UllLeGxUMkltOHFhaHh3TGlQdzBPQmZsZUQzWEkzbEpYTTJsSXRaTEpJZUg0NXVWY3dmV08zSG9PN0hJX1ItTk5SRmU5VWwxbG5PUXZtaG9VblBTLUZyM2FwY0ROUUl1VXVlV3c?oc=5"
   },
   {
     "title_te": "కొలీజియం వ్యవస్థ ఉన్నప్పటికీ నేను ఇక్కడ ఉన్నాను: ఢిల్లీ హైకోర్టు న్యాయమూర్తి కత్పాలియా",
