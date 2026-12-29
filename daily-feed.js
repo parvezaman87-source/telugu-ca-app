@@ -1,19 +1,5 @@
 window.LOCAL_DAILY_NEWS = [
   {
-    "title_te": "కలకత్తా హైకోర్టు అభిషేక్ బెనర్జీ యొక్క PA సుమిత్ రాయ్‌కి రెండు కేసులలో ఉల్లంఘించినందుకు ఉపశమనం మంజూరు చేసింది...",
-    "title_en": "Calcutta High Court Grants Relief To Abhishek Banerjee's PA Sumit Roy In Two Cases Over Violation Of...",
-    "summary_te": "మూలం: Live Law",
-    "summary_en": "Source: Live Law",
-    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 (మూలం: Live Law)",
-    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 (Source: Live Law)",
-    "date": "2026-12-29",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "Live Law",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaGgzbEt4c0QzQVpORlltY216TUNHeE1Rck1ldTM3c05CcmNZWWdWYUwxcU1LSnBmNVNGTGpRdVA0X04wOXlTcjM2Z2NvSjNMcVhGOS1TOURDNEp0REFndzd6SnlndlB1ei1PWFVLUVl5LTd3YnR5V3lGX0ZNRUJOMTY2a181d0VaUEhwV05hX1lSMmZXaDZ0cWZ4OWh6QVN3NXlqX1VFVGpDb2RBUVJydFV2dnNEWEltaG5ZdW9neDZrMzIzVTQzOTVUWFJpWEN1ZEw2V2VTOVFqdURpem9xazdaSnUzc2FlM0ZCemNpRlJoZ2tDWFFYbDVnNURObm1qWlHSAYcCQVVfeXFMT0FodTZQQmZXRFdleFNkSVVmUzZzbWJKX3NnMUFETXhRWWtNR0I1a2IwUE9xZUdoa2xhelpwN2llb2RJVkNJem5TaFdlcGpoUUhIUG85WkM2ekx1ZFlGR29vcGRxQkctMFBUZkZwcmljZEpNSUZLdlJNbE9GTGRqVVMwUDlxa1o1UllzYXhQWTNnWGxlVExPVU5LX1dTWlNBNkV2SGF1UUlfVkdkM1NiRnNXdWJsV1JBcEhyd3RpbzAxa3FTeHQtOGYtNl9tYTg5LXJZTzFNT1ZRaDhaUHpIMFI2WUVNa0Jqak5FMHZCblVOdFVmemlBVFhTTWFCRGFtQVc4QXhoejA?oc=5"
-  },
-  {
     "title_te": "ముంద్రా పోర్ట్‌లో ₹2.78 కోట్ల అనుమానిత GST రీఫండ్ మోసాన్ని DRI వెలికితీసింది",
     "title_en": "DRI uncovers ₹2.78 crore suspected GST refund fraud at Mundra Port",
     "summary_te": "మూలం: Business Standard",
@@ -56,20 +42,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQeFBVd2wyb2JrWG1pQWlkSS1wWFB6MjNBRnRGSFBacF9OZHU5S1dWU19yMHJ1Mi1rV3VXNFM5UG1CalZJa0NFenQ0R0VMYTZ1a2xRa3pabjRWWWtENUNpY2V1UUVERnlLVmJIakFOTUdValBkNmFpSEJ0aGVBN2Fyd2lPekQ4NkhNSEhqd0ZOSkJPV0Z5eFpjM05nZ3FiYm90c3BYUURCd2VLUGJoNDM3TEpYRFBMdkxseW56bGhMZzB0V3VJbk85NE04d1ltczBfWE9ISkcweFVpM3BJUkYzWmg0dlVvd0ZpamdHRHcwcHNBakFh0gH7AUFVX3lxTFBCSjJJeDBGNjNwT1hiUlFZQW1icktHejBlamt1WkU3OXY5X19JWWo4bkZ3UXN6QS0xY3RtOUE1TzZTMTJhR21TU09ob21YR2VTUmJUWTd2SlB2TTBqeUZQeC1hTDRXWHdQZVNRTmJwQ3RuV0d2dDNiOE9leUgxTVdPcE1aQWlrVDdrbm80Z1ZMTWtBUUd5ZkRpeTRYTTI3VVRQcmlXWW9mZ0lpczAtQTQwQU8tTFh5NU9NN3RCeWR0R1dDNE1KUFVSU04zR3BVUVBYVkVUWUk3MkVGSUFOYWRUYWp4ZEhGcEVGaHRyUUpLMGxYdGxQY1RKbE04?oc=5"
   },
   {
-    "title_te": "రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును లోక్‌సభలో ప్రవేశపెట్టారు",
-    "title_en": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "'రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును ' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
-    "examA": "రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును లోక్‌సభలో ప్రవేశపెట్టారు (మూలం: The Hindu)",
-    "examQEn": "What is the key exam takeaway from 'Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory b'?",
-    "examAEn": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers (Source: The Hindu)",
-    "date": "2026-12-29",
-    "category": "ఆంధ్రప్రదేశ్",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeGtZRS1vaF8ycEhHN25qZWlLVHNLQy1qSEtkcGJEc2ZtSmpnYm43eU44ZzVaUFk3Y2dxUjdwRDV6X0hkZ1hta2Y5WVBlRkhFbGwtRHhCeE9EOFA3SEVDNFk2NEZEbHNxUTFUeHBjcU12VGRzVGVJMHpYVFg0VmhyaFQ2WTd3bVZPejUzSzc4MURoMTk1RWQ5YWlwVXJIRTQ0NDJKZWhrM1lHR3RYOHJGZnlXUzVxby10aGpndXl5azFHNTBMeHdtTVpvOEljSzdmclM3QjlNRkdyWm5SU3JEai1n0gHoAUFVX3lxTE00cS1RaXFUXzRqRnpyRVZ0eDFNVlppNTZONHNLRng1NndJYlFCTzA2c2JYZmhzNmhydXMza3hzX2FWTnZrY09UNVNuX3p4ZEs5ZUxyN3FlaDlVbUdMMEdhck5zSUp4a1cxTWFFM2RkSW9HWU1XWkNaSVJuTVlNUWxiR0Y4UmVtRy1kMDFITHd0ZjhNZFpnaUlVeW5LNzBJdjBBbTdEb0d3bFpXcDg3U1ZsQUkyNkh3cDcza1hJYjJ5Mlp2OW1LUGV3ZnVFYnFTTkxob0NBcmF5ZlV3bmVGUTZmbVNYODF1aEc?oc=5"
-  },
-  {
     "title_te": "స్టార్టప్‌ల కోసం టెస్ట్‌బెడ్‌లో ఆన్‌లైన్ మీట్‌ను అమరావతి క్వాంటమ్ వ్యాలీ నిర్వహించనుంది",
     "title_en": "Amaravati Quantum Valley to host online meet on testbed for start-ups",
     "summary_te": "మూలం: The Hindu",
@@ -96,20 +68,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "జాతీయం",
     "source": "Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02c1ZwVldGY2o5QWJXb29sTkNvT2FJb2x2d0JXUUJmd1pkcDVyXzVqMEFJNEdoNVNuOW81OWdrWk11UnhhN2RFOGcwWVpVcUwyYVhWZmxBcU92OE9abG9sYVhsNURpMEhzckoxQmhQQkw1UklVYVZEYVVR?oc=5"
-  },
-  {
-    "title_te": "ఎదురుగా సభ్యులు బడ్జెట్ కేటాయింపులో అసమతుల్యతను ప్రశ్నిస్తారు, క్రీడలకు ఖర్చు చేస్తారు",
-    "title_en": "Oppn. members question mismatch in Budget allocation, spend on sports",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "'ఎదురుగా సభ్యులు బడ్జెట్ కేటాయింపులో అసమతుల్యతను ప్రశ్నిస్తారు, క్రీడలక' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
-    "examA": "ఎదురుగా సభ్యులు బడ్జెట్ కేటాయింపులో అసమతుల్యతను ప్రశ్నిస్తారు, క్రీడలకు ఖర్చు చేస్తారు (మూలం: The Hindu)",
-    "examQEn": "What is the key exam takeaway from 'Oppn. members question mismatch in Budget allocation, spend on sports'?",
-    "examAEn": "Oppn. members question mismatch in Budget allocation, spend on sports (Source: The Hindu)",
-    "date": "2026-12-29",
-    "category": "తెలంగాణ",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZWJ2M1FnRTZ4ZDBvNTVxeUxfT1FQc1ZIWWNFMWszRVJITTdqZl9VRDNkY3pvdURDVEZMUk1mY3BnREsxZlBpWF9QbE16ZkJKTlZhZzNtRm1zaWpXWnNvTEZLV3gzU0E3bmxfZjNacVhDM0xscjVJSW05d3dZak83WFdDU1czYXFHTEtVZEl6emR3dGoxZmhhaU1rNUN1dWFVSk1qUjYxZ0dpTzAwdEVxUm5RVkEtQnc4N25fZEp2M0VOcS12aVI3alVNVTFTQ2w3OVHSAdgBQVVfeXFMTkZJQnJ3WFl3bnJRbklIRWNyMnMwbS1hRElmNi1iWTR1MTYwb05CUjN2RWZqQXo4c0RnMlBScmViYnd1Z0pOeTh3OUY3cmtzbUVlR0ktZ1pRRS1iMWctVEtneFpBNkdJMFpFd3R5b2Y3TGpxS3ktYTZ3Tld5Q1IzYkRzaHdpMW52RXJ5b21EWVpVOS1CTFNIZm9xN2IwMFBWWVlmSU1IR2luM1FtVHlxNHYzN05xYnV6S3hYWDA3NWFST0Jfa2p4RUpyY2VsTWxDM0JqNXVCb0Ut?oc=5"
   },
   {
     "title_te": "సుప్రీం కోర్ట్ కొలీజియం మరియు చిన్న పదవీకాల ఖర్చు",
