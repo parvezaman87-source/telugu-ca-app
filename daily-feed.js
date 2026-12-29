@@ -1,19 +1,5 @@
 window.LOCAL_DAILY_NEWS = [
   {
-    "title_te": "అస్సాంలోని మానస్ టైగర్ రిజర్వ్‌లో 63% సిబ్బంది కొరత ఉందని కార్యకర్త పర్యావరణ మంత్రికి చెప్పారు",
-    "title_en": "Assam’s Manas Tiger Reserve 63% short of staff, activist tells Environment Minister",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది?",
-    "examA": "1973 (జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో) (మూలం: The Hindu)",
-    "examQEn": "In which year was Project Tiger launched in India for tiger conservation?",
-    "examAEn": "1973 (at Jim Corbett National Park) (Source: The Hindu)",
-    "date": "2026-12-29",
-    "category": "పర్యావరణం & భౌగోళికం",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWENnU0ZMaktzU0ZkUGZreFZkQU1iR0NEX3lzcVRXS2VGNmEyMkFibVRwVDQtNXFUMlhMVkktZE9BZ1lWbExvNFJwNHRqMnQwcUFPRzFhVnF0MEZ4aUFMRXN0bzg1Szd2UFVBNTZUcWYzaDEwSVZuekw3enk1RUgxaTBUbVRfZHdjelpyQVFpWEVva1N0SHc2SVFVczY4cG5ISW5CamNlcEtKbWo2ZmfSAbQBQVVfeXFMT1lTZWFzcGI0Sml5QXJSbWFsRTBlQ2gtbHFtVGZkVmRUZzRwb2ZKckRKVk5qc0FFSF9WRUdsdmt3RHMtSnN6ZTZlMzVIel9fYjVQQmNHV3I3bXphSEhIV0ZsbDFqdEFqY0p6UERpdHZua0lFeVFmVWJrajhoempNbXlNQ0x2dkNwXzBtRTE1ZU5EeUcxZDhFWFp4OE84a2hrTlozekdWN1ZmVVUxenRRQk5SN0l2?oc=5"
-  },
-  {
     "title_te": "రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును లోక్‌సభలో ప్రవేశపెట్టారు",
     "title_en": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers",
     "summary_te": "మూలం: The Hindu",
@@ -54,6 +40,20 @@ window.LOCAL_DAILY_NEWS = [
     "category": "తెలంగాణ",
     "source": "The Hindu",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZWJ2M1FnRTZ4ZDBvNTVxeUxfT1FQc1ZIWWNFMWszRVJITTdqZl9VRDNkY3pvdURDVEZMUk1mY3BnREsxZlBpWF9QbE16ZkJKTlZhZzNtRm1zaWpXWnNvTEZLV3gzU0E3bmxfZjNacVhDM0xscjVJSW05d3dZak83WFdDU1czYXFHTEtVZEl6emR3dGoxZmhhaU1rNUN1dWFVSk1qUjYxZ0dpTzAwdEVxUm5RVkEtQnc4N25fZEp2M0VOcS12aVI3alVNVTFTQ2w3OVHSAdgBQVVfeXFMTkZJQnJ3WFl3bnJRbklIRWNyMnMwbS1hRElmNi1iWTR1MTYwb05CUjN2RWZqQXo4c0RnMlBScmViYnd1Z0pOeTh3OUY3cmtzbUVlR0ktZ1pRRS1iMWctVEtneFpBNkdJMFpFd3R5b2Y3TGpxS3ktYTZ3Tld5Q1IzYkRzaHdpMW52RXJ5b21EWVpVOS1CTFNIZm9xN2IwMFBWWVlmSU1IR2luM1FtVHlxNHYzN05xYnV6S3hYWDA3NWFST0Jfa2p4RUpyY2VsTWxDM0JqNXVCb0Ut?oc=5"
+  },
+  {
+    "title_te": "అస్సాంలోని మానస్ టైగర్ రిజర్వ్‌లో 63% సిబ్బంది కొరత ఉందని కార్యకర్త పర్యావరణ మంత్రికి చెప్పారు",
+    "title_en": "Assam’s Manas Tiger Reserve 63% short of staff, activist tells Environment Minister",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది?",
+    "examA": "1973 (జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో) (మూలం: The Hindu)",
+    "examQEn": "In which year was Project Tiger launched in India for tiger conservation?",
+    "examAEn": "1973 (at Jim Corbett National Park) (Source: The Hindu)",
+    "date": "2026-12-29",
+    "category": "పర్యావరణం & భౌగోళికం",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWENnU0ZMaktzU0ZkUGZreFZkQU1iR0NEX3lzcVRXS2VGNmEyMkFibVRwVDQtNXFUMlhMVkktZE9BZ1lWbExvNFJwNHRqMnQwcUFPRzFhVnF0MEZ4aUFMRXN0bzg1Szd2UFVBNTZUcWYzaDEwSVZuekw3enk1RUgxaTBUbVRfZHdjelpyQVFpWEVva1N0SHc2SVFVczY4cG5ISW5CamNlcEtKbWo2ZmfSAbQBQVVfeXFMT1lTZWFzcGI0Sml5QXJSbWFsRTBlQ2gtbHFtVGZkVmRUZzRwb2ZKckRKVk5qc0FFSF9WRUdsdmt3RHMtSnN6ZTZlMzVIel9fYjVQQmNHV3I3bXphSEhIV0ZsbDFqdEFqY0p6UERpdHZua0lFeVFmVWJrajhoempNbXlNQ0x2dkNwXzBtRTE1ZU5EeUcxZDhFWFp4OE84a2hrTlozekdWN1ZmVVUxenRRQk5SN0l2?oc=5"
   },
   {
     "title_te": "గ్రామకంఠాల అప్పీళ్లపై ఏపీ ప్రభుత్వం కీలక నిర్ణయం.. కమిటీ ఏర్పాటు చేస్తూ ఆదేశాలు..",
