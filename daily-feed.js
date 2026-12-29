@@ -1,5 +1,19 @@
 window.LOCAL_DAILY_NEWS = [
   {
+    "title_te": "జవాబుదారీతనం సరిదిద్దకపోతే మేఘాలయలో అక్రమ బొగ్గు తవ్వకాలు కొనసాగుతాయి: హైకోర్టు ప్యానెల్",
+    "title_en": "Illegal coal mining in Meghalaya will continue unless accountability fixed: High Court panel",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
+    "examA": "ఆర్టికల్ 226 (మూలం: The Hindu)",
+    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
+    "examAEn": "Article 226 (Source: The Hindu)",
+    "date": "2026-12-29",
+    "category": "సైన్స్ & టెక్",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTHFzM0pYUUlUMDJMLTdaZWNVNnhpMlZTbVcyXy00RWo1Zms0NDBDeS16aHhNYnJtaWNsS1ZOVXBPYkhMLTlNMVVSY3NQT3B0dG85Q1JMcDRnRHExNTRjSjlMTzVQbDR4bHVBMEtBNVNzYVhNVGQ3dmR4MC1UZjB3QWJkS0ZrVjdoMUh5Mk1LTUJwdnZGRGRQSmpoZzN2b3V5QzBOUUx3MVl2QTk3UlNNNEV2eHYwVF82d0hOUVdzRFdrUXVpeWpyM1NFQUh5d0tHRG93c2hDaFBSa0M3VndxalVVVE9GNEFNdUxKbWI5Ylp6UdIB-AFBVV95cUxPeFZtSFlaa3RpU3ZCRklkVnRhVldfa3NnRGYxZFFfWU15SGppVzdtNUJrdHNuYnR3MjdfaldvWlV2VHByOWYzN1hkeUJuTTNkam1tenRlNG5ORE1qZGxEYU5POHVibC1xVkd2WGNJU25Xc1FoNDZzRnBNRFIwZDBYZUs1d1Bvc1lwd1VjR1RMdkVUVzJ1akxHcTJhTUlVT2pfekpwcTdabFlGUEo0TG9EbUtDenlwZ3BCTmQ2WmtxSTdPQk4wQl9RVHZSUUJJSnZybEYxS1BfRkFubkoyMEdQdEUwMXR0RlJsZnNfYW01Q2RXdnRDQ3JsRw?oc=5"
+  },
+  {
     "title_te": "హిమాచల్ సీఎం సుఖ్విందర్ సుఖు సలహాదారు రాష్ట్ర ఎన్నికల కమిషనర్గా నియమితులయ్యారు",
     "title_en": "Himachal CM Sukhvinder Sukhu’s adviser appointed State Election Commissioner",
     "summary_te": "మూలం: The Indian Express",
