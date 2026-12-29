@@ -1,19 +1,5 @@
 window.LOCAL_DAILY_NEWS = [
   {
-    "title_te": "కలకత్తా హైకోర్టు రక్షకునిపై యాసిడ్ విసిరిన వ్యక్తికి జీవిత ఖైదును సమర్థించింది, ఇది శాశ్వత నష్టాన్ని కలిగించింది...",
-    "title_en": "Calcutta High Court Upholds Life Sentence For Man Who Threw Acid At Rescuer, Causing Permanent Loss Of...",
-    "summary_te": "మూలం: Live Law",
-    "summary_en": "Source: Live Law",
-    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 (మూలం: Live Law)",
-    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 (Source: Live Law)",
-    "date": "2026-12-29",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "Live Law",
-    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQOV9keHkzRXp3MHpUTHZ1T0ZfLU5Hc01UOVRUVWNGUXdqeDY0cVV2aFFrc3NSR1RJRGlOcGROR0lPbVk1d25iT2k3RWtkWm1xRmNqQ1J5U2xPTGRMNXdkcFZlZkEtWGJvdk1uU1VFU0FhTFlEcHprb3VpeVd4TDJRRGVvUWNYUHVDNXpTbm5ubHhmaTRSRnU4d3JtVWFBRHF1U015ZVFlVXFBeGtrWGxBT0FYcWRzazVQWTVCa1hTeVBUUjBHMEZqREZDSkNrSTA5U3FITkpRakZ3eERmUWJuWXVtbzN0Um9lMXQ1N2tzUV9lTUhfYkVUSmZXcFJRQkVGdzBrYXM3cW1ScjNG0gGSAkFVX3lxTFBuMEEtaE5NcWJMSGt6cV9VRVNyZEYxQjRNRko5bjlkVDZWQkMyUlJiVWhscXJJZFVrcWF1Q3NRMFlXejR6eW5mTm0wYS1PQXN3cWhoTGliSXJrM1RzZWFod2dtM1BkcEdnWU8xcU1WNllnM05abFZDaTB1TU9RRU5uSkt1VTktNW8yTjFyTTdLVG5wNnBnMkVYQ2Zrc1I0dzkwNENMR016WjJqZ1l3UllLeGxUMkltOHFhaHh3TGlQdzBPQmZsZUQzWEkzbEpYTTJsSXRaTEpJZUg0NXVWY3dmV08zSG9PN0hJX1ItTk5SRmU5VWwxbG5PUXZtaG9VblBTLUZyM2FwY0ROUUl1VXVlV3c?oc=5"
-  },
-  {
     "title_te": "CAPF అభ్యర్థిని వైద్యపరంగా అనర్హులుగా ప్రకటించడానికి పచ్చబొట్టు తొలగింపు మచ్చ సాధ్యం కాదు: కలకత్తా హైకోర్టు",
     "title_en": "Tattoo Removal Scar Cannot Be Ground To Declare CAPF Candidate Medically Unfit: Calcutta High Court",
     "summary_te": "మూలం: Live Law",
@@ -42,18 +28,18 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNaFFRbGR4WjAyWnFveTU2cEtnMDUzWndWbHNUb0kzaF9VQ1E1MHFzSXBVYnh6b1V5MVhjaTBXNmdrUzcxckJzZE9Ub0FoZWJxSlRHXzZQeDh0ajd1UUpDTmt6bnNQTFhNZmNkTDdDSTg5ZTRUOEJIOG5LMFUzcGRTUUpYNG5wTU4zRDJSN0VaM3BlaEFOSV9fSkIzZ2pmanU1c0tiOUdyQ2x6OXhyX01Ybk5RaG5XVHpmYjVMUFVjVFY5SnVMaGJyRG80OENFdGJoNjNzVzF4WFNHSTlSTjNRcWtxdEJoUdIB7AFBVV95cUxNZVMxQW1ZWG0tbXlGdDdZSExKOVFKa0FSUFktR1JZUXJMYVlneUJ0MEFHWlVFN3lYQWgzT1dCaGJMS2tqRW40endKVEZEUUppZWdDQkpGTGtyaWZzRUJmV0NOcGZMeUUxMGlBdmo5Rk5kMTk5cVd5MDJsbHFEV2FsazVIREVKQVN5OW1IUE90bHdDS1libFctMXZxTzRRc05JaGpLbERZcWppams1anE3RGpHUFBzbG5qZE5ZOFkxSERCajhfQ2hwcTBYWXRPSjdTa0JnMVNCd3dOUXZxbXVuMzFjQTNpLVB3S0hzbQ?oc=5"
   },
   {
-    "title_te": "కొలీజియం వ్యవస్థ ఉన్నప్పటికీ నేను ఇక్కడ ఉన్నాను: ఢిల్లీ హైకోర్టు న్యాయమూర్తి కత్పాలియా",
-    "title_en": "I am here despite the Collegium system: Delhi High Court Justice Kathpalia",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
+    "title_te": "సుప్రీం కోర్ట్ కొలీజియం మరియు చిన్న పదవీకాల ఖర్చు",
+    "title_en": "Supreme Court Collegium and the Cost of Short Tenures",
+    "summary_te": "మూలం: Frontline Magazine",
+    "summary_en": "Source: Frontline Magazine",
     "examQ": "సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు?",
-    "examA": "భారత ప్రధాన న్యాయమూర్తి (CJI) మరియు నలుగురు సీనియర్ సుప్రీంకోర్టు న్యాయమూర్తులు (మూలం: The Hindu)",
+    "examA": "భారత ప్రధాన న్యాయమూర్తి (CJI) మరియు నలుగురు సీనియర్ సుప్రీంకోర్టు న్యాయమూర్తులు (మూలం: Frontline Magazine)",
     "examQEn": "Who comprises the Supreme Court Collegium that recommends judicial appointments?",
-    "examAEn": "The Chief Justice of India (CJI) and the four senior-most Supreme Court judges (Source: The Hindu)",
+    "examAEn": "The Chief Justice of India (CJI) and the four senior-most Supreme Court judges (Source: Frontline Magazine)",
     "date": "2026-12-29",
     "category": "రాజ్యాంగం & పాలన",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSmFGTmtONk9qeURyUWFtRU1RVnp1dDlvUnNJRFlmN1Z2N193V2ZhWnJOakdtSGpBMnFOb2xtSmVsLUJ6NDdpdXQ0RlAta1JuazFTcEhPXzRoTG92dmJCaHl4b01iS1JDYXdKQzZZaFNSUHZ2bldrR3BJejhrckZxeC1tQ254MEI2d1ZDWHdzeW55TWNDUFJaSWNsUThTU2JEbG5pRTNrLVl2ZGxoNzBnM21Eb0dCZnRSX1lOcDRNMV8xY25lYUJ0ODlQY01EcTQtZHfSAdgBQVVfeXFMUHlOUTdsN3hrZEhXUW9NVGRMcEpveXJzT0NEUEw5Y05LZEo0el80V3docEdYRElXNnNxTXUzX0ZyVDlVVHczRjRoaWhtSktHaW13NlRaT1BVT0pNbUp6RW5OODFYTjI4TXlYOU9ESFN1dThQZW9IOURmTGFVWTd4UU5kSTBGS2g2Zl9YYk15OG1Xb1hqR2FRYkpnV0E4LUkyY0xqS3hUZHdBcE1YVG1PZG83cERUQVhObUZtTDNfSXh6bUY3TzlyLUlOU0hTN2ZiZzVqYVNtMzN0?oc=5"
+    "source": "Frontline Magazine",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMm4yRWZZMXp2T0ttZFpKRzVqMnV1UTVTb1Y3dmNvOVJ5ZC1uNmg5UTdfTWRSdDZZY1FUY0NUVTMzOTZON2JCUVQ2azVXNmdHWnRFUnJ5TS1vR09HU0xfNzBUai1OaGJOdmtFWndXTS1IQ3hYYWRGX3I4ODA5R3hyYWVKV2Y1N3Yya3R6RHE3bUR2SjZVcW1VZjNJTmbSAaMBQVVfeXFMUDdKMzFUeGoyOUZpMFZfampURG9neE9meEw3amJUcGZGLWNzSF9XTmpPa0FMUW1fZWZCSGM0X2VTSGtaTWRlQjg2UjNzMlVwTEhmN2Npa01pOXdCS3p3QlVpcjBubWFzdnFwWXo5RVRuc0NrWkZaam4xNHlGcXdNNjlVcnlPUnFCTzc2cm9Obzh3QXJWUnFUN2RFM3hZSFViQ1llaw?oc=5"
   },
   {
     "title_te": "మద్రాసు హైకోర్టు సరైనదే. వెనుకబాటుతనం దాని స్వంత యోగ్యతపై స్థాపించబడాలి, ఊహించకూడదు",
@@ -70,20 +56,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDZNQWFQanh5NndxY1lORE1DVF9aanB5UHlBRjVJRVJJSmtNMDNYb3lDWi1EMHZ1b0M2a1hmOHdVZDlJTHY0Ynl5WHBkemo3ZjQ3VG5GRGZybDdIanA2MmxmZVVxSll0TGN3MmN6S1M2VU9fR193YnhrX3d0Q3lYSTFBNWo1U1hmMHVaOTNiSlZ1VWJ0OS12MmRiTUtPeGxDUWhtc183Z1ZkWmNl0gGzAUFVX3lxTE00WGJ5QVZvX0cwNHRjNUtGZU80Sk52a0NjZzctNFhENmltYXdyTlN4THUwMzI0M2hnMGE1X2p4eHdJVGNsSGg0bVRSeEQ5T1FSUUNCM1lmd19GLXhJeGE2bkNZLURtSC1ERk1zLXFnVVU1bE1sdGRjeFVpSlE2NVM0RFZORHZNemNveUVLN3FpV3BhVUdhV3RwTk5hUHBkYjV0dVBfN2FJWlYzTVp3ZjdCVFJn?oc=5"
   },
   {
-    "title_te": "సుప్రీం కోర్ట్ కొలీజియం మరియు చిన్న పదవీకాల ఖర్చు",
-    "title_en": "Supreme Court Collegium and the Cost of Short Tenures",
-    "summary_te": "మూలం: Frontline Magazine",
-    "summary_en": "Source: Frontline Magazine",
-    "examQ": "సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు?",
-    "examA": "భారత ప్రధాన న్యాయమూర్తి (CJI) మరియు నలుగురు సీనియర్ సుప్రీంకోర్టు న్యాయమూర్తులు (మూలం: Frontline Magazine)",
-    "examQEn": "Who comprises the Supreme Court Collegium that recommends judicial appointments?",
-    "examAEn": "The Chief Justice of India (CJI) and the four senior-most Supreme Court judges (Source: Frontline Magazine)",
-    "date": "2026-12-29",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "Frontline Magazine",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMm4yRWZZMXp2T0ttZFpKRzVqMnV1UTVTb1Y3dmNvOVJ5ZC1uNmg5UTdfTWRSdDZZY1FUY0NUVTMzOTZON2JCUVQ2azVXNmdHWnRFUnJ5TS1vR09HU0xfNzBUai1OaGJOdmtFWndXTS1IQ3hYYWRGX3I4ODA5R3hyYWVKV2Y1N3Yya3R6RHE3bUR2SjZVcW1VZjNJTmbSAaMBQVVfeXFMUDdKMzFUeGoyOUZpMFZfampURG9neE9meEw3amJUcGZGLWNzSF9XTmpPa0FMUW1fZWZCSGM0X2VTSGtaTWRlQjg2UjNzMlVwTEhmN2Npa01pOXdCS3p3QlVpcjBubWFzdnFwWXo5RVRuc0NrWkZaam4xNHlGcXdNNjlVcnlPUnFCTzc2cm9Obzh3QXJWUnFUN2RFM3hZSFViQ1llaw?oc=5"
-  },
-  {
     "title_te": "‘కొలీజియం ఉన్నప్పటికీ నేను ఇక్కడ ఉన్నాను’: ఢిల్లీ హైకోర్టు న్యాయమూర్తి గిరీష్ కథ్‌పాలియా ఘాటైన వీడ్కోలు ప్రసంగం",
     "title_en": "‘I am here despite collegium’: Delhi High Court judge Girish Kathpalia’s scathing farewell address",
     "summary_te": "మూలం: The Indian Express",
@@ -98,60 +70,18 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGVTN1ZuYVFOdGxCTURtVy1JRlpSS1RQUVhwOVF5cmRxZUY1RzF0ZU1oZmotOEFwam1KRzJxUHc5LXdNVGtxOENHMXdsQzgtS3ZaZ1RmLUZOM21mdGgzU0R4b1VCZWVlVk5Gdlo2NnlCMWFhaURxOGJnbFFhZEp1WS1hMkNyQzNXVDNPY3U3TGpRRGdBX1Myd0FObXlnVVFndFBKem4zb2NodW9fMkJacHpIMl_SAbsBQVVfeXFMT0c2eUpMb015eTdqcS1NSGEwM3ZkWW5EZFpJOExwQUpVM2lreE1kY252YUpjQ3F4NWo0TFFmekNySnRucmVwSXNQVmlMZW82NkRmLV9nSnVMd09nTFc4M2RxbUNhWDQ4Vi1nMFVaN3U5a1Z6M1RxWEpqNGtBT2MxNkxvN252MVhMclVGaVpvbEpsRHItOU9yVEJBR2FlYUlhbzloSWhhR0Y0clpUZGJvN1pYS21VeHZpb1cwYw?oc=5"
   },
   {
-    "title_te": "సుప్రీంకోర్టు రాజ్యాంగ బెంచ్ రౌండప్ 2026",
-    "title_en": "Supreme Court Constitution Bench Roundup 2026",
-    "summary_te": "మూలం: Live Law",
-    "summary_en": "Source: Live Law",
-    "examQ": "రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి?",
-    "examA": "కనీసం 5 మంది న్యాయమూర్తులు (ఆర్టికల్ 145(3)) (మూలం: Live Law)",
-    "examQEn": "What is the minimum number of judges required on a Supreme Court Constitution Bench?",
-    "examAEn": "At least 5 judges (under Article 145(3) of the Constitution) (Source: Live Law)",
-    "date": "2026-12-29",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "Live Law",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaEdrLUlfTHo2aDZCQThUWUNQNU1YeDItUnA1TnhUNF9vVDlKSzRKblo2QkltdU5QbmZaS0QxcHQwVGlXaGJaTGpDN3pYUTVWNU5KRUY3NlR2NzhvdFhObC1LeW5vVmZUNjRmVzlsdXYtcG9FcE5QeUE2VUhGZlV5NFBBSUJVdVh0TlhaVUZNTGPSAZYBQVVfeXFMTXhoMGp3aDNFaDFleENGbGRCM3FkR2x5bVc3RkY5TGI5OUZjeTJnSVM4T0JrUEs4MkZGRzhsbFlUcFdzRVRIXzVsZWZnMGtGR3FsVjRvdXNDSmpodTFrR3VCNlZUZWh5bDAxSVNqSTZfS1F1VXZHdkVPUTNxOTNlWXdXSEN1R2RCdVBlNmNnOWhweWRhMVpB?oc=5"
-  },
-  {
-    "title_te": "వేగవంతమైన చెల్లింపులు, ఇ-విచారణలు: కొత్త రహదారుల సవరణ బిల్లు ఏమి ప్రతిపాదిస్తుంది",
-    "title_en": "Faster payouts, e-hearings: What the new Highways Amendment Bill proposes",
+    "title_te": "హిమాచల్ సీఎం సుఖ్‌విందర్ సుఖు సలహాదారు రాష్ట్ర ఎన్నికల కమిషనర్‌గా నియమితులయ్యారు",
+    "title_en": "Himachal CM Sukhvinder Sukhu’s adviser appointed State Election Commissioner",
     "summary_te": "మూలం: The Indian Express",
     "summary_en": "Source: The Indian Express",
-    "examQ": "భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది?",
-    "examA": "భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం కింద) (మూలం: The Indian Express)",
-    "examQEn": "Which statutory authority oversees national highway development and tolling in India?",
-    "examAEn": "National Highways Authority of India (NHAI, established under the 1988 Act) (Source: The Indian Express)",
+    "examQ": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
+    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: The Indian Express)",
+    "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
+    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: The Indian Express)",
     "date": "2026-12-29",
     "category": "విద్య & ఉద్యోగాలు",
     "source": "The Indian Express",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYk9yUFcwaU1tRnhBMThDa19ieHVtOU0zTUdvVVNhdUdvd0U1dlFqXzlXUG1ZV1RyWnRkbWZ2WWw4OTg3OENJMTZ4UlNVaHhjUUhuV1FTZXR0OWdOWFZ5NjE0R2ViVTRjUXoyLWJZQkt0MzdtWE1kM3Z3ME1kRklTSl9yUmNZcGlSX0JjLW1GN1ZGRzR4a2pGNnk3bUVpb1FROUhRUG1XMzR2clBXZ1FFS01PM05LU19wbndsNm0xVk1vSjjSAcoBQVVfeXFMTndiZjl6dVN6M0QyNzd2ZW1UeldBaXRaYW5zc0hfV0lKZ2t5U2FRd2xtdjh1eW5oOENlT0JaNl8wNnRQNDFEUDZ1ZUhldW43emlra1BZaUlqcWkzMEE0enNWOGNocUNoYnlOMVM2ZlA3WFdmeFZqVzFQUElocjVZVUJjQ21IM3BaN0hYUmU3QVVHVzluYURETnAwMG5PcHRwaXJFYWRFWERNbERXd1R0Y0IxR1ZZcGZkaWNsQlJNb3pCNzl3b1ppd1Y4Zw?oc=5"
-  },
-  {
-    "title_te": "RRB గ్రూప్ D షార్ట్ నోటీసు 2026-27 35,600 పోస్టులకు, జనవరి 5 నుండి దరఖాస్తు చేసుకోండి",
-    "title_en": "RRB Group D short notice 2026-27 out for 35,600 posts, apply from January 5",
-    "summary_te": "మూలం: Business Standard",
-    "summary_en": "Source: Business Standard",
-    "examQ": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
-    "examA": "6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది) (మూలం: Business Standard)",
-    "examQEn": "What is the tenure or upper age limit of a State Public Service Commission member?",
-    "examAEn": "6 years or 62 years of age (whichever is earlier) (Source: Business Standard)",
-    "date": "2026-12-29",
-    "category": "విద్య & ఉద్యోగాలు",
-    "source": "Business Standard",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbXJlZjdEQXRfVTB3R3RWOHlDYUVQSl9hRzBtdFRHSlFIT2stb2NuTVcyX2QxZ0xSZ0xsSUNOYUwzVHFNVWFQck52VjJlYk9tU1JQMHQ0OTZTOEtDbS1XR1V2dG5yODYwb3pPMV9qWTYyY3Q2ZE9rWl9zVUFEcGpYYTFvWTV0azN6b1BZMUJVcGFpRjFCNndkTnNPa3Q4cXJNaUVaQkdIUG9ENDJMcFZpU2w4dm1RSVFEajB4NmVfaEY1RFMzMU5jd21WLU1NajlZbzJvWk5FamwyUHBObnFJ0gHkAUFVX3lxTE5QeTJkR0UyblpRU0tMUVU3M3BBbXQtbGg5V2hOdDQ5NlZqQ21TVlRGNVV3XzQ2U0VMMVA0c0JZLW1SVEI4NEU4LXZfZEVOQzRGUm1scDJpS1FCb2NyaGlZZlJzM01VS0ZaSER6MzJSS1gyRk5zZkxwdW1XVGhYX1NIZjNMM0pyNXZpZ0pkNDA3OHZ6OHUtZ1YzeURVbnp3Nkpvb2RrazFWSlh5SkFPYmVXS01TSU9ibG0yYUNUd1A0b2VITHZPUVdybDJQUlhRN2toVVpxMzg4OWF4QnNfUW85NzR1VA?oc=5"
-  },
-  {
-    "title_te": "కాజిరంగా నేషనల్ పార్క్ మరియు టైగర్ రిజర్వ్ వద్ద ఖడ్గమృగాల దాడిలో గార్డు మరణించాడు",
-    "title_en": "Guard killed in rhino attack at Kaziranga National Park and Tiger Reserve",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది?",
-    "examA": "1973 (జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో) (మూలం: The Hindu)",
-    "examQEn": "In which year was Project Tiger launched in India for tiger conservation?",
-    "examAEn": "1973 (at Jim Corbett National Park) (Source: The Hindu)",
-    "date": "2026-12-29",
-    "category": "పర్యావరణం & భౌగోళికం",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRUNIbVQwQnFKWEdqVDVlLUx2STduQXFIRjdYZ21rRVhObWM1Z1JJMkozV3NmMnQ1RWNPTHpfMS1fMWNjMXNXVTN5di1MdlRySlludVlXYVpxMjdQem9Bdk1GQnlsQkhmZmd2SUJDcUxVUExkdUVTWU83RVpFMXpTczdEMV90VTZLbzNVMW4wQ0NiampVSTdpaWg2bU9ZVkhFX0taX0NLcjZQc0xQNFY0dkRRTnpyMGsyTmh3V1dqcmZmZXR5Mmd4QVFucVJCbzRqVENuSdIB2wFBVV95cUxPQUUzTVlvdHFwaDBqQW1ZVUI2UTFnZkxQajA2dHlKS0VCaHhrU0xBSHJBbUNSa1FNWDRZWl9FYm5sM2xpejJGT096TjBKdHFybjd6VU1xRVB1a3JCcjVVclJSSlh2d3E0MXBMa0VQSVdSd2R0TlVXNm90UlBoRHVSb3VsT0lSbC1IM3g4MHRneS0wbUFTZmVFajVVUFpzUHowb3Fkd2FIRUJRS3BIeXJDeXBjc1NJQ0lzUFowMWRvTERlVnNOaEdCZGhOeldNczFzV2wwSDF6MmtHbmc?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDM5bDVzYjlwcnM0ZmgwbXd6R1FtOVNEM1JTb2VOMVN4a3I5MWhvZmZZZkw0elBDSUlYazBRRzBrMlV5dkZEQnBXT09SbkJiaWVBUzUtczI5YXJuVXZLYkhuQnBnczItU3NRQmZ1S0JmNlk2SlV5VFJua3J3RjR2ZkgtZ0ZMbWxqZE5JMFNwTXRsMzFjM2VtOEp1dEJrWTFvczFOajZlZndDSmVIOEF6VWRUNFdqU0hNTEdXWS1jbWdJbDNoamtWdmVKTEVpbGxHMHY40gHaAUFVX3lxTE4yU2lSTWFTTGdCWWNRWTBHSDJERDluazJIaXlQV1Z5VzhnbzJMNDBxRWt5SEpVVV81Z3k4Tk1BajVTUzNERms1TGxGRlF1ajdzTjFYVUE1endMUElBb2lnT1VQQlZhY05VN21BQVdINUZTYkRYZUFEZXh4Y19vOWNqR0huOEdKekNzODhEaHFPc3Bab3hFeXZFUExxS1JEdFczTGNwX1dUd2RISWRNZmFZcm5mNmYwSDFpQ0NNU3BYVjQ2bkp6am9mS1V5Z2RRbmRGcl82d2s5cVBB?oc=5"
   },
   {
     "title_te": "మానస్ టైగర్ రిజర్వ్ ఆక్రమణపై యథాతథ స్థితిని కోరుతూ గౌహతి హైకోర్టు",
@@ -182,6 +112,20 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUpkSmk3Mk50ZTdleU5EME9qWFBIZno1d2RTdFRVcjRPUHJVT191eU1QeUk0OHZUWk1OV0ItZ0lseDJwOHhGVGwwWjk4cUw3ZjFkT0FzVzJhUDRVeEtpUmFEdnlmSkZ2MXVFUWRIOXRfdTJLdE96YjVZdXllamtlWDRVZjhydVl4ZzBKaURCb0ZrUjJBbGJxODJrR3BsZHB5MnIwZ180MmROR1R4TXF2alpnSUotcGV0RmhORGNmQdIBxgFBVV95cUxNQzhpMXJjT1pJQkc4ZGV4TURzVjNHZDRCTG1vVTh4N2tkVklzWE83MFZIeFJhNmw4ZnNnR1psbElMeHl2dHJJUDhackhkWjV3LUVyV3ppWnlsdmEybVdrbXFpOGo5d1pOckZERmRDaV84ekZya3JzM1I1dVZ6S2JjdFFoT0FiQ3U2c2h2SVJ5ZFl5ZzdieDhvMnVROVljM256azhnMENqRHRpYnowWFN1czlWSVhDeExFVnVPdVVUUXhpM3VGSGc?oc=5"
   },
   {
+    "title_te": "అస్సాం వన్యప్రాణుల అభయారణ్యంలోని చిత్తడి నేలల కోసం రామ్‌సర్ సైట్ ట్యాగ్ కోసం పుష్ చేయండి",
+    "title_en": "Push for Ramsar site tag for wetlands in Assam wildlife sanctuary",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
+    "examA": "1971 (ఇరాన్‌లోని రామ్‌సర్ నగరంలో) (మూలం: The Hindu)",
+    "examQEn": "In which year was the Ramsar Convention on Wetlands of International Importance signed?",
+    "examAEn": "1971 (in Ramsar, Iran) (Source: The Hindu)",
+    "date": "2026-12-29",
+    "category": "పర్యావరణం & భౌగోళికం",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeFRRNW1EYVBHaE9NR29WdTNkWE51UDNBRnBvbkFOQkE2emhoanI2SDBUb2pwbW81WXlkZDRKeUNGRGRHclg3bWZrNmJ0QVh5Zkt2Qm1SYmNXV05DMmZ6T1pFd1RZazU2T2xjdFdPNkxFOTF5eUx4blRQMHEtZkU3WURiTTZTY1RKTlI5WjdzckJhQ190MVU0Sm5qUk1DTzdrXzBWdkFkVTBkRWVPQXM1YmdLZlZmTThWRDRjdk04alhaVEUxd0dxRktR0gHQAUFVX3lxTE5ITFpIbE52UzB4cDJrOUVMcnEwV3V0Uk55R0N6WmpoenpvdjdFdHJuOEIwSjNzeGdQS2o2N3hRSDhWUm1wRFE1VHVoOXppOENGMHBYeG9VUEJ0YjY1MlhUYWNWRGJtbHpTVlE2ZTdEdW91MkJMMkFTYWg0azBFaEM2dTBQWmE5T0hieE8yTWsxSTJwbGM1QjV3VzJFcmNjOVNVMkZvNHVaTHlaa2l1eUhoRHo3WEZJbUxSSUlSVGRwcW95dG16VDRYNDMxUVdiRXU?oc=5"
+  },
+  {
     "title_te": "అస్సాంలోని మానస్ టైగర్ రిజర్వ్‌లో 63% సిబ్బంది కొరత ఉందని కార్యకర్త పర్యావరణ మంత్రికి చెప్పారు",
     "title_en": "Assam’s Manas Tiger Reserve 63% short of staff, activist tells Environment Minister",
     "summary_te": "మూలం: The Hindu",
@@ -196,18 +140,32 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWENnU0ZMaktzU0ZkUGZreFZkQU1iR0NEX3lzcVRXS2VGNmEyMkFibVRwVDQtNXFUMlhMVkktZE9BZ1lWbExvNFJwNHRqMnQwcUFPRzFhVnF0MEZ4aUFMRXN0bzg1Szd2UFVBNTZUcWYzaDEwSVZuekw3enk1RUgxaTBUbVRfZHdjelpyQVFpWEVva1N0SHc2SVFVczY4cG5ISW5CamNlcEtKbWo2ZmfSAbQBQVVfeXFMT1lTZWFzcGI0Sml5QXJSbWFsRTBlQ2gtbHFtVGZkVmRUZzRwb2ZKckRKVk5qc0FFSF9WRUdsdmt3RHMtSnN6ZTZlMzVIel9fYjVQQmNHV3I3bXphSEhIV0ZsbDFqdEFqY0p6UERpdHZua0lFeVFmVWJrajhoempNbXlNQ0x2dkNwXzBtRTE1ZU5EeUcxZDhFWFp4OE84a2hrTlozekdWN1ZmVVUxenRRQk5SN0l2?oc=5"
   },
   {
-    "title_te": "ప్రధాన మంత్రి రాష్ట్రీయ బాల్ పురస్కార్ 2026 అవార్డు గ్రహీతల జాబితా",
-    "title_en": "List of Pradhan Mantri Rashtriya Bal Puraskar 2026 Awardees",
+    "title_te": "పద్మ అవార్డుల 2026 వేడుక మే 25న షెడ్యూల్ చేయబడింది; విశిష్ట గ్రహీతలలో దివంగత శ్రీ యుమ్నామ్ జాత్రా సింగ్",
+    "title_en": "Padma Awards 2026 Ceremony Scheduled for May 25; Late Shri Yumnam Jatra Singh Among Distinguished Recipients",
     "summary_te": "మూలం: Press Information Bureau",
     "summary_en": "Source: Press Information Bureau",
-    "examQ": "వివిధ రంగాల్లో విశేష ప్రతిభ కనబరిచిన చిన్నారులకు ప్రధానమంత్రి రాష్ట్రీయ బాల్ పురస్కార్‌ను ఎవరు ప్రదానం చేస్తారు?",
-    "examA": "భారత రాష్ట్రపతి (వీర్ బాల్ దివస్ సందర్భంగా) (మూలం: Press Information Bureau)",
-    "examQEn": "Who confers the Pradhan Mantri Rashtriya Bal Puraskar on young achievers?",
-    "examAEn": "The President of India (on Veer Bal Diwas) (Source: Press Information Bureau)",
+    "examQ": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
+    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: Press Information Bureau)",
+    "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
+    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: Press Information Bureau)",
     "date": "2026-12-29",
-    "category": "క్రీడలు",
+    "category": "అవార్డులు",
     "source": "Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9peWg1Z05LYjMwTzJCZzRsUTZUM1RRXzNEdE1nQlVHYmlDX0x0ejI4aW82VUVETHVacUZWbjM3ZHR1ZWZ4V3ZOUUU5YTdnTmNTWGNOYmlNc0xJZTJMTDJxcWd2ZU5RckZNMHRjQ1N4MzZ1TmNEN3ZsRTVGQTV6dw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RZVRBR2kwQm5YQUwxazBFMXdVY0hPMVdTQm5ndVFCWU40dkpTeG1sZXBiNUJkYUxKRTE5aUwxUnFiVm9BT1hwb2FGR2pJQzd5ZG5CZU5SaTlnUWJ2YVlfMUlyOUlCb29Z?oc=5"
+  },
+  {
+    "title_te": "సాహిత్య అకాడమీ అవార్డ్స్ 2023: 24 మంది గ్రహీతలలో నీలం శరణ్ గౌర్, సంజీవ్ | ఇండియా న్యూస్",
+    "title_en": "Sahitya Akademi Awards 2023: Neelum Saran Gaur, Sanjeev among 24 recipients | India News",
+    "summary_te": "మూలం: Business Standard",
+    "summary_en": "Source: Business Standard",
+    "examQ": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
+    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: Business Standard)",
+    "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
+    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: Business Standard)",
+    "date": "2026-12-29",
+    "category": "అవార్డులు",
+    "source": "Business Standard",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQWUzcm9od0VrTkdibWpvZ1VZS1JlZG5fNTF0d0hiTy1HaFZWV29SS0dOeDh3dDdHT1ZfSDl0OHJzTGY1TTBjNGVyZTRybVk2MU9iOVBJRWcxc2FzRnJ2WG5LV1BPNEt1YjJqUDBRWWoxNHp2SVg0V1E3azJUVzdEWFZpNlpTWkJtUF9XYWswZ3diUVN4MnZZRklmLTdkU2Zzdnp2YWcyM2ZCVklZdlNJTTFnNGp0dTE2cHhRUG0wWTVKYm5TTEdDNEZvTFZPc2YwdERTUw?oc=5"
   },
   {
     "title_te": "జనవరి 1, 2027 నుండి కొత్త UPI నియమాలు: SMS అలర్ట్‌లలో మార్పులు, ఇమెయిల్ నోటిఫికేషన్‌లు మరియు మరింత మంది కస్టమర్‌లు తెలుసుకోవాలి",
@@ -238,32 +196,18 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcGdxTkxHSDZERmhwRGJyR3ZPVTFtWUdja2VsOF9EQXJISGVSbVJfWXVRckI1UU5laUYwcVFGQmNmLXJOeTZucEsycmxtS3dBRmtYaGVFODUtMzVZNjVfSnVyekFvcktTbUlZbXhhTGtLZGpvbF9qNmpsNjFRekRZOXNkR0JLNzBIOTN3Y0EtQ3ZtaU1Dd0REZmxMLXFZZGxsYVpnYzFUWjlwNXlDd0RDYjJpZmdqWGh6ZkJDdmxsd05BdU5pYXRTR0Q3MWtNYzNEYXBQLTBwZ2JvTGJlazNzeXRuUXdpR0Z1eS1UUEVwV0VSNElDTTl2dEhEZXlpNEd5NWt4SGg2X28yd214Z3ZVUtIBlgJBVV95cUxNQ0VZMHhYUmpZMnJmMGVaLWlaTUlYNzhod0tqQ1ZybTNLQVdrM3k3U2lqU0JHM2JOSzc1Q2d0bFE3U0NtSTdSbkhiNjRzQlRfZFZMRDc0V1BVTVI1bmJCWF8yMGF0emRxekVBM1hzdU1jMUtkZWotNzdXcXhiRFZOYzA2UURVODVLQk1fT1BFSmc5RUpsN1NzdDVfQ0dweHVwblZYR19SdC1IUWxmdTd6b2NVd25KT1did0dpZWh1Q2xqMHJpQmJTQ2lnUGpsbjR5cjc0dWNRY0pNVzJjV0xhWEdpdDBFdmtHRV82UVFnRHg5MmhVcGY4dlhNLU9oR0Fka0Q3ZUxxM3gxUC0xLVNoOFczeEF1QQ?oc=5"
   },
   {
-    "title_te": "జవాబుదారీతనం సరిదిద్దకపోతే మేఘాలయలో అక్రమ బొగ్గు తవ్వకాలు కొనసాగుతాయి: హైకోర్టు ప్యానెల్",
-    "title_en": "Illegal coal mining in Meghalaya will continue unless accountability fixed: High Court panel",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 (మూలం: The Hindu)",
-    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 (Source: The Hindu)",
+    "title_te": "AIని ఉపయోగించుకోండి, క్వాంటం బెదిరింపులకు బ్రేస్: RBI బ్యాంకుల కోసం టెక్ ఎజెండాను సెట్ చేస్తుంది",
+    "title_en": "Harness AI, brace for quantum threats: RBI sets tech agenda for banks",
+    "summary_te": "మూలం: Livemint",
+    "summary_en": "Source: Livemint",
+    "examQ": "భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది?",
+    "examA": "నేషనల్ క్వాంటం మిషన్ (NQM) (మూలం: Livemint)",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM) (Source: Livemint)",
     "date": "2026-12-29",
-    "category": "సైన్స్ & టెక్",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTHFzM0pYUUlUMDJMLTdaZWNVNnhpMlZTbVcyXy00RWo1Zms0NDBDeS16aHhNYnJtaWNsS1ZOVXBPYkhMLTlNMVVSY3NQT3B0dG85Q1JMcDRnRHExNTRjSjlMTzVQbDR4bHVBMEtBNVNzYVhNVGQ3dmR4MC1UZjB3QWJkS0ZrVjdoMUh5Mk1LTUJwdnZGRGRQSmpoZzN2b3V5QzBOUUx3MVl2QTk3UlNNNEV2eHYwVF82d0hOUVdzRFdrUXVpeWpyM1NFQUh5d0tHRG93c2hDaFBSa0M3VndxalVVVE9GNEFNdUxKbWI5Ylp6UdIB-AFBVV95cUxPeFZtSFlaa3RpU3ZCRklkVnRhVldfa3NnRGYxZFFfWU15SGppVzdtNUJrdHNuYnR3MjdfaldvWlV2VHByOWYzN1hkeUJuTTNkam1tenRlNG5ORE1qZGxEYU5POHVibC1xVkd2WGNJU25Xc1FoNDZzRnBNRFIwZDBYZUs1d1Bvc1lwd1VjR1RMdkVUVzJ1akxHcTJhTUlVT2pfekpwcTdabFlGUEo0TG9EbUtDenlwZ3BCTmQ2WmtxSTdPQk4wQl9RVHZSUUJJSnZybEYxS1BfRkFubkoyMEdQdEUwMXR0RlJsZnNfYW01Q2RXdnRDQ3JsRw?oc=5"
-  },
-  {
-    "title_te": "కొత్త మోటారు వాహనాలు, జాతీయ రహదారి బిల్లులను స్టాండింగ్ కమిటీకి పంపారు",
-    "title_en": "New motor vehicles, national highway Bills referred to standing committee",
-    "summary_te": "మూలం: Business Standard",
-    "summary_en": "Source: Business Standard",
-    "examQ": "భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది?",
-    "examA": "భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం కింద) (మూలం: Business Standard)",
-    "examQEn": "Which statutory authority oversees national highway development and tolling in India?",
-    "examAEn": "National Highways Authority of India (NHAI, established under the 1988 Act) (Source: Business Standard)",
-    "date": "2026-12-29",
-    "category": "సైన్స్ & టెక్",
-    "source": "Business Standard",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLWNUR1RBNENzdUVRRWJYWkg3QW03RThPbVdlclJacEc0S1czcVNIeVpJY25rdGxhSm9OYjBVZ2tpdjR0cVhfQ21fRk54dEtnTTF1eFN0aGsyTGFJSFNkY1JMUTdmQzZYQVZvUjQzUDVqVXZHZERnSEhVUGlYTm1qaUljVHpmZjl2dlJ6WUVMN3NRSTlxcmo1M3lxQ1JDaW9GaVRRbnhXMVFuQjgzOXZ5YTlYSW5GVmp6b3l6Vm1zVi0zODhfY3lVd3Bzb04xOXkzQWppdTdtd1k4RzZac1HSAeMBQVVfeXFMTkdkN3FwVjJjQlZFcEVGTDAzeGRyMHVDeW14YUxHaFlMQ2p0aGJLV29Tb1FhQWZuZmNxLXZTSnVrVGU4c3hCOXd5cFBUSHljR1hlR2hNczdXS2I5UTdQaVU0SkE1aGM5NVp4T2dIUTdqZ0lFckdvakJJNWJOck8zZ0NpaTc1NE9ELXNIV0dUWW5MbHJHT1ItOE9KbmpPYU1fOVhSaThCNDRBUGNiWk1lektmZ1Vac1NycEx6MWhhLTg3N0dFSVZxdUpkeDNhRW5ia3R1RHhFWXdlMjdsRVNMd2puZHc?oc=5"
+    "category": "ఆర్థికం",
+    "source": "Livemint",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYnBFdkd6Yzhta0VURklzbHI3MVpoUHVhZTUtc1hXQXNjZkUxQUwtSjlRMDlCVWI0U2dXTTdmSkgzV1VVdHZvRlh4a09CcDJHY29fbldPazN6aEtubFFMY1JjTjlIdXpOeTk1OFRPTW9NWndiblFKbHl6Uk5hNGRDZFRaWVJabHJwN09SM3oydGc1ZnYyMEtwZ29LWlY2WTFmdVpWSVdQWk1sZ2VoQ0ktaU9GSnJ5b3ho0gG-AUFVX3lxTFBldWVJQ2REanFZbjFEaDlfeHZ5emkzVXpJLUdIZFN5eE5Vc0lkYmRYZzJFbmt4UC1VWVNfMjVHcDBrODh3a3M1dS1LSUVxRi1YVWxFR0pXWDBPTDV1TGptRHJXdWFiVm13emFuaG1fNGVqeHFpbGNMMHBNcndSblR0MmE4enhMNktjcDZEeDhLM3pSZVJ5OFM2cEM4Y3BZdXJNWFJpencyaW1ad3hLdmJIZ09tNmxpbkRNUXpjd3c?oc=5"
   },
   {
     "title_te": "సెబీ 7 స్ట్రీమ్‌లలో 184 అసిస్టెంట్ మేనేజర్ పోస్టుల కోసం దరఖాస్తులను ఆహ్వానిస్తుంది",
@@ -280,18 +224,18 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTkRydnVuSHlWZEdoa2FVX0hjamNfSnhwcnFmUDljaWd6MWlEbWc0NkM4SG1iNEpFaHJNWlhTRzFZNlhGbllHX1FSenh6cU1WU2lKeFlQMmZQU21JUUdMR0RYX2sxUzZRXzUzbFp1NWdSTHNfY01lQVVQcW1sMk51NkY2blVVdGx5bWxoTVlZbFJLZDJfSnpHQXdRRHhDaEFZblY3UC11XzIwSlMzTll0ZDFWdnp0Vlc1MXdJcHlPWC1KN18xQURjekR5aDAwUE1WYl9YcTl30gHbAUFVX3lxTE9uTHFnYXR3NVgybklHZzRNb3ZpMkVlVU11V0ZkS0RVdDVSSVlHaHJrSHZvd0pGQ3h6SUFqM084TjU5SXZLSU11T3ZiV2xqNy1UdjJwbnBPM2FmWEJkTG91R1BYWm1XN1ZHaWxqbHprMnVGSGhXOTVnS3dmSV9IVDBic18wVTktS0hIYjFlZHJqLVBPU3VmZnBzNmhOdHZEWXl0dTBDZENBUjJBd0ZWb2JtQnJmeV9fYjNud2o4NjQteHN1OGhvRXNYbXBjRkVzZllfaDhFVlJEZWxhcw?oc=5"
   },
   {
-    "title_te": "NITI ఆయోగ్ టాప్ ఇన్‌స్టిట్యూట్‌లకు మించి పరిశోధన అనువాదాన్ని విస్తృతం చేయాలని చూస్తోంది",
-    "title_en": "NITI Aayog looks to widen research translation beyond top institutes",
-    "summary_te": "మూలం: Business Standard",
-    "summary_en": "Source: Business Standard",
-    "examQ": "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు?",
-    "examA": "భారత ప్రధానమంత్రి (మూలం: Business Standard)",
-    "examQEn": "Who serves as the ex-officio Chairperson of NITI Aayog?",
-    "examAEn": "The Prime Minister of India (Source: Business Standard)",
+    "title_te": "శాసన సభకు 5 మంది సభ్యులను నామినేట్ చేయాలనే LG నిర్ణయాన్ని సవాలు చేస్తూ NC J&K హైకోర్టును ఆశ్రయించింది",
+    "title_en": "NC Moves J&K High Court Challenging LG's Decision To Nominate 5 Members To Legislative Assembly",
+    "summary_te": "మూలం: Live Law",
+    "summary_en": "Source: Live Law",
+    "examQ": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
+    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: Live Law)",
+    "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
+    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: Live Law)",
     "date": "2026-12-29",
-    "category": "జాతీయం",
-    "source": "Business Standard",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbHVPSXBwZm5NUHVHMW42MlFicG5NcERrbjBkLVZYS2NKWHpDRFptZmhSa1g0MW5PX2VNYjZ4bjNUaWVIb2FOclRuU3BLWFlacjJBdHhxNkZSbF9fU0t5eGVkYlVORFlXR2MtbHppOGtlSU0wSWpnOEZLNHNQN192WU5rZEtzekQxLUNSaHdYamR4VElZQ01wa016LUlYODMyVnJjOG91aWswT1p2UldoZ19SQk84MV84dVM5R0o1V2dTeUtHa2FWQmVfLUhBa3h5WlNUR2hB0gHbAUFVX3lxTE5YRWdqcFhmWk5OSlhWdGlGQzBoSC01aHZScF9MWGZxX2hycE1kRUxPMlg1WEhCZnZxZUFWUUxVVk8zeDVZU28ycWhPUzB5SXRhbXcxT2VCSkxoZERBdGJTQjNTX3FEUERyMldqWmtkZTdfTEtLY19LdjNiaUUwNmxSVDY3enBKTFNPRzNYQjE0dWNiUmwwWWVNTlY5X01CVnNuZ0VHRVEzc1B3OXVVMUxvTy1ic09GYVJYUUpvdEtDaHFoUHczeVAtZ0QzRHgyZldrSTZhSmVQVzIzUQ?oc=5"
+    "category": "ఆంధ్రప్రదేశ్",
+    "source": "Live Law",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZUNaalFrUW43QW1XdEtXSmpHdkR5eHVEVmEwRFpldkJDNk9xR3huQTlfNll4LUZYSmdVRmlLUDVFdHJqYzFjRDhsbUpLX1d4bjZSdkFNLVEtd1d6Z3c2UzQ2V3FiNHVGT1lrMHpQZjE4QkpydWZDUUVxT1VwSmFQY29JT2hDOVh5T2hNVE53MHY2RERfelM1Qy02dW83THlRYWx4bDdnOVFUNVdSMjU5SlJyRk02MTFlN0RnZ2UtdkNOdmZT0gHKAUFVX3lxTFAzM18tbFBwTW5GdXNQMkYwTFRacFM2LXhqam1vRG5Vcm81UzhkdVJfUlJLSnR5cUN1X1BZSEpVUzdweVl5eUctbXlkZ0I1TnlUSlpwaG5zd2Z2V3FjcHBfcGl5bVM2d0hzTWI0NU5yS0w1eFRucEFzLXRaVmREcmlqbWhaOUhQcTlkbnZUYXFHQTJ1NWlUbkZoM19OeW1RdEpKVkhUdlpNUl8xcEZZN0tkUW0wM01aMDVlYzNST2xKUk5GbkdEQmNxUlE?oc=5"
   },
   {
     "title_te": "తలాక్‌కు ముందు మధ్యవర్తిత్వంలో భార్యాభర్తలు, ప్రతి కుటుంబం నుంచి ఒక మధ్యవర్తి ఉండాలి: మద్రాసు హైకోర్టు",
@@ -322,6 +266,48 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObFZXTjg1TUs0OVJCMl9yekhRRGtNMmdQVzJtQktUMUIycnVMMjR0aG9TYWROaFJ6dHpYcjc1bGlfcGlPc28zYlV4OVJ2Tmt2M1pOREljenFuaUxWS0NJakZCY3JfT25oQ3VIbzFKNGQyNmxpTk1rQ1V2aDlYZmNmQVRjUDhzWFI1WDV2bE1QaVJDbU1HRWdCcDVwS0NHUmhmRDNnVkpQTTFPbkc0MDZxa09nclhYMG96bEHSAb8BQVVfeXFMT3lCSUVOTDQ0LS1XWDY0cG1udFQ2Nzd3eHFtdTlIczZOa1QyUjA3cGpxdzNlMGpNdS1PeDFNZEE3RnlqYlhKZUVBVnkzcTl5MENmTXl2YzZTaFg1RFpfX01HMzUzM25mNDFudnZsaEYzc2l1UkJYdzloeThFbW5Kem1pb0Y1bmtuOTJPUEhNbmtUTVVDUlQyRmRLSmxJVTBaTzFoVVRvdFl4RWdoTk9rNGlCLVVmQzZKbGF3YnJicG8?oc=5"
   },
   {
+    "title_te": "ఆర్థిక తనిఖీ కోసం హెచ్‌ఆర్‌ అండ్‌ సిఇ డిపార్ట్‌మెంట్‌లో విజిలెన్స్ వింగ్‌ను ఏర్పాటు చేయాలని మద్రాస్ హైకోర్టు రాష్ట్రాన్ని ఆదేశించింది...",
+    "title_en": "Madras High Court Directs State To Set Up Vigilance Wing In HR&CE Department To Check Financial...",
+    "summary_te": "మూలం: Live Law",
+    "summary_en": "Source: Live Law",
+    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
+    "examA": "ఆర్టికల్ 226 (మూలం: Live Law)",
+    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
+    "examAEn": "Article 226 (Source: Live Law)",
+    "date": "2026-12-29",
+    "category": "ఆంధ్రప్రదేశ్",
+    "source": "Live Law",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQVVsRThCMlJnaW9VTTZiY2pLTzR5anpzQzdBNlR3bzdYTUdkbHlJRHRVbjBtYzlaR0ZpeTVIN3NOZXk3UzItejM1LTd5b2Y4bDBLVDI4MnQtUTZCcDRqRU5LNDRyay1mYU50SlRnRUZieFBTMXBEZ29NTFdrV2xWWHFDM2gyNHdzak85SjJ5enhRT1REVHFEZU1SVEpmMHJySEwzNnhqN0kxQ0RwcEk0UC1zaDRTby1FVVZqMVVXSdIBxAFBVV95cUxPeHBqSHZVbHlaa296b2h0NzFpanVYYmNmbnQzUDhBWmhWb1dxY3BPdmNjVi1yY2NOY2N0cGlqd1dBQjE4U2VlbGxGUVdZeHFRdHk1ZGUwNnNvMmRBQ255eW1SX1VibndRb3Z6RVlObjlZc0piTWNzQmlFb1JlV0F0UkIzSmxvUUpCMU42aEI2bEQ2YmVtM2lkTF9vYnR2UHNXcF96Z0Q0bzlBZ0NrdHZTdkdCZ1pDVTRZU1ZEcFFYTGxwSlNo?oc=5"
+  },
+  {
+    "title_te": "పిసిఎస్ రిక్రూట్‌మెంట్ రో: పిపిఎస్‌సి ఎంపికపై సిబిఐ ప్రాథమిక విచారణకు పంజాబ్ & హర్యానా హైకోర్టు ఆదేశాలు",
+    "title_en": "PCS Recruitment Row: Punjab & Haryana High Court Orders CBI Preliminary Inquiry Into PPSC Selection",
+    "summary_te": "మూలం: Live Law",
+    "summary_en": "Source: Live Law",
+    "examQ": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
+    "examA": "6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది) (మూలం: Live Law)",
+    "examQEn": "What is the tenure or upper age limit of a State Public Service Commission member?",
+    "examAEn": "6 years or 62 years of age (whichever is earlier) (Source: Live Law)",
+    "date": "2026-12-29",
+    "category": "ఆంధ్రప్రదేశ్",
+    "source": "Live Law",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRS1mOXJIV3NyU3BEcHhKMGJVYXlnMHIxdC1JeHE4LUsyVll2UmR6STNvRWpjM2VXUFAtN3F4c3VqZzh2akZIanRUZDV0MlBxdkNhMU10M0p4dlRKdF9RdmVTeWxQZTRLRnpxNDMzZC05VXhWMC1yanZxSHhtdFJxbWExaWJ2NzZ4Y2RoS21aRVRHS3Q0MTdMTUxTM3QwNjFWQ0d5WDFGQWcyQjZiZzFGSVZ3MlBwQ3NvYnpTdC1wdFZwY0RBMExOWUVTUDRPUTFndmNicVVvLVFMNlJBTlhyUNIB5gFBVV95cUxQNU5oTnF1QlJTQUdtX0UzMmpqanNseFUxbkwxa1ExZEYtaDFyanZsR01MRjNKOVVkaFd0N2ZkdllVQ3BETU1rZkdKSmF2dFRCS2RKaF9iVDVWZC1IWUt0YnV0UVFnWnM5UUw4TzhMSXJpZ3hJcTdVYTVjWkNPa21jYlk3amttVlpQYzRXUlJ5YmNxYWpNRzZNU2F4QXRRSWFTb0Y4LXBQVWxpcXNCc2ZsZkFybDEyYU5lYUduZFVuYnJTbXZrclFYSTVwd0NUdDNnT3htYldXNWdpRG5YdTJfTlAxZDV4Zw?oc=5"
+  },
+  {
+    "title_te": "చెన్నైలోని కొలత్తూరులో 245 ఇళ్లను తొలగించాలన్న మద్రాసు హైకోర్టు ఆదేశాలపై సుప్రీంకోర్టు స్టే విధించింది.",
+    "title_en": "Supreme Court Stays Madras High Court Order For Removal Of 245 Houses In Chennai's Kolathur",
+    "summary_te": "మూలం: Live Law",
+    "summary_en": "Source: Live Law",
+    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
+    "examA": "ఆర్టికల్ 226 (మూలం: Live Law)",
+    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
+    "examAEn": "Article 226 (Source: Live Law)",
+    "date": "2026-12-29",
+    "category": "ఆంధ్రప్రదేశ్",
+    "source": "Live Law",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNDdUTUhaSDFxS0ttZXMxaUVmQl9mOGNZd0VwcjYyVC1IQ1RpSkk3VWE0YkhZQUhPS2hRT24xUkxJaEpqYnd2eFMxOERHdzRUaXJRRC01WTBCUjNWZHg1amd5Z3dSUU44V2ZiLWV6MXB6LVVwUTJYbTRIdllrSHc1SE96TGZ5UFZkZWZuT2h4aGI5bDBmQ1VJQXllLWdzOVFIODluTktaRXNLdU1mU2U0S05aLVVUMnNXRktEdUFKa2lTLTAyRTIwUXNkeULSAdIBQVVfeXFMTkdzX2tGS2lkTTRqYTdrb0Y4eEFZM3RsWTJiUGJxUG4tRGVWWTdKMDNyM29WRDFfaFRCcU44cHBkVWJnaFJ2WEotWjlVcEIzYS10dWtzcE92Uk1pRlc5OXNNWXZvNVF4S01HWHdKOFVmVG5DSkhsSG1HSU02S05STUdMOUhoY0IyNWdPX2VqNzh0UC1MWXVoMi1uMmgzOE9XTElqRDdObHVrcUN3UDcwdFpwckNWLW1BRmIwQzZNd2xPSU9UTVFYcm5ZUnV6ZGNYTGdn?oc=5"
+  },
+  {
     "title_te": "పంజాబ్ & హర్యానా హైకోర్టు చెక్కుపై చెక్కు బౌన్స్ కేసును 4 సంవత్సరాల తర్వాత జారీ చేసినట్లు ఆరోపణను రద్దు చేసింది ...",
     "title_en": "Punjab & Haryana High Court Quashes Cheque Bounce Case Over Cheque Allegedly Issued 4 Years After Payee's ...",
     "summary_te": "మూలం: Live Law",
@@ -334,34 +320,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆంధ్రప్రదేశ్",
     "source": "Live Law",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNVVIT2VZMnB1Y3hoRjlQMjZxOXE1d1ZHNkZYOXlITllia0pPRDhTM1F3Mld5UjMyLXkyYlhsa3JWQWI0Zmc1TktVQWYzOUN1eWpqR3ZhazdNNDVmVTFkMUlQX3V6cUYzWXhjMDNaNmtNenVlV3hQaUU2LUVodEZwV0pFWm8xNVN5OFVaNDMzbnpkZXBpXzJDbkpCU1dzMWZzdkVjS1lsQnl0Q3JpLU9HS0d0c2NWOFJWRHUxemtIQ3c5YkQyTnJacjA1SjVsNFdycjFR0gHYAUFVX3lxTE9qN2pBRVdOeUJDMUdMS19WTmowcjQ1a0tiZlhjbC0tekdpaDJHYU5pa0h6MFY2RTNKYVRBcnpKNlNqRHRteTRreHY1UFdMNFJBSGE2YXN5V3FSeDg0bjFoMkd3SVFCUkF4eVZub0FkNlZWd3ZlN3FhckNWTU9NS2RveUFSTEkxNXh1LUo3UWZhZ2FCNXdBeTluc3pDX0NlNmtrWmdaMHRGZF9Fd2FCNXRYYjd4Y3pLY09zU2RDZmsyVFFvNzc3T3dCWkpLTG9qLU80TDBRS21RSA?oc=5"
-  },
-  {
-    "title_te": "వారంలోని టాప్ 20 హైకోర్టు తీర్పులు",
-    "title_en": "Top 20 High Court Judgments Of The Week",
-    "summary_te": "మూలం: Live Law",
-    "summary_en": "Source: Live Law",
-    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 (మూలం: Live Law)",
-    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 (Source: Live Law)",
-    "date": "2026-12-29",
-    "category": "ఆంధ్రప్రదేశ్",
-    "source": "Live Law",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOampXWTZndUJBblV0R1BCOS1MQmUxdk1xWGlSZlpqdkF3SGJCS3FPdGdJYzVuOUEwZ2gxN0UxTVUwaU1uMVo1M0lrOTFsRU8xNDFPcFd5bk9JUlVTbjdoYVlMVGNOVnVCTVpVcXl4bXhSSTJkSk1BUDJkNzFwUGhKdllsbllfUEMzMXZES0tSc0FkQVpkZWFnZS12a0ZtN0JrSG9la09PY9IBrAFBVV95cUxQZDFCQkdLUGlVdTNidDF3dms4Y1JrTlYwZWxZbnQ0T05PaFZCVkZrSURBa3pMOThnLXVKdFZOVWtMc091RnFjY1UyNldKc3RadVYyN3RnM0V4QkR5UzljbEVkaFRCYTBfeXFFQkIyOWlEUlJkaG1naXVrSXZyNHNxcm5EM3hrNmdhOVpkakUtNmphOEJBZWFENk02SnEzMzBITGJuR2hxSjhBZ0ho?oc=5"
-  },
-  {
-    "title_te": "న్యాయవాదులు న్యాయమూర్తితో విభేదించినందుకు కోపం లేదా నిరాశతో కోర్టు నుండి బయటకు వెళ్లలేరు: ఎంపీ హైకోర్టు",
-    "title_en": "Lawyers Can't Walk Out Of Court In Anger Or Frustration Over Disagreement With Judge: MP High Court",
-    "summary_te": "మూలం: Live Law",
-    "summary_en": "Source: Live Law",
-    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 (మూలం: Live Law)",
-    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 (Source: Live Law)",
-    "date": "2026-12-29",
-    "category": "ఆంధ్రప్రదేశ్",
-    "source": "Live Law",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTHRVckdfMUNWTlRxYk1meHNPT01PdjNiVUMxa1ZWaHZfSGc0Vmo0cVNlTGtIMFZyenFTNXhlLUNLZFJZRVIzbTJ4b0lPUG9VcV9Wd0l3a19fd3QwdzVDZWg3bGxDR3VpQ3lUcXEwcEJ3WXJmZkJ3elRYQnFmdE51TUNkWVVkWWRXeWt6SERkMWRTTlVTMWZnTnlJMkFXWllJRzRKejVLMVdOeHdNMGVwX0NFZFE2dnRhaU1nc0g3SU1jZkFYV3RiUVVSMHkycm1oaG14NUJBN0NROGxoQlRYYlpSdHBDQUMwQzhJ0gHwAUFVX3lxTFBfb1hHQkdjcUQ0dDBZVVAyYkc4czFtNW5DcDNwZVI0dE9Ob0U3akw2NTQzZG13RjdEYS1hUTlhLTR2QVR2aWNEYkpUVktVMTJtRFVvaHRINURCWUg1aXd2UUVKOWoyRkFxWGtqZzBRRlUtSThsRnNVMHItaU5pZjIzcUFLY3Z0eFlQVEtkZEZjNHBFREFKT2gtOW9SNWV2S1htZUlMcVVfTi1QUEtlZ1B0Q3BCWmQ5bGxsZXptT25ES2RwNFBDMEZEcl9DcWM5TmpuMThmRTNpSklKRjJwZExXXzdEQlBqTHpEaTA3d0lkVg?oc=5"
   },
   {
     "title_te": "MCC తర్వాత 2025 స్కోర్‌తో NEET 2027 కౌన్సెలింగ్‌లో పాల్గొనడానికి విద్యార్థిని గౌహతి హైకోర్టు అనుమతించింది...",
@@ -420,20 +378,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM1Z5a3NOeEkwRGlMZVAwdmRqdnMyRlhkUk5xeGI0b1RUNnRHcDBidGRUVEYyZVZESThrdkxSN2JFX2h5OVZWREctZjdkTUFVcFBmRjk3LVpvc242RnBQUGVMdzhCREFmTkxnWVNVWmxRNWZaWUhicUtCeFpkd3RHVmFHSTVRX2xJc2NUd09tVldib2FxR29QbkM2NnZ6ZV9uYjhiZ9IBqgFBVV95cUxQeWJ4WG5IMUp3Q2dOYkU2MWVVamN4dlNvcUUxX2pobjExakNZU210TDNFVTl2U1h2bTFKdkdBNjk2V2d0ckpVRUpMck5neWFUZVMza3dYaWFRRW1QWmkwekFNOUZaTGVjd25UTlRsYkJLVjhuOG9OdUlMcFJzRDkxTXdFMXF6VlVoMkhMSnBrVGtndU8zc3h6dHFfMGxhRnp2NmJHN1dJVE9aQQ?oc=5"
   },
   {
-    "title_te": "రూబెల్ షేక్‌ను దహనం చేసి ఉంటే, రెండో శవపరీక్ష సాధ్యం కాదు: కలకత్తా హైకోర్టు నిరాకరించింది...",
-    "title_en": "If Rubel Sheikh Was Cremated, Second Autopsy Wouldn't Have Been Possible : Calcutta High Court Refuses...",
-    "summary_te": "మూలం: Live Law",
-    "summary_en": "Source: Live Law",
-    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 (మూలం: Live Law)",
-    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 (Source: Live Law)",
-    "date": "2026-12-29",
-    "category": "ఆంధ్రప్రదేశ్",
-    "source": "Live Law",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdUNuamF2OW5JMVU5WkhxbDByQ3Q4eW9ZTmpPM0NwQzFCU0F1QmdYVzBfSlJ4S0t5Ym1ubXdYSHpNVmdBaUpMZHUwVVp0c0FLVWk4UVFseldTT2l1bjFfU3hvX08xMUpjbkJnOXplN0h1NEtfZkZBSjhucXVIbTFSejQ5M2NoR3ZydU5PSlZOV1B3cl9fRzR2a0Y5bzVpYkFuSjlnbi1pajBabkd6aFRwcjJVQW5GeUJxQ2xEbXZJb0g1RXpUWkUtQ2RzdThYTHUyT2FUSkZ5XzctMTBKOW5WTnlsclBpMldWUFg3VdIB8gFBVV95cUxPb1daUWJWVWlER1hxVDdtTmpkdUtETHBqUlNRSEVEbjQ2UjJLbE1BY2tUZkFpb0s2MFNHWHRBMi1Wb1JwaEtmVTNlSHZVRVpON3haSDJlTVhVZHBMb3Vkd195TnhSdFphY3FnaDc5NGZQcVRsX0FKNDJjOVZrR1NJZlk4RUxuM1c2RjN5czI0MXJaVE1HdWdKc0xVV0ZMTlprTlNBdnhyeHNVT25WS2w0QmxDdVBwUlNvbTlaa2xRWHZ1YnB2Nm95MUxqLU5NZFdEem5fTi1nZ0JjZlR2Y19UOEpNanRLX1NNVUFFdWJDd3dPQQ?oc=5"
-  },
-  {
     "title_te": "కలకత్తా హైకోర్టు అభిషేక్ బెనర్జీ యొక్క PA సుమిత్ రాయ్‌కి రెండు కేసులలో ఉల్లంఘించినందుకు ఉపశమనం మంజూరు చేసింది...",
     "title_en": "Calcutta High Court Grants Relief To Abhishek Banerjee's PA Sumit Roy In Two Cases Over Violation Of...",
     "summary_te": "మూలం: Live Law",
@@ -448,20 +392,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaGgzbEt4c0QzQVpORlltY216TUNHeE1Rck1ldTM3c05CcmNZWWdWYUwxcU1LSnBmNVNGTGpRdVA0X04wOXlTcjM2Z2NvSjNMcVhGOS1TOURDNEp0REFndzd6SnlndlB1ei1PWFVLUVl5LTd3YnR5V3lGX0ZNRUJOMTY2a181d0VaUEhwV05hX1lSMmZXaDZ0cWZ4OWh6QVN3NXlqX1VFVGpDb2RBUVJydFV2dnNEWEltaG5ZdW9neDZrMzIzVTQzOTVUWFJpWEN1ZEw2V2VTOVFqdURpem9xazdaSnUzc2FlM0ZCemNpRlJoZ2tDWFFYbDVnNURObm1qWlHSAYcCQVVfeXFMT0FodTZQQmZXRFdleFNkSVVmUzZzbWJKX3NnMUFETXhRWWtNR0I1a2IwUE9xZUdoa2xhelpwN2llb2RJVkNJem5TaFdlcGpoUUhIUG85WkM2ekx1ZFlGR29vcGRxQkctMFBUZkZwcmljZEpNSUZLdlJNbE9GTGRqVVMwUDlxa1o1UllzYXhQWTNnWGxlVExPVU5LX1dTWlNBNkV2SGF1UUlfVkdkM1NiRnNXdWJsV1JBcEhyd3RpbzAxa3FTeHQtOGYtNl9tYTg5LXJZTzFNT1ZRaDhaUHpIMFI2WUVNa0Jqak5FMHZCblVOdFVmemlBVFhTTWFCRGFtQVc4QXhoejA?oc=5"
   },
   {
-    "title_te": "స్టార్టప్‌ల కోసం టెస్ట్‌బెడ్‌లో ఆన్‌లైన్ మీట్‌ను అమరావతి క్వాంటమ్ వ్యాలీ నిర్వహించనుంది",
-    "title_en": "Amaravati Quantum Valley to host online meet on testbed for start-ups",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది?",
-    "examA": "నేషనల్ క్వాంటం మిషన్ (NQM) (మూలం: The Hindu)",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM) (Source: The Hindu)",
-    "date": "2026-12-29",
-    "category": "ఆంధ్రప్రదేశ్",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcUlnSEZ1YTFTN1h0OWQ5dTRCa0lraDhmOXMxYmtudFVFTkpITWRiOWVGc29pOGl2eU9ydWJjTF9Da0JJM3EwNC1wNmpRUjNLSDVGdnlxQXkwTUd5eHBqYVd2UWRTWGNWQml1ZzZhT1BMTUludnIzdUVZd2diNmQwSmdJaFI5WmpHNHY5VUdybHVJNkVVeXFrMkJlV05hU2ZvT1hYRUtQbjFTSm50N1lKMFZfdWhNMXFKWHJFZjdHTDZrRk1Oa0sxNnhjWlJEUjlEaGpFYWdRUXVEMjDSAeIBQVVfeXFMTjh3OG9qMTNnNXlIN04xb3h5MXo2bEgxRG1QU0QzY1lHN1pLd3FRMkVNdmZMRDVyOVcxakNBU2ZkWnZEcXlvM0s3MVVKcDVaTVNQRHB2Ml95WTIyeVZuS2pKYjk4S1pmLVQ0RU9DYThmUkNHdjVueVNuSUVLbEd0MmdTa29VSnJtX3VVRzlDaVF1d2ZFYmtpcGZHdHA5bG5iQmV5ZnhiNmJJXzdiQlVwMXhNR0ctckVuS2tOQ2tkelhEQ1dNQlBvMmNMdXhQcmMxaDlBcEIzaW44NVB5al82Uml6QQ?oc=5"
-  },
-  {
     "title_te": "AP Jobs | ఏపీలో రాయల్టీ ఇన్‌స్పెక్టర్‌ పోస్టులకు నోటిఫికేషన్‌ విడుదల.. జనవరి 18 చివరితేదీ",
     "title_en": "AP Jobs | Notification release for the posts of Royalty Inspector in AP.. January 18 as the last date",
     "summary_te": "మూలం: Namasthe Telangana",
@@ -474,6 +404,48 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆంధ్రప్రదేశ్",
     "source": "Namasthe Telangana",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQklDbTR1X1h1ODBqY0pMbVM0bHQwa2UyODFDbkxqSUJMMzNmQ2F6RTFOSVdOWHJFSzNVcVY0NjNCanJSYmRBa2tkYTlQMGRRNVQ4Qkp2MnJHMHZrZ2dlN1pYejRfWHU0RVBscm9zWnFaZnVhOGc0eDRidGJEVnpJZmRvaHUxQVVGeTg1UFhlbzVHN213TVBxOENYdkxodm14LVBPam01Mk80a1FYRUwtNDRtSXMySzlUMVI4?oc=5"
+  },
+  {
+    "title_te": "వారంలోని టాప్ 20 హైకోర్టు తీర్పులు",
+    "title_en": "Top 20 High Court Judgments Of The Week",
+    "summary_te": "మూలం: Live Law",
+    "summary_en": "Source: Live Law",
+    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
+    "examA": "ఆర్టికల్ 226 (మూలం: Live Law)",
+    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
+    "examAEn": "Article 226 (Source: Live Law)",
+    "date": "2026-12-29",
+    "category": "తెలంగాణ",
+    "source": "Live Law",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOampXWTZndUJBblV0R1BCOS1MQmUxdk1xWGlSZlpqdkF3SGJCS3FPdGdJYzVuOUEwZ2gxN0UxTVUwaU1uMVo1M0lrOTFsRU8xNDFPcFd5bk9JUlVTbjdoYVlMVGNOVnVCTVpVcXl4bXhSSTJkSk1BUDJkNzFwUGhKdllsbllfUEMzMXZES0tSc0FkQVpkZWFnZS12a0ZtN0JrSG9la09PY9IBrAFBVV95cUxQZDFCQkdLUGlVdTNidDF3dms4Y1JrTlYwZWxZbnQ0T05PaFZCVkZrSURBa3pMOThnLXVKdFZOVWtMc091RnFjY1UyNldKc3RadVYyN3RnM0V4QkR5UzljbEVkaFRCYTBfeXFFQkIyOWlEUlJkaG1naXVrSXZyNHNxcm5EM3hrNmdhOVpkakUtNmphOEJBZWFENk02SnEzMzBITGJuR2hxSjhBZ0ho?oc=5"
+  },
+  {
+    "title_te": "న్యాయవాదులు న్యాయమూర్తితో విభేదించినందుకు కోపం లేదా నిరాశతో కోర్టు నుండి బయటకు వెళ్లలేరు: ఎంపీ హైకోర్టు",
+    "title_en": "Lawyers Can't Walk Out Of Court In Anger Or Frustration Over Disagreement With Judge: MP High Court",
+    "summary_te": "మూలం: Live Law",
+    "summary_en": "Source: Live Law",
+    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
+    "examA": "ఆర్టికల్ 226 (మూలం: Live Law)",
+    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
+    "examAEn": "Article 226 (Source: Live Law)",
+    "date": "2026-12-29",
+    "category": "తెలంగాణ",
+    "source": "Live Law",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTHRVckdfMUNWTlRxYk1meHNPT01PdjNiVUMxa1ZWaHZfSGc0Vmo0cVNlTGtIMFZyenFTNXhlLUNLZFJZRVIzbTJ4b0lPUG9VcV9Wd0l3a19fd3QwdzVDZWg3bGxDR3VpQ3lUcXEwcEJ3WXJmZkJ3elRYQnFmdE51TUNkWVVkWWRXeWt6SERkMWRTTlVTMWZnTnlJMkFXWllJRzRKejVLMVdOeHdNMGVwX0NFZFE2dnRhaU1nc0g3SU1jZkFYV3RiUVVSMHkycm1oaG14NUJBN0NROGxoQlRYYlpSdHBDQUMwQzhJ0gHwAUFVX3lxTFBfb1hHQkdjcUQ0dDBZVVAyYkc4czFtNW5DcDNwZVI0dE9Ob0U3akw2NTQzZG13RjdEYS1hUTlhLTR2QVR2aWNEYkpUVktVMTJtRFVvaHRINURCWUg1aXd2UUVKOWoyRkFxWGtqZzBRRlUtSThsRnNVMHItaU5pZjIzcUFLY3Z0eFlQVEtkZEZjNHBFREFKT2gtOW9SNWV2S1htZUlMcVVfTi1QUEtlZ1B0Q3BCWmQ5bGxsZXptT25ES2RwNFBDMEZEcl9DcWM5TmpuMThmRTNpSklKRjJwZExXXzdEQlBqTHpEaTA3d0lkVg?oc=5"
+  },
+  {
+    "title_te": "రూబెల్ షేక్‌ను దహనం చేసి ఉంటే, రెండో శవపరీక్ష సాధ్యం కాదు: కలకత్తా హైకోర్టు నిరాకరించింది...",
+    "title_en": "If Rubel Sheikh Was Cremated, Second Autopsy Wouldn't Have Been Possible : Calcutta High Court Refuses...",
+    "summary_te": "మూలం: Live Law",
+    "summary_en": "Source: Live Law",
+    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
+    "examA": "ఆర్టికల్ 226 (మూలం: Live Law)",
+    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
+    "examAEn": "Article 226 (Source: Live Law)",
+    "date": "2026-12-29",
+    "category": "తెలంగాణ",
+    "source": "Live Law",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdUNuamF2OW5JMVU5WkhxbDByQ3Q4eW9ZTmpPM0NwQzFCU0F1QmdYVzBfSlJ4S0t5Ym1ubXdYSHpNVmdBaUpMZHUwVVp0c0FLVWk4UVFseldTT2l1bjFfU3hvX08xMUpjbkJnOXplN0h1NEtfZkZBSjhucXVIbTFSejQ5M2NoR3ZydU5PSlZOV1B3cl9fRzR2a0Y5bzVpYkFuSjlnbi1pajBabkd6aFRwcjJVQW5GeUJxQ2xEbXZJb0g1RXpUWkUtQ2RzdThYTHUyT2FUSkZ5XzctMTBKOW5WTnlsclBpMldWUFg3VdIB8gFBVV95cUxPb1daUWJWVWlER1hxVDdtTmpkdUtETHBqUlNRSEVEbjQ2UjJLbE1BY2tUZkFpb0s2MFNHWHRBMi1Wb1JwaEtmVTNlSHZVRVpON3haSDJlTVhVZHBMb3Vkd195TnhSdFphY3FnaDc5NGZQcVRsX0FKNDJjOVZrR1NJZlk4RUxuM1c2RjN5czI0MXJaVE1HdWdKc0xVV0ZMTlprTlNBdnhyeHNVT25WS2w0QmxDdVBwUlNvbTlaa2xRWHZ1YnB2Nm95MUxqLU5NZFdEem5fTi1nZ0JjZlR2Y19UOEpNanRLX1NNVUFFdWJDd3dPQQ?oc=5"
   },
   {
     "title_te": "పంజాబ్ ప్రభుత్వ మహిళా ఆర్థిక సహాయ పథకంపై హైకోర్టు స్టే విధించింది, రాష్ట్రం ఆర్థిక సంక్షోభాన్ని ఉటంకిస్తూ నోట్స్...",
@@ -588,20 +560,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTXh1OVdLVmI1Z1hSZE9FcGNyai1vN3d2YXg3OEx4VkpGZ0dSZ29aTUphSVhDaW9vUHl6YlZMZEtBYmJHeUJzSFB3bVFpdmhJSWo3WTQ0cTRtV2Rmcjg3YjFzSlh6WURrRzRtVWZfREtWZnhXS25JeUlqOEJKeEtydy13a0RSVGlkZjRGMnROTjBReldCSG83ZE9BaDRSZFprUmYwTkZTZkY4WXpjcTZPcTB2M0tOQdIBuwFBVV95cUxQcWNqeG1jVkZOcGNaVVpDcnBOaHdpa0ZqVmhSQmE5X1JqZVd5VldNajBpZ1FnY0VNb3NmdUpxWmlPaE5pMWZ3ZmtPUEd4UXg5MnZIWlFoTTl0cTZ0OUlWNXV4RGVqMHNVTExMbzVDVV93NXJGcFhTZFV0MGxGOHhndUNaZ01hdjVJb1hocC1VejhEUmNoRlc5cllwOTRPVzRlb3lfQzVzYlotQUpnQlFXNUhKRFJXek94dU1V?oc=5"
   },
   {
-    "title_te": "పంజాబ్ మరియు హర్యానా హెచ్‌సి భగవంత్ మాన్ నగదు పథకంపై స్టే విధించింది: కోర్టు ₹9,300 కోట్ల ప్రణాళికను ఎందుకు నిలిపివేసింది? సీఎం ఏం చెప్పారు?",
-    "title_en": "Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put ₹9,300 crore plan on hold? What did CM say?",
-    "summary_te": "మూలం: Livemint",
-    "summary_en": "Source: Livemint",
-    "examQ": "'పంజాబ్ మరియు హర్యానా హెచ్‌సి భగవంత్ మాన్ నగదు పథకంపై స్టే విధించింది: ' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
-    "examA": "పంజాబ్ మరియు హర్యానా హెచ్‌సి భగవంత్ మాన్ నగదు పథకంపై స్టే విధించింది: కోర్టు ₹9,300 కోట్ల ప్రణాళికను ఎందుకు నిలిపివేసింది? సీఎం ఏం చెప్పారు? (మూలం: Livemint)",
-    "examQEn": "What is the key exam takeaway from 'Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put '?",
-    "examAEn": "Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put ₹9,300 crore plan on hold? What did CM say? (Source: Livemint)",
-    "date": "2026-12-29",
-    "category": "తెలంగాణ",
-    "source": "Livemint",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSTNEaHltUkNZa1lsYV92eTRWZ2tTcnJZdzkyWDVnX1B6S0V2SUQ3a25yaTFtS09ZQXRHV1FtMkxqeEREMllkME5IVTdyUjNGOVA5NTJJUXZoRDcxaW8xS1dHbE5yaER5ZERIR0E5Zy1aRFB1a0RnRFZWS0l1d2RMdUxHRlBCMlUzanhjZjlERnphYVFGQW1YY2dWWm1ZdGp3ODRNc1QtTmZrWW5adF9GVFNkOU45WG1TT2hZR2NzVVI0U1p0N3Nna0U3TEN3NkpxVWFRX3Z6U2xBSUNUSkRtMUd4bzFRd1A0UFZLNjBVaS04WjBLQjlJ0gH8AUFVX3lxTE52SVk4YTh6d0xnSWdkaUFPbVppdU5qVnhMNV9BZW8yZVRtT0E3eVJ6SUxBc2VhYUEtZlZWM0ZtbnhVSTUwUHZkRVNXWExNaDRfeGpobjB5UG01X180dTlyTFZ1V3VqRkxIWWJoTEp3VkhWNFk5Vm1WcmhDX3JFbjRvM3NycmJ5S2R4dm5nMVhDbnJHcV92ZGluMjZGMFA2MDQ1VnU5RU5mbXRiUk1jSkU1aG9vdkxUTGk4czJCQjRxTnlUXy1TUlZIWEZZUFByd3ZVa2hLUE5HRTEwQ3gwZ3M1RGoyRGFLV04wQ2p3U1RscWNldXIwdVRXQzVlZg?oc=5"
-  },
-  {
     "title_te": "'పార్లమెంట్‌కు హాజరు కావడం అత్యవసర పరిస్థితి లేదు': పంజాబ్ & హర్యానా హైకోర్టు కస్టడీ పెరోల్‌ను రద్దు చేసింది...",
     "title_en": "'Attending Parliament No Emergency Circumstance' : Punjab & Haryana High Court Quashes Custody Parole Of...",
     "summary_te": "మూలం: Live Law",
@@ -614,6 +572,174 @@ window.LOCAL_DAILY_NEWS = [
     "category": "తెలంగాణ",
     "source": "Live Law",
     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUVcwQmNDYmNBTG9kQk1OTkhOV3R1eU92bEJKcUhFN2ZfeDRCMkx3eEpqWW5OdkE4R2g0ZGs5cjIzR2JnNFF0THBkci1Ham5XeHlBZ0x2WHhORDBYazRHM0pJMER0a1c5d3JCTlpBazdvaVJfLXFyc2tBemJUTFJjX2JnSjJvXzhCLTRBSG1CN0NtREVIbTVIazhjc3Y5dlAtbHZqNHVTZzRJbXpMMXJRUi1IQTJjbzQ2anB2Q0xtR0hYY2ZSWkp5dTh2YmE2M1ZHa3NzU1dKZC1DbUV4Vl9oai1CVlV0c0V0V2hIVnhUYWRXRWdNdWtyY9IB_gFBVV95cUxQUTFJTDVqYU12Qk5zeDVXSldSdTVMeDBCU1hWU3NfbzdlQzhnRzhTY2U3R1l0REFfVjl2VnZRUi1DUU1lNzlUSGlQSWFLS3NqWE1YdTZFYzFzU0ZENS0tSmdZanhEWHVOZXJoUDI4WFh6aXNCeElNYlVUVlBZLTZiM3BmSUpmLW9QeVJKMkxWZ2ZZLW9wLVBNSXhwMkpCVmhYdGNEQ1hkLTBFdG9aN25DVzhmZXo3MFVPQ2l2V285VzJ3amZQalA2V1REU3I2X1NNMzB4RDBSNTZUSFVuWExQc3RvMmtuRzlEXzBTa3BEUjBwMzRvcERnNDJBNFRJZw?oc=5"
+  },
+  {
+    "title_te": "నల్లగొండ జిల్లాకు “జల్ శక్తి అవార్డు”",
+    "title_en": "“Jal Shakti Award” for Nalgonda District",
+    "summary_te": "మూలం: Namasthe Telangana",
+    "summary_en": "Source: Namasthe Telangana",
+    "examQ": "'నల్లగొండ జిల్లాకు “జల్ శక్తి అవార్డు”' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examA": "నల్లగొండ జిల్లాకు “జల్ శక్తి అవార్డు” (మూలం: Namasthe Telangana)",
+    "examQEn": "What is the key exam takeaway from '“Jal Shakti Award” for Nalgonda District'?",
+    "examAEn": "“Jal Shakti Award” for Nalgonda District (Source: Namasthe Telangana)",
+    "date": "2026-12-29",
+    "category": "తెలంగాణ",
+    "source": "Namasthe Telangana",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JZVQ1WnUzOXpxQml0V3d1dGdIcmMxS2lpa0ZiX2hDNFpPMGZBWHBaUk8zQmx1ZjV3U2I5TEJYbGEzUTNOOWJxbmNqeHJFXzkzS2pNSkhNd2NLZ1pOQ3QySGlRazJTbDhObWRYeGpEOXFKV2FicXJNa0lyOXNKdms?oc=5"
+  },
+  {
+    "title_te": "పాలమూరు-రంగారెడ్డి ప్రాజెక్టుకు కేంద్రం గ్రీన్ సిగ్నల్? పార్లమెంట్‌లో కీలక ప్రకటన",
+    "title_en": "Center's green signal for Palamuru-Ranga Reddy project? A key statement in Parliament",
+    "summary_te": "మూలం: Andhrajyothy",
+    "summary_en": "Source: Andhrajyothy",
+    "examQ": "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) ఏ నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు?",
+    "examA": "కృష్ణా నది (మూలం: Andhrajyothy)",
+    "examQEn": "From which river does the Palamuru-Rangareddy Lift Irrigation Scheme (PRLIS) lift flood water?",
+    "examAEn": "Krishna River (Source: Andhrajyothy)",
+    "date": "2026-12-29",
+    "category": "తెలంగాణ",
+    "source": "Andhrajyothy",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ1VQaXR3b0lKZVlUU0JKOWNzTXIwUV8tSHVZV1JRdzdSOEtfQVNHZklib09SQUlJUTNXb3pTMU1ya0R0b0pkRy00VXRyVkZhTVRLSFJBSjc1eG5fYmNNNTFpclpFOWJRRDJBSHUyS1A5V1djMUZkc3dKamJEcWV5eXZaNEpuM3lpTnFidndpeWxlWFpkZXpvV2dSNmttZHlVaW1PVHNNQzREWW43dW9lYzJITjgtT2o5MDhsMW1ZTFFZZ0N5aVdBSDkxOXdiSV93dl9wUDBHcjJMOGZxQWJvVjk0bVhFeElQXzFESFQ4RHk3dU9ZS0tJ?oc=5"
+  },
+  {
+    "title_te": "కలకత్తా హైకోర్టు రక్షకునిపై యాసిడ్ విసిరిన వ్యక్తికి జీవిత ఖైదును సమర్థించింది, ఇది శాశ్వత నష్టాన్ని కలిగించింది...",
+    "title_en": "Calcutta High Court Upholds Life Sentence For Man Who Threw Acid At Rescuer, Causing Permanent Loss Of...",
+    "summary_te": "మూలం: Live Law",
+    "summary_en": "Source: Live Law",
+    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
+    "examA": "ఆర్టికల్ 226 (మూలం: Live Law)",
+    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
+    "examAEn": "Article 226 (Source: Live Law)",
+    "date": "2026-12-29",
+    "category": "రాజ్యాంగం & పాలన",
+    "source": "Live Law",
+    "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQOV9keHkzRXp3MHpUTHZ1T0ZfLU5Hc01UOVRUVWNGUXdqeDY0cVV2aFFrc3NSR1RJRGlOcGROR0lPbVk1d25iT2k3RWtkWm1xRmNqQ1J5U2xPTGRMNXdkcFZlZkEtWGJvdk1uU1VFU0FhTFlEcHprb3VpeVd4TDJRRGVvUWNYUHVDNXpTbm5ubHhmaTRSRnU4d3JtVWFBRHF1U015ZVFlVXFBeGtrWGxBT0FYcWRzazVQWTVCa1hTeVBUUjBHMEZqREZDSkNrSTA5U3FITkpRakZ3eERmUWJuWXVtbzN0Um9lMXQ1N2tzUV9lTUhfYkVUSmZXcFJRQkVGdzBrYXM3cW1ScjNG0gGSAkFVX3lxTFBuMEEtaE5NcWJMSGt6cV9VRVNyZEYxQjRNRko5bjlkVDZWQkMyUlJiVWhscXJJZFVrcWF1Q3NRMFlXejR6eW5mTm0wYS1PQXN3cWhoTGliSXJrM1RzZWFod2dtM1BkcEdnWU8xcU1WNllnM05abFZDaTB1TU9RRU5uSkt1VTktNW8yTjFyTTdLVG5wNnBnMkVYQ2Zrc1I0dzkwNENMR016WjJqZ1l3UllLeGxUMkltOHFhaHh3TGlQdzBPQmZsZUQzWEkzbEpYTTJsSXRaTEpJZUg0NXVWY3dmV08zSG9PN0hJX1ItTk5SRmU5VWwxbG5PUXZtaG9VblBTLUZyM2FwY0ROUUl1VXVlV3c?oc=5"
+  },
+  {
+    "title_te": "కొలీజియం వ్యవస్థ ఉన్నప్పటికీ నేను ఇక్కడ ఉన్నాను: ఢిల్లీ హైకోర్టు న్యాయమూర్తి కత్పాలియా",
+    "title_en": "I am here despite the Collegium system: Delhi High Court Justice Kathpalia",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు?",
+    "examA": "భారత ప్రధాన న్యాయమూర్తి (CJI) మరియు నలుగురు సీనియర్ సుప్రీంకోర్టు న్యాయమూర్తులు (మూలం: The Hindu)",
+    "examQEn": "Who comprises the Supreme Court Collegium that recommends judicial appointments?",
+    "examAEn": "The Chief Justice of India (CJI) and the four senior-most Supreme Court judges (Source: The Hindu)",
+    "date": "2026-12-29",
+    "category": "రాజ్యాంగం & పాలన",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSmFGTmtONk9qeURyUWFtRU1RVnp1dDlvUnNJRFlmN1Z2N193V2ZhWnJOakdtSGpBMnFOb2xtSmVsLUJ6NDdpdXQ0RlAta1JuazFTcEhPXzRoTG92dmJCaHl4b01iS1JDYXdKQzZZaFNSUHZ2bldrR3BJejhrckZxeC1tQ254MEI2d1ZDWHdzeW55TWNDUFJaSWNsUThTU2JEbG5pRTNrLVl2ZGxoNzBnM21Eb0dCZnRSX1lOcDRNMV8xY25lYUJ0ODlQY01EcTQtZHfSAdgBQVVfeXFMUHlOUTdsN3hrZEhXUW9NVGRMcEpveXJzT0NEUEw5Y05LZEo0el80V3docEdYRElXNnNxTXUzX0ZyVDlVVHczRjRoaWhtSktHaW13NlRaT1BVT0pNbUp6RW5OODFYTjI4TXlYOU9ESFN1dThQZW9IOURmTGFVWTd4UU5kSTBGS2g2Zl9YYk15OG1Xb1hqR2FRYkpnV0E4LUkyY0xqS3hUZHdBcE1YVG1PZG83cERUQVhObUZtTDNfSXh6bUY3TzlyLUlOU0hTN2ZiZzVqYVNtMzN0?oc=5"
+  },
+  {
+    "title_te": "సుప్రీంకోర్టు రాజ్యాంగ బెంచ్ రౌండప్ 2026",
+    "title_en": "Supreme Court Constitution Bench Roundup 2026",
+    "summary_te": "మూలం: Live Law",
+    "summary_en": "Source: Live Law",
+    "examQ": "రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి?",
+    "examA": "కనీసం 5 మంది న్యాయమూర్తులు (ఆర్టికల్ 145(3)) (మూలం: Live Law)",
+    "examQEn": "What is the minimum number of judges required on a Supreme Court Constitution Bench?",
+    "examAEn": "At least 5 judges (under Article 145(3) of the Constitution) (Source: Live Law)",
+    "date": "2026-12-29",
+    "category": "రాజ్యాంగం & పాలన",
+    "source": "Live Law",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaEdrLUlfTHo2aDZCQThUWUNQNU1YeDItUnA1TnhUNF9vVDlKSzRKblo2QkltdU5QbmZaS0QxcHQwVGlXaGJaTGpDN3pYUTVWNU5KRUY3NlR2NzhvdFhObC1LeW5vVmZUNjRmVzlsdXYtcG9FcE5QeUE2VUhGZlV5NFBBSUJVdVh0TlhaVUZNTGPSAZYBQVVfeXFMTXhoMGp3aDNFaDFleENGbGRCM3FkR2x5bVc3RkY5TGI5OUZjeTJnSVM4T0JrUEs4MkZGRzhsbFlUcFdzRVRIXzVsZWZnMGtGR3FsVjRvdXNDSmpodTFrR3VCNlZUZWh5bDAxSVNqSTZfS1F1VXZHdkVPUTNxOTNlWXdXSEN1R2RCdVBlNmNnOWhweWRhMVpB?oc=5"
+  },
+  {
+    "title_te": "వేగవంతమైన చెల్లింపులు, ఇ-విచారణలు: కొత్త రహదారుల సవరణ బిల్లు ఏమి ప్రతిపాదిస్తుంది",
+    "title_en": "Faster payouts, e-hearings: What the new Highways Amendment Bill proposes",
+    "summary_te": "మూలం: The Indian Express",
+    "summary_en": "Source: The Indian Express",
+    "examQ": "భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది?",
+    "examA": "భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం కింద) (మూలం: The Indian Express)",
+    "examQEn": "Which statutory authority oversees national highway development and tolling in India?",
+    "examAEn": "National Highways Authority of India (NHAI, established under the 1988 Act) (Source: The Indian Express)",
+    "date": "2026-12-29",
+    "category": "విద్య & ఉద్యోగాలు",
+    "source": "The Indian Express",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYk9yUFcwaU1tRnhBMThDa19ieHVtOU0zTUdvVVNhdUdvd0U1dlFqXzlXUG1ZV1RyWnRkbWZ2WWw4OTg3OENJMTZ4UlNVaHhjUUhuV1FTZXR0OWdOWFZ5NjE0R2ViVTRjUXoyLWJZQkt0MzdtWE1kM3Z3ME1kRklTSl9yUmNZcGlSX0JjLW1GN1ZGRzR4a2pGNnk3bUVpb1FROUhRUG1XMzR2clBXZ1FFS01PM05LU19wbndsNm0xVk1vSjjSAcoBQVVfeXFMTndiZjl6dVN6M0QyNzd2ZW1UeldBaXRaYW5zc0hfV0lKZ2t5U2FRd2xtdjh1eW5oOENlT0JaNl8wNnRQNDFEUDZ1ZUhldW43emlra1BZaUlqcWkzMEE0enNWOGNocUNoYnlOMVM2ZlA3WFdmeFZqVzFQUElocjVZVUJjQ21IM3BaN0hYUmU3QVVHVzluYURETnAwMG5PcHRwaXJFYWRFWERNbERXd1R0Y0IxR1ZZcGZkaWNsQlJNb3pCNzl3b1ppd1Y4Zw?oc=5"
+  },
+  {
+    "title_te": "RRB గ్రూప్ D షార్ట్ నోటీసు 2026-27 35,600 పోస్టులకు, జనవరి 5 నుండి దరఖాస్తు చేసుకోండి",
+    "title_en": "RRB Group D short notice 2026-27 out for 35,600 posts, apply from January 5",
+    "summary_te": "మూలం: Business Standard",
+    "summary_en": "Source: Business Standard",
+    "examQ": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
+    "examA": "6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది) (మూలం: Business Standard)",
+    "examQEn": "What is the tenure or upper age limit of a State Public Service Commission member?",
+    "examAEn": "6 years or 62 years of age (whichever is earlier) (Source: Business Standard)",
+    "date": "2026-12-29",
+    "category": "విద్య & ఉద్యోగాలు",
+    "source": "Business Standard",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbXJlZjdEQXRfVTB3R3RWOHlDYUVQSl9hRzBtdFRHSlFIT2stb2NuTVcyX2QxZ0xSZ0xsSUNOYUwzVHFNVWFQck52VjJlYk9tU1JQMHQ0OTZTOEtDbS1XR1V2dG5yODYwb3pPMV9qWTYyY3Q2ZE9rWl9zVUFEcGpYYTFvWTV0azN6b1BZMUJVcGFpRjFCNndkTnNPa3Q4cXJNaUVaQkdIUG9ENDJMcFZpU2w4dm1RSVFEajB4NmVfaEY1RFMzMU5jd21WLU1NajlZbzJvWk5FamwyUHBObnFJ0gHkAUFVX3lxTE5QeTJkR0UyblpRU0tMUVU3M3BBbXQtbGg5V2hOdDQ5NlZqQ21TVlRGNVV3XzQ2U0VMMVA0c0JZLW1SVEI4NEU4LXZfZEVOQzRGUm1scDJpS1FCb2NyaGlZZlJzM01VS0ZaSER6MzJSS1gyRk5zZkxwdW1XVGhYX1NIZjNMM0pyNXZpZ0pkNDA3OHZ6OHUtZ1YzeURVbnp3Nkpvb2RrazFWSlh5SkFPYmVXS01TSU9ibG0yYUNUd1A0b2VITHZPUVdybDJQUlhRN2toVVpxMzg4OWF4QnNfUW85NzR1VA?oc=5"
+  },
+  {
+    "title_te": "కాజిరంగా నేషనల్ పార్క్ మరియు టైగర్ రిజర్వ్ వద్ద ఖడ్గమృగాల దాడిలో గార్డు మరణించాడు",
+    "title_en": "Guard killed in rhino attack at Kaziranga National Park and Tiger Reserve",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది?",
+    "examA": "1973 (జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో) (మూలం: The Hindu)",
+    "examQEn": "In which year was Project Tiger launched in India for tiger conservation?",
+    "examAEn": "1973 (at Jim Corbett National Park) (Source: The Hindu)",
+    "date": "2026-12-29",
+    "category": "పర్యావరణం & భౌగోళికం",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRUNIbVQwQnFKWEdqVDVlLUx2STduQXFIRjdYZ21rRVhObWM1Z1JJMkozV3NmMnQ1RWNPTHpfMS1fMWNjMXNXVTN5di1MdlRySlludVlXYVpxMjdQem9Bdk1GQnlsQkhmZmd2SUJDcUxVUExkdUVTWU83RVpFMXpTczdEMV90VTZLbzNVMW4wQ0NiampVSTdpaWg2bU9ZVkhFX0taX0NLcjZQc0xQNFY0dkRRTnpyMGsyTmh3V1dqcmZmZXR5Mmd4QVFucVJCbzRqVENuSdIB2wFBVV95cUxPQUUzTVlvdHFwaDBqQW1ZVUI2UTFnZkxQajA2dHlKS0VCaHhrU0xBSHJBbUNSa1FNWDRZWl9FYm5sM2xpejJGT096TjBKdHFybjd6VU1xRVB1a3JCcjVVclJSSlh2d3E0MXBMa0VQSVdSd2R0TlVXNm90UlBoRHVSb3VsT0lSbC1IM3g4MHRneS0wbUFTZmVFajVVUFpzUHowb3Fkd2FIRUJRS3BIeXJDeXBjc1NJQ0lzUFowMWRvTERlVnNOaEdCZGhOeldNczFzV2wwSDF6MmtHbmc?oc=5"
+  },
+  {
+    "title_te": "ప్రధాన మంత్రి రాష్ట్రీయ బాల్ పురస్కార్ 2026 అవార్డు గ్రహీతల జాబితా",
+    "title_en": "List of Pradhan Mantri Rashtriya Bal Puraskar 2026 Awardees",
+    "summary_te": "మూలం: Press Information Bureau",
+    "summary_en": "Source: Press Information Bureau",
+    "examQ": "వివిధ రంగాల్లో విశేష ప్రతిభ కనబరిచిన చిన్నారులకు ప్రధానమంత్రి రాష్ట్రీయ బాల్ పురస్కార్‌ను ఎవరు ప్రదానం చేస్తారు?",
+    "examA": "భారత రాష్ట్రపతి (వీర్ బాల్ దివస్ సందర్భంగా) (మూలం: Press Information Bureau)",
+    "examQEn": "Who confers the Pradhan Mantri Rashtriya Bal Puraskar on young achievers?",
+    "examAEn": "The President of India (on Veer Bal Diwas) (Source: Press Information Bureau)",
+    "date": "2026-12-29",
+    "category": "అవార్డులు",
+    "source": "Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9peWg1Z05LYjMwTzJCZzRsUTZUM1RRXzNEdE1nQlVHYmlDX0x0ejI4aW82VUVETHVacUZWbjM3ZHR1ZWZ4V3ZOUUU5YTdnTmNTWGNOYmlNc0xJZTJMTDJxcWd2ZU5RckZNMHRjQ1N4MzZ1TmNEN3ZsRTVGQTV6dw?oc=5"
+  },
+  {
+    "title_te": "NITI ఆయోగ్ టాప్ ఇన్‌స్టిట్యూట్‌లకు మించి పరిశోధన అనువాదాన్ని విస్తృతం చేయాలని చూస్తోంది",
+    "title_en": "NITI Aayog looks to widen research translation beyond top institutes",
+    "summary_te": "మూలం: Business Standard",
+    "summary_en": "Source: Business Standard",
+    "examQ": "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు?",
+    "examA": "భారత ప్రధానమంత్రి (మూలం: Business Standard)",
+    "examQEn": "Who serves as the ex-officio Chairperson of NITI Aayog?",
+    "examAEn": "The Prime Minister of India (Source: Business Standard)",
+    "date": "2026-12-29",
+    "category": "జాతీయం",
+    "source": "Business Standard",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbHVPSXBwZm5NUHVHMW42MlFicG5NcERrbjBkLVZYS2NKWHpDRFptZmhSa1g0MW5PX2VNYjZ4bjNUaWVIb2FOclRuU3BLWFlacjJBdHhxNkZSbF9fU0t5eGVkYlVORFlXR2MtbHppOGtlSU0wSWpnOEZLNHNQN192WU5rZEtzekQxLUNSaHdYamR4VElZQ01wa016LUlYODMyVnJjOG91aWswT1p2UldoZ19SQk84MV84dVM5R0o1V2dTeUtHa2FWQmVfLUhBa3h5WlNUR2hB0gHbAUFVX3lxTE5YRWdqcFhmWk5OSlhWdGlGQzBoSC01aHZScF9MWGZxX2hycE1kRUxPMlg1WEhCZnZxZUFWUUxVVk8zeDVZU28ycWhPUzB5SXRhbXcxT2VCSkxoZERBdGJTQjNTX3FEUERyMldqWmtkZTdfTEtLY19LdjNiaUUwNmxSVDY3enBKTFNPRzNYQjE0dWNiUmwwWWVNTlY5X01CVnNuZ0VHRVEzc1B3OXVVMUxvTy1ic09GYVJYUUpvdEtDaHFoUHczeVAtZ0QzRHgyZldrSTZhSmVQVzIzUQ?oc=5"
+  },
+  {
+    "title_te": "స్టార్టప్‌ల కోసం టెస్ట్‌బెడ్‌లో ఆన్‌లైన్ మీట్‌ను అమరావతి క్వాంటమ్ వ్యాలీ నిర్వహించనుంది",
+    "title_en": "Amaravati Quantum Valley to host online meet on testbed for start-ups",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది?",
+    "examA": "నేషనల్ క్వాంటం మిషన్ (NQM) (మూలం: The Hindu)",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM) (Source: The Hindu)",
+    "date": "2026-12-29",
+    "category": "సైన్స్ & టెక్",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcUlnSEZ1YTFTN1h0OWQ5dTRCa0lraDhmOXMxYmtudFVFTkpITWRiOWVGc29pOGl2eU9ydWJjTF9Da0JJM3EwNC1wNmpRUjNLSDVGdnlxQXkwTUd5eHBqYVd2UWRTWGNWQml1ZzZhT1BMTUludnIzdUVZd2diNmQwSmdJaFI5WmpHNHY5VUdybHVJNkVVeXFrMkJlV05hU2ZvT1hYRUtQbjFTSm50N1lKMFZfdWhNMXFKWHJFZjdHTDZrRk1Oa0sxNnhjWlJEUjlEaGpFYWdRUXVEMjDSAeIBQVVfeXFMTjh3OG9qMTNnNXlIN04xb3h5MXo2bEgxRG1QU0QzY1lHN1pLd3FRMkVNdmZMRDVyOVcxakNBU2ZkWnZEcXlvM0s3MVVKcDVaTVNQRHB2Ml95WTIyeVZuS2pKYjk4S1pmLVQ0RU9DYThmUkNHdjVueVNuSUVLbEd0MmdTa29VSnJtX3VVRzlDaVF1d2ZFYmtpcGZHdHA5bG5iQmV5ZnhiNmJJXzdiQlVwMXhNR0ctckVuS2tOQ2tkelhEQ1dNQlBvMmNMdXhQcmMxaDlBcEIzaW44NVB5al82Uml6QQ?oc=5"
+  },
+  {
+    "title_te": "పంజాబ్ మరియు హర్యానా హెచ్‌సి భగవంత్ మాన్ నగదు పథకంపై స్టే విధించింది: కోర్టు ₹9,300 కోట్ల ప్రణాళికను ఎందుకు నిలిపివేసింది? సీఎం ఏం చెప్పారు?",
+    "title_en": "Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put ₹9,300 crore plan on hold? What did CM say?",
+    "summary_te": "మూలం: Livemint",
+    "summary_en": "Source: Livemint",
+    "examQ": "'పంజాబ్ మరియు హర్యానా హెచ్‌సి భగవంత్ మాన్ నగదు పథకంపై స్టే విధించింది: ' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examA": "పంజాబ్ మరియు హర్యానా హెచ్‌సి భగవంత్ మాన్ నగదు పథకంపై స్టే విధించింది: కోర్టు ₹9,300 కోట్ల ప్రణాళికను ఎందుకు నిలిపివేసింది? సీఎం ఏం చెప్పారు? (మూలం: Livemint)",
+    "examQEn": "What is the key exam takeaway from 'Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put '?",
+    "examAEn": "Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put ₹9,300 crore plan on hold? What did CM say? (Source: Livemint)",
+    "date": "2026-12-29",
+    "category": "తెలంగాణ",
+    "source": "Livemint",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSTNEaHltUkNZa1lsYV92eTRWZ2tTcnJZdzkyWDVnX1B6S0V2SUQ3a25yaTFtS09ZQXRHV1FtMkxqeEREMllkME5IVTdyUjNGOVA5NTJJUXZoRDcxaW8xS1dHbE5yaER5ZERIR0E5Zy1aRFB1a0RnRFZWS0l1d2RMdUxHRlBCMlUzanhjZjlERnphYVFGQW1YY2dWWm1ZdGp3ODRNc1QtTmZrWW5adF9GVFNkOU45WG1TT2hZR2NzVVI0U1p0N3Nna0U3TEN3NkpxVWFRX3Z6U2xBSUNUSkRtMUd4bzFRd1A0UFZLNjBVaS04WjBLQjlJ0gH8AUFVX3lxTE52SVk4YTh6d0xnSWdkaUFPbVppdU5qVnhMNV9BZW8yZVRtT0E3eVJ6SUxBc2VhYUEtZlZWM0ZtbnhVSTUwUHZkRVNXWExNaDRfeGpobjB5UG01X180dTlyTFZ1V3VqRkxIWWJoTEp3VkhWNFk5Vm1WcmhDX3JFbjRvM3NycmJ5S2R4dm5nMVhDbnJHcV92ZGluMjZGMFA2MDQ1VnU5RU5mbXRiUk1jSkU1aG9vdkxUTGk4czJCQjRxTnlUXy1TUlZIWEZZUFByd3ZVa2hLUE5HRTEwQ3gwZ3M1RGoyRGFLV04wQ2p3U1RscWNldXIwdVRXQzVlZg?oc=5"
   },
   {
     "title_te": "సుప్రీం కోర్ట్",
@@ -728,8 +854,8 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRFVwcDljRDluOTZsdWN2MHVOZU1zYjlWb0N1WVI4amY4c3hTRnVFaEZPZTlQeUNWT1FIbmdiUUI1TUdtTS0tZE1QRDRhM2JmdTgyUE9tY0hpeUw3bHBVa0FqemRmV0VaOS1OSjRhWjFDVS0yNXZxeDJKZ3MtLW0tdlFZNTN1X0tIN29kalExdkdmU3VKVlhpSjhxTnU2cGF4RlJ1NC1XcDNsNmFXczdfWGdNUWJIWFNibC1oZDd2TVVmbWtzQlpWdGpUYWszWmJQdng2WVBWa0hNdw?oc=5"
   },
   {
-    "title_te": "Palamuru DPR | పాలమూరు డీపీఆర్‌ను వెన‌క్కి పంపాం :కేంద్ర జ‌ల‌శ‌క్తిశాఖ‌",
-    "title_en": "Palamuru DPR | Palamuru DPR sent back: Central Hydropower Department",
+    "title_te": "పాలమూరు డీపీఆర్‌ను వెన‌క్కి పంపాం :కేంద్ర జ‌ల‌శ‌క్తిశాఖ‌",
+    "title_en": "Palamuru DPR sent back: Central Hydropower Department",
     "summary_te": "మూలం: Namasthe Telangana",
     "summary_en": "Source: Namasthe Telangana",
     "examQ": "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) ఏ నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు?",
@@ -740,20 +866,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "తెలంగాణ",
     "source": "Namasthe Telangana",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOenQyWnpSZjBOOTVqcjRaTWRLT2ZUckp0bUdLNHJlZjJOZTE4bzNDcTZtTnk5eWhIa0hoeWpTUG8xc2dueWZkSW5OSnRpM0V5WkFQY1htc0QzV09oOEViTm5ldlY3YTNQdWpSQ0JZZUVDX3RnYnBRaFVkR1lZVjdidUdMTHBNYnI2UTBRbm52VmV4WnhmaHFN?oc=5"
-  },
-  {
-    "title_te": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది",
-    "title_en": "Under which Article of the Constitution do High Courts issue writs",
-    "summary_te": "మూలం: Live Law",
-    "summary_en": "Source: Live Law",
-    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
-    "examA": "ఆర్టికల్ 226 (మూలం: Live Law)",
-    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
-    "examAEn": "Article 226 (Source: Live Law)",
-    "date": "2026-12-29",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "Live Law",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOR3Nfa0ZLaWRNNGphN2tvRjh4QVkzdGxZMmJQYnFQbi1EZVZZN0owM3Izb1ZEMV9oVEJxTjhwcGRVYmdoUnZYSi1aOVVwQjNhLXR1a3NwT3ZSTWlGVzk5c01Zdm81UXhLTUdYd0o4VWZUbkNKSGxIbUdJTTZLTlJNR0w5SGhjQjI1Z09fZWo3OHRQLUxZdWgyLW4yaDM4T1dMSWpEN05sdWtxQ3dQNzB0WnByQ1YtbUFGYjBDNk13bE9JT1RNUVhybllSdXpkY1hMZ2fSAdIBQVVfeXFMTkdzX2tGS2lkTTRqYTdrb0Y4eEFZM3RsWTJiUGJxUG4tRGVWWTdKMDNyM29WRDFfaFRCcU44cHBkVWJnaFJ2WEotWjlVcEIzYS10dWtzcE92Uk1pRlc5OXNNWXZvNVF4S01HWHdKOFVmVG5DSkhsSG1HSU02S05STUdMOUhoY0IyNWdPX2VqNzh0UC1MWXVoMi1uMmgzOE9XTElqRDdObHVrcUN3UDcwdFpwckNWLW1BRmIwQzZNd2xPSU9UTVFYcm5ZUnV6ZGNYTGdn?oc=5"
   },
   {
     "title_te": "వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్‌ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు",
@@ -770,20 +882,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU2N6SHVJWHZMRW90N3ZyR0FGTHNXV3BQQVpJbnkxVkRvekNYaFJFR3dCWUdqVnA0X3lTYmE3NjkxRjFVWGhkRDJrcW1kLUk3ejlramVnbVg2SGZYaEFCbjlmUmRTVThWWkxoeXVWTUhLeEtYaWd3V1ZnSkZDRGFhbFdyUjF1cmZKRVN0S0pLOTIwOTlMODRMd1NDVGRkb0oyTkJCR1RubUtQcms2bHNJSGdsTFFBNEo3Q0lObS1R0gHDAUFVX3lxTE5vQ0xwM2lkSXBianBOTVd5d2dEUzBvSy1FeTdXSEF1QXc2ZVpuWWVJTFFpVWxDSTBEWE1DUlNGRVl3QUdoc3ZqSklDMGRNbWpwcko3WkxqUFBIT19Oampid1VUbFZHalhJbndHTnZKbHFWeTZTMHdSbWhPc3RYREN1V213enFrLWEybFdMbjNsNlkyU2RkNUN5WjRZeVZBZ185TTVPdzViWkFHenBieUZ3bDRkMFFvZjBXMG1mZXN0U01sMA?oc=5"
   },
   {
-    "title_te": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
-    "title_en": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
-    "summary_te": "మూలం: The Indian Express",
-    "summary_en": "Source: The Indian Express",
-    "examQ": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
-    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: The Indian Express)",
-    "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
-    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: The Indian Express)",
-    "date": "2026-12-29",
-    "category": "విద్య & ఉద్యోగాలు",
-    "source": "The Indian Express",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDM5bDVzYjlwcnM0ZmgwbXd6R1FtOVNEM1JTb2VOMVN4a3I5MWhvZmZZZkw0elBDSUlYazBRRzBrMlV5dkZEQnBXT09SbkJiaWVBUzUtczI5YXJuVXZLYkhuQnBnczItU3NRQmZ1S0JmNlk2SlV5VFJua3J3RjR2ZkgtZ0ZMbWxqZE5JMFNwTXRsMzFjM2VtOEp1dEJrWTFvczFOajZlZndDSmVIOEF6VWRUNFdqU0hNTEdXWS1jbWdJbDNoamtWdmVKTEVpbGxHMHY40gHaAUFVX3lxTE4yU2lSTWFTTGdCWWNRWTBHSDJERDluazJIaXlQV1Z5VzhnbzJMNDBxRWt5SEpVVV81Z3k4Tk1BajVTUzNERms1TGxGRlF1ajdzTjFYVUE1endMUElBb2lnT1VQQlZhY05VN21BQVdINUZTYkRYZUFEZXh4Y19vOWNqR0huOEdKekNzODhEaHFPc3Bab3hFeXZFUExxS1JEdFczTGNwX1dUd2RISWRNZmFZcm5mNmYwSDFpQ0NNU3BYVjQ2bkp6am9mS1V5Z2RRbmRGcl82d2s5cVBB?oc=5"
-  },
-  {
     "title_te": "అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది",
     "title_en": "In which year was the Ramsar Convention on Wetlands of International Importance signed",
     "summary_te": "మూలం: Press Information Bureau",
@@ -796,48 +894,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "పర్యావరణం & భౌగోళికం",
     "source": "Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nVlhsT204MkhwNGxvczJLVl93R0EwMDhSOEdvdkxaRkJ2UTdUTGh5a211b0lZcGE2M1lYRlExeTJTeERRYXUzb1ZFUkZYYlFTVHJhOEZLVjBFdWpNWXM4M0dNWk5IZmNvV3hyMndR?oc=5"
-  },
-  {
-    "title_te": "అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది",
-    "title_en": "In which year was the Ramsar Convention on Wetlands of International Importance signed",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
-    "examA": "1971 (ఇరాన్‌లోని రామ్‌సర్ నగరంలో) (మూలం: The Hindu)",
-    "examQEn": "In which year was the Ramsar Convention on Wetlands of International Importance signed?",
-    "examAEn": "1971 (in Ramsar, Iran) (Source: The Hindu)",
-    "date": "2026-12-29",
-    "category": "పర్యావరణం & భౌగోళికం",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeFRRNW1EYVBHaE9NR29WdTNkWE51UDNBRnBvbkFOQkE2emhoanI2SDBUb2pwbW81WXlkZDRKeUNGRGRHclg3bWZrNmJ0QVh5Zkt2Qm1SYmNXV05DMmZ6T1pFd1RZazU2T2xjdFdPNkxFOTF5eUx4blRQMHEtZkU3WURiTTZTY1RKTlI5WjdzckJhQ190MVU0Sm5qUk1DTzdrXzBWdkFkVTBkRWVPQXM1YmdLZlZmTThWRDRjdk04alhaVEUxd0dxRktR0gHQAUFVX3lxTE5ITFpIbE52UzB4cDJrOUVMcnEwV3V0Uk55R0N6WmpoenpvdjdFdHJuOEIwSjNzeGdQS2o2N3hRSDhWUm1wRFE1VHVoOXppOENGMHBYeG9VUEJ0YjY1MlhUYWNWRGJtbHpTVlE2ZTdEdW91MkJMMkFTYWg0azBFaEM2dTBQWmE5T0hieE8yTWsxSTJwbGM1QjV3VzJFcmNjOVNVMkZvNHVaTHlaa2l1eUhoRHo3WEZJbUxSSUlSVGRwcW95dG16VDRYNDMxUVdiRXU?oc=5"
-  },
-  {
-    "title_te": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
-    "title_en": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
-    "summary_te": "మూలం: Business Standard",
-    "summary_en": "Source: Business Standard",
-    "examQ": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
-    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: Business Standard)",
-    "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
-    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: Business Standard)",
-    "date": "2026-12-29",
-    "category": "అవార్డులు",
-    "source": "Business Standard",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQWUzcm9od0VrTkdibWpvZ1VZS1JlZG5fNTF0d0hiTy1HaFZWV29SS0dOeDh3dDdHT1ZfSDl0OHJzTGY1TTBjNGVyZTRybVk2MU9iOVBJRWcxc2FzRnJ2WG5LV1BPNEt1YjJqUDBRWWoxNHp2SVg0V1E3azJUVzdEWFZpNlpTWkJtUF9XYWswZ3diUVN4MnZZRklmLTdkU2Zzdnp2YWcyM2ZCVklZdlNJTTFnNGp0dTE2cHhRUG0wWTVKYm5TTEdDNEZvTFZPc2YwdERTUw?oc=5"
-  },
-  {
-    "title_te": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది",
-    "title_en": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners",
-    "summary_te": "మూలం: Press Information Bureau",
-    "summary_en": "Source: Press Information Bureau",
-    "examQ": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
-    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: Press Information Bureau)",
-    "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
-    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: Press Information Bureau)",
-    "date": "2026-12-29",
-    "category": "అవార్డులు",
-    "source": "Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RZVRBR2kwQm5YQUwxazBFMXdVY0hPMVdTQm5ndVFCWU40dkpTeG1sZXBiNUJkYUxKRTE5aUwxUnFiVm9BT1hwb2FGR2pJQzd5ZG5CZU5SaTlnUWJ2YVlfMUlyOUlCb29Z?oc=5"
   },
   {
     "title_te": "ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది",
@@ -854,51 +910,13 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOV0NrNDNHREgtRFltWng3NTZSUlJxX2Z1TDV2cko1bVB0VFNFTHl2a3F1cGpNVmFKX1NtYVR2bm00MWZvZk1nX0ZHMW9ZVXZOazlxNVpjQVphQzZuN3ROZmVXcFVKV2g5SUdpYmpWU0VNUFBWUnNoUWpWV3Z2MkQyXzBjaUh5S2FGQkJieWQ4RHFWUjUzbmZWalVMbDQ5SzVXOEgyQkZ3NzREYzhqQkhwMm1sSDJaRkF0LXpaVWtHc0kxcjR2LUdkTWRHZlZKN1dFVlVWek1TdG5kTVgzUHJwNFlhXzdOQkpzMk1KcHo1OVFTa1huY21idDhqTFVKbjhILXlqVmR1VHVuZ0ZLRGN0ZtIBlgJBVV95cUxORFd3UHRLdVZDZ3pHZ3lDd0NKNE1sVUhNOFRWemRhQTN5Z3RsMkE4ZXN2SXZVeXdpYVV2Q0FZN3ZURERGOGtKc2ZuZjNWeGJScW1ueGczeXR1Qnd0Q2IxSHYwT0FqbFhOMHVpSHI5cmQ2N01Sa3dHVDRuSmttanFhMXBndllHYjI1c1VxNGdVSzJfZXBFbGZBXzdLcWRQc2p5WUxzQndHYU53LWZnMGlRZ0ZwdmF2Q2FKcS1MN0p3UnI4WlFRRVNLcUtuLUQ1b2Z3dE95UHlmMHBtVEpiaWk1bXBySG5IU0lCRWJMQzZtNFFfUTd5WV8zRlZFbWgwZW1GVFdGUWlQVWltYlE1NkhySk5CbW1FQQ?oc=5"
   },
   {
-    "title_te": "భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది",
-    "title_en": "Which national programme promotes quantum computing and communication R&D in India",
-    "summary_te": "మూలం: Livemint",
-    "summary_en": "Source: Livemint",
-    "examQ": "భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది?",
-    "examA": "నేషనల్ క్వాంటం మిషన్ (NQM) (మూలం: Livemint)",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM) (Source: Livemint)",
-    "date": "2026-12-29",
-    "category": "ఆర్థికం",
-    "source": "Livemint",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYnBFdkd6Yzhta0VURklzbHI3MVpoUHVhZTUtc1hXQXNjZkUxQUwtSjlRMDlCVWI0U2dXTTdmSkgzV1VVdHZvRlh4a09CcDJHY29fbldPazN6aEtubFFMY1JjTjlIdXpOeTk1OFRPTW9NWndiblFKbHl6Uk5hNGRDZFRaWVJabHJwN09SM3oydGc1ZnYyMEtwZ29LWlY2WTFmdVpWSVdQWk1sZ2VoQ0ktaU9GSnJ5b3ho0gG-AUFVX3lxTFBldWVJQ2REanFZbjFEaDlfeHZ5emkzVXpJLUdIZFN5eE5Vc0lkYmRYZzJFbmt4UC1VWVNfMjVHcDBrODh3a3M1dS1LSUVxRi1YVWxFR0pXWDBPTDV1TGptRHJXdWFiVm13emFuaG1fNGVqeHFpbGNMMHBNcndSblR0MmE4enhMNktjcDZEeDhLM3pSZVJ5OFM2cEM4Y3BZdXJNWFJpencyaW1ad3hLdmJIZ09tNmxpbkRNUXpjd3c?oc=5"
-  },
-  {
-    "title_te": "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) ఏ నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు",
-    "title_en": "From which river does the Palamuru-Rangareddy Lift Irrigation Scheme (PRLIS) lift flood water",
-    "summary_te": "మూలం: Andhrajyothy",
-    "summary_en": "Source: Andhrajyothy",
-    "examQ": "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) ఏ నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు?",
-    "examA": "కృష్ణా నది (మూలం: Andhrajyothy)",
-    "examQEn": "From which river does the Palamuru-Rangareddy Lift Irrigation Scheme (PRLIS) lift flood water?",
-    "examAEn": "Krishna River (Source: Andhrajyothy)",
-    "date": "2026-12-29",
-    "category": "తెలంగాణ",
-    "source": "Andhrajyothy",
-    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ1VQaXR3b0lKZVlUU0JKOWNzTXIwUV8tSHVZV1JRdzdSOEtfQVNHZklib09SQUlJUTNXb3pTMU1ya0R0b0pkRy00VXRyVkZhTVRLSFJBSjc1eG5fYmNNNTFpclpFOWJRRDJBSHUyS1A5V1djMUZkc3dKamJEcWV5eXZaNEpuM3lpTnFidndpeWxlWFpkZXpvV2dSNmttZHlVaW1PVHNNQzREWW43dW9lYzJITjgtT2o5MDhsMW1ZTFFZZ0N5aVdBSDkxOXdiSV93dl9wUDBHcjJMOGZxQWJvVjk0bVhFeElQXzFESFQ4RHk3dU9ZS0tJ?oc=5"
-  },
-  {
     "id": 20261229002,
     "category": "జాతీయం",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: డిసెంబర్ 26, 27 తేదీల్లో ఢిల్లీలో జరిగే ప్రధాన కార్యదర్శుల ఆరో సదస్సుకు అధ్యక్షత వహించనున్న ప్రధాని",
+    "title": "డిసెంబర్ 26, 27 తేదీల్లో ఢిల్లీలో జరిగే ప్రధాన కార్యదర్శుల ఆరో సదస్సుకు అధ్యక్షత వహించనున్న ప్రధాని",
     "summary": "మూలం: PM India",
     "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNRHJic1RRcmZhQklaN1d1QzA0NlVHTFFMVURlOHBOVk1NSmt3WEN2a2JNakhXeXNJR21KWUpsZzFoSlRvd1hXTGN5VGJqYmdlOVQ4aG1IRndqU1BXdVdZaFBUaDVTc0ViUDBKY3ZlTVcwcmhueEIwV0sxSXp2R1l1Um5WZFlvRVV1cERfWTl6NzVpRDI0LVl5V3piMl82Wm94YkRXN19tMmdSU1U5c3c5ZGo0RkdqSXNnbTJ0Q3huTEE3LVREV1ZLSHVyWndPMlVkenkwVVRORE9XTEtTcE15VFhXMFdnYkxHSGxSTVZFdGdDNy1JTGFVM3Y2bXpDQllrS2xZa3dVSHdvSGJxVk5RbjQ1Ni11ejg5MXhlQ1ZMZ19YX0R3VkhOV1VyeC1VYXloREU4NEtBT3VnNGt2UkZadlpoUUFaTXhzMG1Dc2MxWkRlS2s0X1lzWnJNa1ZrMWlUTlhXakVkN3ZxSkZDWkdYWTRFWQ?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229003,
-    "category": "జాతీయం",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: ప్రజల భాగస్వామ్యంతోనే వికసిత్‌ భారత్‌..",
-    "summary": "మూలం: Andhraprabha Daily",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmFUd1F3djllOHNMNDk2NEFadWVRLWZLOUttalp4TjhYMU0wT3dnSktNajhIMGtfcThpSXpvdkd1cDAzMTFueTFDR2RzVWM2alc0aGUwSFBEWE1oVlJleE1vdlRKRlBWSVlILXFySXkwbndHajU2dFhKY3ZWUUtRSUxQeEswcVh4Q0VqcjFxWmVFX1FvUm50aVlR?oc=5",
     "isCustom": true
   },
   {
@@ -906,69 +924,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "జాతీయం",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: AI Impact on Employment: రానున్న రోజుల్లో ఏఐతో ఉద్యోగాల కోత‌!! నీతి ఆయోగ్ నివేదిక ఏం చెబుతుంది?",
+    "title": "AI Impact on Employment: రానున్న రోజుల్లో ఏఐతో ఉద్యోగాల కోత‌!! నీతి ఆయోగ్ నివేదిక ఏం చెబుతుంది?",
     "summary": "మూలం: Sakshi Education",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX0dUanZSeE5qbFJ4bVppU19kOVNJa21peDR0SGlWUkhCbF9Oc0tiYkJYbUhTY0hYdGdqOFBSNzBtZ2VWUVFaMjhrQ0hBQk1EN0htanphcS1aZVR0Y2paSDZqWjlZeEtMY0lnbXZmWmIzdEJJM2NhZERfcWwzTjdJQ2N2eGpLdnc3Wm9Za0pBZjd4Z2ZVU2NHdGw2cnFCVU1QR0dzZXlBcnlHRUpreEtWTVlOVVJlRnZxSEdDTzVSbjY3YzhwYmtvNw?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229005,
-    "category": "జాతీయం",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: ఐటీ ఉద్యోగాలపై కేంద్రం కీలక ప్రకటన.. కొత్తగా వచ్చినవి ఎన్ని? ఏఐ వల్ల పోయినవి ఎన్ని?",
-    "summary": "మూలం: BigTvLive",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3VqWVlMUnprY2xuOXZuV0VVdFRfa0dOdU12N1B4Ykd0Ym04WU1pOWRGbkY5QjdrNS1oTmgzY21oRHpuVXI3VjZ6SFU5ejZYZzM5OUFtR0ZwQ2RzWnRCbDJzUTdLREVfa0RkVzFNVHFlUTJ0SzNQampDVWJtcEx4aHEzdFN5aG9KYlZza0VGcFdHM3lsRW85YWFiaXlWdnp6b1FpYjlqLVQzN0I4SWk3TnhJTGZKU3Q4X2E3NVc2UElENFlTX2lBdGRNVDJGTVJJdlFXcXNnMDBmb3AyUWRSS2lXU3R1Nk0?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229006,
-    "category": "జాతీయం",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: డీఎస్సీ పరీక్ష కేంద్రం ఆకస్మిక తనిఖీ",
-    "summary": "మూలం: Eenadu",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcmxaSHBXMWZFc3NnVkpyc0Z1R0x3LTZJNDVtVjJNcXRGNHRoUkJlS3hTM2QzUVpGMXp6SDVmYW9aR2UtUTZ4Mm1iS21iQS1QdzhLSmR6S3ozOFlsS0NCdGd6UXVtZ2xCYnF3V1NMSWdkN1JLRHFsak1sNzRnZV8xOA?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229007,
-    "category": "జాతీయం",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: Shehbaz Sharif: భారత్‌ దూసుకుపోతుంటే చూస్తూ ఉండిపోయాం",
-    "summary": "మూలం: Eenadu",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa1F5NlV3Rm9DcXhSTFBodi1iemdVakU1eFV0a2hzenZZbDZna21yT0pNWlkwOWNkb3VNU3Y0MHYwRGhxQUdWYnozRFBQemk1X05VT0NjbE5DX0lMUEstaDJhWWZMSElLcWVURFpsbm1lVlBwdklhOEhmdWZtN2p1NzBLSWpzcl9PQzI5ZllXUGhpc3BxdFJ6M3UwbDlXVUl2U2dRX21VVTBLbjk0eXRvRk51NWN2Z9IBtgFBVV95cUxOa1F5NlV3Rm9DcXhSTFBodi1iemdVakU1eFV0a2hzenZZbDZna21yT0pNWlkwOWNkb3VNU3Y0MHYwRGhxQUdWYnozRFBQemk1X05VT0NjbE5DX0lMUEstaDJhWWZMSElLcWVURFpsbm1lVlBwdklhOEhmdWZtN2p1NzBLSWpzcl9PQzI5ZllXUGhpc3BxdFJ6M3UwbDlXVUl2U2dRX21VVTBLbjk0eXRvRk51NWN2Zw?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229008,
-    "category": "జాతీయం",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: రాష్ట్రపతితో ప్రధాని భేటీ",
-    "summary": "మూలం: Eenadu",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GRHFSVEhyNFJOdmJBXzRZMVFZbnlWWEhxdWpscGQzS0hkTWdwNG5Lc0t1eWJMdmZlSWhvYURCbmVzVmRjbjhmSGdFeTlkcDM0emxZb05YdFctaGo3OFlOdUNWZVZRNFBHS0kxRGFSUEfSAXBBVV95cUxPRkRxUlRIcjRSTnZiQV80WTFRWW55VlhIcXVqbHBkM0tIZE1ncDRuS3NLdXliTHZmZUlob2FEQm5lc1ZkY244ZkhnRXk5ZHAzNHpsWW9OWHRXLWhqNzhZTnVDVmVWUTRQR0tJMURhUlBH?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229009,
-    "category": "జాతీయం",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: నేడు అభివృద్ధి కార్యక్రమాల్లో పాల్గొననున్న కేంద్ర మంత్రి శివరాజ్‌సింగ్‌",
-    "summary": "మూలం: Eenadu",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xdEVWTk1LSGdRZ3pKaHZMNC03YlZmSE0zS2VNOXd5TmU1YWlwalFGd2hlTGRVMU1YcmNvS2VBdXdMRkdKRHQ3d1o4LXBlWVRZV21oTC1nQW1aVmd3U21yWjhNcTdTQ1E5T3M0MzhxdlBfek1uRFHSAXZBVV95cUxNcXRFVk5NS0hnUWd6Smh2TDQtN2JWZkhNM0tlTTl3eU5lNWFpcGpRRndoZUxkVTFNWHJjb0tlQXV3TEZHSkR0N3daOC1wZVlUWVdtaEwtZ0FtWlZnd1Ntclo4TXE3U0NROU9zNDM4cXZQX3pNbkRR?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229010,
-    "category": "జాతీయం",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: ChatGPT OPENAI: భారత్‌లోనే అత్యధిక చాట్‌జీపీటీ వినియోగదారులు...",
-    "summary": "మూలం: Eenadu",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVNaVzkzMDFaWmtQZmlYMkNlNzRHVjVqejUzdTZ1U0t5YVdOVXVEYkFLT0hWN29IZVV4LU1FbmRyTVJoQmlnZ3NCMEdrUEpUWUR0bWQ3eWlVY2dnbWt2NkNOLXA5TldSejQzX0NlRTVWSjJEbWVrSnZZUGw5Q2k4ejZtU2ZNcVJzckhuRkhOdnd2eENs0gGUAUFVX3lxTE5xU1pXOTMwMVpaa1BmaVgyQ2U3NEdWNWp6NTN1NnVTS3lhV05VdURiQUtPSFY3b0hlVXgtTUVuZHJNUmhCaWdnc0IwR2tQSlRZRHRtZDd5aVVjZ2dta3Y2Q04tcDlOV1J6NDNfQ2VFNVZKMkRtZWtKdllQbDlDaTh6Nm1TZk1xUnNySG5GSE52d3Z4Q2w?oc=5",
     "isCustom": true
   },
   {
@@ -976,19 +934,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "సైన్స్ & టెక్",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "RRB / SSC Bit: DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle",
+    "title": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle",
     "summary": "మూలం: Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Tb3lQbmlVTEluU1VxdFZCS2NZVGJsMzdWMGpKUUpvdW9ITnlJdF9CYWkyZHl5dmxMZ2Y3dF8zS0R6NzBNTTdQZkJXRC1Ua3phOU9HX1ZfVC1GelliNkNYeWJtTm90V3lF?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229012,
-    "category": "సైన్స్ & టెక్",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "RRB / SSC Bit: DRDO successfully completes deep-dive trials of indigenous high",
-    "summary": "మూలం: DD News",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdlNLU1RZdl9KN3d0Nkp3Zm1UcXl0UHc5cExhSFF0QXRCZlVqQWNTR1A5dHFlSlVhYkEzNWwtMl9zcE1uS01oQnd1NzlsVi1QbllNRXUzVnFVc01hbzd6RmNZenFoZXQtR3JXRmx2OWV6MFk2V1hoOVBSUS03Z0o1c3otaVZ5cV9XVWdtaWI4QklSYVZhLTQ4OGVyWXlEbFc0Q3A1NzdoT29SbTI3Q1VFRThtemprenl1QTJ3dm94ZXJFM2N6ZmRPbjFyRXZFdW51QzJFblJuVlNfS0dB?oc=5",
     "isCustom": true
   },
   {
@@ -996,7 +944,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "సైన్స్ & టెక్",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "RRB / SSC Bit: ISRO should make satellites capable of monitoring farm fires around the clock: Rajya Sabha Standing Committee",
+    "title": "ISRO should make satellites capable of monitoring farm fires around the clock: Rajya Sabha Standing Committee",
     "summary": "మూలం: The Hindu",
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdnZxUEUteE5aT3U4VzRzNjlYUmdLOXljMm9ZUkRqOWJlUThhVjZrLXh6bndnZ0QxN2E0U0hKNTJEamR5ek1iVGVwTGJhRWprYm05QWRxNnBpSlBDdG9LOFItS2tjVmVlN0RTWnFLUUtmWmJVekZ5b01uZm5lMnlRNjBIaEswdUxYQTY0T253cFY0SThfVGZ4WUxsTEhydThuWHVscGRFSFkyYWF6UTk4cHFZVUxjZDY3UlV5VC1KSnh3YU04UmFWVWF6TElHWktMQ0dOOXhGLV9TSDlIQmd5THk5ODhiZnZQdUoyQ0xNNU12WG1FMkRJOEJ3SdIBggJBVV95cUxQMTZRYjQ0a0JPRlNxblUyM0lVazV2dGt4elktVkc3LUVoMWZNZldsNFlLTTVFYkhxNVlXT0UwZzhqeGxGbTlUY2pwV0xhekR6MWw4cklHdlJkVFprbWlvS014LXZIemJMN1NEbkNEM2JIUU1fRUpqYzhxbjlScVYxb0sxNUhER2x3UzdZQU00N3owYldkQmVqakkxZHB2ZW80TllzNUNzNnZKeVdUTjlBWi1BRGRYdGYzZG5VMm0wMWNoZjc3QTFqaG1TQ2RRM0ZpWUNLMmxqai1YN2gtY1ZhLXA2MlhlNzB0c1JKbUNOc0UwWWk5R1N4RTBmMU1WOWNlN1E?oc=5",
     "isCustom": true
@@ -1006,7 +954,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "సైన్స్ & టెక్",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "RRB / SSC Bit: Turkiye begins transfer of Russian S-400 missile systems",
+    "title": "Turkiye begins transfer of Russian S-400 missile systems",
     "summary": "మూలం: Al Jazeera",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUDE3dzFfTHJYeGlOUC1jSnM0b3BRY09nVnVtTl9mWkhkLUNWaFc2cl81LVBZdEt1OVpTUnJmRGx3V1gtUXQyWm9LaTZSa053bFRpV3R3R2lFMmQ4OUNabDhKbGdsc0Nrd19zOGtMaTBJRnJGaVV3TnRNWk1tNE1DVHcwTTF6QTBheUtQRzhQei1RWGlhTlg1by1yYkpOTGPSAaQBQVVfeXFMTTRxb0JJa1BFT3BPMkQtS3h3Wk9vNThaLWRxUnVaeW5tNzl0bWFqUXhmVkZubWVhMDNQbW1tYjZwRFgzY1RRcldBeVFBT3g4b2dvZW9Jc0NDeUZnRGNUNEtrTlA2T2xZNmlOY09PRVRKMTNoWkcwYWI3Q3BuYm5KME1ER3l1WHZVOHp0S1dEeGdvLXlNVEZaaVNDRkdoV0RsLXNUWjU?oc=5",
     "isCustom": true
@@ -1016,7 +964,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "సైన్స్ & టెక్",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "RRB / SSC Bit: Orbital Module for G1 has Successfully completed its Environment Tests",
+    "title": "Orbital Module for G1 has Successfully completed its Environment Tests",
     "summary": "మూలం: ISRO",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50YkdVb0JXV3MtUHpYUlM3dHlCMVJUWlVmSTVpNDNxRkpLS0Fxb0FMOElEQnQ0TElfZHVqTnh1RkFrNVdLZXFOelEtV0ZUZllTcHVNbno1UG81MFU?oc=5",
     "isCustom": true
@@ -1026,7 +974,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆర్థికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show",
+    "title": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show",
     "summary": "మూలం: Reuters",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnl2YkR5M0JHVzZZLUl5VjZPb1FPR3BnODJoREI4LXlyMmFpa2VTYnBSblNZZUVDUkhqUDljSkVkWnFJdzZybHc4ZTg0bTFFRUhGNmhTb0NBa09MX1RqR2hxNHBoZG9TelVmUWIyOGNnZ2psbUxUdkFtUTdNSTBVS2ctTzFKdnVGdVh1N0UyMDk2dHpUSFBVMEpFRGwtd2ZITFpLU2ZnN3dDVUYxT1BUazRqZEN2cjFwTFFPUm1wUUN3MlNR?oc=5",
     "isCustom": true
@@ -1036,7 +984,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆర్థికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: RBI injects short-term funds as call rate climbs above repo rate",
+    "title": "RBI injects short-term funds as call rate climbs above repo rate",
     "summary": "మూలం: Decode Civils",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYXRGLUtJNkhGVWptUzRHcWpJeHdJc0lNTXprYjVTNmZkcFNmVFpwSHczYVJhRTZtQnU5SXlWUjRaSkgxa0FyRDd0QmJCVTZTcTRUQ3lVbnVvUndLeG85MF92TlU3c3c3WFBBUnpHanhGWl9JYWFjdjZoUmlIZm90WjBISDhqcXdOUjVjVm95cUZfRVlTdE95aGtOLXhqOWdUUENPVHdtY1dQZkVuZ3VPM3ExYV9LaFcxWERicTVONGY4YWl6SG5YSklQR2RwN0JKOXYtcDB5Y3lLOTlwODFmN0ZwbFN0V2tfQVhHb29B?oc=5",
     "isCustom": true
@@ -1046,19 +994,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆర్థికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: After RBI's 50-basis-point hike, are India's interest rates closer to a peak than another rise?",
+    "title": "After RBI's 50-basis-point hike, are India's interest rates closer to a peak than another rise?",
     "summary": "మూలం: ET Government",
     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbEJuOG53cDYxM1V6X2ZMVGVfZ3puUTc3ZG9CVWNTejdHX1MzLXVENk1wa1hmU3F5ZWxWMTV2WXRTbmRtYWx0MEk4dVdqRlFTOUV0T1Axd0otV0FjaWVfMmNXU1BKVlFhWWc2YWZ3UlRnRmpPa3F0ZzFYVTJPOVA2N0NBVnNmb2h0d01tUTNDRE1xY0FpaE9NdlV4b1dFVkVwem5oTTVJZlU3SjNWa0phbUc4T01lQjVuaVpxVk5oVUctMGViT3dKZHZuQXpROFp0enpORFFJV0F4bTV2SnhaZDV3dVRCbkc0Snd1NFJFSdIB7wFBVV95cUxQbEJuOG53cDYxM1V6X2ZMVGVfZ3puUTc3ZG9CVWNTejdHX1MzLXVENk1wa1hmU3F5ZWxWMTV2WXRTbmRtYWx0MEk4dVdqRlFTOUV0T1Axd0otV0FjaWVfMmNXU1BKVlFhWWc2YWZ3UlRnRmpPa3F0ZzFYVTJPOVA2N0NBVnNmb2h0d01tUTNDRE1xY0FpaE9NdlV4b1dFVkVwem5oTTVJZlU3SjNWa0phbUc4T01lQjVuaVpxVk5oVUctMGViT3dKZHZuQXpROFp0enpORFFJV0F4bTV2SnhaZDV3dVRCbkc0Snd1NFJFSQ?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229019,
-    "category": "ఆర్థికం",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Inflation and key rate | Bank of Russia",
-    "summary": "మూలం: Центральный Банк России",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QWFRxWXlrLXBVQ2Y0VTlQRHh1WU1rQ1FVQzJlZTM0dGc5RmdOd0NZX3dPY0FKTUd5NTlLa3ZLdk1oUjFWNVA2dHc5aHE?oc=5",
     "isCustom": true
   },
   {
@@ -1066,7 +1004,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆర్థికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: RBI Repo Rate Forecast 2027: Economists See Rates at 6% to 6.25% Amid Inflation",
+    "title": "RBI Repo Rate Forecast 2027: Economists See Rates at 6% to 6.25% Amid Inflation",
     "summary": "మూలం: Howl.Link",
     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5hZkVTeF9ZMWdBa29vejdUR2NkbG1DVnA4bVdtZWJqNmNVa1dNV1lySzZDd2lrWmtuLVdv?oc=5",
     "isCustom": true
@@ -1076,7 +1014,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "క్రీడలు",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "RRB / SSC Bit: ICC U19 Women's T20 World Cup 2027 Officially Launched",
+    "title": "ICC U19 Women's T20 World Cup 2027 Officially Launched",
     "summary": "మూలం: ICC",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObERrMXk1S0hVeXRYenpOQUpiRXVtWi1PQ3dpZDI2NUFua2EyMFFXVWltMk84YS16SW1PRVM2SVdyZlRSTzU4RllVU2hHcWUtcDItT2VjaFAyTzVra3A2VUJwWW43SmVNd1FucmFlVXlZLXBGSXJsTlRmRFR3VXBDcTROcFFVYi1PQnAteF9vNTRXd3U1Yi1HVFpYc283RFlvNE8yNWxORjliV2gtdkVFZnAtbEowSlItUnY5VnhqT1RGWG9xOHNmbW55a3hxRnlTTTZWTFlSZUc?oc=5",
     "isCustom": true
@@ -1086,7 +1024,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "క్రీడలు",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "RRB / SSC Bit: Tilak Varma targets ICC Men's Cricket World Cup 2027 berth",
+    "title": "Tilak Varma targets ICC Men's Cricket World Cup 2027 berth",
     "summary": "మూలం: ICC",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0ZzZG40WDUtaDJ0UXFWX1dMWmZxOTBISFdIeGEwdThUeDNTM0RHX1NtVVQ4MThYQnZTTjZndXlpX0x6UTZ6czgtNHBBN0R3ZnRqeG9xeFZ1aU1UMFVxamJnTzZQWG5fU1lrRGpVZjZqaUhOLU5hTmN4Ym5KZHZmeVZxb1VLbXZKVy02NzJoWHBhTlV3Q01zV1BFcnpjUndLX3NVNEFtUUdSUUJGY2pjSkdnZmdTRnBOV3pXVzEwdDBVdGJSZ1k3VVhB?oc=5",
     "isCustom": true
@@ -1096,7 +1034,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "క్రీడలు",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "RRB / SSC Bit: Indian cricket in 2026: World Cup glory, Olympic ambitions take shape and Vaibhav Sooryavanshi’s rise - year in review",
+    "title": "Indian cricket in 2026: World Cup glory, Olympic ambitions take shape and Vaibhav Sooryavanshi’s rise - year in review",
     "summary": "మూలం: Olympics",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44OEtaWEhsbElJV2d5ei00cEFDS09hNVJLZ2lWZ0RxeTlSRlpSd1d4cUU0Q29lcHdNRUNPVFB5ektUc1A1WXJnWnZqRXNvNGVwcnllY1hWUTV2N1dxVGpQWWtoY09BTGNwanU0bThmQ2g?oc=5",
     "isCustom": true
@@ -1106,7 +1044,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "క్రీడలు",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "RRB / SSC Bit: Hockey World Cup 2026: India and Pakistan clubbed in the same pool for men’s event",
+    "title": "Hockey World Cup 2026: India and Pakistan clubbed in the same pool for men’s event",
     "summary": "మూలం: DD News",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNmtNRndVX0VBclZkcHJGRU9jaTZLUFBkeHFvQ3VqYjN5eUJrMUY5M0RGeXVfOF9keDVoVzZNSTdQbUdzcmNxNFFsb0dLZXBGTFF5a3FHR1RRb19JeE5YRGJPeGd2LW1sZFg5MDVtRDQxVzZMam14ekhLTEduZkxNZXlNRzFhS29rRjVBYXhCMnQ0RTFEVGtoNTBMUG00X1JyRUZyWUR2Tjc1Zw?oc=5",
     "isCustom": true
@@ -1116,59 +1054,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "క్రీడలు",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "RRB / SSC Bit: IND vs NZ, Final, ICC Men's T20 World Cup 2026 - Match Info",
+    "title": "IND vs NZ, Final, ICC Men's T20 World Cup 2026 - Match Info",
     "summary": "మూలం: Cricbuzz",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMlFzMlBaQkZkckZFQ2oyYmV6dEZIVExDUEg2OHl5NDNOMWs4dWRNY0U3NFRYSFRQYjI2bjl2NlFFVEIyRk1hQUlHd1Y0cXpLdUs2LWZXU2VJU3g2RHJoZ1J4eWpBdGF6SjdIRFRGLWo3d3pLNDQ0dHBzNTA0QWd6YzhnUHJiMGlYblBqVmVNemFTOGVfVGhHZ0J5Yw?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229027,
-    "category": "అవార్డులు",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: India wins Best National Pavilion – Visitors’ Lion award at Venice Art Biennale",
-    "summary": "మూలం: News On AIR",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZMNktRcDVTYWhQaU85U2VXVlFjYjQ5MndnTjdFcU4zQ2ZfYmx2Ukk2aEVvRXBOcFpZTHJvVk0zS0NGbXpDZmpiVU9IckdOMUlkcVlXd2lnU05EZ25qNU9CVXQ2VXJnOFhfN0dUZGJxSDdISWJISzlWZkk2czZ3bmVEVFlEWjBjZU9jWmVzd1k1MnNEVGltcmx6UzI3X1BXN2xPYQ?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229028,
-    "category": "అవార్డులు",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: President Murmu to confer Sangeet Natak Akademi Fellowships and Awards on August 13",
-    "summary": "మూలం: DD News",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZzFwMHI3TENvWEM4YlBncm5CYmFSdXFrNDh6SThNYlZHMGMyVTlGaDJjdkt1bGk0RlVKUjVOUUtNUUVXQmxzb0RySnBBR3B6RzF3Z21hSWdNNnlPRmlpdmZ3c25ZdWJIQnF6ZUJYN09CZEdKczRjTHRKd2lnZ2xrRWxCd1Vfc3gwMXVTaFZqaWYzQXV3N0pZTzlaZWMtaFFfSEtfVy1TVFZwT1doN2c?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229029,
-    "category": "అవార్డులు",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Exceller Books Announces International Excellence Award to Honour Literary Talent and Contributions Across Diverse Disciplines",
-    "summary": "మూలం: The Tribune",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYnVNaUJKRkxNNWZJVTlhejd2cjhmTm1OTExsM3ktR0RBNkhUdXBFWnRSYjVpcTd4QmhSRW13NHlOQ0ZjRWhnRmd3SzJwR2o5WXZDdDdRbGJ6Nk11NExtUlgzaHFJUXV4VkE1N1RGRXBMVW15UjcxdVdpNXdqa0xiUnhFUUtKYkhYbEZnWWlpemVDajRWSkRPT0VNblR1M1FDMU5pc2Nxc242bm9JenBxUzl4RU5KSWFUUHVrd2dTNlQ2aVdTN2NIWEtGYm04MHlodlhLYndWTW4wN3pXU0s5STlKal9pbDNTMWk3R3FNdE5ObFc4bFEySGJkc2lsM3fSAYMCQVVfeXFMUDVRUmlKUnBHSDVLeTY5MFRKZUpncENpZEVlSmRZTk5FVG85cDNoMnd6ZHVmM0dWQzBaZEktbEppbmgtVDZhYVc3emZIdlhHS1Rad2hERVRORWQ1V0tiVGVKTnZUNnpLM3J1Q0Frck01cUdIclU1T1RPWUZpY3FDdjNLV0VpRGoyUi1WeEVudUhtX2JmS2dzZGR0TGhJTDVyTDRtTlNpSDBGckpEajE4eWF1UGRuUnBnLWtCYUh6OF9qTkJOVW5sWTVPcE9xQWIxSHQ3M3lPdEctaUNqRXNGZmJia00tM3gzOTJ0cDJCcHlWN042Q3Q1Ql8wVXRqZVEwdTZBRQ?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229030,
-    "category": "అవార్డులు",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Former Indian cricketer Suresh Raina honoured with Atal Ratna Samman Award in New Delhi",
-    "summary": "మూలం: ANI News",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOR2VuRUVQSHlLbUNKbjJmdnpzRkp6Q3NsQ01wM01zMkZZbFN1TUJ5QTlqTTllSldqQXZjUGRCTjN1TVlqTDh4THVPM1VVQ245LWhkcy1kdERLejljN1ZpVjFKUDZrNkJkaGJXOXpMc1hYTnFlZ2dQQzNEc2c2UVJONmVUaE9LQXBZMEZRdDM5UDRmVTJ1VWFkU0poamU3Tng1TGNYR29NaWIzaDQzeHFhSEtLWUhrZ1hLbWhPai1aQ2xPVFRSenVRbFVLdExnOU9NQ1hjUHN3WXpUYUlzaWc?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229031,
-    "category": "పర్యావరణం & భౌగోళికం",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: India submits seventh national report on biodiversity to CBD",
-    "summary": "మూలం: DD News",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdU9rU0pha0FxVGR1OTBzemlIQXpvUHFCT195eDc1UUZzWFY5NlNWb0dpcC1xQ2YwT0loUGVxd1NSR2RPYmcwZUFuRzZOTWNGZUZsNGVPZ2dOaTJ1MkNtcEpJS0lpa2F1SU5yanpBeXhJYTVQT0duQTBYWndJMy1ZeGdYc21FcTVGM0pzX01UWQ?oc=5",
     "isCustom": true
   },
   {
@@ -1176,7 +1064,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "పర్యావరణం & భౌగోళికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Tamil Nadu: Mekedatu’s surrounding landscape has recorded tiger presence: NTCA",
+    "title": "Tamil Nadu: Mekedatu’s surrounding landscape has recorded tiger presence: NTCA",
     "summary": "మూలం: The Hindu",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONzVkM2dCeUlhWlVGSjUtWUZtYVNrbFRrcGVaZG93bWhfNThROTRVVkhlOU9hTTdhaXhobUIxUW1aclJzM1p2LVcyLTk4M2ZkdEhrRkdMX3htdWZTWWFPMlFJUlNEY3Q1TWxicU83dFIxMk1mZ2lNUV9Ic3FNcGhEQmJpaW83bG1reXVxdmlLUVYyZFJobWlfRXFlYmRMYlJsLVQ5SVZtTG1aMkt2QVAxZXAzUjg2d21fTzVWdUNYVmQwTnBNZVdMaDlvM1FwenPSAdYBQVVfeXFMT3JtTTRzUlhQU2FqWEV4UUF4emlaMWZJVzh1Si1zbE50Y18xaGk0c01uRkZnTWV4V2tUYXVOTXhNYWlaS0N6akxxTlpnel9nbFhKUzhPLVRyV0pTR01aakJIQjFrQnQ4R0VWMjMwMXRhU2hkUy1vSzlhVDhVYTFVd19PTE1SbzdiM1dXaF9EalVCREVyVWlrVlVZNGhOc2VDOFBCSThoNkltb1RxWDdLMF8ydjNjVnhoajZVTFQ1Zi1qWDNrb3pvSkgza0l3QlVkbC1rUm9iZw?oc=5",
     "isCustom": true
@@ -1186,7 +1074,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "పర్యావరణం & భౌగోళికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Gulf of Mannar Marine National Park: MEE 2026 – UPSC",
+    "title": "Gulf of Mannar Marine National Park: MEE 2026 – UPSC",
     "summary": "మూలం: INSIGHTS IAS",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU2pJR2NtaUVlR0FsMnI2X1dXUDZ3YjVkVFVkZVRTZy1ZTUg3OURSYXdEVmo5c29pbk1rYXVBMEpTVFVwZ01aVXhvU3J3VE1LSnczOC1hSElmRS1hVkJqQy0xZ2FxQS1HVUFRV1h1Q0pLc3pYcTR1cnFuUVkyT1R0TEVwOEFsUQ?oc=5",
     "isCustom": true
@@ -1196,29 +1084,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "పర్యావరణం & భౌగోళికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Bhupender Yadav chairs 93rd meeting of Standing Committee of National Board for Wildlife",
+    "title": "Bhupender Yadav chairs 93rd meeting of Standing Committee of National Board for Wildlife",
     "summary": "మూలం: Manorama Yearbook",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ1c5WWx5VEYxRUNwVkZ3eWF6dDFtWm9Jb20yX0U5eUctM0NQRkdHejVXZ25yM0tENTFCRmpJaE5FY0pPekQ3YlZiWGliX3dzMTZ4MFJWY19nN2w0c21jcGxQalpYQjdKTGdzUDJwR3k0VC12UU9WTDZXUjI4enFwUktyeDd4NGFBRy15UVpvVlY4WGZZWWhpby1CRklFcmN4R1h0S1pnN1VyWjA?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229035,
-    "category": "పర్యావరణం & భౌగోళికం",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: No approval yet for tiger sterilisation proposal in Tadoba reserve: Centre tells Parliament",
-    "summary": "మూలం: The Tribune",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORXlRa3drbEUyd3RNWnM3RlVVVEVDU25LcFRxeHRWZU5EUzhjZXpaZ21XTi04RUJuZTI5dTlHcTBzSFFsOWdFMzhIUnRyd2dwd3FIZzlVbEdmMDB1OXQtSktBMmtaQnpOb0l5NWRFZms2RHJqMHNKVkZnZlVMdjVrQ1U2YkRhQ1VpSHh3YXEwM3NKNExoWXBXTDFUUEtGdHdIazdUUlQ4Qk9LUGphVVJUYURhR1BZNDQtTDFnZF9tNWJOZ0JHYVp3SHB4Z9IBzwFBVV95cUxNX2poQnAweWFhTXd2Tk5XQ21zTENsOWx5eEJfSHYwMVMzelc4dHd4WE1tanU4QXhsWWtXMExDZDZZYmxhSjhHN2NMWm1WWktNSkg4Q1JFRW9mVFV4UVh6ZVMtcjJVYmgxcnVibGs1dlIxamtfWW13a3R1cElMYnpMQmthb0U4TTlOLUY4NldITWY2Zmlua0dDM2NKNjJmTVMyWlZ6QW1RaTFPWU55UzBCUTJtSkg1dTU0VEtXOGZiUnZVUDByb0NGNHFFWThXOVU?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229036,
-    "category": "రాజ్యాంగం & పాలన",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: Year Ender 2026: 2026లో సుప్రీంకోర్టు కీలక తీర్పులు.. ముఖ్యమైన నిర్ణయాలివే..",
-    "summary": "మూలం: Andhrajyothy",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWXRLSE9kdVFtM1BENmpKbVY5NF9nUXR4a1M0ZmtyWXlaeVE1azV4WWs5VEFnQzJHTkgwdi1jMGkxbmxUM2htZVptcHRXUVhacVBxc0ttRGlZb21rcDdybm5CYy1FTFVPX2dNQ0sxelNVQkZOcmZqV25JU2VSVjN2NWdERDlvQl9XaTE5S0JTdlA5RmIwRmdzMF83Z2Z2elN3UXduNldHNjVMY2pSVWEwU3hQOGdnMVZMV3FGZEpTZ2k3bVgtT2kwdWpWcDlWV0Z1dzB3bHJR?oc=5",
     "isCustom": true
   },
   {
@@ -1226,7 +1094,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "రాజ్యాంగం & పాలన",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: సూక్ష్మ, చిన్న, మధ్య తరహా పరిశ్రమల అభివృద్ధి (సవరణ) బిల్లు–2026",
+    "title": "సూక్ష్మ, చిన్న, మధ్య తరహా పరిశ్రమల అభివృద్ధి (సవరణ) బిల్లు–2026",
     "summary": "మూలం: Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLVmpUcmpBMS1rVi1XT1ZyU2NmdkVMRHhlZzdZYU1lS1lab2hQWGgwSEU3U052djgzMUlYd0dVUUt0anR1TDdFcFJpMVktNzhaSUdQb0t1T291MGVJVm9JYmI1QWR0Sm9CVGxaTmtoYUp5bFJSVXFSM0ZR?oc=5",
     "isCustom": true
@@ -1236,7 +1104,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "రాజ్యాంగం & పాలన",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: చిప్స్ ఆంక్షలతో మూడో ప్రపంచ యుద్ధం.. సెమీకండక్టర్ బిల్లుపై ట్రంప్ కామెంట్స్",
+    "title": "చిప్స్ ఆంక్షలతో మూడో ప్రపంచ యుద్ధం.. సెమీకండక్టర్ బిల్లుపై ట్రంప్ కామెంట్స్",
     "summary": "మూలం: V6 Velugu",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUtKX2szODlmejJTcVlTZmVMQ08xOUVwVnF5M2U3MERxSDYtc1ZtVUNldFJwVDgweDhPbWpjLVZHUzRRU0FnZDIzd2tsZTRHRnR3WVJYVGVUUm9XS21xa0VNYzBZaGJUT2NIcWtLY2NHRUtfd3MwWDZJS0lrS1lIdmtKQm04WDFKWG0zUmJmalBBcXdZbGZ4REVzZVlRcnZq?oc=5",
     "isCustom": true
@@ -1246,7 +1114,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "విద్య & ఉద్యోగాలు",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: TG TET 2027 Hall Tickets : టీజీ టెట్ 2027 హాల్ టికెట్లు విడుదల.. ఇలా డౌన్‌లోడ్ చేయండి | Hindustan Times Telugu",
+    "title": "TG TET 2027 Hall Tickets : టీజీ టెట్ 2027 హాల్ టికెట్లు విడుదల.. ఇలా డౌన్‌లోడ్ చేయండి | Hindustan Times Telugu",
     "summary": "మూలం: Hindustan Times",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNEpLbDhlMTBrNmFieUpQSy1YbTZPVXFGNDUyNWEwVjhObnM3a2c5ZXVmeEVfbG02NDJYQWpjbkQ2MWpkNi1FbjlwWU92cERYeEk1czlWQy02MV9lQ1ZETlViaDY0LS1YQURMRUdTaHJUNEhtVENoVUpKRC05eHF1dkNrcVU3b21hQmtMeHVvVHQyYm9ZbjdnckVEWjhXUV9mQTFVY2VBRkEybTVVNGRKb212XzV1QmpOTklkSTF6dG5YVjZlU3p1SzI4SkdCaVdjTWJTY0xUYnN6OWdpbVNZdzVUOWVLQdIB6wFBVV95cUxPSlVLSWx4ajNWaFZEdHN2THYxRTBNTDBJblFfZWQtRzVtbEhiVTJFamU4aU9SZ181RVBURGRORE9fNEk5a2lzLTVYblZaYkowU3A5SUdLaVhHQThJRlJiYWt2c24zcnNZN2pmN2NZY1pPcWdGMEtuQTE2bk93QU54ZVE1bTJPcHhTTFdMRU5DNFJrNThWUjFvUm0zRUdZRmRVQUpocnA1V3dIem5WZ0NGWFNaenBVVXd5UlQyMC1NdmYxeVpveDNZWW9nYTlKWHlyREhyUGhVTlFLdkt3OF9IYmxra0htR1lGeUNZ?oc=5",
     "isCustom": true
@@ -1256,29 +1124,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "విద్య & ఉద్యోగాలు",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: Telangana TET Hall Tickets: తెలంగాణ టెట్ హాల్‌ టికెట్లు విడుదల.. డైరెక్ట్ లింక్ తో ఇక్కడ డౌన్లోడ్ చేసుకోండి!",
+    "title": "Telangana TET Hall Tickets: తెలంగాణ టెట్ హాల్‌ టికెట్లు విడుదల.. డైరెక్ట్ లింక్ తో ఇక్కడ డౌన్లోడ్ చేసుకోండి!",
     "summary": "మూలం: 10TV Telugu",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNanRIWHF2VWY1TlU2NE9YMEJaSGRPTTV1WHNoWTVKVXZzdnlNOFVOSEdjczZLa1hMNTJ6RDF4WEd0QVpKYjRwZ205SDRaaEk0QU9QOVdXVUM3a2JEYXJ3dVFsSWNxajlPU3lTOFFQb1dweGk2ZU5PaC1LcmhOanlaV3oxZzQ3c096dlRlRE5DNG9WMkhmQlRPeG1ocUNhckVjVEhPNmlNRU5xc05rMnZPdXEyZE1zUWfSAbcBQVVfeXFMTWp0SFhxdlVmNU5VNjRPWDBCWkhkT001dVhzaFk1SlV2c3Z5TThVTkhHY3M2S2tYTDUyekQxeFhHdEFaSmI0cGdtOUg0WmhJNEFPUDlXV1VDN2tiRGFyd3VRbEljcWo5T1N5UzhRUG9XcHhpNmVOT2gtS3JoTmp5Wld6MWc0N3NPenZUZUROQzRvVjJIZkJUT3htaHFDYXJFY1RITzZpTUVOcXNOazJ2T3VxMmRNc1Fn?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229044,
-    "category": "విద్య & ఉద్యోగాలు",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: నేటి నుంచి డీఎస్సీ పరీక్షలు",
-    "summary": "మూలం: Andhrajyothy",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVGlBcER1am5kaXZJQ1NZZ1dfNmh2Y0lGYmM4UWhyM2hsNzNVZnNZXzdFS2VFa1RzR2diV2JXX1FwYy15Q1BuWkpSSkF0MWFKb2RGdHp3YlFjMmZXWE5UVTZJclhQSURfbVA4VkFseER4ZHRTQ0FwUGpjMkp5VEx3dUxNZmNQV0lLQjRHT2puNjNyTnE2ZWNfRE4wYm9lQTEtYk9adC1mUlNEdjF2aUhxMEhhUXFzRVJ5NVE?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229046,
-    "category": "తెలంగాణ",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "TGPSC / SI Bit: Jumanji: Open World | ‘జుమాంజీ: ఓపెన్ వరల్డ్’కు బాక్సాఫీస్ వద్ద అరుదైన రికార్డు.. డిసెంబర్ 31న భారత్‌లో విడుదల!",
-    "summary": "మూలం: Namasthe Telangana",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaXZjb01Za0dXcGhEMEthNGNSR3J5R1Z4SlZVbTRxYm5ISE9waURsOHh5S0FIZ2tyVTdHNWFabHZpSEhSdV9sQUlPaUpjd3h1REgyeFgzUjRrWElpM3UzWTVwbmwtUzBwRk9YUlZLN3NWRk9GN0NaOWNvZjM2eWs5U0tHSEdkQ0FOSjdxM05pR2ViRzFJemN0S3R1RzR2ejhBVjRjNmRua2pFbzd4N01wZWVVTElXS1NrNXNTZERB?oc=5",
     "isCustom": true
   },
   {
@@ -1286,89 +1134,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "తెలంగాణ",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "TGPSC / SI Bit: నల్లగొండ జిల్లాకు “జల్ శక్తి అవార్డు”",
+    "title": "నల్లగొండ జిల్లాకు “జల్ శక్తి అవార్డు”",
     "summary": "మూలం: Namasthe Telangana",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXJVM3B6M24zTnExeEVCMURYcmVlZnJpMlZES1FFVTZyY29ROG02b0RabTQ0Q29lSFBSb19jM3FKYWFCMU5pR2hjNE1TSk9nTFNRNVpEWmN4clVHN0MyaWFDMEZKbEJjWmdpSEx6ajRVWmxxeHpZUW9oUmdZMEFyOGFPV28?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229048,
-    "category": "తెలంగాణ",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "TGPSC / SI Bit: Indian Railways | రైలు నుంచి ఫోన్‌ పడిపోయిందా? కంగారుపడకండి.. ఇలా చేస్తే తిరిగి పొందొచ్చు!",
-    "summary": "మూలం: Namasthe Telangana",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWFHTU1MQ2FQWGF0SmhXMnhpMDNVN1RpcEtrUnd2ZnZOOVEzX0NLNjNGVFNqbjA5ajFMVkFnc0xIcnh2X2oxUDE2eHBYaVltZjdHUmktbnBhRFpBN0xQeU82Y1FoazN3LWg3bzFLUDVXd1JDUk1LcFdsM3ZBUVBvakZDUmJOUUlFUGFoSmRGR0l5N0U4S2dOQ0xsY1N4aG8?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229049,
-    "category": "తెలంగాణ",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "TGPSC / SI Bit: KVS | కేంద్రీయ విద్యాలయ అడ్మిషన్లు జనవరి 4 నుంచి ప్రారంభం.. 23 వరకు దరఖాస్తు చేసుకోవచ్చు",
-    "summary": "మూలం: Namasthe Telangana",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbDk1d29oLUpzWlJ1OXp6QkJfQXFUdnRRNWdITWtSSTBTYVI1WVJpakY4dVI2ekhyX29OemZISEVNc0tGYW1NTXRxUnp3Z3gxVUU3UWRpZTlhTXpISS16VWFvWHQ0SXY2Tnd6QmdHeE04VFh3ZXdNaEZFMlg4bGtHc1lKWWpOVmZXYzE4ZGJBeHlpSm5NZ0hJSXRUUWxWTlpETGZJR3FmcXg1d1phcFZFMy1QU1dBVnFDZjFLWUplbEdpV0Nwc2IxdTR0WmU?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229050,
-    "category": "తెలంగాణ",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "TGPSC / SI Bit: Medicover | ‘మెడికవర్‌’ ఎత్తేసిండ్రు.. మెడికవర్‌ ఫెర్టిలిటీ కేంద్రాల నుంచి పేరు, బోర్డుల తొలగింపు",
-    "summary": "మూలం: Namasthe Telangana",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEJLQURjOC0xcWd6ZUxZbXpaWGZkMVJkLVljdjZJU2tBLTZ6SFp0eWd3U1JxMGpOS2l3SXYwRXJDMHcyYk4yejcwQXg2WFQ3RlhpMFZ4ZWxXTDZfcnR0SENTVFJrZHl2MTdSYWFoNVZwWXg0bHA5Q2Vpd19GSnlnS1lzTnZTUmxOVGlJcU9LcElzQU9zQ2NrTTdCanRQTk9mdzBZZDU4M0oyY21rU3VqTS1MZDBKaTgzM3EtNlR1UXBfY2t2RWY5d29zSG8yMmc?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229051,
-    "category": "తెలంగాణ",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "TGPSC / SI Bit: టీ20ల్లో భారత్ రికార్డు.. 2026లో చరిత్ర సృష్టించిన టీమిండియా!",
-    "summary": "మూలం: V6 Velugu",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGdnQVZRd0pUUkU1dUJHNGtUNFc0TmdaTHlTZ3YweFRZN2IySWp6Z0FJQnBGM1psaF9PRGtrWF9xSGo4Zzk4YWVvUVluRjB3TlBReElTaDF5aTc3U2hONTFjR2VVN1VZVkJiX25yODEyNnJnNmVRT2gzSmM1bHk3SF9iaWU5aXhr?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229052,
-    "category": "తెలంగాణ",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "TGPSC / SI Bit: శ్రీలంకతో ఉత్కంఠ పోరులో భారత్ విజయం : 3–0తో సిరీస్ క్వీన్ స్వీప్",
-    "summary": "మూలం: V6 Velugu",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON2doTmhqOTNiRlc5dXJ5QkpPR2VuWG5CYnhzUGxNX3NVRlVZYVhvcy1IeTU0Q2l6aFpRYUptS3plMmU3Y2lnTnlmRXdyQ2NNNW1aNnJnbzhrdDEwMU5yX3VYQVBXYVhGVnFSdzluY2trR0dURmItNzZ1Rk1DT2RteElJaHRHZ2xQQVpwN3Z3?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229053,
-    "category": "తెలంగాణ",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "TGPSC / SI Bit: కాసేపట్లో భారత్⁬తో మ్యాచ్⁬కి ముందు శ్రీలంకకు బిగ్ షాక్.. ఇద్దరు స్టార్ ప్లేయర్స్ దూరం!",
-    "summary": "మూలం: V6 Velugu",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdlVSUHpYRG56ZWtOdHVrYWNZQl9KckEtc05QS2NHRDFHRTNDejhlTTJ3NEpuWjA4ZXZOUVVoNkFKM2xRTGliT0ZTZmRyU2dvU1JTNzRQc3hoc3ViMVkzVmhvazJXX3Fia1htckZRN3hPcHhHdzhiVFJXb3lyTDl3MTVLaXVINnhOUTU5VjdpaGtqSnVSdGJlTXZMQThNUE8yTWpOS2tLYjdwdw?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229054,
-    "category": "తెలంగాణ",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "TGPSC / SI Bit: కాసేపట్లో భారత్, శ్రీలంక మధ్య మూడో టీ20.. పిచ్, ప్లేయింగ్ XI ఇదే!",
-    "summary": "మూలం: V6 Velugu",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYjVSZ0ZRSWx2TFo5UlpWMEhzeW9jaVhJQjhRRjBKc3lRcVFhaXkzSWhFWWpseThMWWhyMExXdkwwaUdTRU94V0RsVHd1aHZub2FkbGRpd1FsUjNIWmRnUUh5dG5Hc0hHSlk4UUl2RExIU2tOa0ROX2l1TmEtR25MTF94RS1BSDNE?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229055,
-    "category": "తెలంగాణ",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "TGPSC / SI Bit: హైదరాబాద్‌లో సిలిండర్ల చోరీలు.. ఇండేన్, హెచ్‌పీ, భారత్ గ్యాస్ సిలిండర్లే టార్గెట్",
-    "summary": "మూలం: V6 Velugu",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWmtab3hhWExtQnhONW52dGhBRDBIYzJMNGVOVUU5NGVTOEJrMGVpekwwandnVnZTRFhMdnUzY2hRY3hNX1F2N2VrUk1OcTBGa3lBTkxvVnNRRlZoLVNoMlFOVm8tYjJPTkxkcjhmbUJoN05zVmE1QlVzQWp2WFNCTXZpSU1GaVpJQkE?oc=5",
     "isCustom": true
   },
   {
@@ -1376,7 +1144,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆంధ్రప్రదేశ్",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "APPSC / DSC Bit: భూమి ఇవ్వకపోవడంతోనే హైదరాబాద్‌-వరంగల్‌ పారిశ్రామిక కారిడార్‌ ప్రాజెక్టు రద్దు",
+    "title": "భూమి ఇవ్వకపోవడంతోనే హైదరాబాద్‌-వరంగల్‌ పారిశ్రామిక కారిడార్‌ ప్రాజెక్టు రద్దు",
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mLWlNdEhFTGM1ZTEzQS0xdkt4NUdBQkNFT2JGS2phM1VOU2twQ25zWmpVTXBvdjhjdlU1bFd4amk5Wjlmc2ZzanBQa0tfSFY4MmNuUXpoczY3R2Ntanc0ekV3SjF0bzVWX3NBRGt3a0t4UjdBNVHSAXZBVV95cUxOZi1pTXRIRUxjNWUxM0EtMXZLeDVHQUJDRU9iRktqYTNVTlNrcENuc1pqVU1wb3Y4Y3ZVNWxXeGppOVo5ZnNmc2pwUGtLX0hWODJjblF6aHM2N0djbWp3NHpFd0oxdG81Vl9zQURrd2tLeFI3QTVR?oc=5",
     "isCustom": true
@@ -1386,7 +1154,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆంధ్రప్రదేశ్",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "APPSC / DSC Bit: TG High Court: ‘రికార్డుల్లో పేర్లతో భూ హక్కులు సంక్రమించవు’",
+    "title": "TG High Court: ‘రికార్డుల్లో పేర్లతో భూ హక్కులు సంక్రమించవు’",
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUktPdUNSWVFscUd3UldLWkM1UXZTS2FhOGQ0YS1jaS1kZk50VVFIX1c4V2pHWVJ1THI0MDBCSnBxMTNHRkF4LVZOaUJDM1Q5aUZOTlpNSm9veW13SVVRbUdiSzdIWFJ2OHVGQmFiU0dQNHhYZWcyRmVTWmhNZzBfZy00MjZwWmVhbFVFZUVfV2loakZRQnpSOXhDRm93WDVQWVVESzBuWWxDT1FUQXNncTcxSVljQdIBtgFBVV95cUxOUktPdUNSWVFscUd3UldLWkM1UXZTS2FhOGQ0YS1jaS1kZk50VVFIX1c4V2pHWVJ1THI0MDBCSnBxMTNHRkF4LVZOaUJDM1Q5aUZOTlpNSm9veW13SVVRbUdiSzdIWFJ2OHVGQmFiU0dQNHhYZWcyRmVTWmhNZzBfZy00MjZwWmVhbFVFZUVfV2loakZRQnpSOXhDRm93WDVQWVVESzBuWWxDT1FUQXNncTcxSVljQQ?oc=5",
     "isCustom": true
@@ -1396,29 +1164,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆంధ్రప్రదేశ్",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "APPSC / DSC Bit: సూర్య @ రైల్వే పవర్‌ స్టార్‌",
+    "title": "సూర్య @ రైల్వే పవర్‌ స్టార్‌",
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWJEUndzajJldkNqckp2aWpVMHV3aGR1VjdRLWpsREphbUZDeU5YYkM2WElTWVpqamQ1aDEzSWZYNDBXX0RVWkRvRXZPUkVmdzRfMWxOMl94UkwyR2xaUTFoOGw0eEJVLWtBQ2xTT3hod29sd1Vvc09QWVoxSHo5Nzh4aFZUZw?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229059,
-    "category": "ఆంధ్రప్రదేశ్",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "APPSC / DSC Bit: Zepto Report: జెప్టోలో పాల కోసం 44 కోట్ల ఆర్డర్లు.. పెట్రోల్‌ కోసమూ వెతికారు",
-    "summary": "మూలం: Eenadu",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTBGTXV3ZWVOVElFVTlkbVB0WVlMaWI4N1RoVUYxRXFudk5lQUhoMC1rLUV4WnQtWi00T3pVa2hfMXkyb3BWZWg0T1NmTGNuMjZETHVnWnVYa090a1NmNmRUcmZNd2RDM1JUZjhvZExpeUN2blhfLU1ORUV4eUk2VDA3cGxzVS1WeXh6eHp6MGN1eE5CQzEtVVk0SGVrVmhiRmdFR3lQajloeTDSAasBQVVfeXFMT2EwRk11d2VlTlRJRVU5ZG1QdFlZTGliODdUaFVGMUVxbnZOZUFIaDAtay1FeFp0LVotNE96VWtoXzF5Mm9wVmVoNE9TZkxjbjI2REx1Z1p1WGtPdGtTZjZkVHJmTXdkQzNSVGY4b2RMaXlDdm5YXy1NTkVFeHlJNlQwN3Bsc1UtVnl4enh6ejBjdXhOQkMxLVVZNEhla1ZoYkZnRUd5UGo5aHkw?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229060,
-    "category": "ఆంధ్రప్రదేశ్",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "APPSC / DSC Bit: IND vs SL: అభిషేక్, ఇషాన్ మెరుపులు.. శ్రీలంకపై తొలి టీ20లో భారత్ ఘన విజయం",
-    "summary": "మూలం: Eenadu",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzIxcmNSaEFLTi1pY0VrNTdST3FBZEYxMGtTaGRWby1sSGk0am5xZUluY0JZT0xnRlVKSDZqVlc4ZFM3bXFRbTQ4cU9lLXhfOVFvMzBlTGJ1dmhud0NJRWFpMG1hUTZNLUtMTjBIcV9ZSzJLT3VSNHBOeWRMYUN5Z2lOZFQ2SHR3UFZEdHNKcHNWcDlMbEc1QVl3N2NYVDhOVjZaRE83enoyblh2eUHSAa4BQVVfeXFMTmMyMXJjUmhBS04taWNFazU3Uk9xQWRGMTBrU2hkVm8tbEhpNGpucWVJbmNCWU9MZ0ZVSkg2alZXOGRTN21xUW00OHFPZS14XzlRbzMwZUxidXZobndDSUVhaTBtYVE2TS1LTE4wSHFfWUsyS091UjRwTnlkTGFDeWdpTmRUNkh0d1BWRHRzSnBzVnA5TGxHNUFZdzdjWFQ4TlY2WkRPN3p6Mm5YdnlB?oc=5",
     "isCustom": true
   },
   {
@@ -1426,7 +1174,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆంధ్రప్రదేశ్",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "APPSC / DSC Bit: వ్యవసాయ కార్మిక సంక్షేమ చట్టం తీసుకురావాలి",
+    "title": "వ్యవసాయ కార్మిక సంక్షేమ చట్టం తీసుకురావాలి",
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tVTc5Q3BhRUJzbDRnUzdHS2p6ejk0STZPb2UwaF9LRTdXTlBKUmVGQk9EZmNXa21rX0tyUnVoQk83RWlWQVYxelBrRHJvaG45NFEtampfamNrMkhvNVRCNA?oc=5",
     "isCustom": true
@@ -1436,7 +1184,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆంధ్రప్రదేశ్",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "APPSC / DSC Bit: జాతీయ పురస్కారం అందుకున్న కలెక్టర్‌",
+    "title": "జాతీయ పురస్కారం అందుకున్న కలెక్టర్‌",
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fSFBHY1hSdkRIRnIyNHVMajV6WFpIVFdmZnpoLVJzdFZPV090bExFLWVacEFKaVBLYTQ0d3FqdzF0UldPMUttZWtZRHo0WVBkSFc0U2lmNlpTWDJpOGNUVkFR?oc=5",
     "isCustom": true
@@ -1446,7 +1194,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆంధ్రప్రదేశ్",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "APPSC / DSC Bit: పంటల బీమా పథకం అమలు చేయాలి",
+    "title": "పంటల బీమా పథకం అమలు చేయాలి",
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fWFFBVm1vRVFuQU51WGJ4T1g4cml1TmdyWnhKODF4NVprTTVxS19sVHFyOTRHXzAxUnVTUXM2aEcxWFZyX2dCNHlUUVo3NVRJem9ZYUhET3BuYWd5WDd3QQ?oc=5",
     "isCustom": true
@@ -1456,7 +1204,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆంధ్రప్రదేశ్",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "APPSC / DSC Bit: ఏపీకి జాతీయ అవార్డులు.. పది జిల్లాలకు రూ.7.25 కోట్ల ప్రోత్సాహకాలు",
+    "title": "ఏపీకి జాతీయ అవార్డులు.. పది జిల్లాలకు రూ.7.25 కోట్ల ప్రోత్సాహకాలు",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUVN1SDd2TE1oM2xzZk1jWnNZNnJlVWRVUXVrVUprY2piMHdQbDdUSXlNTDFLSWxuM2QwUzZGNUVNT2xDMGZvaG5ra25NenRvVVhWYWowZGhhZzdGTGFSOUFmcjR0bmtVQnY5ZDAwWkJzU25CMTFWcG1nZ1VMQ2VvRkljemVWRENGWTBOLVlMcExrU2hzU0hmVUhVT3Z1TFFBT2p5cG9vX09kNEk2QXMtVENHcWVGSXU4ZVQxTnJXZUxxa0lnMTNaVE8wVlhyeW51X2VGSE54c0NXel9hVUNIOVA1bw?oc=5",
     "isCustom": true
@@ -1466,17 +1214,17 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆంధ్రప్రదేశ్",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "APPSC / DSC Bit: జాతీయ జల అవార్డుల్లో నెల్లూరుకు దక్షిణాది ప్రథమ స్థానం.. మంత్రి నారాయణ హర్షం",
+    "title": "జాతీయ జల అవార్డుల్లో నెల్లూరుకు దక్షిణాది ప్రథమ స్థానం.. మంత్రి నారాయణ హర్షం",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY3J2d1Z4bjlNbHJXdlFyVGt5Q0VCSWdOOUlqaGlVamdrMUFFeUk0LTNCc1pPbEhGM3BvOUJHNUVqUzhVQU5Jc1BicGtpSUdBRUhtTHE4QVM1cUdjVFd1RXhTZWlhdF82alY2OEI1S1RDZVcxWVU5VU9KT1pKcXFoR0RuczZKVTAtSzM3ZWFPMmp0dkFudGpEc3EyMURydG1DZnpxZDA0djZjajhrbmc?oc=5",
     "isCustom": true
   },
   {
     "id": 20261229067,
-    "category": "ఆంధ్రప్రదేశ్",
+    "category": "సైన్స్ & టెక్",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "APPSC / DSC Bit: అమరావతి నుంచి అమెరికాకు క్వాంటం టెక్నాలజీ ఎగుమతులు: మంత్రి నారా లోకేశ్",
+    "title": "అమరావతి నుంచి అమెరికాకు క్వాంటం టెక్నాలజీ ఎగుమతులు: మంత్రి నారా లోకేశ్",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWl9pZkc4WjlJdVo2b0kwR05BaGRsQzRvZDNxdGk4QzllcFBqVFN1bEdlaGhwdEVLSm9zSVNxRjQxV1ExTllCRTdLUGtZdFh0U3lHS1dwOW1ZbjRGNVY1dEZEcUFwYnh4RF9MTDFCeHlVeTBHOHFzYUxGQlJXbFdXNk1iQk5zcDV4c3o5djJGN3BmODVyUnJDYUczd0g4dnhhaUtuM2VlRkZ1R1lHWGoyT2g1OXhIRlJXcmxWMEIyTV9UX0VhczVxRkdwcWlXVndTUThlODlwaUFZZHZYNFNzV1NYRlp3X2Zra1kyMGJ3?oc=5",
     "isCustom": true
@@ -1486,19 +1234,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "జాతీయం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Parliament approves 3 GST amendment bills",
+    "title": "Parliament approves 3 GST amendment bills",
     "summary": "మూలం: The Hindu",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZEFXVG9vS0I1c21uQTBSdkJ4QnZPS20wMVotZUVSNEpyZVRqM004bGRPV1FQT1hsM2MxbEJrRVNndnNlNkQxYkZpVHJobTlGb2pVck9LZ0s2SjRZZEdXbFdCeVZLb0NkUGJKNk8wLTZOcnRHWER5cjNMNTBjRy10WXFsNGs5MFZPT1owb24xTUdqTjZrT0dxUENRS3pFUDFzOXfSAagBQVVfeXFMTXV5eWxzaVJaalloUjFzemdBd1pZVm5oT2FURmpJdDVPUm1fWUVRVVVDNkdtaENESDhiLV9Ba0pBWkxKNUJEZEN3c29TTnYyd3JlcTg5N2syU1RXejN5V0VnSndhLVFJYjRGeVR5UUE1dTFWdVRLN1FRZXZ5OVJXWHVFQURPaG1lbE0wNVByVVNYazhiRm1QbTJuWmloNHVJVTd4MWpQLXpM?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229070,
-    "category": "జాతీయం",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Southern Railway to speed up 74 trains from January 1",
-    "summary": "మూలం: The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU9vNUdwQkdpX0ZKbHgwQ1l4VkNINWI0LThValFJSkEwVWUtTkUtUzR3b1FucE1Xa2drTV94Qkw4alRBNVRhWlo1dkplSG0xWUdnYkVPVnhtUWdhUFBLYXNNek16Zmp3ZGtPRTZUNWNzVlVnTWFScUlYS0swVHZjU2k2WEJpS0Z5WnZwM1FsNjlPRHE1c2lnMTZTZ212eUQtSGx6SDVFUHpVMlRua3UxdnZoZnFudVVpTFNr0gHCAUFVX3lxTE5nR1FnTjhfcWUtWkVVOWVGcHBCSkdLZWZWUWhuSlIwSUQyaW50cXlYaEE1cHBGUjA0aW1rdGFYaDROaGpuemdHMEphMlhYWHowNl9hUjh1TVJvZkNkQndJbkk2U09xMks2NkZSYzF0NXZ3bFVfVXpjNlQ3LV9Jc1gzMEVPS2NfN21zS2tjTmdmTXdXTWN0cjVzdGp5OVA2dFhTMG0wd1FQMnlJU215MjVzbzB3VVdFbk1LcXplZ3pueFF3?oc=5",
     "isCustom": true
   },
   {
@@ -1506,39 +1244,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "జాతీయం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Telangana Assembly passes Fire Service Amendment Bill amid Opposition concerns",
+    "title": "Telangana Assembly passes Fire Service Amendment Bill amid Opposition concerns",
     "summary": "మూలం: The Hindu",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdlhYZEtnOGNHYm1LQVJFb0dLcGRKUlNLLXhQa3JNLW5OZ3FxWHlPWU50M0xKUENJb0hKNkpGLW90aDF2T3doeFpJeHE4MEY1X1JKWWJ1Tmx1dFAwbG5IRnZnYm95NGs3cDBYYjVsZTk0UjJCYVRRUl9BZFBoYi1wMDQ1aVJtR1YwU1dxV0VHeE0ycXVIYnRBdWtEdzlfc0lxcHNOemw1M3drY1ZsMDBtRjFFNXRCUXZFSVd0X0d2TjNRMjR5TVo0bW5uUm8tODFfLUY0UTh6VHctSmswWDlLbNIB5wFBVV95cUxNcW5RYmkycmFqLUVqVFlzbGQ1R1JPbHByRFpJaVhZYlI1MHdkV3ZfbnEwUkpwS3UtUFdVX3VHLUN3VTh1MllwTGVMYThaM1pFZmNmNWkwM292MjEzZ1o2VzRHci0xM2RwaUJBbnEybkNSSDlLbUhYa2tnWmVBR19ZeDM3MnJzb1RoS1BTVVhsb3hqTm1qU0JsNVRqSTUwcVZ4Szc3T3NRc29RbWJXM3Y4VGVvbzl5TFFWbVF3X0hhYWJuay1vaWoyWExQdG9oaTA3MGlkLXJuV29DaEFWbThySnRtTkdheVk?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229072,
-    "category": "జాతీయం",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Governor gives away degrees to 5,495 graduands at Vels Institute’s 17th Convocation",
-    "summary": "మూలం: The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT25wcDRtT3g1c3pLa2kxX0xIZnZ0N2YzT20yaWRpbnl0Y0J2MVhUUUc2OHVZMjhhdkhsbFNZX0NUZHB0cEtZNUdEMExqd3g4aHUtV0hHcHRod2wwaVA3ZkpwWTFreXlUcENrajY4SU1xSnNlX0wyMmJQSDZiREtPMzNHaGlic1hVamRQdGx4QUlzNjZJTnVsMWVLTjJCY2s5Mm1XWjI5TlRuLXJtZHduVlRnRTZna2xoa3VOQy1fNnBUX0JNTUh2ZEltWVJ3TkdSdkhyZ1haNTlOMlF5NnlsOHp0a3Rmd9IB7AFBVV95cUxPZDEzclZ6Q3E5dHl4eGNFQlRKOHJfcTZpSnNpWVgxT2I0VVd0SVp1a2diNmYtTnZ1VGJBTGRTY2tValViTUkzRzlFTkVBWDZvUnJFZ1ZxcW5rUE5DS2ljd2o5ZE12ZVAwYmoxUEdmQzBhejl2Ym1Dc2NkRHh3RmxQX0xEZEItWVQ3UXZ3Nk94ZEtoTklLdzBXM2Jndmd0VkZjWkp4T2RxV0tMcTYxNkRUVjBOYzEtNk14MjNOQUx3alE5Z2pYOWx1bFBvbHZWakdIN1VHWG52eWVBclFlWEdGZzZleWRvdzhZczMxWQ?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229073,
-    "category": "జాతీయం",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Siddalinga Swami seeks stringent action against prime accused in Yadgir gambling racket",
-    "summary": "మూలం: The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUVZRS3BXWVRWZ3pmSWIyTEJ2QWtSc05ackFVZkJvZUlNWmJDQVdJZTRpRlhnNnpXb25KRWNIRFQtQmI4UWgxZ21WVXZhZ3BSYzRkU2VsbnRoa3ByZ2pvSlF2OHBkV3Z0WU5hQnMwNmFPSlZodjk3dDU4TV95LWUxYUpvOWFJTnVUcVdSb0FWQW54Y0psREVnRFVQU1QwNDYzMGY4VVNyb3d2VWVqT0FkM0RjX3h1OGNZWHd0YnAzbTFEMkUyTVU1dVI0NkExcmxISXV1M1dQX2c3d2p5bEMyeDN5ZFA2bF9lOWtRNNIB8wFBVV95cUxNNzRmNmtzZUFjdnJkOTQ1NE9WWTEyaFhQcU1uX19KXzA3SXJiWGtnaUo3REJMcG1FQ2ZCY1p2bTNYbG8zZHJaTEF5UlJDQ1FfcnEwNEtFX2ZYY1VGUWMydnRpZDJJVlVkc2ZpZ2dGRXNkTm9VUmFiZnRMNHo2cU1lLUpIUVYyVXZqZFVDbG9tLWIxV2Z2Q2lCdVA5VUNxbHRFTmhfME5FcUhsdVo5ODhHTzllMXRqalk3LXpUbS1wR1BtcUZTYU1vbXdDMWV0RlVZelN6Q0lRQVZ4c25xNTF6SDZtVmd4dWkzTXl4X2tTcU5CUFk?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229074,
-    "category": "జాతీయం",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Gukesh out-earned Magnus Carlsen, Pragg to end 2nd in 2026 prize money list",
-    "summary": "మూలం: The Indian Express",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLTZob0xnRmczdTZUVkdNZkdIc0dWZjZXMkZDanRLSHdEVVhERkhRV3dpLVkyM0Fna21aZE5FQk41SmZfaFdnc3NhR0diSTVKcl9qajdnc3pVY2t5OGFKQnAwSFQ0SjlxblRtZ3VfUFdsTUl6LVROTnJHU2FOODBCWm42TXlJSUduUjRFSUdRSElKRlNtRHJLOHVNQng0Mm55dXJsRHRleXpkcXpiNXBkMVVRR21uMFhi0gG_AUFVX3lxTFBodXoxcFdyYmdaT3JuanE5T2VsM1JwdS1rWGhxMGJtc1M5cEUtSWVNMW5Kc3l2UFYxc2hJaWF6R3BZcWpIajl1OVhkWHFKOEFRYTJtUWFqV3Z6Q1FYS0JhSHE3SzVaVnBtbWNaVU15RXNEaDBEbzZWcVJYZk5QSXZWb2lVaEtvNmRvOW1JVkZ0Q0daOE1ZSVRva1Nud1VZTUdjLVA4M2RwR1VDWG42aDMtVm1walNwcm1nMGZoZWdZ?oc=5",
     "isCustom": true
   },
   {
@@ -1546,39 +1254,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "జాతీయం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Motor Vehicles Amendment Bill proposes points system to check offences, warning for 1st speed breach",
+    "title": "Motor Vehicles Amendment Bill proposes points system to check offences, warning for 1st speed breach",
     "summary": "మూలం: The Indian Express",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMHdyd1R2RzZZNkFlREF1RThOM2xacUdxZlhIYXhweVNmS1U3LS12eS11NEVVWmJLMExmYUZVSFM3ZGNLVk13N0prOGE3OWdoSVNTOXd4Vk9WcTFrbDRmMXAtUFhDdG52VzlWaVV6LVlvb01IOUNONmZ2c25pSWtGUE5uazB0cVRvaDBkcm5pQ2NfZWRCWFdKaU0yQ3JqVFnSAaYBQVVfeXFMTmY5MnpfMEl1a1VqdU92SWxscl9sRnQzTlRIc185VVk0b2lLN2p2ZlR6d00xLUxnMTk3Ylk1MFVYZUFiNW9odmU5bzJ3RDhlT0I1bGFma1kzRll6YlA4MDFfRkZyNmQwRWMzZXUwc2kzaER6QXN0QVVjdU1LSzBpZWhNMXRESTlvM1ZYSlV1RnZiMWplNUxDVDYzaXBOOVAtTXhpVG92dw?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229076,
-    "category": "జాతీయం",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: North Central Railway’s new timetable from January 1: 34 trains to get new numbers, 12 to run faster – Full list",
-    "summary": "మూలం: The Indian Express",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEZDMHVKNFlqU21yeVFITkl1SXIwUVo3d0dmUThMSXpPLU12YmZnMC1Ga0pMZFlxcFQwWnJjSE1RcmdtSmtRYjd2SU1FSV81Wm1hcU1BeGpDbmpwd1EweG5faE9yeVFnVUs4aTNOWS1xLVVLTGVVcU5FUUZFMkVsLUo3a25qTkFpZ2pJYWZRRFVVTU9zWW9icFFpVjVoc2FzcFHSAagBQVVfeXFMTzRzZ1RrWHZ6a2pnVnhsVkFJZ3BJN3M0MzJhYnB1UmpjNUV6MHRXMDYyMkpYbG8yWkZva1Q4UVV2SzJ5Vzl1Q2E2c3pfdmd1bGtYY0lydklJU01ScV9nNGFCeWlybFBmSmVwcGQ3UC0xNDhaZThIU0hYXzg4TVdBLTZmNWhZRW1kY3E0MUNNTkZfZklpWlFYTW5ydkRHWEZyNmhYb2ctZHFq?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229077,
-    "category": "జాతీయం",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: End power struggle by January 15 or face action: Ultimatum to Tata Trusts",
-    "summary": "మూలం: The Indian Express",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZjhra1VPVlZhSnhtbm1qNVZtRmQxZmxMcFhoSGxMeXNyNE4xMUh5eUdLVGJRSkJaYXVDX3hzUHRiUjdCaHNMYWc5dl9kYms3LVd1QUZabmI0bEo3TG9aUXlNaFJEV2toaHNTOFhzZDRydHpvb2hzdzVVYXJzZ1NWZWd0dV9KZFhtVkhCdDJsY1lnT0xtanZkNktLZmVlaVdfUkZscUxlclNkTDRUSnh4LUo4VDhlUk44RTZlQmltLVZOdHpvOHhLUjE1eVV0V05mVk01bWx30gHcAUFVX3lxTE1VTHFRVzk0NkZlREdWVkg1RXRuZlViR1l2UEJxVjhlamVBUUwwZXNOU2Ywd0VZSEIzX3lYcWQ1ZFpVVFIxdzNEc1pCQzJMTEd5WU56TVltX2F0YWl6OHRQR1VkQThwSVFEOG1LX3ZCYjRHYTBXemFQc1BVeUYtbzRQQXFoT1JWSmxiVF92TFVIQTVfSnVfNG9XZ2QzcUdaR3hwUjVHRUtDRUo0YWdVYnNjZEIyYWgwVm9GUDNvNEEzdjgzSUlSUks2TEUxUTFmaVdNR2N2cUYxZnhZaFo?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229078,
-    "category": "జాతీయం",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Southern Railway’s new timetable from January 1: 74 trains to run faster, 38 new services added – Full list",
-    "summary": "మూలం: The Indian Express",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaFpRQVBxZWhDN0RpVV9BNXp4Y1RFZmdyd2RWTXFfWl9xUkZSb3AxQmNSdDJBSDlnZGpKdjNOZkE0Tms4WXN3Ry1UTVJqYkU0TUFCbnR1dmVndUl5Y3J5eWItYmlpV2tZejNWdHRvSlpWdFhpaWZkdGlTaFNzMlkwNVRaQkFyMW1BLWU4R1psS1lBLVNlM2dWZXZpNEJ3NlBGdG9GZnRnaWhCcW1weWl4Ymx30gG4AUFVX3lxTFBtZTJ3NC1VLXB0S1h5MjE3SVBoZkRvOWVjVnJmS2U0ZndtTHp2X2duSnRiQ25VcWJ0S3FCa29lM2hWVkowd3ZlVnB3dkNHeGstR2lSa250VDkzUnpfOUZRbl9EUURvbjlYaWdxYlZsT1JDbWU2R3NidE1zSDR5XzdxbllEcW5JZXY5NlFjUnNPN0I1U0h6bzBVZThTTGZKaDlObGlsRy1mTEdCQTNDWGtwX19IaGExOGg?oc=5",
     "isCustom": true
   },
   {
@@ -1586,7 +1264,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆర్థికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: 8th Pay Commission salary: How ₹35,000 basic pay could rise to ₹1.34 lakh under different fitment factor scenarios",
+    "title": "8th Pay Commission salary: How ₹35,000 basic pay could rise to ₹1.34 lakh under different fitment factor scenarios",
     "summary": "మూలం: Livemint",
     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPR3RjNmlyTHdfSjBET3FRdVRrd2hWc3VneU1JVEp5WjVNU1Vyd29jTGYxSWdZZEhXVm1lYzVxVElmUDNTUHhGYXRoMHJTOVBtb0lmSG1wS0pWOG5MSldVdWRDWGVobDd2Zmt4Znc0UDFpTnZRa2J2QmhaSGwtMC1wanhPOFJhekw5Y1dJNnRTUDh1YXdyUmlIT3c2RlNjZy1tUXVZRnNtYi12VTdtaFQyM2doN3NERWdQUWptTnM0VWJjdXFuTlJKWFNvR2ZUNXRqSUs5bmpwaFhXYnZyaHYtc2lSMG4wUFhkVUxCWjh4aEtQTHBDT2JheFFxNmdJdVgtcTJaRG1UeHFlbVnSAZACQVVfeXFMUFZ4N29POWw2ZF96NTE5bHdXQktybnRINWlManpicmN5d1BRdUFuSGxFOTVFZ2h2ZW5CalNvcWY2Y3hGREFkY0VPNjNVdERsV3pISDduVU45S0hOY1AwQUxHMlBUME9LRWN3eUdqdlZjbFQ3bm9YdHhsZGZ5NGQ2UnlLbldTeWJvUEJ5dUp2d3BQbkNiS21FdHo1c2pleVpkSnBQcS0wUUIxRC1kQzhXTFRvVUdkdVQ5SGtyaWFJc2swQXlmWkNZNFBCMVBxTGFaV3FuSW4wOTRwZmNTM0FqNm0wcVhWTEpXY1ZuSVJRWV9yZUxTeWdVbzFDazN2emVSdFBMLVlUblRQTDk2Yl9jR3Q?oc=5",
     "isCustom": true
@@ -1596,7 +1274,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆర్థికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: South Korea mounts all-out efforts to fix errors in homegrown AI service",
+    "title": "South Korea mounts all-out efforts to fix errors in homegrown AI service",
     "summary": "మూలం: Livemint",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdjBqcmhURk8xaVR1UTdDTTFad19vUWRTaHVTek1kb0ZlazZqYy1XTnowS1FNTWhQYXdLODRaUWZFeUF1cHhhNzkyNXh5QW43TEN5a3FYeTlRYVQ0Z29GX2FSeWZSajUzUmlCcWZaU0dTNXM0RUNjWUlGZ2tEMmNWVHdKYlBqUTRjQWlJU1RSRFRYa085VUExS1RGQlU1VnZXZnZIU2w0d2xReDJEcVotd1RSN0VFX29BcXlQS3NPN3N5S2pLdkhv0gHMAUFVX3lxTFBIS0Q2OEJLQkZLRGd5bUoxMldpNkFpMUZTem9hRmdibzRid0lINlJya3hfamppQjQ2X2tCaHJPS2ZOYVJGb1Vtc3VwUVdoVHl4REhuSURZbDZFRVZKNjBIcV9sTWhLSnNFUTJ0b2dHam9oREpGQUFLWTEyX0lFcEg1a2tucGJaT01zX0pHd3hpSlpBdU54ZjVIYXF3RWZBRTJ6STFnVzlYaUQwMmhZVWFaYTAwSEJKWXhIVzlIR3BtR2pONl90SE9ZU3Npaw?oc=5",
     "isCustom": true
@@ -1606,7 +1284,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆర్థికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: 8th Pay Commission: Check projected basic salary across Levels 1-18 under 5 fitment factor scenarios for govt staff",
+    "title": "8th Pay Commission: Check projected basic salary across Levels 1-18 under 5 fitment factor scenarios for govt staff",
     "summary": "మూలం: Livemint",
     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPVGMzVk9fZ0g1am80N0FuNnpIbHlHdVhpbjhBSHBIbl9wRHNDNnNUajFSZEthd21BaG00ZHlESmZJWEh0MXl0OU10UV9xRHVMb2lITUg5RUlRZ2trOVpZaWsweFJHNTJPOFdFTjgtRzFIM3NXS3hWbzBHOFlyWm05TThibEZkZExDZ09oeVBHSVYwQnNXSXNqU2lRU3Jkc0RCRG9hU29lQ09EZnBKMGl0Z3dkRFZlYzdPdUVhVUx1MEV0V0ozODVtUGpadVZIQ012Zm1pU3pzaUJPcDNISmVFTGtlbGZFdWJjWWQyMXFFTnNDc21aaTZQY3NIdzNvR3N4MWNsR1RWR01DVFpMYk9n0gGUAkFVX3lxTE50Q3IxcFNNT2RfeG9FYzFHZmQ4YkVhTV84UjBQd0k1bjM4VGdFRzBudzh4NDVJMnk1Uno5RUhRUXlpZXBtRGUwb0Q3SmUzQW5tLTVWRHJjVzRKRVRBT2VsQk5ibjdyb2RSVkRiNWszM2psMGJpN0dIQjVsclM5ZGlGdFFpQllUNkVlSHhVZ1IzZVd5YjZRUmtOblE0ZURzeUw2bmw4S1ozRGFxOWNOWUtQdm14WlFOUVZuR2p3UHo2WF9QNmoyYUNzZjF6SWRHQlRzOXZqNDVNejhYOVRtMkMyS1F3NTBXVjg0eTdYUDZGUHB3TG5QY0N4YzlrTUNQQ1FmeURtSDhHczhveGQ3SUlndS1WXw?oc=5",
     "isCustom": true
@@ -1616,19 +1294,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆర్థికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Parliament clears GST bills, raises prosecution threshold fivefold",
+    "title": "Parliament clears GST bills, raises prosecution threshold fivefold",
     "summary": "మూలం: Livemint",
     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaFRlcHV3Wkhpak53MFlMV09SQUNzMm10dXZOVU1ZMVI3c0NLSkQza0tqLVlSdHlTY2JZX1dNUENRS21fSEFNUXlTTTRwNnE1NGc3NHVGV094NkVuMllvZVgwWFd1V252N2hnWl9vVURQWlVxVGFxVFVUVndTT0dtYUFlcXo1NFRMZUdtZ2pPakw5N3RTOHNNbFZHVGstM1AyS0tXaGJ5RnkxX1AzU08xQ0t5dFVCbmVIdGtjREJsUG00NDlWRVA1SmhqYTRudFhXUTJraTJfSjVZQkNSMDZfMmQyVUFCbkg3Y0FnZlROLTUxYmRxTzhkb3E3N3U5VzjSAYQCQVVfeXFMUEhBdlZxamlQLXdJQ3dEVFRRYUIwbUVrYWEyUnltd25ZLUFqYVJyRnA0MndBUWloQUZ2ZFR2SDd3dmdZdDJ2WWk5RGFXZVl2UmxodDBpZndrTzBvd0NvdVNCTTNfeFl3NmVhc0U1eUJqS0s1bnFBZHR3cFhkeTNwYXl4TTdFcGYxT1NLaGZ1YmFoX3ZVUl83ekE3MGpPWms0dEJkQXJYbXM4Y20yeFZaU2xYUnZNc1ZZQ21UUUNQNEJSYkFnV0RFc1FYdnQ3ZnM3NkJ4NG0tcTVJSVBId21RbV9PUmNNVTJVdTU3NGtROGlCU1dUdWZWY093V1lXM1NoZnpYdEE?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229083,
-    "category": "ఆర్థికం",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Fiscal divide: 11 of 20 major states rely on Centre to meet expenses for salary and pension payments, finds report",
-    "summary": "మూలం: Livemint",
-    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQemdtNmk1M2hiVVVZV1ZBTVIzRW9rdGctblpsZWlLaEdPMzJrZnY0ZzY5NUIzVTNvTTQtNkFuajNDMFJ0ZHBONVRSbWJESWp6X1NOVkwzenB4S3E5Q1czWDdmN1NqNG81TVhaNk5YSFFwdFVDeGd5UlZLWDBvUGd4STU4TGVteWd1NUY5d0pCSkgwMkFUWkF1SlJXQWN0RzZTWGFMLVROV0VoelRQUzBHM2hFd1VRMVZqSUhhQ3JKc21WaXFIRi1kWWRQUVM4Y0JYZU04RVBEakgxX0c2S25nVWVvdF9ZUzExZzEzSy1nQVBTVFBFbFHSAfsBQVVfeXFMT3RoZks1Ym5Pd2h5dEc0ckpiNW9nb0FwWUVlTE1WYmVqLTJVelYycHZreTNwb0tNbHJyRWQ1aGtsOG1VQUlJWmNCNEVHRERQVl9Rb1FBRTZya0VSVnRiYlhMaHk0N2daMm4zVGgyUXJwVlBjOFhUVGlHWTh3RWlkUWF0ZFlNN2RidUMxbDdFNjFKSE9QQnFtcDZyRWZqbUJjT3oxejlOX3ZsbE5CZjNyemhILWNTdzBGanBMemNMOEVnN0RiUjRQcWVjazZ4N3dyTjBHdGpFM1htbFgtcEZDSWZza2hMWGFDSnoyQ1E0b3p3MGxyMmFBSGtlcnc?oc=5",
     "isCustom": true
   },
   {
@@ -1636,7 +1304,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "జాతీయం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Cabinet approves 6-laning of Hyderabad-Vijayawada Section of NH-65 (total length 226.30 Km) in the States of Telangana & Andhra Pradesh on BOT (Toll) mode with total Capital Cost of Rs.10,287.08 crore",
+    "title": "Cabinet approves 6-laning of Hyderabad-Vijayawada Section of NH-65 (total length 226.30 Km) in the States of Telangana & Andhra Pradesh on BOT (Toll) mode with total Capital Cost of Rs.10,287.08 crore",
     "summary": "మూలం: Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fRmkwVU84ejFEUnI3dmw5QVphVnByT0lqS0QxQ3dGT0hLLVFLQTF6UndOcmxneFk2ZEhJanNrWjZ0Z2NHai1hWnRDNXNWdjhLUWZtVDJCdXNXWVJfNVdFekplRVFnSC0tUm1kQldpMUhZMFJJdEgxVHVSQk4?oc=5",
     "isCustom": true
@@ -1646,19 +1314,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "జాతీయం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana",
+    "title": "PM participates in Nari Samman Karyakram in Varanasi; launches CM Kamal Yojana",
     "summary": "మూలం: Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tTkQzb1p4ZmlsWHVGSWdjMWNvTHladTZFR19GaWNWNXdLdVBvd1FaZmJYM2UzcXZsTEJHQV91dHUxMlZCT3hRNENWdzRuaGtQRG9TcWR3cEZkejBSTzNNeDd0OFc3dnV6?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229086,
-    "category": "జాతీయం",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Railways Keeps Kashmir Valley Connected Amid Heavy Snowfall",
-    "summary": "మూలం: Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15S2VzeWtvRUtCclllclBtQWNFTnpxcTZqS01KaWxuMTZBUVVTcFNOQzZkeFAzMmJmcHJWYnUyN2dqWkVUR2xBU0I1NEZLb2I3a1BUSENrNVNHNmhFcEFUVlM1Q0pWdDl4YjlrUkhxRW1BQ29GZjN6SVE5NTA?oc=5",
     "isCustom": true
   },
   {
@@ -1666,7 +1324,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "జాతీయం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: TDB-DST announces 23 Projects under Second Cohort of RDI Scheme, Committing ₹1,214.33 Crore in Support",
+    "title": "TDB-DST announces 23 Projects under Second Cohort of RDI Scheme, Committing ₹1,214.33 Crore in Support",
     "summary": "మూలం: Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCNGUxRzRwNDBRV1dUOXQwbHNNNWdDa3YyZVczQmk4bFFqV1hyZWl6ZFFRRDZHLWtNV2FvNG5Cdkg2SFlLQVBxMk41RnNkUnZJSm91SVVkbTQ2NmNDWUNncWh6b3pWWnVkQjByQkRDMUNDNU50VVVHemNobERyZw?oc=5",
     "isCustom": true
@@ -1676,19 +1334,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆర్థికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: RBI, govt step up cybersecurity vigil amid spate of attacks on banks",
+    "title": "RBI, govt step up cybersecurity vigil amid spate of attacks on banks",
     "summary": "మూలం: Business Standard",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQmZNOU5sWDZINjFuQzZvakc2aVpUelpzYk85Z3ktYUN3bmt0SHYzTENveGd4SHN3QWJHZFRIVjJtLWswTGFieEVUWXR4ekhEbU12WER3YnFzVVdZdnJmTlJsc1N6SFpMTVdkWkN3b1ZVZ3prRE1Vd1prczh5N3FvdG03VnhCTi1qNGp4ckt0akp1a1Q4enZrYWdLV1pZU25IbzI1cWlPbUdmUV95Zzc2WFNBME1pMmFSdEFQZW4zbElRdFFlZjh3TEEwQlhLb2xa0gHWAUFVX3lxTE5sZHIzZjd5X25Qa25zeHFDV0xwTTdfSHdrcjZMblVWcWRhci1HT1ZfeUFSNWJhZjJ1Y05BcURDTk1fWXpWd3hodk5rQ0ZGNk5uRXlJbEFZeUxCd1lhdGNkS1RQT3Nnd1MxRkxVTWFMbHVNbmdzNWpOa1ZEcDlJTmhvV3o2eG9uYmVwYUEzSWR4ZTEtdFhzRFUtZFVOVXBLSWtJVXZIS2txc29pTGZ6b0xlRTA5Z2VBZVUzVnpiOTUxM1lObG0waW9GUHUxbll6bEFEU3ZMV1E?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229090,
-    "category": "ఆర్థికం",
-    "lang": "en",
-    "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: IIP growth falls to 13-month low of 2.8% in November as manufacturing slows",
-    "summary": "మూలం: Business Standard",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcXZkd1hDc0YzeDJhem1UczhtMXp2V3dMalNyeWQ1SzhjN3NpaU1LUzJfT0Q5dTE0YnI2TVVKaXdZaHNtNWtxYUxnU2RRaFB6S29nRElKSE0zTkp6UGlpS3ZWVTZWV0xYVWhqSmFWVUplUzZfQVdYb3VsbmxDMTdQSUJfZUpPWVBHTjBtVTR0dV9nVWRrU2haMkQ0c3VTdjFYc2stMDBnMDJBbW9IRmxYdV9razFvXzd4WUhfbG9jamI3ZFA0WTZQbDRB0gHPAUFVX3lxTE40WlBfb3RTcDNZQ2RjUm93WW05UzhwbEt3Umd6bFFsbjV0WVZBMjVVUlk1QWcyRTZ6Q1ZaVjR6anBzcEhCRm1XWkdndEQzOGswcFd3RHJJdHRnZTVoZnJrYVpONkRPc1BXcnJqZi02QW9NemloX3RLZzJIcWlJamRLT2JXWFVsWTBIZS1RU3JiVFdXV1F1M1FaUUZ2Q1plZkkyeVEtUTBjYUVKRHBKY1JsMFFwbmladWRSLWlNeVJObmZHZ2swSEd2d01qT3UtOA?oc=5",
     "isCustom": true
   },
   {
@@ -1696,7 +1344,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆర్థికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Kotak Mahindra Bank gets RBI nod to elevate Hansraj, Kashyap as joint MDs",
+    "title": "Kotak Mahindra Bank gets RBI nod to elevate Hansraj, Kashyap as joint MDs",
     "summary": "మూలం: Business Standard",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN0J6NUpMSzdHdVctWmFBMmVidnliMFRhQTdqWjdWemIzbFAxZHhPNGV2RUx6aWxpNllZTVpyb1VIaDZHcENLRjktNGZteGQxdE5rcVozcjN2Nk5CZ1hWVDBiTHV1SFgwbXZDYXNaMHJWa2NyZnBQamNON01kY2ZKNVpsYkdVRGktZFNkQXRkWF90S1ozSjhKM2FhaU5wa3dlR2d5TWpMdXFKU2lhcEJTbVRZQVpYU3diX3JlWV8tN0xWN2FsdnJ4a3ZGNkdDLXNZb1lCNFVUVVMwd1XSAeABQVVfeXFMUE5wYmlOOGRLMlE5TW5LQk5NS1NXNk9PN0ppb1JublJWTW5jb19uLXE4VkpJS21LQ1VTbS1lck5DVVhrTnhlOXZiMy1ZTk9tNHYtX2dqZ3B5bHBrSEdhUWxvNTlQcFRvekRZZHJlN21uUkxpRmRvaVAtQ0cxT2hKNkdmMTlacTU5SzZjVXdRM3Nad010Qi1fVzJ2QnF3Y2xxZUFybUZ0aUtWMi16NVd1YjlONkJ3SVE2c1d1QXZyYUxkc0hLUDM4SXR5R09ZZTVnWXhMQXoxRHJkQ0psZE9Od1I?oc=5",
     "isCustom": true
@@ -1706,7 +1354,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆర్థికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Rajya Sabha passes Railways Amendment Bill, paving way for HSR framework",
+    "title": "Rajya Sabha passes Railways Amendment Bill, paving way for HSR framework",
     "summary": "మూలం: Business Standard",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV3A5c0FoSDRRNzBBb3dwV0Jhc2wyaXhXeE5RaGIyLV83RjJrSmlEUjBUUXp2ZUJpQVFvQWdfbFZWaGZ5RkpOeXlwdzdUaThrVHR5cW9Bb21SUTZQWFp3dTFBYjRlQXJZZzN6NDdXUkVLNmhRME9hZWFGbVNkeXpfY3BFRXdLVUhOWU5hbGdfcDNlamVZMEJZSlBXSHdCS1o4ak1sd1lhdUowMDZmRGZURWYzcWpSNEJyUDJIcUUtZGxiYVluMTJkNldaWTUxUnJSVUHSAdcBQVVfeXFMUGFaVk9RcWhmSWQycWRRNGtNUW92RlhlTkpXb19fOGZCZTUwWDJGWkNvc2VRc2lPWWFGeWx1NUhydDZQVWNkeDV6SURiVFFqbXdIZGZqUGRJWnBNd0lGWTdZeHU2VU5rU2lhNGxJQnBrUnVSZUlGUFpRZzFCSmh4M1BCZ2ZOaFY5MU5uQ0hIVi04dGYtUGtVZ3FtaU9BNWF0RmVSMnZyM1NuZUxzTVJEWWhWcWt4MDI2OVVEb1JXci1UVC1hYVVsZi15dFBQNFM1OHM3WFhNX1U?oc=5",
     "isCustom": true
@@ -1716,7 +1364,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "ఆర్థికం",
     "lang": "en",
     "date": "29 December 2026",
-    "title": "UPSC / SSC Bit: Banks' bad loan ratio hits multi-decadal low of 1.5% in September: RBI",
+    "title": "Banks' bad loan ratio hits multi-decadal low of 1.5% in September: RBI",
     "summary": "మూలం: Business Standard",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON3B2eEhhd1lFd0RER2tjUnBINGRYUk5rT3pIZkxIbXctTXNBa2pyNGp0U0hwU01OaUhqY3VJSXpMdTFPUm5Mem0wT1ZEdVpQYURrQlR3NDhtWm5QZkhyN0tWYVAycWJMUUhJYmhGdEhoU0ZEVjVEaFlwaHB4YnM4alVGZklVS0t5OV9SQUp5QmNBOTR0dXlJeTRUVzhTZXAtVUlQN0FyY2M5ODVGamt6Q1IzZWRBMDNQUUFIenRUU2ktcU1GNXh3anp5UDFnZlXSAdQBQVVfeXFMUFRMR2tlbjV3WVUyc2dJNkd0UGlsei00RTBOMFhsTVJoLVZCUUJDa1M1c08yWUN1dkRQT1V1SDhPdE1XNUJxdW5MWHI3SF9fNkhNQXpySDZaUWxTLTlFMFBIVS1kNlJoREJOcV9DLXZqRVVRU1VERzB0RVdlblZWNl81SjNadk15WGtHRlVfM3FiUFRyMU5DZGFrVEpCejhfTkgxdGpZdThpTHJHaDRTZ1V2eHBvWE9FRHJ5eDFLVndENE40aENPVG9WclBZY2QxRVpsUnk?oc=5",
     "isCustom": true
@@ -1726,7 +1374,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "అంతర్జాతీయం",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: తెలుగు నేలకు వరం బ్రస్సెల్స్‌ ఒప్పందం!",
+    "title": "తెలుగు నేలకు వరం బ్రస్సెల్స్‌ ఒప్పందం!",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXZDaVlLcXJvUEFmMk9yb1VEaG0zRkp2dDk4NHB6anpfQ0I5RV94blFPMzI4Z1BQTEtPbUZhTUdEaVY4WUJuY3R6QlFsS0NhY0VUTkIxanYzNU92eldHUVNrVnExSXY2d3BIOTVUTWhuemZFZEloZjF2Rk1HMzB1MFZuU2JOdDN5YTgtZlZMdGkwRzVZRnBBSGVGaVNVaEllSkJfSU01bFNINGs3dk9rZGNDLXFQOGFzZEtDRmlUZw?oc=5",
     "isCustom": true
@@ -1736,7 +1384,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "అంతర్జాతీయం",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: PM Modi: మహిళా బిల్లు.. కీలక వాణిజ్య ఒప్పందాలు: ఈ ఏడాది మోదీ సాధించిన విజయాలివే",
+    "title": "PM Modi: మహిళా బిల్లు.. కీలక వాణిజ్య ఒప్పందాలు: ఈ ఏడాది మోదీ సాధించిన విజయాలివే",
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUUJLbkE2TFFIRmdRdnlaSmxWYzFacUp5TTIyaE5pc3VvNDFDMUI2amdmZ2xNeHBDYWhua0kwQzVkUTVhZnFkV2JBbWNkYXFTZmFXZWhDdHhzQnVJRUhsbGNwTDdaSnBCY21CLVRsc0luOTZJaURQcDlnaEZkM1c0ZFh5T1AwbkV0YWJzNDk1cXUyTjhFcC1LZVRmaDZPdDVrTUJDWExSQ2lIdFZoeC1BY21QUHd0TlNvT2ZHWkdBOEcydDVqNXlDM2hmb1o5VEpjZnJwdG4xRdIB1wFBVV95cUxOUUJLbkE2TFFIRmdRdnlaSmxWYzFacUp5TTIyaE5pc3VvNDFDMUI2amdmZ2xNeHBDYWhua0kwQzVkUTVhZnFkV2JBbWNkYXFTZmFXZWhDdHhzQnVJRUhsbGNwTDdaSnBCY21CLVRsc0luOTZJaURQcDlnaEZkM1c0ZFh5T1AwbkV0YWJzNDk1cXUyTjhFcC1LZVRmaDZPdDVrTUJDWExSQ2lIdFZoeC1BY21QUHd0TlNvT2ZHWkdBOEcydDVqNXlDM2hmb1o5VEpjZnJwdG4xRQ?oc=5",
     "isCustom": true
@@ -1746,29 +1394,9 @@ window.LOCAL_DAILY_NEWS = [
     "category": "అంతర్జాతీయం",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: కేయూలో డిసెంబర్ 27 నుంచి ఆర్థిక సదస్సు",
+    "title": "కేయూలో డిసెంబర్ 27 నుంచి ఆర్థిక సదస్సు",
     "summary": "మూలం: V6 Velugu",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sMlZIWXRoY2dHM2w0YTdhMXVOR29JWFozWFZBaFJ1VTd3dUt3WG8tRWVBU0d0ekprTEFBNzlLVlRhS2p2QnFRaEFlcHVaa3pKUEZkVTR6RHAtdU1GQWRnc2FyUEZfVzRjMkozS3d3aktvTHZHX293ZDJLRHA?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229097,
-    "category": "అంతర్జాతీయం",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: Brahmin Conference | ఈనెల 27న హైదరాబాద్‌ వేదికగా అంతర్జాతీయ బ్రాహ్మణ సదస్సు",
-    "summary": "మూలం: Namasthe Telangana",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSHN4OENzQmRCQnRpcHJFYjZ5YmVWenkzN0tnOThWb2I0SVdNeENjYjBqcUR1UTB5bDFaM1hJZjR5anVQTkc1aWJWYXo1YThDWnNWTnNEQjhEeE5XS1RHMmJsVnQtTXBpWkw0TnZqeXJvT2wyNW0wRXB1NURHUXZkT0NkRkpSNHF4bnN4cktRcU55WFNkamc5a1hTYlBkdDJHN2JySGtPUTRRN0JHaWlUbWNSckdnVy1yNlNZNklEb0I?oc=5",
-    "isCustom": true
-  },
-  {
-    "id": 20261229098,
-    "category": "అంతర్జాతీయం",
-    "lang": "te",
-    "date": "29 డిసెంబర్ 2026",
-    "title": "UPSC / SSC Bit: పీఎస్ఎల్‌కు డేవిడ్ వార్నర్.. కొత్త ఫ్రాంచైజీతో ఒప్పందం!",
-    "summary": "మూలం: Andhrajyothy",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNTZYdWllQ1hNaXhmclpBNEFpWmRFbXd0T3lwMmN1czAzS3hudVdqLUF6VFZnR19rMk1CVEVEVWxuWm0yVDRUQzBMSXVscHkydE9ualkySFRNU0NCYXp6OFFMd0EzOGFlSzBiS2wtMmhnT0hxNVJvOGlfYmdBcmZaMjZIOWNJZFdPTEtIVmZibExDZFJBb0M0Nl94LUx0a1BSNC0yWW55a2ZXVDhjQ1lDa0hIcm81dWRtSk5BWHlR?oc=5",
     "isCustom": true
   },
   {
@@ -1776,7 +1404,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "సైన్స్ & టెక్",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "RRB / SSC Bit: సీబీఎన్ @ ఐటీ టు క్వాంటం",
+    "title": "సీబీఎన్ @ ఐటీ టు క్వాంటం",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcHgtbFhSQlVLWlRJN0wxc1g5cTJmeUZSVmlzNnRVNFhRS3h6WkFoZ0lxMjVNbVhIY3NBLTU1MHpLNGJBRkRvVmh5bDVIckFvQi1NdWdnMThxdnU2QkwtcWVBTjlZY1RTaGJuU1BmMUVVbWdtQmtCeFN5VFR2TWttaC1rN2lyRFhyLTRDby0ybEEwblRheG5GazBYZDBEd1psbnpzSkxIMmI5TGpXU0otVFdtLWhVc0U?oc=5",
     "isCustom": true
@@ -1786,7 +1414,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "సైన్స్ & టెక్",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "RRB / SSC Bit: ‘క్వాంటం’ ఊపు!",
+    "title": "‘క్వాంటం’ ఊపు!",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUVZzTkY5VEs1YU5iTlBadkNzRDllOXRfZy1LLWc4bE00YndlcXIxZURUUXdJMTRORHZoRVREeUdlcDQ3TzRqMzhLajhuNDhIa0otWnMyd21MbjRVcFhhNzVlTGs0cmROZnFmMWVFSUR5X3hmR2NKMjdpdk9sWUZPSGFfdlRCSDZ5QVNXYV9YWFVheGFXaUZETDZacFRwbkFkdDR0SUhRcnBPbUtIZVJuVzVzbDZCZDQtUnU2a04wY2NUWWpRdjVDaG9td3R2VldhMmc?oc=5",
     "isCustom": true
@@ -1796,7 +1424,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "సైన్స్ & టెక్",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "RRB / SSC Bit: Dr Raja: అమరావతిని ప్రపంచ క్వాంటం హబ్‌గా తీర్చిదిద్దడం చరిత్రాత్మకం: డా. రాజా",
+    "title": "Dr Raja: అమరావతిని ప్రపంచ క్వాంటం హబ్‌గా తీర్చిదిద్దడం చరిత్రాత్మకం: డా. రాజా",
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdmNIVkQ5SEs1YmhodG5zQzBEeDdVLXd0M3lFQ3lBaWdNY2loVm1McVU5NXFBMlNwRk5DbmtWUzF0VzZzYTN3cGgyVmFFRk8zZ0g1WjlvVjhBQ0VycU5heG9yb0hfODAzNjBHYW9GblhHY3ctWHluU25zV2dSQlluT21rcUZrdk4xZTMzZXk4VlFzRWd5YVZhenFuWEc1NmRWY2VIMjM5OTdBZ19aaXNuQWpmc05iUWdUbkxmSDA5MkNMUmlkRVZDU3FjSHROblRacERUd2hOOXRrNF9mV19WWlpIMWE4MGNMa2fSAeoBQVVfeXFMT3ZjSFZEOUhLNWJoaHRuc0MwRHg3VS13dDN5RUN5QWlnTWNpaFZtTHFVOTVxQTJTcEZOQ25rVlMxdFc2c2Ezd3BoMlZhRUZPM2dINVo5b1Y4QUNFcnFOYXhvcm9IXzgwMzYwR2FvRm5YR2N3LVh5blNuc1dnUkJZbk9ta3FGa3ZOMWUzM2V5OFZRc0VneWFWYXpxblhHNTZkVmNlSDIzOTk3QWdfWmlzbkFqZnNOYlFnVG5MZkgwOTJDTFJpZEVWQ1NxY0h0Tm5UWnBEVHdoTjl0azRfZldfVlpaSDFhODBjTGtn?oc=5",
     "isCustom": true
@@ -1806,7 +1434,7 @@ window.LOCAL_DAILY_NEWS = [
     "category": "సైన్స్ & టెక్",
     "lang": "te",
     "date": "29 డిసెంబర్ 2026",
-    "title": "RRB / SSC Bit: అమరావతిని క్వాంటం టెక్నాలజీ హబ్‌గా అభివృద్ధి చేస్తాం: మంత్రి నారా లోకేశ్",
+    "title": "అమరావతిని క్వాంటం టెక్నాలజీ హబ్‌గా అభివృద్ధి చేస్తాం: మంత్రి నారా లోకేశ్",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRWhMT3VKN1hHNGliTjRmNVJBYzczckhpMlVCdWUzR1ZNRThpc0xSS1VaeUhxc3dYakxqNDBva0YyRTBjUElSNW9LUi1lVHZzcFBERE15NGx6N0V4SjhjaEIyOHBmM0YzSVlRSjFZMmhqSWJNRmY4WmlQTDZNYnlGSV9XTDRtWk44TVR6RzhZelgya1dBRTZIUlZCTGdhdk1pTWFuRGpWdmFodw?oc=5",
     "isCustom": true
