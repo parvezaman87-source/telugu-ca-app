@@ -1,5 +1,19 @@
 window.LOCAL_DAILY_NEWS = [
   {
+    "title_te": "హిమాచల్ సీఎం సుఖ్‌విందర్ సుఖు సలహాదారు రాష్ట్ర ఎన్నికల కమిషనర్‌గా నియమితులయ్యారు",
+    "title_en": "Himachal CM Sukhvinder Sukhu’s adviser appointed State Election Commissioner",
+    "summary_te": "మూలం: The Indian Express",
+    "summary_en": "Source: The Indian Express",
+    "examQ": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
+    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: The Indian Express)",
+    "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
+    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: The Indian Express)",
+    "date": "2026-12-29",
+    "category": "రాజ్యాంగం & పాలన",
+    "source": "The Indian Express",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDM5bDVzYjlwcnM0ZmgwbXd6R1FtOVNEM1JTb2VOMVN4a3I5MWhvZmZZZkw0elBDSUlYazBRRzBrMlV5dkZEQnBXT09SbkJiaWVBUzUtczI5YXJuVXZLYkhuQnBnczItU3NRQmZ1S0JmNlk2SlV5VFJua3J3RjR2ZkgtZ0ZMbWxqZE5JMFNwTXRsMzFjM2VtOEp1dEJrWTFvczFOajZlZndDSmVIOEF6VWRUNFdqU0hNTEdXWS1jbWdJbDNoamtWdmVKTEVpbGxHMHY40gHaAUFVX3lxTE4yU2lSTWFTTGdCWWNRWTBHSDJERDluazJIaXlQV1Z5VzhnbzJMNDBxRWt5SEpVVV81Z3k4Tk1BajVTUzNERms1TGxGRlF1ajdzTjFYVUE1endMUElBb2lnT1VQQlZhY05VN21BQVdINUZTYkRYZUFEZXh4Y19vOWNqR0huOEdKekNzODhEaHFPc3Bab3hFeXZFUExxS1JEdFczTGNwX1dUd2RISWRNZmFZcm5mNmYwSDFpQ0NNU3BYVjQ2bkp6am9mS1V5Z2RRbmRGcl82d2s5cVBB?oc=5"
+  },
+  {
     "title_te": "రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును లోక్‌సభలో ప్రవేశపెట్టారు",
     "title_en": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers",
     "summary_te": "మూలం: The Hindu",
@@ -14,6 +28,20 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeGtZRS1vaF8ycEhHN25qZWlLVHNLQy1qSEtkcGJEc2ZtSmpnYm43eU44ZzVaUFk3Y2dxUjdwRDV6X0hkZ1hta2Y5WVBlRkhFbGwtRHhCeE9EOFA3SEVDNFk2NEZEbHNxUTFUeHBjcU12VGRzVGVJMHpYVFg0VmhyaFQ2WTd3bVZPejUzSzc4MURoMTk1RWQ5YWlwVXJIRTQ0NDJKZWhrM1lHR3RYOHJGZnlXUzVxby10aGpndXl5azFHNTBMeHdtTVpvOEljSzdmclM3QjlNRkdyWm5SU3JEai1n0gHoAUFVX3lxTE00cS1RaXFUXzRqRnpyRVZ0eDFNVlppNTZONHNLRng1NndJYlFCTzA2c2JYZmhzNmhydXMza3hzX2FWTnZrY09UNVNuX3p4ZEs5ZUxyN3FlaDlVbUdMMEdhck5zSUp4a1cxTWFFM2RkSW9HWU1XWkNaSVJuTVlNUWxiR0Y4UmVtRy1kMDFITHd0ZjhNZFpnaUlVeW5LNzBJdjBBbTdEb0d3bFpXcDg3U1ZsQUkyNkh3cDcza1hJYjJ5Mlp2OW1LUGV3ZnVFYnFTTkxob0NBcmF5ZlV3bmVGUTZmbVNYODF1aEc?oc=5"
   },
   {
+    "title_te": "మేకేదాటు ప్రాజెక్టును రాజకీయం చేయవద్దని కర్ణాటక ముఖ్యమంత్రి తమిళనాడు రాజకీయ నేతలను కోరారు",
+    "title_en": "Karnataka Chief Minister asks Tamil Nadu political leaders not to politicise Mekedatu project",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "'మేకేదాటు ప్రాజెక్టును రాజకీయం చేయవద్దని కర్ణాటక ముఖ్యమంత్రి తమిళనాడు ర' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examA": "మేకేదాటు ప్రాజెక్టును రాజకీయం చేయవద్దని కర్ణాటక ముఖ్యమంత్రి తమిళనాడు రాజకీయ నేతలను కోరారు (మూలం: The Hindu)",
+    "examQEn": "What is the key exam takeaway from 'Karnataka Chief Minister asks Tamil Nadu political leaders not to politicis'?",
+    "examAEn": "Karnataka Chief Minister asks Tamil Nadu political leaders not to politicise Mekedatu project (Source: The Hindu)",
+    "date": "2026-12-29",
+    "category": "తెలంగాణ",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcUFWdzF2alY2eFFJUUlLY1hDR25mOGZOam5aSW8zbHZMRnFCRlhWT0ptc0UxWUdmc1J1VWpuN2FzZWFDeHpYVnVRcEhqQXVfN0VNYldHMFFxeGFJOTRrTzJxb19JT2xjZ2hnd2Rhb19TYjA3ejZyQXRWOWhVLXVXRUJzOGpiTm1RVHJIekJpTTRiYkV6NDRwczh3REY5TnJhTEpic1BLajk1bnloaFBGdnkxQlpCVUtjbl8xMXFyejd4QXEzVnNZcFVtM1lDQzMxaFlKM2pjdndGTmV4Q1FzOFl4M3hvSmNUbWZDMDcxc1ZXSVBm0gH7AUFVX3lxTFBCRmZKaTdWcDNFRzYyckt0R0FkUzlBaUhPMkFRLWhjdXhORVFlWjhqa2JUMlQwYklEeUhyZnNnR2xxWWxpaGpLZlBwdEhuVnpyYTZqMmZhcjhncWIzRm9yVTVHeHpncHl5ZFN2MTFqWGRQYmxZR2N2elFQUDZRQjJ1OE9CV0NDcFBZSkRNd0kyTjVfbVBFNVhRRWlfN3cxRTFjMVpSbC1NX0MxNmZHUmc2TWxVY0xpZENJTk5uQ0JmYkNKdkdFMnNxVjNlZk1XWG1teWxlamZGT1RfWG5od0hkMndFZUhqdmRTWWtkTzhpOXZRZGJuYlBWbS1N?oc=5"
+  },
+  {
     "title_te": "ప్రతిపక్ష సభ్యులు బడ్జెట్ కేటాయింపులో అసమతుల్యతను ప్రశ్నిస్తారు, క్రీడలకు ఖర్చు చేస్తారు",
     "title_en": "Oppn. members question mismatch in Budget allocation, spend on sports",
     "summary_te": "మూలం: The Hindu",
@@ -26,20 +54,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "తెలంగాణ",
     "source": "The Hindu",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZWJ2M1FnRTZ4ZDBvNTVxeUxfT1FQc1ZIWWNFMWszRVJITTdqZl9VRDNkY3pvdURDVEZMUk1mY3BnREsxZlBpWF9QbE16ZkJKTlZhZzNtRm1zaWpXWnNvTEZLV3gzU0E3bmxfZjNacVhDM0xscjVJSW05d3dZak83WFdDU1czYXFHTEtVZEl6emR3dGoxZmhhaU1rNUN1dWFVSk1qUjYxZ0dpTzAwdEVxUm5RVkEtQnc4N25fZEp2M0VOcS12aVI3alVNVTFTQ2w3OVHSAdgBQVVfeXFMTkZJQnJ3WFl3bnJRbklIRWNyMnMwbS1hRElmNi1iWTR1MTYwb05CUjN2RWZqQXo4c0RnMlBScmViYnd1Z0pOeTh3OUY3cmtzbUVlR0ktZ1pRRS1iMWctVEtneFpBNkdJMFpFd3R5b2Y3TGpxS3ktYTZ3Tld5Q1IzYkRzaHdpMW52RXJ5b21EWVpVOS1CTFNIZm9xN2IwMFBWWVlmSU1IR2luM1FtVHlxNHYzN05xYnV6S3hYWDA3NWFST0Jfa2p4RUpyY2VsTWxDM0JqNXVCb0Ut?oc=5"
-  },
-  {
-    "title_te": "గ్రామకంఠాల అప్పీళ్లపై ఏపీ ప్రభుత్వం కీలక నిర్ణయం.. కమిటీ ఏర్పాటు చేస్తూ ఆదేశాలు..",
-    "title_en": "Important decision of AP government on the appeals of Gram Kanthas.",
-    "summary_te": "మూలం: Andhrajyothy",
-    "summary_en": "Source: Andhrajyothy",
-    "examQ": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
-    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: Andhrajyothy)",
-    "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
-    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: Andhrajyothy)",
-    "date": "2026-12-29",
-    "category": "ఆంధ్రప్రదేశ్",
-    "source": "Andhrajyothy",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnJ0SU5GR1RsejRQcy03WnMyb29vUi1Mbk83dUNhZmkwMFhEQ2xUNWZlSkZlZkNXWlFNa0UxTnM2X1c5NkMxalZfZmZrRE5CSzBaY1cyNEEyTlhtbngwaGI1aUVvV0JpTDJfdFMwRS0yajhGbWJ3bmVqbjBfdi1kRmRYeUJrd2J6UDlqUkRCZDZFdmZHSGlrZVdtbnNscnREb0NtalhobkFPU3BDTXNpaXZhUlcyNzVUQmxFTXhtWGlKUUdpSjlMYXplOFN2eHQ3?oc=5"
   },
   {
     "title_te": "A.P. పవర్ యుటిలిటీలు ‘విద్యుత్ రిక్రూట్‌మెంట్ 2026’ స్కామ్ ఆరోపణలను ఖండించాయి; ప్రక్రియ పారదర్శకంగా ఉంటుందని చెప్పారు",
