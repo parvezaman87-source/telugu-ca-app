@@ -66,7 +66,36 @@ DATE_MAP = {
     "29 December 2026": "2026-12-29",
 }
 TOPIC_RULES = [
+        (
+        [r"illegal coal mining", r"అక్రమ బొగ్గు"],
+        "పర్యావరణ వివాదాలను వేగంగా పరిష్కరించేందుకు నేషనల్ గ్రీన్ ట్రిబ్యునల్ (NGT) ఏ చట్టం కింద ఏర్పాటు చేయబడింది?",
+        "నేషనల్ గ్రీన్ ట్రిబ్యునల్ చట్టం, 2010",
+        "Under which Act was the National Green Tribunal (NGT) established to handle environmental disputes?",
+        "National Green Tribunal Act, 2010",
+    ),
     (
+        [r"\bcisf\b", r"\bcapf\b", r"పారామిలటరీ"],
+        "సెంట్రల్ ఇండస్ట్రియల్ సెక్యూరిటీ ఫోర్స్ (CISF) ఏ కేంద్ర మంత్రిత్వ శాఖ పరిధిలో పనిచేస్తుంది?",
+        "కేంద్ర హోం వ్యవహారాల మంత్రిత్వ శాఖ (MHA)",
+        "Under which Union Ministry does the Central Industrial Security Force (CISF) operate?",
+        "Ministry of Home Affairs (MHA)",
+    ),
+    (
+        [r"ఢిల్లీ హైకోర్టు", r"delhi high court"],
+        "భారతదేశంలో కేంద్రపాలిత ప్రాంతాల్లో స్వంత హైకోర్టు ఉన్న మొదటి కేంద్రపాలిత ప్రాంతం ఏది?",
+        "ఢిల్లీ (1966లో ఏర్పాటు)",
+        "Which was the first Union Territory in India to have its own High Court?",
+        "Delhi (established in 1966)",
+    ),
+    (
+        [r"బెయిల్", r"\bbail\b", r"క్రిమినల్", r"\bbnss\b"],
+        "భారతదేశంలో పాత CrPC స్థానంలో అమల్లోకి వచ్చిన కొత్త క్రిమినల్ ప్రక్రియ చట్టం ఏది?",
+        "భారతీయ నాగరిక్ సురక్షా సంహిత (BNSS), 2023",
+        "Which new statute replaced the Code of Criminal Procedure (CrPC) in India?",
+        "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
+    ),
+
+(
         [r"up gangsters act", r"గ్యాంగ్‌?స్టర్స్ చట్టం"],
         "భారత రాజ్యాంగంలో శాసనాల న్యాయ సమీక్ష (Judicial Review) అధికారాన్ని ఏ ఆర్టికల్స్ కల్పిస్తాయి?",
         "ఆర్టికల్ 13, ఆర్టికల్ 32 మరియు ఆర్టికల్ 226",
