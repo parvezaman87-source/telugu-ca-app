@@ -126,18 +126,32 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9peWg1Z05LYjMwTzJCZzRsUTZUM1RRXzNEdE1nQlVHYmlDX0x0ejI4aW82VUVETHVacUZWbjM3ZHR1ZWZ4V3ZOUUU5YTdnTmNTWGNOYmlNc0xJZTJMTDJxcWd2ZU5RckZNMHRjQ1N4MzZ1TmNEN3ZsRTVGQTV6dw?oc=5"
   },
   {
+    "title_te": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత",
+    "title_en": "What is the tenure or upper age limit of a State Public Service Commission member",
+    "summary_te": "మూలం: Livemint",
+    "summary_en": "Source: Livemint",
+    "examQ": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
+    "examA": "6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది) (మూలం: Livemint)",
+    "examQEn": "What is the tenure or upper age limit of a State Public Service Commission member?",
+    "examAEn": "6 years or 62 years of age (whichever is earlier) (Source: Livemint)",
+    "date": "2026-12-29",
+    "category": "ఆర్థికం",
+    "source": "Livemint",
+    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWDB1eTU1Qm0tWk13QXBHRVNFQTRzS0RYTUNIdjhXVi13bEJ2TE03STRNNkhoTmFoTXBGNHZ4SEJfR0c2bmRuSGdtMXU2OENuMzZYYnlvX1lqM2ttNlhvbFY1ZDJXc0hpNGczYWktQXUzUXhDXzRDbEwtaGF0NU9HQ1dZaDNxMEtxTzBzUzE5SFA2RmtTR1hfVTRVTEpnRy1JUUs3alpwZnJRR0tybzVUT1cwUHVjRVlhYmVrejRpQnFUWk51eXVIbXhNS3h0a0NSMHl6ZklQcTlGeElHNlFsVjNEdGIyZTBtMHFJdXU0OHEyUTBITmxUbXZPQm9FbWNQYzZZZ9IBigJBVV95cUxOSWpITVZ5V2V6UmNqUmNJY1ZtalF2cExJc0VUcUNHMFQ2NktEbFVEdklFUnNGMXhfMmpiSnZ5elRRaDQzOVhEMDQxRGJpVWJjaWpyMTRJRnptOUt6N3hNX1pud1c1OGU3M3R6NnI0cklrVHU0aWRQNi04QnFmaEFacU5rbGRPNUJMcmFlTnJoQ2IyNVNFSFBfdHhmbzFYdVlTMGJTdWJCN1lrTFVaNjF3dmRoWE05WXQ4QmJ0V01JbktjeUhZaXF2eUtieHZUanlpVWF0NktXS3p2NnhsTkoxNTQzRThRWlI2cVhMTzEzNFRxT1Z0Sm40ZnlGZ3Awcy1rMUZqSGZyS0Nadw?oc=5"
+  },
+  {
     "title_te": "భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది",
     "title_en": "Which statutory authority oversees national highway development and tolling in India",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
+    "summary_te": "మూలం: Livemint",
+    "summary_en": "Source: Livemint",
     "examQ": "భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది?",
-    "examA": "భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం కింద) (మూలం: The Hindu)",
+    "examA": "భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం కింద) (మూలం: Livemint)",
     "examQEn": "Which statutory authority oversees national highway development and tolling in India?",
-    "examAEn": "National Highways Authority of India (NHAI, established under the 1988 Act) (Source: The Hindu)",
+    "examAEn": "National Highways Authority of India (NHAI, established under the 1988 Act) (Source: Livemint)",
     "date": "2026-12-29",
-    "category": "సైన్స్ & టెక్",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbi1wVGlFbjFRVXZldmVubWFBeUl5dU1oZTlzRm5lMWgtN2JYVFI0NlN5eWxDcXppUHlIcksxUThPVnBrSEpLaWhEM2h4cW1NMWNaNlp2czNSZm1QUUNWSFZnelFUSVVCOGxsUWhOSlhvTThoNEQyeFFQRF80NHBlQzhrOVpfRGdwaG94OEJVYU1xT2ZxemcyTHIzMmhCd1o3T0VrbGVUbnNOaF9wdEdQUUYxSGxxRkRoWlFBRXlNLUZKZHpYdER4aVB4M19kYnZYRWZUTmdNdDTSAd8BQVVfeXFMTU1kaUJvVmhPQ1dIejRyczlIR0tTdm44UDhrQW9TVG9NdTljcmVVaUJmYzVYdnV0OTVIQXlaZmZjZjU1NWpwcnZqcDFiZ0kwS0VyTVpUaUYzQzlyUDNKTXFfTDdVTk03RkhVMnpiOWEwWE1xRjdvOTkwWkxqLS15V1padzhpVDhZSngxbDZUcEpGYVllMFpSbjFtT1ViSVpueVk2TW84UkVOVnpaWGl1eTIyWC12ODBKWGVzdUpWTm91Zll6RThQeFF6WS05OEFQNGNYRWJZR0tZV2xJYzdRaw?oc=5"
+    "category": "ఆర్థికం",
+    "source": "Livemint",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcGdxTkxHSDZERmhwRGJyR3ZPVTFtWUdja2VsOF9EQXJISGVSbVJfWXVRckI1UU5laUYwcVFGQmNmLXJOeTZucEsycmxtS3dBRmtYaGVFODUtMzVZNjVfSnVyekFvcktTbUlZbXhhTGtLZGpvbF9qNmpsNjFRekRZOXNkR0JLNzBIOTN3Y0EtQ3ZtaU1Dd0REZmxMLXFZZGxsYVpnYzFUWjlwNXlDd0RDYjJpZmdqWGh6ZkJDdmxsd05BdU5pYXRTR0Q3MWtNYzNEYXBQLTBwZ2JvTGJlazNzeXRuUXdpR0Z1eS1UUEVwV0VSNElDTTl2dEhEZXlpNEd5NWt4SGg2X28yd214Z3ZVUtIBlgJBVV95cUxNQ0VZMHhYUmpZMnJmMGVaLWlaTUlYNzhod0tqQ1ZybTNLQVdrM3k3U2lqU0JHM2JOSzc1Q2d0bFE3U0NtSTdSbkhiNjRzQlRfZFZMRDc0V1BVTVI1bmJCWF8yMGF0emRxekVBM1hzdU1jMUtkZWotNzdXcXhiRFZOYzA2UURVODVLQk1fT1BFSmc5RUpsN1NzdDVfQ0dweHVwblZYR19SdC1IUWxmdTd6b2NVd25KT1did0dpZWh1Q2xqMHJpQmJTQ2lnUGpsbjR5cjc0dWNRY0pNVzJjV0xhWEdpdDBFdmtHRV82UVFnRHg5MmhVcGY4dlhNLU9oR0Fka0Q3ZUxxM3gxUC0xLVNoOFczeEF1QQ?oc=5"
   },
   {
     "title_te": "భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది",
