@@ -1,17 +1,17 @@
 window.LOCAL_DAILY_NEWS = [
   {
-    "title_te": "రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును లోక్‌సభలో ప్రవేశపెట్టారు",
-    "title_en": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "'రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును ' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
-    "examA": "రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును లోక్‌సభలో ప్రవేశపెట్టారు (మూలం: The Hindu)",
-    "examQEn": "What is the key exam takeaway from 'Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory b'?",
-    "examAEn": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers (Source: The Hindu)",
+    "title_te": "హిమాచల్ సీఎం సుఖ్‌విందర్ సుఖు సలహాదారు రాష్ట్ర ఎన్నికల కమిషనర్‌గా నియమితులయ్యారు",
+    "title_en": "Himachal CM Sukhvinder Sukhu’s adviser appointed State Election Commissioner",
+    "summary_te": "మూలం: The Indian Express",
+    "summary_en": "Source: The Indian Express",
+    "examQ": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
+    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: The Indian Express)",
+    "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
+    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: The Indian Express)",
     "date": "2026-12-29",
-    "category": "ఆంధ్రప్రదేశ్",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeGtZRS1vaF8ycEhHN25qZWlLVHNLQy1qSEtkcGJEc2ZtSmpnYm43eU44ZzVaUFk3Y2dxUjdwRDV6X0hkZ1hta2Y5WVBlRkhFbGwtRHhCeE9EOFA3SEVDNFk2NEZEbHNxUTFUeHBjcU12VGRzVGVJMHpYVFg0VmhyaFQ2WTd3bVZPejUzSzc4MURoMTk1RWQ5YWlwVXJIRTQ0NDJKZWhrM1lHR3RYOHJGZnlXUzVxby10aGpndXl5azFHNTBMeHdtTVpvOEljSzdmclM3QjlNRkdyWm5SU3JEai1n0gHoAUFVX3lxTE00cS1RaXFUXzRqRnpyRVZ0eDFNVlppNTZONHNLRng1NndJYlFCTzA2c2JYZmhzNmhydXMza3hzX2FWTnZrY09UNVNuX3p4ZEs5ZUxyN3FlaDlVbUdMMEdhck5zSUp4a1cxTWFFM2RkSW9HWU1XWkNaSVJuTVlNUWxiR0Y4UmVtRy1kMDFITHd0ZjhNZFpnaUlVeW5LNzBJdjBBbTdEb0d3bFpXcDg3U1ZsQUkyNkh3cDcza1hJYjJ5Mlp2OW1LUGV3ZnVFYnFTTkxob0NBcmF5ZlV3bmVGUTZmbVNYODF1aEc?oc=5"
+    "category": "విద్య & ఉద్యోగాలు",
+    "source": "The Indian Express",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDM5bDVzYjlwcnM0ZmgwbXd6R1FtOVNEM1JTb2VOMVN4a3I5MWhvZmZZZkw0elBDSUlYazBRRzBrMlV5dkZEQnBXT09SbkJiaWVBUzUtczI5YXJuVXZLYkhuQnBnczItU3NRQmZ1S0JmNlk2SlV5VFJua3J3RjR2ZkgtZ0ZMbWxqZE5JMFNwTXRsMzFjM2VtOEp1dEJrWTFvczFOajZlZndDSmVIOEF6VWRUNFdqU0hNTEdXWS1jbWdJbDNoamtWdmVKTEVpbGxHMHY40gHaAUFVX3lxTE4yU2lSTWFTTGdCWWNRWTBHSDJERDluazJIaXlQV1Z5VzhnbzJMNDBxRWt5SEpVVV81Z3k4Tk1BajVTUzNERms1TGxGRlF1ajdzTjFYVUE1endMUElBb2lnT1VQQlZhY05VN21BQVdINUZTYkRYZUFEZXh4Y19vOWNqR0huOEdKekNzODhEaHFPc3Bab3hFeXZFUExxS1JEdFczTGNwX1dUd2RISWRNZmFZcm5mNmYwSDFpQ0NNU3BYVjQ2bkp6am9mS1V5Z2RRbmRGcl82d2s5cVBB?oc=5"
   },
   {
     "title_te": "మేకేదాటు ప్రాజెక్టును రాజకీయం చేయవద్దని కర్ణాటక ముఖ్యమంత్రి తమిళనాడు రాజకీయ నేతలను కోరారు",
