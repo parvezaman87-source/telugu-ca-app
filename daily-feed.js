@@ -182,7 +182,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd1hXX3JGOTE2cEVyNjR2MXVhdzJFZGNqU0NicV9UelkwVVlPZjZVRkFhUUcxdC0zM2U1ckw5WEctWWlFN3ZxVE5DQjA0TWYzeWVxRGtSVkwwZVZwUWVfbVpsX2l4bGlTR3ZEOS1yNEdrRGtLNXFybTRRZThTbTliVnN3cWtUUklveW9aRkdLTkxDeXk1c2JUbG1EVXVRT251YlN0OWZxdGNmNENqY2JaQXd2blZPdkZ3QkpTR3hSQjd5ckhHSk5UUG1Jb1o4VFd0a0HSAdgBQVVfeXFMTU5CTU9YOEVOWGk3T1hvY05Zajh3RnVBWmxxcTl1ME5ESGc2OVM0QURzZmJSdFJhQVNsZXRpX295QWlsSnZYU3lNVl83NFgzLTMzWTZHVE53RkFwbC1oZ29kS1pkWG1QN0ljMDB2WW1SS1ZFcUZKRE02akFTekVzSzExYlpjcVRwbmtuaTZpdGpxdEh4Z2lBYkdDbnl6V3RNSnBDbEZKd0xscldIRkpQSTZfR0txWHpBMlNzN05LbFA1djdxN1FHNmo4NkU0YnpoempoS3RxR2RR?oc=5"
   },
   {
-    "title_te": "పాలమూరు డీపీఆర్ను వెనక్కి పంపాం: కేంద్ర జలశక్తిశాఖ",
+    "title_te": "పాలమూరు డీపీఆర్‌ను వెనక్కి పంపాం: కేంద్ర జలశక్తి శాఖ",
     "title_en": "Palamuru DPR sent back: Central Hydropower Department",
     "summary_te": "మూలం: Namasthe Telangana",
     "summary_en": "Source: Namasthe Telangana",

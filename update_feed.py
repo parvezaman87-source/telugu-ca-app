@@ -1,4 +1,3 @@
-
 import json
 import re
 from pathlib import Path
@@ -31,6 +30,12 @@ GENERIC_QA_RE = re.compile(
     r"—\s*సందర్భం:|—\s*context:",
     flags=re.IGNORECASE,
 )
+
+TELUGU_FIXES = [
+    ("డీపీఆర్ను", "డీపీఆర్\u200cను"),
+    ("జలశక్తిశాఖు", "జలశక్తి శాఖ"),
+    ("జలశక్తిశాఖ", "జలశక్తి శాఖ"),
+]
 SLUG_TO_TE = {
     "telangana": "తెలంగాణ",
     "andhra_pradesh": "ఆంధ్రప్రదేశ్",
@@ -66,7 +71,7 @@ DATE_MAP = {
     "29 December 2026": "2026-12-29",
 }
 TOPIC_RULES = [
-        (
+    (
         [r"illegal coal mining", r"అక్రమ బొగ్గు"],
         "పర్యావరణ వివాదాలను వేగంగా పరిష్కరించేందుకు నేషనల్ గ్రీన్ ట్రిబ్యునల్ (NGT) ఏ చట్టం కింద ఏర్పాటు చేయబడింది?",
         "నేషనల్ గ్రీన్ ట్రిబ్యునల్ చట్టం, 2010",
@@ -94,8 +99,7 @@ TOPIC_RULES = [
         "Which new statute replaced the Code of Criminal Procedure (CrPC) in India?",
         "Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023",
     ),
-
-(
+    (
         [r"up gangsters act", r"గ్యాంగ్‌?స్టర్స్ చట్టం"],
         "భారత రాజ్యాంగంలో శాసనాల న్యాయ సమీక్ష (Judicial Review) అధికారాన్ని ఏ ఆర్టికల్స్ కల్పిస్తాయి?",
         "ఆర్టికల్ 13, ఆర్టికల్ 32 మరియు ఆర్టికల్ 226",
@@ -309,6 +313,8 @@ TOPIC_RULES = [
 def clean_title(text: str) -> str:
     t = BIT_PREFIX_RE.sub("", str(text or "").strip())
     t = re.sub(r"^[A-Za-z][A-Za-z0-9\s:&'-]{1,28}\s*\|\s*", "", t).strip()
+    for wrong, right in TELUGU_FIXES:
+        t = t.replace(wrong, right)
     return t
 
 
@@ -471,3 +477,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
