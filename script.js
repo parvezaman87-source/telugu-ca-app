@@ -667,7 +667,7 @@ all.forEach(function (it) {
 if (picked.length >= 10) return;
 var qRaw = isEn ? (it.examQEn || it.examQ) : (it.examQ || it.examQEn);
 if (!qRaw || /ఏ పరీక్షా విభాగానికి చెందినది|Which exam category|కథనం ప్రకారం ఇటీవల నమోదైన|key development was reported by/i.test(qRaw)) return;
-var qClean = qRaw.replace(/^[^]+]\s*/, "").trim();
+var qClean = qRaw.replace(/^\[[^\]]+\]\s*/, "").trim();
 if (!qClean || usedQ[qClean]) return;
 var aRaw = isEn ? (it.examAEn || it.examA) : (it.examA || it.examAEn);
 var correct = cleanAnswerText(aRaw || it.title);
@@ -930,7 +930,7 @@ var tab = btn.getAttribute("data-tab");
 if (tab === "news") btn.textContent = isEn ? "News" : "వార్తలు";
 else if (tab === "bookmarks") {
 btn.innerHTML = (isEn ? "Bookmarks (" : "బుక్‌మార్క్స్ (") +
-'' + bookmarks.length + ")";
+'<span id="bm-count">' + bookmarks.length + "</span>)";
 } else if (tab === "quiz") btn.textContent = isEn ? "MCQ Quiz" : "MCQ క్విజ్";
 else if (tab === "add") btn.textContent = isEn ? "+ Add News" : "+ వార్త చేర్చు";
 });
