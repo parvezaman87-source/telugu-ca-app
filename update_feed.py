@@ -71,7 +71,50 @@ DATE_MAP = {
     "29 December 2026": "2026-12-29",
 }
 TOPIC_RULES = [
+        (
+        [r"s-400", r"తుర్కియే", r"turkiye", r"caatsa"],
+        "అమెరికా ఆంక్షల చట్టం CAATSA (2017) ఏ దేశాల రక్షణ ఒప్పందాలను లక్ష్యంగా చేసుకుని రూపొందించబడింది?",
+        "రష్యా, ఇరాన్ మరియు ఉత్తర కొరియా",
+        "Which countries' defence transactions are targeted by the US CAATSA (2017) sanctions law?",
+        "Russia, Iran, and North Korea",
+    ),
     (
+        [r"ఎబోలా", r"ebola", r"కెన్యా", r"kenya"],
+        "ప్రపంచ ఆరోగ్య సంస్థ (WHO) ప్రధాన కార్యాలయం ఎక్కడ ఉంది?",
+        "జెనీవా, స్విట్జర్లాండ్",
+        "Where is the headquarters of the World Health Organization (WHO) located?",
+        "Geneva, Switzerland",
+    ),
+    (
+        [r"హైదరాబాద్ మెట్రో", r"hyderabad metro", r"మూసీ", r"musi river"],
+        "హైదరాబాద్ నగరం గుండా ప్రవహించే మూసీ నది ఏ ప్రధాన నదికి ఉపనది?",
+        "కృష్ణా నది",
+        "Of which major river is the Musi River (flowing through Hyderabad) a tributary?",
+        "Krishna River",
+    ),
+    (
+        [r"రామప్ప", r"ramappa", r"కాకతీయ", r"kakatiya"],
+        "యునెస్కో (UNESCO) ప్రపంచ వారసత్వ హోదా పొందిన తెలంగాణలోని రామప్ప (రుద్రేశ్వర) ఆలయం ఏ జిల్లాలో ఉంది?",
+        "ములుగు జిల్లా (పాలంపేట)",
+        "In which district of Telangana is the UNESCO-listed Ramappa (Rudreshwara) Temple located?",
+        "Mulugu district (Palampet)",
+    ),
+    (
+        [r"ఆర్టికల్ 370", r"article 370", r"ఒక దేశం ఒక ఎన్నిక", r"one nation one election"],
+        "భారతదేశంలో 'ఒక దేశం, ఒక ఎన్నిక' (జమిలి ఎన్నికలు) అంశంపై నివేదిక సమర్పించిన ఉన్నత స్థాయి కమిటీకి ఎవరు అధ్యక్షత వహించారు?",
+        "మాజీ రాష్ట్రపతి రామ్ నాథ్ కోవింద్",
+        "Who chaired the High-Level Committee on 'One Nation, One Election' (simultaneous elections) in India?",
+        "Former President Ram Nath Kovind",
+    ),
+    (
+        [r"ఇస్రో", r"\bisro\b", r"గగన్‌?యాన్", r"gaganyaan"],
+        "భారతదేశ మొదటి మానవ సహిత అంతరిక్ష యాత్ర 'గగన్‌యాన్' కోసం ఏ రాకెట్‌ను మానవ-అర్హత (Human-Rated) తో సిద్ధం చేశారు?",
+        "HLVM3 (LVM3 యొక్క హ్యూమన్-రేటెడ్ వెర్షన్)",
+        "Which launch vehicle has been human-rated for India's maiden crewed spaceflight mission Gaganyaan?",
+        "HLVM3 (Human-Rated LVM3)",
+    ),
+
+(
         [r"illegal coal mining", r"అక్రమ బొగ్గు"],
         "పర్యావరణ వివాదాలను వేగంగా పరిష్కరించేందుకు నేషనల్ గ్రీన్ ట్రిబ్యునల్ (NGT) ఏ చట్టం కింద ఏర్పాటు చేయబడింది?",
         "నేషనల్ గ్రీన్ ట్రిబ్యునల్ చట్టం, 2010",

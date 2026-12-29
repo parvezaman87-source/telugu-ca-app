@@ -276,12 +276,12 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: The Hindu",
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdnZxUEUteE5aT3U4VzRzNjlYUmdLOXljMm9ZUkRqOWJlUThhVjZrLXh6bndnZ0QxN2E0U0hKNTJEamR5ek1iVGVwTGJhRWprYm05QWRxNnBpSlBDdG9LOFItS2tjVmVlN0RTWnFLUUtmWmJVekZ5b01uZm5lMnlRNjBIaEswdUxYQTY0T253cFY0SThfVGZ4WUxsTEhydThuWHVscGRFSFkyYWF6UTk4cHFZVUxjZDY3UlV5VC1KSnh3YU04UmFWVWF6TElHWktMQ0dOOXhGLV9TSDlIQmd5THk5ODhiZnZQdUoyQ0xNNU12WG1FMkRJOEJ3SdIBggJBVV95cUxQMTZRYjQ0a0JPRlNxblUyM0lVazV2dGt4elktVkc3LUVoMWZNZldsNFlLTTVFYkhxNVlXT0UwZzhqeGxGbTlUY2pwV0xhekR6MWw4cklHdlJkVFprbWlvS014LXZIemJMN1NEbkNEM2JIUU1fRUpqYzhxbjlScVYxb0sxNUhER2x3UzdZQU00N3owYldkQmVqakkxZHB2ZW80TllzNUNzNnZKeVdUTjlBWi1BRGRYdGYzZG5VMm0wMWNoZjc3QTFqaG1TQ2RRM0ZpWUNLMmxqai1YN2gtY1ZhLXA2MlhlNzB0c1JKbUNOc0UwWWk5R1N4RTBmMU1WOWNlN1E?oc=5",
     "isCustom": true,
-    "examQEn": "What key development was reported by The Hindu?",
-    "examAEn": "Science Tech exam note (Source: The Hindu)",
+    "examQEn": "Which launch vehicle has been human-rated for India's maiden crewed spaceflight mission Gaganyaan?",
+    "examAEn": "HLVM3 (Human-Rated LVM3) (Source: The Hindu)",
     "source": "The Hindu",
     "title_en": "ISRO should make satellites capable of monitoring farm fires around the clock: Rajya Sabha Standing Committee",
-    "examQ": "The Hindu కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "సైన్స్ & టెక్ పరీక్షా అంశం (మూలం: The Hindu)"
+    "examQ": "భారతదేశ మొదటి మానవ సహిత అంతరిక్ష యాత్ర 'గగన్‌యాన్' కోసం ఏ రాకెట్‌ను మానవ-అర్హత (Human-Rated) తో సిద్ధం చేశారు?",
+    "examA": "HLVM3 (LVM3 యొక్క హ్యూమన్-రేటెడ్ వెర్షన్) (మూలం: The Hindu)"
   },
   {
     "id": 20261229014,
@@ -292,12 +292,12 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Al Jazeera",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUDE3dzFfTHJYeGlOUC1jSnM0b3BRY09nVnVtTl9mWkhkLUNWaFc2cl81LVBZdEt1OVpTUnJmRGx3V1gtUXQyWm9LaTZSa053bFRpV3R3R2lFMmQ4OUNabDhKbGdsc0Nrd19zOGtMaTBJRnJGaVV3TnRNWk1tNE1DVHcwTTF6QTBheUtQRzhQei1RWGlhTlg1by1yYkpOTGPSAaQBQVVfeXFMTTRxb0JJa1BFT3BPMkQtS3h3Wk9vNThaLWRxUnVaeW5tNzl0bWFqUXhmVkZubWVhMDNQbW1tYjZwRFgzY1RRcldBeVFBT3g4b2dvZW9Jc0NDeUZnRGNUNEtrTlA2T2xZNmlOY09PRVRKMTNoWkcwYWI3Q3BuYm5KME1ER3l1WHZVOHp0S1dEeGdvLXlNVEZaaVNDRkdoV0RsLXNUWjU?oc=5",
     "isCustom": true,
-    "examQEn": "What key development was reported by Al Jazeera?",
-    "examAEn": "International exam note (Source: Al Jazeera)",
+    "examQEn": "Which countries' defence transactions are targeted by the US CAATSA (2017) sanctions law?",
+    "examAEn": "Russia, Iran, and North Korea (Source: Al Jazeera)",
     "source": "Al Jazeera",
     "title_en": "Turkiye begins transfer of Russian S-400 missile systems",
-    "examQ": "Al Jazeera కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "అంతర్జాతీయం పరీక్షా అంశం (మూలం: Al Jazeera)"
+    "examQ": "అమెరికా ఆంక్షల చట్టం CAATSA (2017) ఏ దేశాల రక్షణ ఒప్పందాలను లక్ష్యంగా చేసుకుని రూపొందించబడింది?",
+    "examA": "రష్యా, ఇరాన్ మరియు ఉత్తర కొరియా (మూలం: Al Jazeera)"
   },
   {
     "id": 20261229015,
@@ -787,8 +787,8 @@ window.LOCAL_DAILY_NEWS = [
     "examA": "కెన్యా (Kenya)",
     "source": "The Hindu",
     "title_te": "42 రోజుల తర్వాత కెన్యాలో ఎబోలా బుండిబుగ్యో వ్యాప్తి ముగింపు ప్రకటన",
-    "examQEn": "What key development was reported by The Hindu?",
-    "examAEn": "International exam note (Source: The Hindu)"
+    "examQEn": "Where is the headquarters of the World Health Organization (WHO) located?",
+    "examAEn": "Geneva, Switzerland (Source: The Hindu)"
   },
   {
     "id": 2026122408,
@@ -797,8 +797,8 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2026-12-26",
     "title": "Kenya declares end of Ebola Bundibugyo outbreak after 42 days",
     "summary": "Source: The Hindu",
-    "examQ": "The Hindu కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "అంతర్జాతీయం పరీక్షా అంశం (మూలం: The Hindu)",
+    "examQ": "ప్రపంచ ఆరోగ్య సంస్థ (WHO) ప్రధాన కార్యాలయం ఎక్కడ ఉంది?",
+    "examA": "జెనీవా, స్విట్జర్లాండ్ (మూలం: The Hindu)",
     "source": "The Hindu",
     "title_en": "Kenya declares end of Ebola Bundibugyo outbreak after 42 days",
     "examQEn": "Which country declared the end of its Ebola Bundibugyo outbreak after 42 case-free days in December 2026?",
@@ -913,8 +913,8 @@ window.LOCAL_DAILY_NEWS = [
     "examA": "కెన్యా (Kenya)",
     "source": "The Hindu",
     "title_te": "42 రోజుల తర్వాత కెన్యాలో ఎబోలా బుండిబుగ్యో వ్యాప్తి ముగింపు ప్రకటన",
-    "examQEn": "What key development was reported by The Hindu?",
-    "examAEn": "International exam note (Source: The Hindu)"
+    "examQEn": "Where is the headquarters of the World Health Organization (WHO) located?",
+    "examAEn": "Geneva, Switzerland (Source: The Hindu)"
   },
   {
     "id": 2026122409,
@@ -927,8 +927,8 @@ window.LOCAL_DAILY_NEWS = [
     "examA": "ఆంధ్రప్రదేశ్",
     "source": "Eenadu",
     "title_te": "అమరావతిలో తొలి స్వదేశీ 10-క్యూబిట్ క్వాంటం ప్రాసెసర్ ఆవిష్కరణ",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM) (Source: Eenadu)"
+    "examQEn": "Which launch vehicle has been human-rated for India's maiden crewed spaceflight mission Gaganyaan?",
+    "examAEn": "HLVM3 (Human-Rated LVM3) (Source: Eenadu)"
   },
   {
     "id": 2026122411,
