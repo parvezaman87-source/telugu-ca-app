@@ -1,5 +1,19 @@
 window.LOCAL_DAILY_NEWS = [
   {
+    "title_te": "గాయపడిన తల్లి సంరక్షణ కోసం CISF ఉద్యోగాన్ని కోల్పోయింది, ఢిల్లీ హైకోర్టు మహిళకు రెండవ అవకాశం ఇచ్చింది",
+    "title_en": "Missed CISF job to care for injured mother, Delhi High Court gives woman second chance",
+    "summary_te": "మూలం: The Indian Express",
+    "summary_en": "Source: The Indian Express",
+    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
+    "examA": "ఆర్టికల్ 226 (మూలం: The Indian Express)",
+    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
+    "examAEn": "Article 226 (Source: The Indian Express)",
+    "date": "2026-12-29",
+    "category": "విద్య & ఉద్యోగాలు",
+    "source": "The Indian Express",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXJfNUtvdHFLN1MySlU4YUpkRW1XcTN4REFIdEg1M1A4TFVmaEp0Sm10MnkyRlRTUWIxTHBYU1czOEFQek9EZkp4VWlUMm1hYkh0eGV5YzEyYjRVeUVDTkRSWktkdkhpU2dsSlVjd0R0V21PVHFZTWQ0X1B1R1Utb0FqOHhnV3Q3bUwtZmc2ckx2ZjI1QnZNTmZVMk5hOS1acm04MmtJUFRlajFLRWZ6dlY2WWRMQdIBvAFBVV95cUxNWHhIWTVEa2oxR3hQemlOM0RSai05MjA1Z05CLXB4d2RlSVFmOGVCaFlWMFFvMHhGMHI4STYtSUtxd0tpal9ZWE5HVkE2WnE1TklsRWlwMXlRel9KOVRUYVNKdHk3cFVLR1IwU1JHZFplV3hVeWNQYWdkWFlFbXMxVFhyNGV6VU9yRFZVVTIwUHhnZjJfdWQ1NzdmQXRIMnluNUx3STRLLTVleFhiWVhNTmsyQWU3OG1tZlcySQ?oc=5"
+  },
+  {
     "title_te": "జవాబుదారీతనం సరిదిద్దకపోతే మేఘాలయలో అక్రమ బొగ్గు తవ్వకాలు కొనసాగుతాయి: హైకోర్టు ప్యానెల్",
     "title_en": "Illegal coal mining in Meghalaya will continue unless accountability fixed: High Court panel",
     "summary_te": "మూలం: The Hindu",
