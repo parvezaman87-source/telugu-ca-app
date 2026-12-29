@@ -18,7 +18,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును ' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును లోక్‌సభలో ప్రవేశపెట్టారు — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును లోక్‌సభలో ప్రవేశపెట్టారు (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from 'Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory b'?",
     "examAEn": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers (Source: The Hindu)",
@@ -28,25 +28,25 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeGtZRS1vaF8ycEhHN25qZWlLVHNLQy1qSEtkcGJEc2ZtSmpnYm43eU44ZzVaUFk3Y2dxUjdwRDV6X0hkZ1hta2Y5WVBlRkhFbGwtRHhCeE9EOFA3SEVDNFk2NEZEbHNxUTFUeHBjcU12VGRzVGVJMHpYVFg0VmhyaFQ2WTd3bVZPejUzSzc4MURoMTk1RWQ5YWlwVXJIRTQ0NDJKZWhrM1lHR3RYOHJGZnlXUzVxby10aGpndXl5azFHNTBMeHdtTVpvOEljSzdmclM3QjlNRkdyWm5SU3JEai1n0gHoAUFVX3lxTE00cS1RaXFUXzRqRnpyRVZ0eDFNVlppNTZONHNLRng1NndJYlFCTzA2c2JYZmhzNmhydXMza3hzX2FWTnZrY09UNVNuX3p4ZEs5ZUxyN3FlaDlVbUdMMEdhck5zSUp4a1cxTWFFM2RkSW9HWU1XWkNaSVJuTVlNUWxiR0Y4UmVtRy1kMDFITHd0ZjhNZFpnaUlVeW5LNzBJdjBBbTdEb0d3bFpXcDg3U1ZsQUkyNkh3cDcza1hJYjJ5Mlp2OW1LUGV3ZnVFYnFTTkxob0NBcmF5ZlV3bmVGUTZmbVNYODF1aEc?oc=5"
   },
   {
-    "title_te": "మేకేదాటు ప్రాజెక్టును రాజకీయం చేయవద్దని కర్ణాటక ముఖ్యమంత్రి తమిళనాడు రాజకీయ నేతలను కోరారు",
+    "title_te": "మేకేదాటు ప్రాజెక్టును రాజకీయం చేయవద్దని తమిళనాడు నేతలకు కర్ణాటక సీఎం విజ్ఞప్తి",
     "title_en": "Karnataka Chief Minister asks Tamil Nadu political leaders not to politicise Mekedatu project",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'మేకేదాటు ప్రాజెక్టును రాజకీయం చేయవద్దని కర్ణాటక ముఖ్యమంత్రి తమిళనాడు ర' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "మేకేదాటు ప్రాజెక్టును రాజకీయం చేయవద్దని తమిళనాడు నేతలకు కర్ణాటక సీఎం విజ్ఞప్తి — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "మేకేదాటు ప్రాజెక్టును రాజకీయం చేయవద్దని కర్ణాటక ముఖ్యమంత్రి తమిళనాడు రాజకీయ నేతలను కోరారు (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from 'Karnataka Chief Minister asks Tamil Nadu political leaders not to politicis'?",
     "examAEn": "Karnataka Chief Minister asks Tamil Nadu political leaders not to politicise Mekedatu project (Source: The Hindu)",
     "date": "2026-12-29",
-    "category": "తెలంగాణ",
+    "category": "జాతీయం",
     "source": "The Hindu",
     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcUFWdzF2alY2eFFJUUlLY1hDR25mOGZOam5aSW8zbHZMRnFCRlhWT0ptc0UxWUdmc1J1VWpuN2FzZWFDeHpYVnVRcEhqQXVfN0VNYldHMFFxeGFJOTRrTzJxb19JT2xjZ2hnd2Rhb19TYjA3ejZyQXRWOWhVLXVXRUJzOGpiTm1RVHJIekJpTTRiYkV6NDRwczh3REY5TnJhTEpic1BLajk1bnloaFBGdnkxQlpCVUtjbl8xMXFyejd4QXEzVnNZcFVtM1lDQzMxaFlKM2pjdndGTmV4Q1FzOFl4M3hvSmNUbWZDMDcxc1ZXSVBm0gH7AUFVX3lxTFBCRmZKaTdWcDNFRzYyckt0R0FkUzlBaUhPMkFRLWhjdXhORVFlWjhqa2JUMlQwYklEeUhyZnNnR2xxWWxpaGpLZlBwdEhuVnpyYTZqMmZhcjhncWIzRm9yVTVHeHpncHl5ZFN2MTFqWGRQYmxZR2N2elFQUDZRQjJ1OE9CV0NDcFBZSkRNd0kyTjVfbVBFNVhRRWlfN3cxRTFjMVpSbC1NX0MxNmZHUmc2TWxVY0xpZENJTk5uQ0JmYkNKdkdFMnNxVjNlZk1XWG1teWxlamZGT1RfWG5od0hkMndFZUhqdmRTWWtkTzhpOXZRZGJuYlBWbS1N?oc=5"
   },
   {
-    "title_te": "ప్రతిపక్ష సభ్యులు బడ్జెట్ కేటాయింపులో అసమతుల్యతను ప్రశ్నిస్తారు, క్రీడలకు ఖర్చు చేస్తారు",
+    "title_te": "బడ్జెట్ కేటాయింపులు, క్రీడా రంగ వ్యయంలో అసమతుల్యతపై ప్రతిపక్ష సభ్యుల ప్రశ్న",
     "title_en": "Oppn. members question mismatch in Budget allocation, spend on sports",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'ప్రతిపక్ష సభ్యులు బడ్జెట్ కేటాయింపులో అసమతుల్యతను ప్రశ్నిస్తారు, క్రీడ' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "బడ్జెట్ కేటాయింపులు, క్రీడా రంగ వ్యయంలో అసమతుల్యతపై ప్రతిపక్ష సభ్యుల ప్రశ్న — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "ప్రతిపక్ష సభ్యులు బడ్జెట్ కేటాయింపులో అసమతుల్యతను ప్రశ్నిస్తారు, క్రీడలకు ఖర్చు చేస్తారు (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from 'Oppn. members question mismatch in Budget allocation, spend on sports'?",
     "examAEn": "Oppn. members question mismatch in Budget allocation, spend on sports (Source: The Hindu)",
@@ -102,7 +102,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "A.P. power utilities deny ‘Vidyut Recruitment 2026’ scam allegations; say process transparent",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'A.P. పవర్ యుటిలిటీలు ‘విద్యుత్ రిక్రూట్‌మెంట్ 2026’ స్కామ్ ఆరోపణలను' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "A.P. పవర్ యుటిలిటీలు ‘విద్యుత్ రిక్రూట్‌మెంట్ 2026’ స్కామ్ ఆరోపణలను ఖండించాయి; ప్రక్రియ పారదర్శకంగా ఉంటుందని చెప్పారు — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "A.P. పవర్ యుటిలిటీలు ‘విద్యుత్ రిక్రూట్‌మెంట్ 2026’ స్కామ్ ఆరోపణలను ఖండించాయి; ప్రక్రియ పారదర్శకంగా ఉంటుందని చెప్పారు (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from 'A.P. power utilities deny ‘Vidyut Recruitment 2026’ scam allegations; say p'?",
     "examAEn": "A.P. power utilities deny ‘Vidyut Recruitment 2026’ scam allegations; say process transparent (Source: The Hindu)",
@@ -116,7 +116,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "AP Jobs: Good news for B.Tech, M.Tech candidates.. Engineer posts in Amaravati.. Salary up to Rs.2.5 lakh!",
     "summary_te": "మూలం: Sakshi Education",
     "summary_en": "Source: Sakshi Education",
-    "examQ": "'AP Jobs: B.Tech, M.Tech అభ్యర్థులకు గుడ్ న్యూస్.. అమరావతిలో ఇంజనీర్' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "AP Jobs: B.Tech, M.Tech అభ్యర్థులకు గుడ్ న్యూస్.. అమరావతిలో ఇంజనీర్ పోస్టులు.. రూ.2.5 లక్షల వరకు జీతం! — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "AP Jobs: B.Tech, M.Tech అభ్యర్థులకు గుడ్ న్యూస్.. అమరావతిలో ఇంజనీర్ పోస్టులు.. రూ.2.5 లక్షల వరకు జీతం! (మూలం: Sakshi Education)",
     "examQEn": "What is the key exam takeaway from 'AP Jobs: Good news for B.Tech, M.Tech candidates.. Engineer posts in Amarav'?",
     "examAEn": "AP Jobs: Good news for B.Tech, M.Tech candidates.. Engineer posts in Amaravati.. Salary up to Rs.2.5 lakh! (Source: Sakshi Education)",
@@ -130,7 +130,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Notification release for the posts of Royalty Inspector in AP.. January 18 as the last date",
     "summary_te": "మూలం: Namasthe Telangana",
     "summary_en": "Source: Namasthe Telangana",
-    "examQ": "'ఏపీలో రాయల్టీ ఇన్‌స్పెక్టర్‌ పోస్టులకు నోటిఫికేషన్‌ విడుదల.. జనవరి 18' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "ఏపీలో రాయల్టీ ఇన్‌స్పెక్టర్‌ పోస్టులకు నోటిఫికేషన్‌ విడుదల.. జనవరి 18 చివరితేదీ — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "AP Jobs | ఏపీలో రాయల్టీ ఇన్‌స్పెక్టర్‌ పోస్టులకు నోటిఫికేషన్‌ విడుదల.. జనవరి 18 చివరితేదీ (మూలం: Namasthe Telangana)",
     "examQEn": "What is the key exam takeaway from 'AP Jobs | Notification release for the posts of Royalty Inspector in AP.. J'?",
     "examAEn": "AP Jobs | Notification release for the posts of Royalty Inspector in AP.. January 18 as the last date (Source: Namasthe Telangana)",
@@ -284,7 +284,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "From Godavari to Cauvery: The River Link project explained",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'గోదావరి నుంచి కావేరి వరకు: రివర్ లింక్ ప్రాజెక్టును వివరించారు' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "గోదావరి నుంచి కావేరి వరకు: రివర్ లింక్ ప్రాజెక్టును వివరించారు — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "గోదావరి నుంచి కావేరి వరకు: రివర్ లింక్ ప్రాజెక్టును వివరించారు (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from 'From Godavari to Cauvery: The River Link project explained'?",
     "examAEn": "From Godavari to Cauvery: The River Link project explained (Source: The Hindu)",
@@ -298,7 +298,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "From mosquito repellents to food: Pesticide Bill may leave wider health risks unaddressed",
     "summary_te": "మూలం: The Indian Express",
     "summary_en": "Source: The Indian Express",
-    "examQ": "'దోమల వికర్షకాల నుండి ఆహారం వరకు: పురుగుమందుల బిల్లు విస్తృతమైన ఆరోగ్య' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "దోమల వికర్షకాల నుండి ఆహారం వరకు: పురుగుమందుల బిల్లు విస్తృతమైన ఆరోగ్య ప్రమాదాలను పరిష్కరించకుండా వదిలివేయవచ్చు — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "దోమల వికర్షకాల నుండి ఆహారం వరకు: పురుగుమందుల బిల్లు విస్తృతమైన ఆరోగ్య ప్రమాదాలను పరిష్కరించకుండా వదిలివేయవచ్చు. (మూలం: The Indian Express)",
     "examQEn": "What is the key exam takeaway from 'From mosquito repellents to food: Pesticide Bill may leave wider health ris'?",
     "examAEn": "From mosquito repellents to food: Pesticide Bill may leave wider health risks unaddressed (Source: The Indian Express)",
@@ -312,7 +312,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "43.92% of Jawahar Lift Irrigation Scheme completed, Deputy CM inspects project works in Khammam district",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'జవహర్ లిఫ్ట్ ఇరిగేషన్ స్కీమ్ 43.92% పూర్తి, ఖమ్మం జిల్లాలో ప్రాజెక్ట్' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "జవహర్ లిఫ్ట్ ఇరిగేషన్ స్కీమ్ 43.92% పూర్తి, ఖమ్మం జిల్లాలో ప్రాజెక్ట్ పనులను డిప్యూటీ సీఎం పరిశీలించారు — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "జవహర్ లిఫ్ట్ ఇరిగేషన్ స్కీమ్ 43.92% పూర్తి, ఖమ్మం జిల్లాలో ప్రాజెక్ట్ పనులను డిప్యూటీ సీఎం పరిశీలించారు (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from '43.92% of Jawahar Lift Irrigation Scheme completed, Deputy CM inspects proj'?",
     "examAEn": "43.92% of Jawahar Lift Irrigation Scheme completed, Deputy CM inspects project works in Khammam district (Source: The Hindu)",
@@ -326,7 +326,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Contract worker dies after falling into conveyor belt at Visakhapatnam Steel Plant",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'విశాఖపట్నం స్టీల్ ప్లాంట్‌లో కన్వేయర్ బెల్ట్‌లో పడి కాంట్రాక్ట్' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "విశాఖపట్నం స్టీల్ ప్లాంట్‌లో కన్వేయర్ బెల్ట్‌లో పడి కాంట్రాక్ట్ కార్మికుడు మృతి చెందాడు — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "విశాఖపట్నం స్టీల్ ప్లాంట్‌లో కన్వేయర్ బెల్ట్‌లో పడి కాంట్రాక్ట్ కార్మికుడు మృతి చెందాడు (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from 'Contract worker dies after falling into conveyor belt at Visakhapatnam Stee'?",
     "examAEn": "Contract worker dies after falling into conveyor belt at Visakhapatnam Steel Plant (Source: The Hindu)",
@@ -340,7 +340,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "DSC-2026 examinations begin in Andhra Pradesh",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'ఆంధ్రప్రదేశ్‌లో DSC-2026 పరీక్షలు ప్రారంభమయ్యాయి' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "ఆంధ్రప్రదేశ్‌లో DSC-2026 పరీక్షలు ప్రారంభమయ్యాయి — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "ఆంధ్రప్రదేశ్‌లో DSC-2026 పరీక్షలు ప్రారంభమయ్యాయి (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from 'DSC-2026 examinations begin in Andhra Pradesh'?",
     "examAEn": "DSC-2026 examinations begin in Andhra Pradesh (Source: The Hindu)",
@@ -354,7 +354,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Pressure mounts to complete Jhanjavati irrigation project in Andhra Pradesh after 50 years",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'50 ఏళ్ల తర్వాత ఆంధ్రప్రదేశ్‌లో జంజావతి నీటిపారుదల ప్రాజెక్టును పూర్తి' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "50 ఏళ్ల తర్వాత ఆంధ్రప్రదేశ్‌లో జంజావతి నీటిపారుదల ప్రాజెక్టును పూర్తి చేయాలని ఒత్తిడి పెరిగింది — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "50 ఏళ్ల తర్వాత ఆంధ్రప్రదేశ్‌లో జంజావతి నీటిపారుదల ప్రాజెక్టును పూర్తి చేయాలని ఒత్తిడి పెరిగింది (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from 'Pressure mounts to complete Jhanjavati irrigation project in Andhra Pradesh'?",
     "examAEn": "Pressure mounts to complete Jhanjavati irrigation project in Andhra Pradesh after 50 years (Source: The Hindu)",
@@ -368,7 +368,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Andhra Pradesh Minister studies Maharashtra attractions for Amaravati theme park project",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'అమరావతి థీమ్ పార్క్ ప్రాజెక్ట్ కోసం ఆంధ్రప్రదేశ్ మంత్రి మహారాష్ట్ర' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "అమరావతి థీమ్ పార్క్ ప్రాజెక్ట్ కోసం ఆంధ్రప్రదేశ్ మంత్రి మహారాష్ట్ర ఆకర్షణలను అధ్యయనం చేశారు — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "అమరావతి థీమ్ పార్క్ ప్రాజెక్ట్ కోసం ఆంధ్రప్రదేశ్ మంత్రి మహారాష్ట్ర ఆకర్షణలను అధ్యయనం చేశారు (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from 'Andhra Pradesh Minister studies Maharashtra attractions for Amaravati theme'?",
     "examAEn": "Andhra Pradesh Minister studies Maharashtra attractions for Amaravati theme park project (Source: The Hindu)",
@@ -382,7 +382,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "International level projects in Amaravati!",
     "summary_te": "మూలం: Andhrajyothy",
     "summary_en": "Source: Andhrajyothy",
-    "examQ": "'అమరావతిలో అంతర్జాతీయ స్థాయి ప్రాజెక్టులు!' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "అమరావతిలో అంతర్జాతీయ స్థాయి ప్రాజెక్టులు! — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "అమరావతిలో అంతర్జాతీయ స్థాయి ప్రాజెక్టులు! (మూలం: Andhrajyothy)",
     "examQEn": "What is the key exam takeaway from 'International level projects in Amaravati!'?",
     "examAEn": "International level projects in Amaravati! (Source: Andhrajyothy)",
@@ -410,7 +410,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Cabinet briefing",
     "summary_te": "మూలం: Press Information Bureau",
     "summary_en": "Source: Press Information Bureau",
-    "examQ": "'క్యాబినెట్ బ్రీఫింగ్' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "క్యాబినెట్ బ్రీఫింగ్ — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "క్యాబినెట్ బ్రీఫింగ్ (మూలం: Press Information Bureau)",
     "examQEn": "What is the key exam takeaway from 'Cabinet briefing'?",
     "examAEn": "Cabinet briefing (Source: Press Information Bureau)",
@@ -424,7 +424,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Govt to soon finalise modalities for Indiramma Atmiya Bharosa scheme, says Seethakka",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'ఇందిరమ్మ ఆత్మీయ భరోసా పథకానికి సంబంధించిన విధివిధానాలను ప్రభుత్వం' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "ఇందిరమ్మ ఆత్మీయ భరోసా పథకానికి సంబంధించిన విధివిధానాలను ప్రభుత్వం త్వరలో ఖరారు చేస్తుందని సీతక్క చెప్పారు — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "ఇందిరమ్మ ఆత్మీయ భరోసా పథకానికి సంబంధించిన విధివిధానాలను ప్రభుత్వం త్వరలో ఖరారు చేస్తుందని సీతక్క చెప్పారు (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from 'Govt to soon finalise modalities for Indiramma Atmiya Bharosa scheme, says '?",
     "examAEn": "Govt to soon finalise modalities for Indiramma Atmiya Bharosa scheme, says Seethakka (Source: The Hindu)",
@@ -438,7 +438,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Three municipal corporations in Telangana’s CURE seek fresh loans for H-CITI projects",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'తెలంగాణ క్యూర్‌లోని మూడు మున్సిపల్ కార్పొరేషన్లు H-CITI ప్రాజెక్ట్‌ల' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "తెలంగాణ క్యూర్‌లోని మూడు మున్సిపల్ కార్పొరేషన్లు H-CITI ప్రాజెక్ట్‌ల కోసం తాజా రుణాలను కోరుతున్నాయి — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "తెలంగాణ క్యూర్‌లోని మూడు మున్సిపల్ కార్పొరేషన్లు H-CITI ప్రాజెక్ట్‌ల కోసం తాజా రుణాలను కోరుతున్నాయి (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from 'Three municipal corporations in Telangana’s CURE seek fresh loans for H-CIT'?",
     "examAEn": "Three municipal corporations in Telangana’s CURE seek fresh loans for H-CITI projects (Source: The Hindu)",
@@ -452,7 +452,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Government intensifies efforts to identify new sources of revenue ahead of budget 2027-28",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'బడ్జెట్ 2027-28కి ముందు కొత్త ఆదాయ వనరులను గుర్తించే ప్రయత్నాలను' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "బడ్జెట్ 2027-28కి ముందు కొత్త ఆదాయ వనరులను గుర్తించే ప్రయత్నాలను ప్రభుత్వం ముమ్మరం చేసింది — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "బడ్జెట్ 2027-28కి ముందు కొత్త ఆదాయ వనరులను గుర్తించే ప్రయత్నాలను ప్రభుత్వం ముమ్మరం చేసింది (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from 'Government intensifies efforts to identify new sources of revenue ahead of '?",
     "examAEn": "Government intensifies efforts to identify new sources of revenue ahead of budget 2027-28 (Source: The Hindu)",
@@ -466,7 +466,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Centre approves 227-km Hyderabad-Vijayawada six-lane project",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'హైదరాబాద్-విజయవాడ మధ్య 227 కిలోమీటర్ల ఆరు లేన్ల ప్రాజెక్టుకు కేంద్రం' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "హైదరాబాద్-విజయవాడ మధ్య 227 కిలోమీటర్ల ఆరు లేన్ల ప్రాజెక్టుకు కేంద్రం ఆమోదం తెలిపింది — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "హైదరాబాద్-విజయవాడ మధ్య 227 కిలోమీటర్ల ఆరు లేన్ల ప్రాజెక్టుకు కేంద్రం ఆమోదం తెలిపింది (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from 'Centre approves 227-km Hyderabad-Vijayawada six-lane project'?",
     "examAEn": "Centre approves 227-km Hyderabad-Vijayawada six-lane project (Source: The Hindu)",
@@ -480,7 +480,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "2.43 lakh houses completed under PMAY-U scheme in Telangana",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'తెలంగాణలో PMAY-U పథకం కింద 2.43 లక్షల ఇళ్లు పూర్తయ్యాయి' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "తెలంగాణలో PMAY-U పథకం కింద 2.43 లక్షల ఇళ్లు పూర్తయ్యాయి — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "తెలంగాణలో PMAY-U పథకం కింద 2.43 లక్షల ఇళ్లు పూర్తయ్యాయి (మూలం: The Hindu)",
     "examQEn": "What is the key exam takeaway from '2.43 lakh houses completed under PMAY-U scheme in Telangana'?",
     "examAEn": "2.43 lakh houses completed under PMAY-U scheme in Telangana (Source: The Hindu)",
@@ -494,7 +494,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Telangana Assembly.. Discussion on five bills",
     "summary_te": "మూలం: Sakshi",
     "summary_en": "Source: Sakshi",
-    "examQ": "'తెలంగాణ అసెంబ్లీ.. ఐదు బిల్లులపై చర్చ' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "తెలంగాణ అసెంబ్లీ.. ఐదు బిల్లులపై చర్చ — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "తెలంగాణ అసెంబ్లీ.. ఐదు బిల్లులపై చర్చ (మూలం: Sakshi)",
     "examQEn": "What is the key exam takeaway from 'Telangana Assembly.. Discussion on five bills'?",
     "examAEn": "Telangana Assembly.. Discussion on five bills (Source: Sakshi)",
@@ -508,7 +508,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "“Jal Shakti Award” for Nalgonda District",
     "summary_te": "మూలం: Namasthe Telangana",
     "summary_en": "Source: Namasthe Telangana",
-    "examQ": "'నల్లగొండ జిల్లాకు “జల్ శక్తి అవార్డు”' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "నల్లగొండ జిల్లాకు “జల్ శక్తి అవార్డు” — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "నల్లగొండ జిల్లాకు “జల్ శక్తి అవార్డు” (మూలం: Namasthe Telangana)",
     "examQEn": "What is the key exam takeaway from '“Jal Shakti Award” for Nalgonda District'?",
     "examAEn": "“Jal Shakti Award” for Nalgonda District (Source: Namasthe Telangana)",
@@ -550,7 +550,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put ₹9,300 crore plan on hold? What did CM say?",
     "summary_te": "మూలం: Livemint",
     "summary_en": "Source: Livemint",
-    "examQ": "'పంజాబ్ మరియు హర్యానా హెచ్‌సి భగవంత్ మాన్ నగదు పథకంపై స్టే విధించింది' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "పంజాబ్ మరియు హర్యానా హెచ్‌సి భగవంత్ మాన్ నగదు పథకంపై స్టే విధించింది: కోర్టు ₹9,300 కోట్ల ప్రణాళికను ఎందుకు నిలిపివేసింది? సీఎం ఏం చెప్పారు? — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "పంజాబ్ మరియు హర్యానా హెచ్‌సి భగవంత్ మాన్ నగదు పథకంపై స్టే విధించింది: కోర్టు ₹9,300 కోట్ల ప్రణాళికను ఎందుకు నిలిపివేసింది? సీఎం ఏం చెప్పారు? (మూలం: Livemint)",
     "examQEn": "What is the key exam takeaway from 'Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put '?",
     "examAEn": "Punjab and Haryana HC stays Bhagwant Mann's cash scheme: Why did court put ₹9,300 crore plan on hold? What did CM say? (Source: Livemint)",
@@ -564,7 +564,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Supreme Court",
     "summary_te": "మూలం: Live Law",
     "summary_en": "Source: Live Law",
-    "examQ": "'సుప్రీం కోర్ట్' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "సుప్రీం కోర్ట్ — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "సుప్రీం కోర్ట్ (మూలం: Live Law)",
     "examQEn": "What is the key exam takeaway from 'Supreme Court'?",
     "examAEn": "Supreme Court (Source: Live Law)",
@@ -578,7 +578,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Good news for the unemployed.. 35,600 jobs in the railways!",
     "summary_te": "మూలం: Andhrajyothy",
     "summary_en": "Source: Andhrajyothy",
-    "examQ": "'నిరుద్యోగులకు శుభవార్త.. రైల్వేలో 35,600 ఉద్యోగాలు!' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "నిరుద్యోగులకు శుభవార్త.. రైల్వేలో 35,600 ఉద్యోగాలు! — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "నిరుద్యోగులకు శుభవార్త.. రైల్వేలో 35,600 ఉద్యోగాలు! (మూలం: Andhrajyothy)",
     "examQEn": "What is the key exam takeaway from 'Good news for the unemployed.. 35,600 jobs in the railways!'?",
     "examAEn": "Good news for the unemployed.. 35,600 jobs in the railways! (Source: Andhrajyothy)",
@@ -592,7 +592,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Discussion on important bills in Telangana Assembly today..",
     "summary_te": "మూలం: Andhrajyothy",
     "summary_en": "Source: Andhrajyothy",
-    "examQ": "'తెలంగాణ అసెంబ్లీలో నేడు కీలక బిల్లులపై చర్చ..' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "తెలంగాణ అసెంబ్లీలో నేడు కీలక బిల్లులపై చర్చ — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "తెలంగాణ అసెంబ్లీలో నేడు కీలక బిల్లులపై చర్చ.. (మూలం: Andhrajyothy)",
     "examQEn": "What is the key exam takeaway from 'Discussion on important bills in Telangana Assembly today..'?",
     "examAEn": "Discussion on important bills in Telangana Assembly today.. (Source: Andhrajyothy)",
@@ -606,7 +606,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "The Telangana government has released a three-year progress report",
     "summary_te": "మూలం: Andhrajyothy",
     "summary_en": "Source: Andhrajyothy",
-    "examQ": "'మూడేళ్ల ప్రగతి నివేదిక విడుదల చేసిన తెలంగాణ ప్రభుత్వం' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "మూడేళ్ల ప్రగతి నివేదిక విడుదల చేసిన తెలంగాణ ప్రభుత్వం — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "మూడేళ్ల ప్రగతి నివేదిక విడుదల చేసిన తెలంగాణ ప్రభుత్వం (మూలం: Andhrajyothy)",
     "examQEn": "What is the key exam takeaway from 'The Telangana government has released a three-year progress report'?",
     "examAEn": "The Telangana government has released a three-year progress report (Source: Andhrajyothy)",
@@ -620,7 +620,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Modi green signal for Triple R, Metro Phase-2",
     "summary_te": "మూలం: Sakshi",
     "summary_en": "Source: Sakshi",
-    "examQ": "'ట్రిపుల్‌ ఆర్, మెట్రో ఫేజ్‌–2కు మోదీ గ్రీన్‌ సిగ్నల్‌' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "ట్రిపుల్‌ ఆర్, మెట్రో ఫేజ్‌–2కు మోదీ గ్రీన్‌ సిగ్నల్‌ — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "ట్రిపుల్‌ ఆర్, మెట్రో ఫేజ్‌–2కు మోదీ గ్రీన్‌ సిగ్నల్‌ (మూలం: Sakshi)",
     "examQEn": "What is the key exam takeaway from 'Modi green signal for Triple R, Metro Phase-2'?",
     "examAEn": "Modi green signal for Triple R, Metro Phase-2 (Source: Sakshi)",
@@ -634,7 +634,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Udon scheme Utterflop!",
     "summary_te": "మూలం: Namasthe Telangana",
     "summary_en": "Source: Namasthe Telangana",
-    "examQ": "'ఉడాన్‌ పథకం అట్టర్‌ఫ్లాప్‌!' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "ఉడాన్‌ పథకం అట్టర్‌ఫ్లాప్‌! — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "ఉడాన్‌ పథకం అట్టర్‌ఫ్లాప్‌! (మూలం: Namasthe Telangana)",
     "examQEn": "What is the key exam takeaway from 'Udon scheme Utterflop!'?",
     "examAEn": "Udon scheme Utterflop! (Source: Namasthe Telangana)",
@@ -648,7 +648,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "What about the budget?",
     "summary_te": "మూలం: Namasthe Telangana",
     "summary_en": "Source: Namasthe Telangana",
-    "examQ": "'బడ్జెట్‌కు దిక్కేది ?' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "బడ్జెట్‌కు దిక్కేది ? — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "బడ్జెట్‌కు దిక్కేది ? (మూలం: Namasthe Telangana)",
     "examQEn": "What is the key exam takeaway from 'What about the budget?'?",
     "examAEn": "What about the budget? (Source: Namasthe Telangana)",
@@ -680,7 +680,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: PM India",
     "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNRHJic1RRcmZhQklaN1d1QzA0NlVHTFFMVURlOHBOVk1NSmt3WEN2a2JNakhXeXNJR21KWUpsZzFoSlRvd1hXTGN5VGJqYmdlOVQ4aG1IRndqU1BXdVdZaFBUaDVTc0ViUDBKY3ZlTVcwcmhueEIwV0sxSXp2R1l1Um5WZFlvRVV1cERfWTl6NzVpRDI0LVl5V3piMl82Wm94YkRXN19tMmdSU1U5c3c5ZGo0RkdqSXNnbTJ0Q3huTEE3LVREV1ZLSHVyWndPMlVkenkwVVRORE9XTEtTcE15VFhXMFdnYkxHSGxSTVZFdGdDNy1JTGFVM3Y2bXpDQllrS2xZa3dVSHdvSGJxVk5RbjQ1Ni11ejg5MXhlQ1ZMZ19YX0R3VkhOV1VyeC1VYXloREU4NEtBT3VnNGt2UkZadlpoUUFaTXhzMG1Dc2MxWkRlS2s0X1lzWnJNa1ZrMWlUTlhXakVkN3ZxSkZDWkdYWTRFWQ?oc=5",
     "isCustom": true,
-    "examQ": "'డిసెంబర్ 26, 27 తేదీల్లో ఢిల్లీలో జరిగే ప్రధాన కార్యదర్శుల ఆరో సదస్సుక' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "డిసెంబర్ 26, 27 తేదీల్లో ఢిల్లీలో జరిగే ప్రధాన కార్యదర్శుల ఆరో సదస్సుకు అధ్యక్షత వహించనున్న ప్రధాని — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "డిసెంబర్ 26, 27 తేదీల్లో ఢిల్లీలో జరిగే ప్రధాన కార్యదర్శుల ఆరో సదస్సుకు అధ్యక్షత వహించనున్న ప్రధాని (జాతీయం — మూలం: PM India)"
   },
   {
@@ -692,7 +692,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Sakshi Education",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX0dUanZSeE5qbFJ4bVppU19kOVNJa21peDR0SGlWUkhCbF9Oc0tiYkJYbUhTY0hYdGdqOFBSNzBtZ2VWUVFaMjhrQ0hBQk1EN0htanphcS1aZVR0Y2paSDZqWjlZeEtMY0lnbXZmWmIzdEJJM2NhZERfcWwzTjdJQ2N2eGpLdnc3Wm9Za0pBZjd4Z2ZVU2NHdGw2cnFCVU1QR0dzZXlBcnlHRUpreEtWTVlOVVJlRnZxSEdDTzVSbjY3YzhwYmtvNw?oc=5",
     "isCustom": true,
-    "examQ": "'AI Impact on Employment: రానున్న రోజుల్లో ఏఐతో ఉద్యోగాల కోత‌!! నీతి ఆయ' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "AI Impact on Employment: రానున్న రోజుల్లో ఏఐతో ఉద్యోగాల కోత‌!! నీతి ఆయోగ్ నివేదిక ఏం చెబుతుంది? — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "AI Impact on Employment: రానున్న రోజుల్లో ఏఐతో ఉద్యోగాల కోత‌!! నీతి ఆయోగ్ నివేదిక ఏం చెబుతుంది? (జాతీయం — మూలం: Sakshi Education)"
   },
   {
@@ -896,7 +896,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLVmpUcmpBMS1rVi1XT1ZyU2NmdkVMRHhlZzdZYU1lS1lab2hQWGgwSEU3U052djgzMUlYd0dVUUt0anR1TDdFcFJpMVktNzhaSUdQb0t1T291MGVJVm9JYmI1QWR0Sm9CVGxaTmtoYUp5bFJSVXFSM0ZR?oc=5",
     "isCustom": true,
-    "examQ": "'సూక్ష్మ, చిన్న, మధ్య తరహా పరిశ్రమల అభివృద్ధి (సవరణ) బిల్లు–2026' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "సూక్ష్మ, చిన్న, మధ్య తరహా పరిశ్రమల అభివృద్ధి (సవరణ) బిల్లు–2026 — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "సూక్ష్మ, చిన్న, మధ్య తరహా పరిశ్రమల అభివృద్ధి (సవరణ) బిల్లు–2026 (రాజ్యాంగం & పాలన — మూలం: Press Information Bureau)"
   },
   {
@@ -908,7 +908,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: V6 Velugu",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUtKX2szODlmejJTcVlTZmVMQ08xOUVwVnF5M2U3MERxSDYtc1ZtVUNldFJwVDgweDhPbWpjLVZHUzRRU0FnZDIzd2tsZTRHRnR3WVJYVGVUUm9XS21xa0VNYzBZaGJUT2NIcWtLY2NHRUtfd3MwWDZJS0lrS1lIdmtKQm04WDFKWG0zUmJmalBBcXdZbGZ4REVzZVlRcnZq?oc=5",
     "isCustom": true,
-    "examQ": "'చిప్స్ ఆంక్షలతో మూడో ప్రపంచ యుద్ధం.. సెమీకండక్టర్ బిల్లుపై ట్రంప్ కామె' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "చిప్స్ ఆంక్షలతో మూడో ప్రపంచ యుద్ధం.. సెమీకండక్టర్ బిల్లుపై ట్రంప్ కామెంట్స్ — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "చిప్స్ ఆంక్షలతో మూడో ప్రపంచ యుద్ధం.. సెమీకండక్టర్ బిల్లుపై ట్రంప్ కామెంట్స్ (రాజ్యాంగం & పాలన — మూలం: V6 Velugu)"
   },
   {
@@ -920,7 +920,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Hindustan Times",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNEpLbDhlMTBrNmFieUpQSy1YbTZPVXFGNDUyNWEwVjhObnM3a2c5ZXVmeEVfbG02NDJYQWpjbkQ2MWpkNi1FbjlwWU92cERYeEk1czlWQy02MV9lQ1ZETlViaDY0LS1YQURMRUdTaHJUNEhtVENoVUpKRC05eHF1dkNrcVU3b21hQmtMeHVvVHQyYm9ZbjdnckVEWjhXUV9mQTFVY2VBRkEybTVVNGRKb212XzV1QmpOTklkSTF6dG5YVjZlU3p1SzI4SkdCaVdjTWJTY0xUYnN6OWdpbVNZdzVUOWVLQdIB6wFBVV95cUxPSlVLSWx4ajNWaFZEdHN2THYxRTBNTDBJblFfZWQtRzVtbEhiVTJFamU4aU9SZ181RVBURGRORE9fNEk5a2lzLTVYblZaYkowU3A5SUdLaVhHQThJRlJiYWt2c24zcnNZN2pmN2NZY1pPcWdGMEtuQTE2bk93QU54ZVE1bTJPcHhTTFdMRU5DNFJrNThWUjFvUm0zRUdZRmRVQUpocnA1V3dIem5WZ0NGWFNaenBVVXd5UlQyMC1NdmYxeVpveDNZWW9nYTlKWHlyREhyUGhVTlFLdkt3OF9IYmxra0htR1lGeUNZ?oc=5",
     "isCustom": true,
-    "examQ": "'TG TET 2027 Hall Tickets : టీజీ టెట్ 2027 హాల్ టికెట్లు విడుదల.. ఇలా డ' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "TG TET 2027 Hall Tickets : టీజీ టెట్ 2027 హాల్ టికెట్లు విడుదల.. ఇలా డౌన్‌లోడ్ చేయండి | Hindustan Times Telugu — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "TG TET 2027 Hall Tickets : టీజీ టెట్ 2027 హాల్ టికెట్లు విడుదల.. ఇలా డౌన్‌లోడ్ చేయండి | Hindustan Times Telugu (విద్య & ఉద్యోగాలు — మూలం: Hindustan Times)"
   },
   {
@@ -932,7 +932,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: 10TV Telugu",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNanRIWHF2VWY1TlU2NE9YMEJaSGRPTTV1WHNoWTVKVXZzdnlNOFVOSEdjczZLa1hMNTJ6RDF4WEd0QVpKYjRwZ205SDRaaEk0QU9QOVdXVUM3a2JEYXJ3dVFsSWNxajlPU3lTOFFQb1dweGk2ZU5PaC1LcmhOanlaV3oxZzQ3c096dlRlRE5DNG9WMkhmQlRPeG1ocUNhckVjVEhPNmlNRU5xc05rMnZPdXEyZE1zUWfSAbcBQVVfeXFMTWp0SFhxdlVmNU5VNjRPWDBCWkhkT001dVhzaFk1SlV2c3Z5TThVTkhHY3M2S2tYTDUyekQxeFhHdEFaSmI0cGdtOUg0WmhJNEFPUDlXV1VDN2tiRGFyd3VRbEljcWo5T1N5UzhRUG9XcHhpNmVOT2gtS3JoTmp5Wld6MWc0N3NPenZUZUROQzRvVjJIZkJUT3htaHFDYXJFY1RITzZpTUVOcXNOazJ2T3VxMmRNc1Fn?oc=5",
     "isCustom": true,
-    "examQ": "'Telangana TET Hall Tickets: తెలంగాణ టెట్ హాల్‌ టికెట్లు విడుదల.. డైరెక' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "Telangana TET Hall Tickets: తెలంగాణ టెట్ హాల్‌ టికెట్లు విడుదల.. డైరెక్ట్ లింక్ తో ఇక్కడ డౌన్లోడ్ చేసుకోండి! — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "Telangana TET Hall Tickets: తెలంగాణ టెట్ హాల్‌ టికెట్లు విడుదల.. డైరెక్ట్ లింక్ తో ఇక్కడ డౌన్లోడ్ చేసుకోండి! (విద్య & ఉద్యోగాలు — మూలం: 10TV Telugu)"
   },
   {
@@ -944,7 +944,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mLWlNdEhFTGM1ZTEzQS0xdkt4NUdBQkNFT2JGS2phM1VOU2twQ25zWmpVTXBvdjhjdlU1bFd4amk5Wjlmc2ZzanBQa0tfSFY4MmNuUXpoczY3R2Ntanc0ekV3SjF0bzVWX3NBRGt3a0t4UjdBNVHSAXZBVV95cUxOZi1pTXRIRUxjNWUxM0EtMXZLeDVHQUJDRU9iRktqYTNVTlNrcENuc1pqVU1wb3Y4Y3ZVNWxXeGppOVo5ZnNmc2pwUGtLX0hWODJjblF6aHM2N0djbWp3NHpFd0oxdG81Vl9zQURrd2tLeFI3QTVR?oc=5",
     "isCustom": true,
-    "examQ": "'భూమి ఇవ్వకపోవడంతోనే హైదరాబాద్‌-వరంగల్‌ పారిశ్రామిక కారిడార్‌ ప్రాజెక్ట' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "భూమి ఇవ్వకపోవడంతోనే హైదరాబాద్‌-వరంగల్‌ పారిశ్రామిక కారిడార్‌ ప్రాజెక్టు రద్దు — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "భూమి ఇవ్వకపోవడంతోనే హైదరాబాద్‌-వరంగల్‌ పారిశ్రామిక కారిడార్‌ ప్రాజెక్టు రద్దు (జాతీయం — మూలం: Eenadu)"
   },
   {
@@ -956,7 +956,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUktPdUNSWVFscUd3UldLWkM1UXZTS2FhOGQ0YS1jaS1kZk50VVFIX1c4V2pHWVJ1THI0MDBCSnBxMTNHRkF4LVZOaUJDM1Q5aUZOTlpNSm9veW13SVVRbUdiSzdIWFJ2OHVGQmFiU0dQNHhYZWcyRmVTWmhNZzBfZy00MjZwWmVhbFVFZUVfV2loakZRQnpSOXhDRm93WDVQWVVESzBuWWxDT1FUQXNncTcxSVljQdIBtgFBVV95cUxOUktPdUNSWVFscUd3UldLWkM1UXZTS2FhOGQ0YS1jaS1kZk50VVFIX1c4V2pHWVJ1THI0MDBCSnBxMTNHRkF4LVZOaUJDM1Q5aUZOTlpNSm9veW13SVVRbUdiSzdIWFJ2OHVGQmFiU0dQNHhYZWcyRmVTWmhNZzBfZy00MjZwWmVhbFVFZUVfV2loakZRQnpSOXhDRm93WDVQWVVESzBuWWxDT1FUQXNncTcxSVljQQ?oc=5",
     "isCustom": true,
-    "examQ": "'TG High Court: ‘రికార్డుల్లో పేర్లతో భూ హక్కులు సంక్రమించవు’' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "TG High Court: ‘రికార్డుల్లో పేర్లతో భూ హక్కులు సంక్రమించవు’ — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "TG High Court: ‘రికార్డుల్లో పేర్లతో భూ హక్కులు సంక్రమించవు’ (రాజ్యాంగం & పాలన — మూలం: Eenadu)"
   },
   {
@@ -968,7 +968,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWJEUndzajJldkNqckp2aWpVMHV3aGR1VjdRLWpsREphbUZDeU5YYkM2WElTWVpqamQ1aDEzSWZYNDBXX0RVWkRvRXZPUkVmdzRfMWxOMl94UkwyR2xaUTFoOGw0eEJVLWtBQ2xTT3hod29sd1Vvc09QWVoxSHo5Nzh4aFZUZw?oc=5",
     "isCustom": true,
-    "examQ": "'సూర్య @ రైల్వే పవర్‌ స్టార్‌' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "సూర్య @ రైల్వే పవర్‌ స్టార్‌ — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "సూర్య @ రైల్వే పవర్‌ స్టార్‌ (జాతీయం — మూలం: Eenadu)"
   },
   {
@@ -980,7 +980,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tVTc5Q3BhRUJzbDRnUzdHS2p6ejk0STZPb2UwaF9LRTdXTlBKUmVGQk9EZmNXa21rX0tyUnVoQk83RWlWQVYxelBrRHJvaG45NFEtampfamNrMkhvNVRCNA?oc=5",
     "isCustom": true,
-    "examQ": "'వ్యవసాయ కార్మిక సంక్షేమ చట్టం తీసుకురావాలి' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "వ్యవసాయ కార్మిక సంక్షేమ చట్టం తీసుకురావాలి — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "వ్యవసాయ కార్మిక సంక్షేమ చట్టం తీసుకురావాలి (జాతీయం — మూలం: Sakshi)"
   },
   {
@@ -992,7 +992,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fSFBHY1hSdkRIRnIyNHVMajV6WFpIVFdmZnpoLVJzdFZPV090bExFLWVacEFKaVBLYTQ0d3FqdzF0UldPMUttZWtZRHo0WVBkSFc0U2lmNlpTWDJpOGNUVkFR?oc=5",
     "isCustom": true,
-    "examQ": "'జాతీయ పురస్కారం అందుకున్న కలెక్టర్‌' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "జాతీయ పురస్కారం అందుకున్న కలెక్టర్‌ — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "జాతీయ పురస్కారం అందుకున్న కలెక్టర్‌ (జాతీయం — మూలం: Sakshi)"
   },
   {
@@ -1004,7 +1004,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fWFFBVm1vRVFuQU51WGJ4T1g4cml1TmdyWnhKODF4NVprTTVxS19sVHFyOTRHXzAxUnVTUXM2aEcxWFZyX2dCNHlUUVo3NVRJem9ZYUhET3BuYWd5WDd3QQ?oc=5",
     "isCustom": true,
-    "examQ": "'పంటల బీమా పథకం అమలు చేయాలి' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "పంటల బీమా పథకం అమలు చేయాలి — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "పంటల బీమా పథకం అమలు చేయాలి (జాతీయం — మూలం: Sakshi)"
   },
   {
@@ -1016,7 +1016,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUVN1SDd2TE1oM2xzZk1jWnNZNnJlVWRVUXVrVUprY2piMHdQbDdUSXlNTDFLSWxuM2QwUzZGNUVNT2xDMGZvaG5ra25NenRvVVhWYWowZGhhZzdGTGFSOUFmcjR0bmtVQnY5ZDAwWkJzU25CMTFWcG1nZ1VMQ2VvRkljemVWRENGWTBOLVlMcExrU2hzU0hmVUhVT3Z1TFFBT2p5cG9vX09kNEk2QXMtVENHcWVGSXU4ZVQxTnJXZUxxa0lnMTNaVE8wVlhyeW51X2VGSE54c0NXel9hVUNIOVA1bw?oc=5",
     "isCustom": true,
-    "examQ": "'ఏపీకి జాతీయ అవార్డులు.. పది జిల్లాలకు రూ.7.25 కోట్ల ప్రోత్సాహకాలు' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "ఏపీకి జాతీయ అవార్డులు.. పది జిల్లాలకు రూ.7.25 కోట్ల ప్రోత్సాహకాలు — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "ఏపీకి జాతీయ అవార్డులు.. పది జిల్లాలకు రూ.7.25 కోట్ల ప్రోత్సాహకాలు (జాతీయం — మూలం: Andhrajyothy)"
   },
   {
@@ -1028,7 +1028,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY3J2d1Z4bjlNbHJXdlFyVGt5Q0VCSWdOOUlqaGlVamdrMUFFeUk0LTNCc1pPbEhGM3BvOUJHNUVqUzhVQU5Jc1BicGtpSUdBRUhtTHE4QVM1cUdjVFd1RXhTZWlhdF82alY2OEI1S1RDZVcxWVU5VU9KT1pKcXFoR0RuczZKVTAtSzM3ZWFPMmp0dkFudGpEc3EyMURydG1DZnpxZDA0djZjajhrbmc?oc=5",
     "isCustom": true,
-    "examQ": "'జాతీయ జల అవార్డుల్లో నెల్లూరుకు దక్షిణాది ప్రథమ స్థానం.. మంత్రి నారాయణ' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "జాతీయ జల అవార్డుల్లో నెల్లూరుకు దక్షిణాది ప్రథమ స్థానం.. మంత్రి నారాయణ హర్షం — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "జాతీయ జల అవార్డుల్లో నెల్లూరుకు దక్షిణాది ప్రథమ స్థానం.. మంత్రి నారాయణ హర్షం (జాతీయం — మూలం: Andhrajyothy)"
   },
   {
@@ -1040,7 +1040,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWl9pZkc4WjlJdVo2b0kwR05BaGRsQzRvZDNxdGk4QzllcFBqVFN1bEdlaGhwdEVLSm9zSVNxRjQxV1ExTllCRTdLUGtZdFh0U3lHS1dwOW1ZbjRGNVY1dEZEcUFwYnh4RF9MTDFCeHlVeTBHOHFzYUxGQlJXbFdXNk1iQk5zcDV4c3o5djJGN3BmODVyUnJDYUczd0g4dnhhaUtuM2VlRkZ1R1lHWGoyT2g1OXhIRlJXcmxWMEIyTV9UX0VhczVxRkdwcWlXVndTUThlODlwaUFZZHZYNFNzV1NYRlp3X2Zra1kyMGJ3?oc=5",
     "isCustom": true,
-    "examQ": "'అమరావతి నుంచి అమెరికాకు క్వాంటం టెక్నాలజీ ఎగుమతులు: మంత్రి నారా లోకేశ్' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "అమరావతి నుంచి అమెరికాకు క్వాంటం టెక్నాలజీ ఎగుమతులు: మంత్రి నారా లోకేశ్ — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "అమరావతి నుంచి అమెరికాకు క్వాంటం టెక్నాలజీ ఎగుమతులు: మంత్రి నారా లోకేశ్ (సైన్స్ & టెక్ — మూలం: Andhrajyothy)"
   },
   {
@@ -1220,7 +1220,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXZDaVlLcXJvUEFmMk9yb1VEaG0zRkp2dDk4NHB6anpfQ0I5RV94blFPMzI4Z1BQTEtPbUZhTUdEaVY4WUJuY3R6QlFsS0NhY0VUTkIxanYzNU92eldHUVNrVnExSXY2d3BIOTVUTWhuemZFZEloZjF2Rk1HMzB1MFZuU2JOdDN5YTgtZlZMdGkwRzVZRnBBSGVGaVNVaEllSkJfSU01bFNINGs3dk9rZGNDLXFQOGFzZEtDRmlUZw?oc=5",
     "isCustom": true,
-    "examQ": "'తెలుగు నేలకు వరం బ్రస్సెల్స్‌ ఒప్పందం!' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "తెలుగు నేలకు వరం బ్రస్సెల్స్‌ ఒప్పందం! — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "తెలుగు నేలకు వరం బ్రస్సెల్స్‌ ఒప్పందం! (అంతర్జాతీయం — మూలం: Andhrajyothy)"
   },
   {
@@ -1232,7 +1232,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUUJLbkE2TFFIRmdRdnlaSmxWYzFacUp5TTIyaE5pc3VvNDFDMUI2amdmZ2xNeHBDYWhua0kwQzVkUTVhZnFkV2JBbWNkYXFTZmFXZWhDdHhzQnVJRUhsbGNwTDdaSnBCY21CLVRsc0luOTZJaURQcDlnaEZkM1c0ZFh5T1AwbkV0YWJzNDk1cXUyTjhFcC1LZVRmaDZPdDVrTUJDWExSQ2lIdFZoeC1BY21QUHd0TlNvT2ZHWkdBOEcydDVqNXlDM2hmb1o5VEpjZnJwdG4xRdIB1wFBVV95cUxOUUJLbkE2TFFIRmdRdnlaSmxWYzFacUp5TTIyaE5pc3VvNDFDMUI2amdmZ2xNeHBDYWhua0kwQzVkUTVhZnFkV2JBbWNkYXFTZmFXZWhDdHhzQnVJRUhsbGNwTDdaSnBCY21CLVRsc0luOTZJaURQcDlnaEZkM1c0ZFh5T1AwbkV0YWJzNDk1cXUyTjhFcC1LZVRmaDZPdDVrTUJDWExSQ2lIdFZoeC1BY21QUHd0TlNvT2ZHWkdBOEcydDVqNXlDM2hmb1o5VEpjZnJwdG4xRQ?oc=5",
     "isCustom": true,
-    "examQ": "'PM Modi: మహిళా బిల్లు.. కీలక వాణిజ్య ఒప్పందాలు: ఈ ఏడాది మోదీ సాధించిన ' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "PM Modi: మహిళా బిల్లు.. కీలక వాణిజ్య ఒప్పందాలు: ఈ ఏడాది మోదీ సాధించిన విజయాలివే — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "PM Modi: మహిళా బిల్లు.. కీలక వాణిజ్య ఒప్పందాలు: ఈ ఏడాది మోదీ సాధించిన విజయాలివే (అంతర్జాతీయం — మూలం: Eenadu)"
   },
   {
@@ -1244,7 +1244,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: V6 Velugu",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9sMlZIWXRoY2dHM2w0YTdhMXVOR29JWFozWFZBaFJ1VTd3dUt3WG8tRWVBU0d0ekprTEFBNzlLVlRhS2p2QnFRaEFlcHVaa3pKUEZkVTR6RHAtdU1GQWRnc2FyUEZfVzRjMkozS3d3aktvTHZHX293ZDJLRHA?oc=5",
     "isCustom": true,
-    "examQ": "'కేయూలో డిసెంబర్ 27 నుంచి ఆర్థిక సదస్సు' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "కేయూలో డిసెంబర్ 27 నుంచి ఆర్థిక సదస్సు — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "కేయూలో డిసెంబర్ 27 నుంచి ఆర్థిక సదస్సు (అంతర్జాతీయం — మూలం: V6 Velugu)"
   },
   {
@@ -1256,7 +1256,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcHgtbFhSQlVLWlRJN0wxc1g5cTJmeUZSVmlzNnRVNFhRS3h6WkFoZ0lxMjVNbVhIY3NBLTU1MHpLNGJBRkRvVmh5bDVIckFvQi1NdWdnMThxdnU2QkwtcWVBTjlZY1RTaGJuU1BmMUVVbWdtQmtCeFN5VFR2TWttaC1rN2lyRFhyLTRDby0ybEEwblRheG5GazBYZDBEd1psbnpzSkxIMmI5TGpXU0otVFdtLWhVc0U?oc=5",
     "isCustom": true,
-    "examQ": "'సీబీఎన్ @ ఐటీ టు క్వాంటం' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "సీబీఎన్ @ ఐటీ టు క్వాంటం — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "సీబీఎన్ @ ఐటీ టు క్వాంటం (సైన్స్ & టెక్ — మూలం: Andhrajyothy)"
   },
   {
@@ -1268,7 +1268,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUVZzTkY5VEs1YU5iTlBadkNzRDllOXRfZy1LLWc4bE00YndlcXIxZURUUXdJMTRORHZoRVREeUdlcDQ3TzRqMzhLajhuNDhIa0otWnMyd21MbjRVcFhhNzVlTGs0cmROZnFmMWVFSUR5X3hmR2NKMjdpdk9sWUZPSGFfdlRCSDZ5QVNXYV9YWFVheGFXaUZETDZacFRwbkFkdDR0SUhRcnBPbUtIZVJuVzVzbDZCZDQtUnU2a04wY2NUWWpRdjVDaG9td3R2VldhMmc?oc=5",
     "isCustom": true,
-    "examQ": "'‘క్వాంటం’ ఊపు!' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "‘క్వాంటం’ ఊపు! — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "‘క్వాంటం’ ఊపు! (సైన్స్ & టెక్ — మూలం: Andhrajyothy)"
   },
   {
@@ -1280,7 +1280,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdmNIVkQ5SEs1YmhodG5zQzBEeDdVLXd0M3lFQ3lBaWdNY2loVm1McVU5NXFBMlNwRk5DbmtWUzF0VzZzYTN3cGgyVmFFRk8zZ0g1WjlvVjhBQ0VycU5heG9yb0hfODAzNjBHYW9GblhHY3ctWHluU25zV2dSQlluT21rcUZrdk4xZTMzZXk4VlFzRWd5YVZhenFuWEc1NmRWY2VIMjM5OTdBZ19aaXNuQWpmc05iUWdUbkxmSDA5MkNMUmlkRVZDU3FjSHROblRacERUd2hOOXRrNF9mV19WWlpIMWE4MGNMa2fSAeoBQVVfeXFMT3ZjSFZEOUhLNWJoaHRuc0MwRHg3VS13dDN5RUN5QWlnTWNpaFZtTHFVOTVxQTJTcEZOQ25rVlMxdFc2c2Ezd3BoMlZhRUZPM2dINVo5b1Y4QUNFcnFOYXhvcm9IXzgwMzYwR2FvRm5YR2N3LVh5blNuc1dnUkJZbk9ta3FGa3ZOMWUzM2V5OFZRc0VneWFWYXpxblhHNTZkVmNlSDIzOTk3QWdfWmlzbkFqZnNOYlFnVG5MZkgwOTJDTFJpZEVWQ1NxY0h0Tm5UWnBEVHdoTjl0azRfZldfVlpaSDFhODBjTGtn?oc=5",
     "isCustom": true,
-    "examQ": "'Dr Raja: అమరావతిని ప్రపంచ క్వాంటం హబ్‌గా తీర్చిదిద్దడం చరిత్రాత్మకం: డ' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "Dr Raja: అమరావతిని ప్రపంచ క్వాంటం హబ్‌గా తీర్చిదిద్దడం చరిత్రాత్మకం: డా. రాజా — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "Dr Raja: అమరావతిని ప్రపంచ క్వాంటం హబ్‌గా తీర్చిదిద్దడం చరిత్రాత్మకం: డా. రాజా (సైన్స్ & టెక్ — మూలం: Eenadu)"
   },
   {
@@ -1292,7 +1292,7 @@ window.LOCAL_DAILY_NEWS = [
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRWhMT3VKN1hHNGliTjRmNVJBYzczckhpMlVCdWUzR1ZNRThpc0xSS1VaeUhxc3dYakxqNDBva0YyRTBjUElSNW9LUi1lVHZzcFBERE15NGx6N0V4SjhjaEIyOHBmM0YzSVlRSjFZMmhqSWJNRmY4WmlQTDZNYnlGSV9XTDRtWk44TVR6RzhZelgya1dBRTZIUlZCTGdhdk1pTWFuRGpWdmFodw?oc=5",
     "isCustom": true,
-    "examQ": "'అమరావతిని క్వాంటం టెక్నాలజీ హబ్‌గా అభివృద్ధి చేస్తాం: మంత్రి నారా లోకే' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examQ": "అమరావతిని క్వాంటం టెక్నాలజీ హబ్‌గా అభివృద్ధి చేస్తాం: మంత్రి నారా లోకేశ్ — ఈ వార్తలోని ముఖ్య పరీక్షా అంశం ఏది?",
     "examA": "అమరావతిని క్వాంటం టెక్నాలజీ హబ్‌గా అభివృద్ధి చేస్తాం: మంత్రి నారా లోకేశ్ (సైన్స్ & టెక్ — మూలం: Andhrajyothy)"
   }
 ];
