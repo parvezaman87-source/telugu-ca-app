@@ -130,7 +130,7 @@ TOPIC_RULES = [
         "At least 5 judges (under Article 145(3) of the Constitution)",
     ),
     (
-        ["ఎన్నికల కమిషనర్", "cec", "eci"],
+        ["ఎన్నికల కమిషనర్", "chief election commissioner", "election commission of india"],
         "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
         "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023",
         "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
