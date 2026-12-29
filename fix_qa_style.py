@@ -52,7 +52,6 @@ TOPIC_RULES = [
         "In which year was Project Tiger launched in India for tiger conservation?",
         "1973 (at Jim Corbett National Park)",
     ),
-
     (
         ["ఎల్‌నినో", "ఎల్నినో", "el nino", "el-nino"],
         "ఎల్‌నినో (El Nino) ప్రభావం సాధారణంగా భారత నైరుతి రుతుపవనాలపై ఎలాంటి మార్పును కలిగిస్తుంది?",
@@ -74,7 +73,6 @@ TOPIC_RULES = [
         "Which statutory authority oversees national highway development and tolling in India?",
         "National Highways Authority of India (NHAI, established under the 1988 Act)",
     ),
-
     (
         ["tgpsc", "tspsc"],
         "తెలంగాణ పబ్లిక్ సర్వీస్ కమిషన్ (TGPSC) వంటి రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ ప్రకారం ఏర్పాటు చేస్తారు?",
@@ -90,13 +88,12 @@ TOPIC_RULES = [
         "The Governor of the State",
     ),
     (
-        ["నోటిఫికేషన్", "పోస్టుల", "భర్తీ", "notification", "recruitment"],
+        ["రాష్ట్ర పబ్లిక్ సర్వీస్", "state psc", "గ్రూప్-1", "గ్రూప్-2", "group-1", "group-2"],
         "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
         "6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది)",
         "What is the tenure or upper age limit of a State Public Service Commission member?",
         "6 years or 62 years of age (whichever is earlier)",
     ),
-
     (
         ["పాలమూరు", "palamuru", "prlis"],
         "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) ఏ నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు?",
@@ -118,7 +115,6 @@ TOPIC_RULES = [
         "On which river is the Polavaram Irrigation Project (declared a National Project under the AP Reorganisation Act, 2014) located?",
         "Godavari River",
     ),
-
     (
         ["కొలీజియం", "collegium"],
         "సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు?",
@@ -213,9 +209,9 @@ TOPIC_RULES = [
 ]
 
 def make_exam_qa(category: str, title_te: str, title_en: str, source: str):
-    import re as _re
-    clean_te = _re.sub(r"^(?:TGPSC|APPSC|UPSC|SI|DSC|SSC|RRB)(?:\s*/\s*(?:TGPSC|APPSC|UPSC|SI|DSC|SSC|RRB))*\s*Bit\s*:\s*", "", title_te or "", flags=_re.I)
-    clean_en = _re.sub(r"^(?:TGPSC|APPSC|UPSC|SI|DSC|SSC|RRB)(?:\s*/\s*(?:TGPSC|APPSC|UPSC|SI|DSC|SSC|RRB))*\s*Bit\s*:\s*", "", title_en or "", flags=_re.I)
+    bit_re = r"^(?:TGPSC|APPSC|UPSC|SI|DSC|SSC|RRB|ISRO)(?:\s*/\s*(?:TGPSC|APPSC|UPSC|SI|DSC|SSC|RRB|ISRO))*\s*Bit\s*:\s*"
+    clean_te = re.sub(bit_re, "", title_te or "", flags=re.I)
+    clean_en = re.sub(bit_re, "", title_en or "", flags=re.I)
     low = f"{clean_te} {clean_en}".lower()
     cat_en = CAT_EN.get(category, "Current Affairs")
 
@@ -229,16 +225,16 @@ def make_exam_qa(category: str, title_te: str, title_en: str, source: str):
             )
 
     if any(k in low for k in ["హైకోర్టు", "high court"]):
-        q_te = f"రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?"
+        q_te = "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?"
         a_te = f"ఆర్టికల్ 226 (మూలం: {source})"
-        q_en = f"Under which Article of the Constitution do High Courts issue writs?"
+        q_en = "Under which Article of the Constitution do High Courts issue writs?"
         a_en = f"Article 226 (Source: {source})"
         return q_te, a_te, q_en, a_en
 
     if any(k in low for k in ["niti aayog", "నీతి ఆయోగ్"]):
-        q_te = f"భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు?"
+        q_te = "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు?"
         a_te = f"భారత ప్రధానమంత్రి (మూలం: {source})"
-        q_en = f"Who serves as the ex-officio Chairperson of NITI Aayog?"
+        q_en = "Who serves as the ex-officio Chairperson of NITI Aayog?"
         a_en = f"The Prime Minister of India (Source: {source})"
         return q_te, a_te, q_en, a_en
 
@@ -248,23 +244,34 @@ def make_exam_qa(category: str, title_te: str, title_en: str, source: str):
     a_en = f"{cat_en} exam note (Source: {source})"
     return q_te, a_te, q_en, a_en
 
+SLUG_TO_TE = {
+    "telangana": "తెలంగాణ",
+    "andhra_pradesh": "ఆంధ్రప్రదేశ్",
+    "national": "జాతీయం",
+    "international": "అంతర్జాతీయం",
+    "science_tech": "సైన్స్ & టెక్",
+    "economy": "ఆర్థికం",
+    "sports": "క్రీడలు",
+    "awards": "అవార్డులు",
+    "education_jobs": "విద్య & ఉద్యోగాలు",
+    "environment_geography": "పర్యావరణం & భౌగోళికం",
+    "polity_governance": "రాజ్యాంగం & పాలన",
+}
+
 if __name__ == "__main__":
     feed_path = Path("daily-feed.js")
     raw = feed_path.read_text(encoding="utf-8-sig")
     items, _ = json.JSONDecoder().raw_decode(raw[raw.index("["):])
     for it in items:
+        raw_cat = str(it.get("category", "జాతీయం")).strip()
+        cat_te = SLUG_TO_TE.get(raw_cat.lower(), raw_cat)
+        it["category"] = cat_te
         q_te, a_te, q_en, a_en = make_exam_qa(
-            it.get("category", "జాతీయం"),
+            cat_te,
             it.get("title_te", it.get("title", "")),
             it.get("title_en", it.get("title", "")),
             it.get("source", "PIB"),
         )
-        clean_head_te = re.sub(r"^\[[^\]]+\]\s*", "", q_te).split("?")[0].strip()
-        clean_head_en = re.sub(r"^\[[^\]]+\]\s*", "", q_en).split("?")[0].strip()
-        it["title_te"] = f"{clean_head_te}"
-        it["title_en"] = f"{CAT_EN.get(it.get('category', 'జాతీయం'), 'Current Affairs')} Exam Note: {clean_head_en}"
-        if "title" in it:
-            it["title"] = it["title_te"]
         it["examQ"] = q_te
         it["examA"] = a_te
         it["examQEn"] = q_en
