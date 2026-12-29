@@ -1,5 +1,19 @@
 window.LOCAL_DAILY_NEWS = [
   {
+    "title_te": "హిమాచల్ సీఎం సుఖ్‌విందర్ సుఖు సలహాదారు రాష్ట్ర ఎన్నికల కమిషనర్‌గా నియమితులయ్యారు",
+    "title_en": "Himachal CM Sukhvinder Sukhu’s adviser appointed State Election Commissioner",
+    "summary_te": "మూలం: The Indian Express",
+    "summary_en": "Source: The Indian Express",
+    "examQ": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
+    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: The Indian Express)",
+    "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
+    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: The Indian Express)",
+    "date": "2026-12-29",
+    "category": "విద్య & ఉద్యోగాలు",
+    "source": "The Indian Express",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDM5bDVzYjlwcnM0ZmgwbXd6R1FtOVNEM1JTb2VOMVN4a3I5MWhvZmZZZkw0elBDSUlYazBRRzBrMlV5dkZEQnBXT09SbkJiaWVBUzUtczI5YXJuVXZLYkhuQnBnczItU3NRQmZ1S0JmNlk2SlV5VFJua3J3RjR2ZkgtZ0ZMbWxqZE5JMFNwTXRsMzFjM2VtOEp1dEJrWTFvczFOajZlZndDSmVIOEF6VWRUNFdqU0hNTEdXWS1jbWdJbDNoamtWdmVKTEVpbGxHMHY40gHaAUFVX3lxTE4yU2lSTWFTTGdCWWNRWTBHSDJERDluazJIaXlQV1Z5VzhnbzJMNDBxRWt5SEpVVV81Z3k4Tk1BajVTUzNERms1TGxGRlF1ajdzTjFYVUE1endMUElBb2lnT1VQQlZhY05VN21BQVdINUZTYkRYZUFEZXh4Y19vOWNqR0huOEdKekNzODhEaHFPc3Bab3hFeXZFUExxS1JEdFczTGNwX1dUd2RISWRNZmFZcm5mNmYwSDFpQ0NNU3BYVjQ2bkp6am9mS1V5Z2RRbmRGcl82d2s5cVBB?oc=5"
+  },
+  {
     "title_te": "కాళీ టైగర్ రిజర్వ్ ఆర్థిక మూల్యాంకనాన్ని రాష్ట్రం కోరింది",
     "title_en": "State seeks economic evaluation of Kali Tiger Reserve",
     "summary_te": "మూలం: The Hindu",
