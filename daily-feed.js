@@ -1,5 +1,75 @@
 window.LOCAL_DAILY_NEWS = [
   {
+    "title_te": "RRB గ్రూప్ D షార్ట్ నోటీసు 2026-27 35,600 పోస్టులకు, జనవరి 5 నుండి దరఖాస్తు చేసుకోండి",
+    "title_en": "RRB Group D short notice 2026-27 out for 35,600 posts, apply from January 5",
+    "summary_te": "మూలం: Business Standard",
+    "summary_en": "Source: Business Standard",
+    "examQ": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
+    "examA": "6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది) (మూలం: Business Standard)",
+    "examQEn": "What is the tenure or upper age limit of a State Public Service Commission member?",
+    "examAEn": "6 years or 62 years of age (whichever is earlier) (Source: Business Standard)",
+    "date": "2026-12-29",
+    "category": "విద్య & ఉద్యోగాలు",
+    "source": "Business Standard",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbXJlZjdEQXRfVTB3R3RWOHlDYUVQSl9hRzBtdFRHSlFIT2stb2NuTVcyX2QxZ0xSZ0xsSUNOYUwzVHFNVWFQck52VjJlYk9tU1JQMHQ0OTZTOEtDbS1XR1V2dG5yODYwb3pPMV9qWTYyY3Q2ZE9rWl9zVUFEcGpYYTFvWTV0azN6b1BZMUJVcGFpRjFCNndkTnNPa3Q4cXJNaUVaQkdIUG9ENDJMcFZpU2w4dm1RSVFEajB4NmVfaEY1RFMzMU5jd21WLU1NajlZbzJvWk5FamwyUHBObnFJ0gHkAUFVX3lxTE5QeTJkR0UyblpRU0tMUVU3M3BBbXQtbGg5V2hOdDQ5NlZqQ21TVlRGNVV3XzQ2U0VMMVA0c0JZLW1SVEI4NEU4LXZfZEVOQzRGUm1scDJpS1FCb2NyaGlZZlJzM01VS0ZaSER6MzJSS1gyRk5zZkxwdW1XVGhYX1NIZjNMM0pyNXZpZ0pkNDA3OHZ6OHUtZ1YzeURVbnp3Nkpvb2RrazFWSlh5SkFPYmVXS01TSU9ibG0yYUNUd1A0b2VITHZPUVdybDJQUlhRN2toVVpxMzg4OWF4QnNfUW85NzR1VA?oc=5"
+  },
+  {
+    "title_te": "సుల్తాన్‌పూర్ నేషనల్ పార్క్‌లో ప్రపంచ చిత్తడి నేలల దినోత్సవాన్ని జరుపుకున్నారు",
+    "title_en": "World Wetlands Day celebrated at Sultanpur National Park",
+    "summary_te": "మూలం: Press Information Bureau",
+    "summary_en": "Source: Press Information Bureau",
+    "examQ": "అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
+    "examA": "1971 (ఇరాన్‌లోని రామ్‌సర్ నగరంలో) (మూలం: Press Information Bureau)",
+    "examQEn": "In which year was the Ramsar Convention on Wetlands of International Importance signed?",
+    "examAEn": "1971 (in Ramsar, Iran) (Source: Press Information Bureau)",
+    "date": "2026-12-29",
+    "category": "పర్యావరణం & భౌగోళికం",
+    "source": "Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nVlhsT204MkhwNGxvczJLVl93R0EwMDhSOEdvdkxaRkJ2UTdUTGh5a211b0lZcGE2M1lYRlExeTJTeERRYXUzb1ZFUkZYYlFTVHJhOEZLVjBFdWpNWXM4M0dNWk5IZmNvV3hyMndR?oc=5"
+  },
+  {
+    "title_te": "రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును లోక్‌సభలో ప్రవేశపెట్టారు",
+    "title_en": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "'రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును ' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examA": "రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును లోక్‌సభలో ప్రవేశపెట్టారు (మూలం: The Hindu)",
+    "examQEn": "What is the key exam takeaway from 'Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory b'?",
+    "examAEn": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers (Source: The Hindu)",
+    "date": "2026-12-29",
+    "category": "ఆంధ్రప్రదేశ్",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeGtZRS1vaF8ycEhHN25qZWlLVHNLQy1qSEtkcGJEc2ZtSmpnYm43eU44ZzVaUFk3Y2dxUjdwRDV6X0hkZ1hta2Y5WVBlRkhFbGwtRHhCeE9EOFA3SEVDNFk2NEZEbHNxUTFUeHBjcU12VGRzVGVJMHpYVFg0VmhyaFQ2WTd3bVZPejUzSzc4MURoMTk1RWQ5YWlwVXJIRTQ0NDJKZWhrM1lHR3RYOHJGZnlXUzVxby10aGpndXl5azFHNTBMeHdtTVpvOEljSzdmclM3QjlNRkdyWm5SU3JEai1n0gHoAUFVX3lxTE00cS1RaXFUXzRqRnpyRVZ0eDFNVlppNTZONHNLRng1NndJYlFCTzA2c2JYZmhzNmhydXMza3hzX2FWTnZrY09UNVNuX3p4ZEs5ZUxyN3FlaDlVbUdMMEdhck5zSUp4a1cxTWFFM2RkSW9HWU1XWkNaSVJuTVlNUWxiR0Y4UmVtRy1kMDFITHd0ZjhNZFpnaUlVeW5LNzBJdjBBbTdEb0d3bFpXcDg3U1ZsQUkyNkh3cDcza1hJYjJ5Mlp2OW1LUGV3ZnVFYnFTTkxob0NBcmF5ZlV3bmVGUTZmbVNYODF1aEc?oc=5"
+  },
+  {
+    "title_te": "గ్రామకంఠాల అప్పీళ్లపై ఏపీ ప్రభుత్వం కీలక నిర్ణయం.. కమిటీ ఏర్పాటు చేస్తూ ఆదేశాలు..",
+    "title_en": "Important decision of AP government on the appeals of Gram Kanthas.",
+    "summary_te": "మూలం: Andhrajyothy",
+    "summary_en": "Source: Andhrajyothy",
+    "examQ": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
+    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: Andhrajyothy)",
+    "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
+    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: Andhrajyothy)",
+    "date": "2026-12-29",
+    "category": "ఆంధ్రప్రదేశ్",
+    "source": "Andhrajyothy",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnJ0SU5GR1RsejRQcy03WnMyb29vUi1Mbk83dUNhZmkwMFhEQ2xUNWZlSkZlZkNXWlFNa0UxTnM2X1c5NkMxalZfZmZrRE5CSzBaY1cyNEEyTlhtbngwaGI1aUVvV0JpTDJfdFMwRS0yajhGbWJ3bmVqbjBfdi1kRmRYeUJrd2J6UDlqUkRCZDZFdmZHSGlrZVdtbnNscnREb0NtalhobkFPU3BDTXNpaXZhUlcyNzVUQmxFTXhtWGlKUUdpSjlMYXplOFN2eHQ3?oc=5"
+  },
+  {
+    "title_te": "ఎదురుగా సభ్యులు బడ్జెట్ కేటాయింపులో అసమతుల్యతను ప్రశ్నిస్తారు, క్రీడలకు ఖర్చు చేస్తారు",
+    "title_en": "Oppn. members question mismatch in Budget allocation, spend on sports",
+    "summary_te": "మూలం: The Hindu",
+    "summary_en": "Source: The Hindu",
+    "examQ": "'ఎదురుగా సభ్యులు బడ్జెట్ కేటాయింపులో అసమతుల్యతను ప్రశ్నిస్తారు, క్రీడలక' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
+    "examA": "ఎదురుగా సభ్యులు బడ్జెట్ కేటాయింపులో అసమతుల్యతను ప్రశ్నిస్తారు, క్రీడలకు ఖర్చు చేస్తారు (మూలం: The Hindu)",
+    "examQEn": "What is the key exam takeaway from 'Oppn. members question mismatch in Budget allocation, spend on sports'?",
+    "examAEn": "Oppn. members question mismatch in Budget allocation, spend on sports (Source: The Hindu)",
+    "date": "2026-12-29",
+    "category": "తెలంగాణ",
+    "source": "The Hindu",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZWJ2M1FnRTZ4ZDBvNTVxeUxfT1FQc1ZIWWNFMWszRVJITTdqZl9VRDNkY3pvdURDVEZMUk1mY3BnREsxZlBpWF9QbE16ZkJKTlZhZzNtRm1zaWpXWnNvTEZLV3gzU0E3bmxfZjNacVhDM0xscjVJSW05d3dZak83WFdDU1czYXFHTEtVZEl6emR3dGoxZmhhaU1rNUN1dWFVSk1qUjYxZ0dpTzAwdEVxUm5RVkEtQnc4N25fZEp2M0VOcS12aVI3alVNVTFTQ2w3OVHSAdgBQVVfeXFMTkZJQnJ3WFl3bnJRbklIRWNyMnMwbS1hRElmNi1iWTR1MTYwb05CUjN2RWZqQXo4c0RnMlBScmViYnd1Z0pOeTh3OUY3cmtzbUVlR0ktZ1pRRS1iMWctVEtneFpBNkdJMFpFd3R5b2Y3TGpxS3ktYTZ3Tld5Q1IzYkRzaHdpMW52RXJ5b21EWVpVOS1CTFNIZm9xN2IwMFBWWVlmSU1IR2luM1FtVHlxNHYzN05xYnV6S3hYWDA3NWFST0Jfa2p4RUpyY2VsTWxDM0JqNXVCb0Ut?oc=5"
+  },
+  {
     "title_te": "కలకత్తా హైకోర్టు రక్షకునిపై యాసిడ్ విసిరిన వ్యక్తికి జీవిత ఖైదును సమర్థించింది, ఇది శాశ్వత నష్టాన్ని కలిగించింది...",
     "title_en": "Calcutta High Court Upholds Life Sentence For Man Who Threw Acid At Rescuer, Causing Permanent Loss Of...",
     "summary_te": "మూలం: Live Law",
@@ -12,20 +82,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "రాజ్యాంగం & పాలన",
     "source": "Live Law",
     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQOV9keHkzRXp3MHpUTHZ1T0ZfLU5Hc01UOVRUVWNGUXdqeDY0cVV2aFFrc3NSR1RJRGlOcGROR0lPbVk1d25iT2k3RWtkWm1xRmNqQ1J5U2xPTGRMNXdkcFZlZkEtWGJvdk1uU1VFU0FhTFlEcHprb3VpeVd4TDJRRGVvUWNYUHVDNXpTbm5ubHhmaTRSRnU4d3JtVWFBRHF1U015ZVFlVXFBeGtrWGxBT0FYcWRzazVQWTVCa1hTeVBUUjBHMEZqREZDSkNrSTA5U3FITkpRakZ3eERmUWJuWXVtbzN0Um9lMXQ1N2tzUV9lTUhfYkVUSmZXcFJRQkVGdzBrYXM3cW1ScjNG0gGSAkFVX3lxTFBuMEEtaE5NcWJMSGt6cV9VRVNyZEYxQjRNRko5bjlkVDZWQkMyUlJiVWhscXJJZFVrcWF1Q3NRMFlXejR6eW5mTm0wYS1PQXN3cWhoTGliSXJrM1RzZWFod2dtM1BkcEdnWU8xcU1WNllnM05abFZDaTB1TU9RRU5uSkt1VTktNW8yTjFyTTdLVG5wNnBnMkVYQ2Zrc1I0dzkwNENMR016WjJqZ1l3UllLeGxUMkltOHFhaHh3TGlQdzBPQmZsZUQzWEkzbEpYTTJsSXRaTEpJZUg0NXVWY3dmV08zSG9PN0hJX1ItTk5SRmU5VWwxbG5PUXZtaG9VblBTLUZyM2FwY0ROUUl1VXVlV3c?oc=5"
-  },
-  {
-    "title_te": "ఛత్తీస్‌గఢ్ హైకోర్టుకు 6 మంది న్యాయమూర్తుల నియామకానికి కేంద్రం నోటిఫికేషన్ ఇచ్చింది",
-    "title_en": "Centre Notifies Appointment Of 6 Judges To Chhattisgarh High Court",
-    "summary_te": "మూలం: Live Law",
-    "summary_en": "Source: Live Law",
-    "examQ": "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
-    "examA": "6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది) (మూలం: Live Law)",
-    "examQEn": "What is the tenure or upper age limit of a State Public Service Commission member?",
-    "examAEn": "6 years or 62 years of age (whichever is earlier) (Source: Live Law)",
-    "date": "2026-12-29",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "Live Law",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNclIxUHJia1dNUVFYVTl1ZEhhWUJuaXEwWENUMUxOSlpzNzUwbWVKZ1pmZlloM1hVWmtvb05hQ2RaQXJVME0teWM1NWFZNy1acmRUcEo5dWpPUExxVThyeElJRUZEM2Jlenk4Q1Q5d0tuNWhlR09NQnlXVlFLNFhXUlhRU2psaWdmZXVqeXo3QVdBblFoNE5JVndNZ2MzMVJORlA2YkRRdWJha1BJ0gGyAUFVX3lxTE0tZ2Z0YXRtSTFXLS03V1hsWWlzZHpLNVktS1RmdF9YTVZfUXdiVnFoRHd0NDNGeFdwd0dFUzNBVkRHNFA2dENzaDJ3UndnaFp4TGdFS3BiQ3JzQW5NR2lNLVVMaExTTnUzdXhvTi1qVXh4RUtxZkJrQnBsY1lIQkIzNGR2YkVUTzFSZHFHMHJVcjZSRG80Y29fWU8tQzFTWVQ5a0NJZV9BRGRjcE5vcDdsZUE?oc=5"
   },
   {
     "title_te": "కొలీజియం వ్యవస్థ ఉన్నప్పటికీ నేను ఇక్కడ ఉన్నాను: ఢిల్లీ హైకోర్టు న్యాయమూర్తి కత్పాలియా",
@@ -56,20 +112,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU2N6SHVJWHZMRW90N3ZyR0FGTHNXV3BQQVpJbnkxVkRvekNYaFJFR3dCWUdqVnA0X3lTYmE3NjkxRjFVWGhkRDJrcW1kLUk3ejlramVnbVg2SGZYaEFCbjlmUmRTVThWWkxoeXVWTUhLeEtYaWd3V1ZnSkZDRGFhbFdyUjF1cmZKRVN0S0pLOTIwOTlMODRMd1NDVGRkb0oyTkJCR1RubUtQcms2bHNJSGdsTFFBNEo3Q0lObS1R0gHDAUFVX3lxTE5vQ0xwM2lkSXBianBOTVd5d2dEUzBvSy1FeTdXSEF1QXc2ZVpuWWVJTFFpVWxDSTBEWE1DUlNGRVl3QUdoc3ZqSklDMGRNbWpwcko3WkxqUFBIT19Oampid1VUbFZHalhJbndHTnZKbHFWeTZTMHdSbWhPc3RYREN1V213enFrLWEybFdMbjNsNlkyU2RkNUN5WjRZeVZBZ185TTVPdzViWkFHenBieUZ3bDRkMFFvZjBXMG1mZXN0U01sMA?oc=5"
   },
   {
-    "title_te": "హిమాచల్ సీఎం సుఖ్‌విందర్ సుఖు సలహాదారు రాష్ట్ర ఎన్నికల కమిషనర్‌గా నియమితులయ్యారు",
-    "title_en": "Himachal CM Sukhvinder Sukhu’s adviser appointed State Election Commissioner",
-    "summary_te": "మూలం: The Indian Express",
-    "summary_en": "Source: The Indian Express",
-    "examQ": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
-    "examA": "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023 (మూలం: The Indian Express)",
-    "examQEn": "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
-    "examAEn": "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023 (Source: The Indian Express)",
-    "date": "2026-12-29",
-    "category": "రాజ్యాంగం & పాలన",
-    "source": "The Indian Express",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDM5bDVzYjlwcnM0ZmgwbXd6R1FtOVNEM1JTb2VOMVN4a3I5MWhvZmZZZkw0elBDSUlYazBRRzBrMlV5dkZEQnBXT09SbkJiaWVBUzUtczI5YXJuVXZLYkhuQnBnczItU3NRQmZ1S0JmNlk2SlV5VFJua3J3RjR2ZkgtZ0ZMbWxqZE5JMFNwTXRsMzFjM2VtOEp1dEJrWTFvczFOajZlZndDSmVIOEF6VWRUNFdqU0hNTEdXWS1jbWdJbDNoamtWdmVKTEVpbGxHMHY40gHaAUFVX3lxTE4yU2lSTWFTTGdCWWNRWTBHSDJERDluazJIaXlQV1Z5VzhnbzJMNDBxRWt5SEpVVV81Z3k4Tk1BajVTUzNERms1TGxGRlF1ajdzTjFYVUE1endMUElBb2lnT1VQQlZhY05VN21BQVdINUZTYkRYZUFEZXh4Y19vOWNqR0huOEdKekNzODhEaHFPc3Bab3hFeXZFUExxS1JEdFczTGNwX1dUd2RISWRNZmFZcm5mNmYwSDFpQ0NNU3BYVjQ2bkp6am9mS1V5Z2RRbmRGcl82d2s5cVBB?oc=5"
-  },
-  {
     "title_te": "మానస్ టైగర్ రిజర్వ్ ఆక్రమణపై యథాతథ స్థితిని కోరుతూ గౌహతి హైకోర్టు",
     "title_en": "Gauhati High Court seeks status quo on encroachment in Manas Tiger Reserve",
     "summary_te": "మూలం: The Hindu",
@@ -82,20 +124,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "పర్యావరణం & భౌగోళికం",
     "source": "The Hindu",
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaEhnOVd5ZDFBVEp6YzdiVk95SEh6bnFVWERXUF9uYWd0Sm5FVG4zOWpwQU1zSjVoQnFrUmpEdElramJsUm0yS216U1J5OGJPZm9EQVdFMGF1N3dBcGR1dmh6dG0zWFlFS0oydHZwT3JfeHhWdkVfLU81QV9ZX2dPaWRKeldFSEYtY3o2bzRhaUpOQTlTWnk5TGt4SUtUSTNrMDVmSEpLeWE3aERLQVBmMVdSSU1qNGdpQV9OVjRBMTUyeW81WVFSWXkyWnpGQ0VoaTFhWDBB0gHcAUFVX3lxTE1CQ1BOczJuV3RoZ09ucXFBaHFoRFVHOVhQNGVlN0VsWmdPY2YtQzJrOThvVnIxaEVEbUVmZk50MUltd0EwdHNxeUVlZTRRUXdpUmlxcUFiSEFVWXFTSFV2ZU5ndzJKSjgzUVJ0UU5YaWM0eEdoZUpUSTdUNW9PMEtFeEVuZVkteXJMU2ZUaVRwY0Z2LUROVzg1Tk9RUVdvWXU2MmV5cUFGUTQ4Z0dtWTR2V3NGcDF6QmtqOUFBUFp3b3hqRXdmLWtxbV9oaDRnZVBFbFNrWVNxN1lnNWo?oc=5"
-  },
-  {
-    "title_te": "అస్సాం వన్యప్రాణుల అభయారణ్యంలోని చిత్తడి నేలల కోసం రామ్‌సర్ సైట్ ట్యాగ్ కోసం పుష్ చేయండి",
-    "title_en": "Push for Ramsar site tag for wetlands in Assam wildlife sanctuary",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
-    "examA": "1971 (ఇరాన్‌లోని రామ్‌సర్ నగరంలో) (మూలం: The Hindu)",
-    "examQEn": "In which year was the Ramsar Convention on Wetlands of International Importance signed?",
-    "examAEn": "1971 (in Ramsar, Iran) (Source: The Hindu)",
-    "date": "2026-12-29",
-    "category": "పర్యావరణం & భౌగోళికం",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeFRRNW1EYVBHaE9NR29WdTNkWE51UDNBRnBvbkFOQkE2emhoanI2SDBUb2pwbW81WXlkZDRKeUNGRGRHclg3bWZrNmJ0QVh5Zkt2Qm1SYmNXV05DMmZ6T1pFd1RZazU2T2xjdFdPNkxFOTF5eUx4blRQMHEtZkU3WURiTTZTY1RKTlI5WjdzckJhQ190MVU0Sm5qUk1DTzdrXzBWdkFkVTBkRWVPQXM1YmdLZlZmTThWRDRjdk04alhaVEUxd0dxRktR0gHQAUFVX3lxTE5ITFpIbE52UzB4cDJrOUVMcnEwV3V0Uk55R0N6WmpoenpvdjdFdHJuOEIwSjNzeGdQS2o2N3hRSDhWUm1wRFE1VHVoOXppOENGMHBYeG9VUEJ0YjY1MlhUYWNWRGJtbHpTVlE2ZTdEdW91MkJMMkFTYWg0azBFaEM2dTBQWmE5T0hieE8yTWsxSTJwbGM1QjV3VzJFcmNjOVNVMkZvNHVaTHlaa2l1eUhoRHo3WEZJbUxSSUlSVGRwcW95dG16VDRYNDMxUVdiRXU?oc=5"
   },
   {
     "title_te": "మోసం నివారణ: RBI 10 డిజిటల్ చెల్లింపు సర్క్యులర్‌లను ఒకే నియంత్రణ ఫ్రేమ్‌వర్క్ కిందకు తీసుకువస్తుంది; FASTag, UPI, QR కోడ్‌లు కవర్ చేయబడ్డాయి",
@@ -126,20 +154,6 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZG82U1ViS1c4Q1VoVTlpQk9jaDI0UWYtaFV3Tlp3dmhsLWpyYndkRk9lUnhsY1FIN1ptZ29GWHBDQUF4U1czakl5Y0tTeHZFY19uWDY1RElqaUJQdnU1WUl0NjBCV1EzQXo1WUZIVi1odUFQWTEzTW1zUGxEa25VN0VOeDRSZ2FzZVFEdWJlTGJoLWxTMWYxUWVDS0JDeF9UZlRIS3RGS3ZKc0FFMk9DdUprTEJsUnN2NlZrTXFGNUZodFR5aG5xTWtXaTFjbktlSkthcW1CeVZ2SnhUaWJ4NmtB0gHoAUFVX3lxTFBuMUlQRkZGSjMxSmxuYnM0ZWstZ2UxNjJ0eXZNaXdZaUxmSS1GcThvXy1WRkdMZXRicU5mV1dvZEN3cVBTV3FzQnB3RVZwOU1EaGJPSHBsY1J4azRtbUdyS2lFcFd3T2IyVHpDOWN3ZVZGcU5ZYUNhN0EtOFR6cXFhQVUyVnZINno2YTh3QWsxelhKTU5nUmdzSFVTYWZNQU9MWGFZRDJQbzUzSzBQMjlHMllHVmxwM1V1OHRaZU55Tm1PYV9FMVpCYjZLdXIzNk1EV01mUDQtOC1jYnMtTjRoSUktM1prd3k?oc=5"
   },
   {
-    "title_te": "రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును లోక్‌సభలో ప్రవేశపెట్టారు",
-    "title_en": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "'రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును ' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
-    "examA": "రైతులపై నియంత్రణ భారాన్ని తగ్గించేందుకు పొగాకు బోర్డు (సవరణ) బిల్లును లోక్‌సభలో ప్రవేశపెట్టారు (మూలం: The Hindu)",
-    "examQEn": "What is the key exam takeaway from 'Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory b'?",
-    "examAEn": "Tobacco Board (Amendment) Bill introduced in Lok Sabha to ease regulatory burden on farmers (Source: The Hindu)",
-    "date": "2026-12-29",
-    "category": "ఆంధ్రప్రదేశ్",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeGtZRS1vaF8ycEhHN25qZWlLVHNLQy1qSEtkcGJEc2ZtSmpnYm43eU44ZzVaUFk3Y2dxUjdwRDV6X0hkZ1hta2Y5WVBlRkhFbGwtRHhCeE9EOFA3SEVDNFk2NEZEbHNxUTFUeHBjcU12VGRzVGVJMHpYVFg0VmhyaFQ2WTd3bVZPejUzSzc4MURoMTk1RWQ5YWlwVXJIRTQ0NDJKZWhrM1lHR3RYOHJGZnlXUzVxby10aGpndXl5azFHNTBMeHdtTVpvOEljSzdmclM3QjlNRkdyWm5SU3JEai1n0gHoAUFVX3lxTE00cS1RaXFUXzRqRnpyRVZ0eDFNVlppNTZONHNLRng1NndJYlFCTzA2c2JYZmhzNmhydXMza3hzX2FWTnZrY09UNVNuX3p4ZEs5ZUxyN3FlaDlVbUdMMEdhck5zSUp4a1cxTWFFM2RkSW9HWU1XWkNaSVJuTVlNUWxiR0Y4UmVtRy1kMDFITHd0ZjhNZFpnaUlVeW5LNzBJdjBBbTdEb0d3bFpXcDg3U1ZsQUkyNkh3cDcza1hJYjJ5Mlp2OW1LUGV3ZnVFYnFTTkxob0NBcmF5ZlV3bmVGUTZmbVNYODF1aEc?oc=5"
-  },
-  {
     "title_te": "అమరావతి క్వాంటమ్ వ్యాలీ 100 స్టార్టప్‌లు, 1 బిలియన్ డాలర్ల పెట్టుబడులను లక్ష్యంగా చేసుకుంది",
     "title_en": "Amaravati Quantum Valley targets 100 startups, $1-bn investments",
     "summary_te": "మూలం: The Hindu",
@@ -152,20 +166,6 @@ window.LOCAL_DAILY_NEWS = [
     "category": "సైన్స్ & టెక్",
     "source": "The Hindu",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd1hXX3JGOTE2cEVyNjR2MXVhdzJFZGNqU0NicV9UelkwVVlPZjZVRkFhUUcxdC0zM2U1ckw5WEctWWlFN3ZxVE5DQjA0TWYzeWVxRGtSVkwwZVZwUWVfbVpsX2l4bGlTR3ZEOS1yNEdrRGtLNXFybTRRZThTbTliVnN3cWtUUklveW9aRkdLTkxDeXk1c2JUbG1EVXVRT251YlN0OWZxdGNmNENqY2JaQXd2blZPdkZ3QkpTR3hSQjd5ckhHSk5UUG1Jb1o4VFd0a0HSAdgBQVVfeXFMTU5CTU9YOEVOWGk3T1hvY05Zajh3RnVBWmxxcTl1ME5ESGc2OVM0QURzZmJSdFJhQVNsZXRpX295QWlsSnZYU3lNVl83NFgzLTMzWTZHVE53RkFwbC1oZ29kS1pkWG1QN0ljMDB2WW1SS1ZFcUZKRE02akFTekVzSzExYlpjcVRwbmtuaTZpdGpxdEh4Z2lBYkdDbnl6V3RNSnBDbEZKd0xscldIRkpQSTZfR0txWHpBMlNzN05LbFA1djdxN1FHNmo4NkU0YnpoempoS3RxR2RR?oc=5"
-  },
-  {
-    "title_te": "ఎదురుగా సభ్యులు బడ్జెట్ కేటాయింపులో అసమతుల్యతను ప్రశ్నిస్తారు, క్రీడలకు ఖర్చు చేస్తారు",
-    "title_en": "Oppn. members question mismatch in Budget allocation, spend on sports",
-    "summary_te": "మూలం: The Hindu",
-    "summary_en": "Source: The Hindu",
-    "examQ": "'ఎదురుగా సభ్యులు బడ్జెట్ కేటాయింపులో అసమతుల్యతను ప్రశ్నిస్తారు, క్రీడలక' అంశంలో పరీక్షకు గుర్తుంచుకోవాల్సిన ప్రధాన అంశం ఏది?",
-    "examA": "ఎదురుగా సభ్యులు బడ్జెట్ కేటాయింపులో అసమతుల్యతను ప్రశ్నిస్తారు, క్రీడలకు ఖర్చు చేస్తారు (మూలం: The Hindu)",
-    "examQEn": "What is the key exam takeaway from 'Oppn. members question mismatch in Budget allocation, spend on sports'?",
-    "examAEn": "Oppn. members question mismatch in Budget allocation, spend on sports (Source: The Hindu)",
-    "date": "2026-12-29",
-    "category": "తెలంగాణ",
-    "source": "The Hindu",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZWJ2M1FnRTZ4ZDBvNTVxeUxfT1FQc1ZIWWNFMWszRVJITTdqZl9VRDNkY3pvdURDVEZMUk1mY3BnREsxZlBpWF9QbE16ZkJKTlZhZzNtRm1zaWpXWnNvTEZLV3gzU0E3bmxfZjNacVhDM0xscjVJSW05d3dZak83WFdDU1czYXFHTEtVZEl6emR3dGoxZmhhaU1rNUN1dWFVSk1qUjYxZ0dpTzAwdEVxUm5RVkEtQnc4N25fZEp2M0VOcS12aVI3alVNVTFTQ2w3OVHSAdgBQVVfeXFMTkZJQnJ3WFl3bnJRbklIRWNyMnMwbS1hRElmNi1iWTR1MTYwb05CUjN2RWZqQXo4c0RnMlBScmViYnd1Z0pOeTh3OUY3cmtzbUVlR0ktZ1pRRS1iMWctVEtneFpBNkdJMFpFd3R5b2Y3TGpxS3ktYTZ3Tld5Q1IzYkRzaHdpMW52RXJ5b21EWVpVOS1CTFNIZm9xN2IwMFBWWVlmSU1IR2luM1FtVHlxNHYzN05xYnV6S3hYWDA3NWFST0Jfa2p4RUpyY2VsTWxDM0JqNXVCb0Ut?oc=5"
   },
   {
     "title_te": "పాలమూరు డీపీఆర్‌ను వెన‌క్కి పంపాం :కేంద్ర జ‌ల‌శ‌క్తిశాఖ‌",
