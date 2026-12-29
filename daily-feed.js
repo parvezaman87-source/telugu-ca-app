@@ -70,7 +70,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWENnU0ZMaktzU0ZkUGZreFZkQU1iR0NEX3lzcVRXS2VGNmEyMkFibVRwVDQtNXFUMlhMVkktZE9BZ1lWbExvNFJwNHRqMnQwcUFPRzFhVnF0MEZ4aUFMRXN0bzg1Szd2UFVBNTZUcWYzaDEwSVZuekw3enk1RUgxaTBUbVRfZHdjelpyQVFpWEVva1N0SHc2SVFVczY4cG5ISW5CamNlcEtKbWo2ZmfSAbQBQVVfeXFMT1lTZWFzcGI0Sml5QXJSbWFsRTBlQ2gtbHFtVGZkVmRUZzRwb2ZKckRKVk5qc0FFSF9WRUdsdmt3RHMtSnN6ZTZlMzVIel9fYjVQQmNHV3I3bXphSEhIV0ZsbDFqdEFqY0p6UERpdHZua0lFeVFmVWJrajhoempNbXlNQ0x2dkNwXzBtRTE1ZU5EeUcxZDhFWFp4OE84a2hrTlozekdWN1ZmVVUxenRRQk5SN0l2?oc=5"
   },
   {
-    "title_te": "సెబీ 7 స్ట్రీమ్లలో 184 అసిస్టెంట్ మేనేజర్ పోస్టుల కోసం దరఖాస్తులను ఆహ్వానిస్తుంది",
+    "title_te": "సెబీ 7 స్ట్రీమ్‌లలో 184 అసిస్టెంట్ మేనేజర్ పోస్టుల కోసం దరఖాస్తులను ఆహ్వానిస్తుంది",
     "title_en": "Sebi invites applications for 184 Assistant Manager posts across 7 streams",
     "summary_te": "మూలం: Business Standard",
     "summary_en": "Source: Business Standard",
@@ -112,7 +112,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSmFGTmtONk9qeURyUWFtRU1RVnp1dDlvUnNJRFlmN1Z2N193V2ZhWnJOakdtSGpBMnFOb2xtSmVsLUJ6NDdpdXQ0RlAta1JuazFTcEhPXzRoTG92dmJCaHl4b01iS1JDYXdKQzZZaFNSUHZ2bldrR3BJejhrckZxeC1tQ254MEI2d1ZDWHdzeW55TWNDUFJaSWNsUThTU2JEbG5pRTNrLVl2ZGxoNzBnM21Eb0dCZnRSX1lOcDRNMV8xY25lYUJ0ODlQY01EcTQtZHfSAdgBQVVfeXFMUHlOUTdsN3hrZEhXUW9NVGRMcEpveXJzT0NEUEw5Y05LZEo0el80V3docEdYRElXNnNxTXUzX0ZyVDlVVHczRjRoaWhtSktHaW13NlRaT1BVT0pNbUp6RW5OODFYTjI4TXlYOU9ESFN1dThQZW9IOURmTGFVWTd4UU5kSTBGS2g2Zl9YYk15OG1Xb1hqR2FRYkpnV0E4LUkyY0xqS3hUZHdBcE1YVG1PZG83cERUQVhObUZtTDNfSXh6bUY3TzlyLUlOU0hTN2ZiZzVqYVNtMzN0?oc=5"
   },
   {
-    "title_te": "SC యొక్క 'చిన్న జన్మ' తీర్పు తర్వాత UP గ్యాంగ్స్టర్స్ చట్టం అమలులో కొనసాగుతుందా: హైకోర్టు సూచన...",
+    "title_te": "SC యొక్క 'చిన్న జన్మ' తీర్పు తర్వాత UP గ్యాంగ్‌స్టర్స్ చట్టం అమలులో కొనసాగుతుందా: హైకోర్టు సూచన...",
     "title_en": "Whether UP Gangsters Act Continues To Remain In Force After SC's 'Stillborn' Ruling: High Court Refers...",
     "summary_te": "మూలం: Live Law",
     "summary_en": "Source: Live Law",
@@ -140,7 +140,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaEhnOVd5ZDFBVEp6YzdiVk95SEh6bnFVWERXUF9uYWd0Sm5FVG4zOWpwQU1zSjVoQnFrUmpEdElramJsUm0yS216U1J5OGJPZm9EQVdFMGF1N3dBcGR1dmh6dG0zWFlFS0oydHZwT3JfeHhWdkVfLU81QV9ZX2dPaWRKeldFSEYtY3o2bzRhaUpOQTlTWnk5TGt4SUtUSTNrMDVmSEpLeWE3aERLQVBmMVdSSU1qNGdpQV9OVjRBMTUyeW81WVFSWXkyWnpGQ0VoaTFhWDBB0gHcAUFVX3lxTE1CQ1BOczJuV3RoZ09ucXFBaHFoRFVHOVhQNGVlN0VsWmdPY2YtQzJrOThvVnIxaEVEbUVmZk50MUltd0EwdHNxeUVlZTRRUXdpUmlxcUFiSEFVWXFTSFV2ZU5ndzJKSjgzUVJ0UU5YaWM0eEdoZUpUSTdUNW9PMEtFeEVuZVkteXJMU2ZUaVRwY0Z2LUROVzg1Tk9RUVdvWXU2MmV5cUFGUTQ4Z0dtWTR2V3NGcDF6QmtqOUFBUFp3b3hqRXdmLWtxbV9oaDRnZVBFbFNrWVNxN1lnNWo?oc=5"
   },
   {
-    "title_te": "మోసం నివారణ: RBI 10 డిజిటల్ చెల్లింపు సర్క్యులర్లను ఒకే నియంత్రణ ఫ్రేమ్వర్క్ కిందకు తీసుకువస్తుంది; FASTag, UPI, QR కోడ్లు కవర్ చేయబడ్డాయి",
+    "title_te": "మోసం నివారణ: RBI 10 డిజిటల్ చెల్లింపు సర్క్యులర్లను ఒకే నియంత్రణ ఫ్రేమ్‌వర్క్ కిందకు తీసుకువస్తుంది; FASTag, UPI, QR కోడ్‌లు కవర్ చేయబడ్డాయి",
     "title_en": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
     "summary_te": "మూలం: Livemint",
     "summary_en": "Source: Livemint",
@@ -196,7 +196,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOenQyWnpSZjBOOTVqcjRaTWRLT2ZUckp0bUdLNHJlZjJOZTE4bzNDcTZtTnk5eWhIa0hoeWpTUG8xc2dueWZkSW5OSnRpM0V5WkFQY1htc0QzV09oOEViTm5ldlY3YTNQdWpSQ0JZZUVDX3RnYnBRaFVkR1lZVjdidUdMTHBNYnI2UTBRbm52VmV4WnhmaHFN?oc=5"
   },
   {
-    "title_te": "పోలవరం ప్రాజెక్టు మీదుగా.. అమరావతి-ఖరగ్పూర్ ఎకనామిక్ కారిడార్",
+    "title_te": "పోలవరం ప్రాజెక్టు మీదుగా.. అమరావతి-ఖరగ్‌పూర్ ఎకనామిక్ కారిడార్",
     "title_en": "Amaravati-Kharagpur Economic Corridor through Polavaram Project",
     "summary_te": "మూలం: Andhrajyothy",
     "summary_en": "Source: Andhrajyothy",
@@ -815,8 +815,8 @@ window.LOCAL_DAILY_NEWS = [
     "examA": "ఆంధ్రప్రదేశ్",
     "source": "Eenadu",
     "title_te": "అమరావతిలో తొలి స్వదేశీ 10-క్యూబిట్ క్వాంటం ప్రాసెసర్ ఆవిష్కరణ",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM) (Source: Eenadu)"
+    "examQEn": "Which launch vehicle has been human-rated for India's maiden crewed spaceflight mission Gaganyaan?",
+    "examAEn": "HLVM3 (Human-Rated LVM3) (Source: Eenadu)"
   },
   {
     "id": 2026122410,
@@ -879,12 +879,12 @@ window.LOCAL_DAILY_NEWS = [
     "lang": "te",
     "category": "పర్యావరణం & భౌగోళికం",
     "date": "2026-12-26",
-    "title": "భారత్‌లో 103కి చేరిన రామ్సర్ చిత్తడి నేలల సంఖ్య (2026లో 7 కొత్త సైట్లు)",
+    "title": "భారత్‌లో 103కి చేరిన రామ్‌సర్ చిత్తడి నేలల సంఖ్య (2026లో 7 కొత్త సైట్లు)",
     "summary": "మూలం: PIB",
     "examQ": "MoEFCC 2026 వార్షిక సమీక్ష ప్రకారం 7 కొత్త సైట్ల చేరికతో భారత్‌లో మొత్తం రామ్సర్ చిత్తడి నేలల సంఖ్య ఎంత?",
     "examA": "103 రామ్సర్ సైట్లు (సుమారు 1.39 మిలియన్ హెక్టార్లు)",
     "source": "PIB",
-    "title_te": "భారత్‌లో 103కి చేరిన రామ్సర్ చిత్తడి నేలల సంఖ్య (2026లో 7 కొత్త సైట్లు)",
+    "title_te": "భారత్‌లో 103కి చేరిన రామ్‌సర్ చిత్తడి నేలల సంఖ్య (2026లో 7 కొత్త సైట్లు)",
     "examQEn": "In which year was the Ramsar Convention on Wetlands of International Importance signed?",
     "examAEn": "1971 (in Ramsar, Iran) (Source: PIB)"
   },
@@ -977,12 +977,12 @@ window.LOCAL_DAILY_NEWS = [
     "lang": "te",
     "category": "పర్యావరణం & భౌగోళికం",
     "date": "2026-12-26",
-    "title": "భారత్‌లో 103కి చేరిన రామ్సర్ చిత్తడి నేలల సంఖ్య (2026లో 7 కొత్త సైట్లు)",
+    "title": "భారత్‌లో 103కి చేరిన రామ్‌సర్ చిత్తడి నేలల సంఖ్య (2026లో 7 కొత్త సైట్లు)",
     "summary": "మూలం: PIB",
-    "examQ": "MoEFCC 2026 వార్షిక సమీక్ష ప్రకారం 7 కొత్త సైట్ల చేరికతో భారత్‌లో మొత్తం రామ్సర్ చిత్తడి నేలల సంఖ్య ఎంత?",
-    "examA": "103 రామ్సర్ సైట్లు (సుమారు 1.39 మిలియన్ హెక్టార్లు)",
+    "examQ": "MoEFCC 2026 వార్షిక సమీక్ష ప్రకారం 7 కొత్త సైట్ల చేరికతో భారత్‌లో మొత్తం రామ్‌సర్ చిత్తడి నేలల సంఖ్య ఎంత?",
+    "examA": "103 రామ్‌సర్ సైట్లు (సుమారు 1.39 మిలియన్ హెక్టార్లు)",
     "source": "PIB",
-    "title_te": "భారత్‌లో 103కి చేరిన రామ్సర్ చిత్తడి నేలల సంఖ్య (2026లో 7 కొత్త సైట్లు)",
+    "title_te": "భారత్‌లో 103కి చేరిన రామ్‌సర్ చిత్తడి నేలల సంఖ్య (2026లో 7 కొత్త సైట్లు)",
     "examQEn": "In which year was the Ramsar Convention on Wetlands of International Importance signed?",
     "examAEn": "1971 (in Ramsar, Iran) (Source: PIB)"
   },

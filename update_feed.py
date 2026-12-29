@@ -353,12 +353,34 @@ TOPIC_RULES = [
         "Once every 4 years",
     ),
 ]
+import unicodedata
+TELUGU_FIXES = [
+    ("డీపీఆర్ను", "డీపీఆర్\u200cను"),
+    ("జలశక్తిశాఖు", "జలశక్తి శాఖ"),
+    ("జలశక్తిశాఖ", "జలశక్తి శాఖ"),
+    ("గ్యాంగ్స్టర్స్", "గ్యాంగ్\u200cస్టర్స్"),
+    ("ఫ్రేమ్వర్క్", "ఫ్రేమ్\u200cవర్క్"),
+    ("స్ట్రీమ్లలో", "స్ట్రీమ్\u200cలలో"),
+    ("కోడ్లు", "కోడ్\u200cలు"),
+    ("రామ్సర్", "రామ్\u200cసర్"),
+    ("గగన్యాన్", "గగన్\u200cయాన్"),
+    ("ఎల్నినో", "ఎల్\u200cనినో"),
+    ("బాల పురస్కార్", "బాల్ పురస్కార్"),
+    ("ఖరగ్పూర్", "ఖరగ్\u200cపూర్"),
+]
+def normalize_telugu(text: str) -> str:
+    t = unicodedata.normalize("NFC", str(text or ""))
+    t = re.sub(r"[ \t]+", " ", t).strip()
+    t = re.sub(r"([\u0c15-\u0c39\u0c4d])\s+([\u0c01-\u0c03\u0c3e-\u0c4d\u0c55-\u0c56])", r"\1\2", t)
+    t = t.replace("\u200c\u200c", "\u200c")
+    for w, r in TELUGU_FIXES:
+        t = t.replace(w, r)
+    return t
+
 def clean_title(text: str) -> str:
     t = BIT_PREFIX_RE.sub("", str(text or "").strip())
     t = re.sub(r"^[A-Za-z][A-Za-z0-9\s:&'-]{1,28}\s*\|\s*", "", t).strip()
-    for wrong, right in TELUGU_FIXES:
-        t = t.replace(wrong, right)
-    return t
+    return normalize_telugu(t)
 
 
 def is_handwritten_qa(q_text: str, a_text: str) -> bool:
@@ -508,6 +530,9 @@ def main() -> None:
         else:
             rec["examQEn"], rec["examAEn"] = gen_q_en, gen_a_en
 
+        for te_field in ("title", "title_te", "summary", "summary_te", "examQ", "examA"):
+            if rec.get(te_field):
+                rec[te_field] = normalize_telugu(rec[te_field])
         merged[key] = rec
 
     out = sorted(merged.values(), key=lambda x: str(x.get("date") or ""), reverse=True)
