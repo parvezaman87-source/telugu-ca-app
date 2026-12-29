@@ -1,239 +1,444 @@
-from fix_qa_style import make_exam_qa, CAT_EN
-import datetime
+
 import json
 import re
 from pathlib import Path
-from urllib.parse import urlencode, urlunsplit
-from urllib.request import Request, urlopen
-import feedparser
 
-FEED_FILE = Path(r"C:\Users\Aman\OneDrive\Desktop\telugu-ca-app\daily-feed.js")
-TE_RE = re.compile(r"[\u0C00-\u0C7F]")
+BASE_DIR = Path(__file__).resolve().parent
+FEED_PATH = BASE_DIR / "daily-feed.js"
 
-STRICT_BLOCK = [
-    "దరఖాస్తు విధానం", "విధానం ఇలా", "ఇలా చేయండి", "తెలుసుకోండి", "అర్హతలు,",
-    "how to apply", "apply online", "step by step", "check eligibility",
-    "direct link", "download admit card", "ఎదురుదెబ్బ", "హాజరు కావాలి", "హాజరు",
-    "హెల్త్‌కేర్", "హెల్త్ కేర్", "ఆస్పత్రి", "ఆసుపత్రి", "కంపెనీ", "నోటీసులు",
-    "పిటిషన్", "వ్యాజ్యం", "కోర్టు ధిక్కరణ", "ధిక్కరణ", "setback", "summoned",
-    "personal appearance", "contempt", "private", "hospital", "healthcare",
-    "petitioner", "plea", "hc directs", "hc slams", "hc pulls up", "hc issues notice",
-    "short film", "షార్ట్ ఫిలిం", "ఫిలిం", "husband", "fiance", "fiancé",
-    "wedding", "భర్త", "పెళ్లి", "#", "rtv", "youtube", "shorts", "reels",
-    "viral", "breaking", "exclusive", "ముహూర్తం", "విస్తరణ", "ఔట్", "చోటు",
-    "ఎవరు", "ధర్నా", "మహాధర్నా", "నిరసన", "ఆందోళన", "సభ", "ర్యాలీ",
-    "వ్యాఖ్యలు", "విమర్శలు", "కౌంటర్", "సవాల్", "రాజకీయ", "కాంగ్రెస్",
-    "బీఆర్ఎస్", "బిఆర్ఎస్", "బీజేపీ", "టీడీపీ", "వైసీపీ", "జనసేన",
-    "revanth", "kcr", "ktr", "chandrababu", "jagan", "pawan",
-    "రేవంత్", "కేసీఆర్", "కేటీఆర్", "చంద్రబాబు", "జగన్", "పవన్",
-    "భార్య", "కుమారుడు", "కుమార్తె", "రిట్ పిటిషన్", "డిస్మిస్", "బెయిల్",
-    "సమన్లు", "ఈడీ", "ఏసీబీ", "bail", "summons", "writ petition", "wife", "son",
-    "modi slams", "congress", "bjp", "brs", "tdp", "ysrcp", "politics",
-    "cabinet expansion", "reshuffle", "protest", "dharna", "rally", "slams",
-    "hits out", "rumour", "న్యూ ఇయర్", "పార్టీ", "ఈవెంట్", "జూపార్క్",
-    "సందర్శకుల", "ట్రాఫిక్", "సినిమా", "హీరో", "హీరోయిన్", "ట్రైలర్",
-    "రాశిఫలాలు", "వాస్తు", "ప్రమాదం", "హత్య", "ఆత్మహత్య", "దొంగతనం",
-    "అరెస్ట్", "కేసు", "సీజ్", "new year", "party", "zoo", "tourist",
-    "traffic", "movie", "film", "trailer", "box office", "horoscope",
-    "accident", "murder", "suicide", "theft", "arrested", "crime",
-    "..!", "..?", "?!", "!?"
+BIT_PREFIX_RE = re.compile(
+    r"^(?:TGPSC|APPSC|UPSC|SI|DSC|SSC|RRB|ISRO)"
+    r"(?:\s*\/\s*(?:TGPSC|APPSC|UPSC|SI|DSC|SSC|RRB|ISRO))*\s*Bit\s*:\s*",
+    flags=re.IGNORECASE,
+)
+
+BLOCKED_RE = re.compile(
+    r"\bjumanji\b|జుమాంజీ|\bbox office\b|బాక్సాఫీస్|ఫోన్\s*పడిపోయిందా|"
+    r"\bmedicover\b|మెడికవర్|స్టార్ ప్లేయర్స్ దూరం|ప్లేయింగ్\s*xi|\bplaying\s*xi\b|"
+    r"సిలిండర్ల చోరీ|\bzepto\b|జెప్టో|\bgambling racket\b|జూదం|"
+    r"\bbrahmin conference\b|బ్రాహ్మణ సదస్సు|డేవిడ్ వార్నర్|పీఎస్ఎల్|"
+    r"\bweather forecast\b|చలి తీవ్రత|పాదముద్రలు చిరుతవేనా|"
+    r"బియ్యం ఎలా తినేసిందో|మరణమృదంగం|పోస్టాఫీస్‌?\s*స్కీమ్|వడ్డీ ఇచ్చే పథకం",
+    flags=re.IGNORECASE,
+)
+
+GENERIC_QA_RE = re.compile(
+    r"what is the key exam takeaway|"
+    r"కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం|"
+    r"what key development was reported by|"
+    r"పరీక్షా అంశం \(మూలం:|"
+    r"exam note \(source:|"
+    r"—\s*సందర్భం:|—\s*context:",
+    flags=re.IGNORECASE,
+)
+SLUG_TO_TE = {
+    "telangana": "తెలంగాణ",
+    "andhra_pradesh": "ఆంధ్రప్రదేశ్",
+    "national": "జాతీయం",
+    "international": "అంతర్జాతీయం",
+    "science_tech": "సైన్స్ & టెక్",
+    "economy": "ఆర్థికం",
+    "sports": "క్రీడలు",
+    "awards": "అవార్డులు",
+    "education_jobs": "విద్య & ఉద్యోగాలు",
+    "environment_geography": "పర్యావరణం & భౌగోళికం",
+    "polity_governance": "రాజ్యాంగం & పాలన",
+}
+
+CAT_EN = {v: k.replace("_", " ").title() for k, v in SLUG_TO_TE.items()}
+
+CATEGORY_FIXES = [
+    (r"బాల్ పురస్కార్|బాల పురస్కార్|bal puraskar", "అవార్డులు"),
+    (r"ఎన్నికల కమిషనర్|election commissioner|పబ్లిక్ సర్వీస్ కమిషన్|public service commission", "రాజ్యాంగం & పాలన"),
+    (r"అక్రమ బొగ్గు|illegal coal mining|టైగర్ రిజర్వ్|tiger reserve|చిత్తడి నేల|wetland|రామ్‌?సర్|ramsar|వన్యప్రాణి|wildlife|gulf of mannar", "పర్యావరణం & భౌగోళికం"),
+    (r"\bsebi\b|సెబీ|అసిస్టెంట్ మేనేజర్|assistant manager|అప్రెంటిస్|apprentice|డీఎస్సీ", "విద్య & ఉద్యోగాలు"),
+    (r"\bs-400\b|turkiye|తుర్కియే|కెన్యా|kenya|ఎబోలా|ebola|బ్రస్సెల్స్|ట్రంప్", "అంతర్జాతీయం"),
+    (r"క్వాంటం|quantum|\bdrdo\b|\bisro\b|స్పేస్ సిటీ|space ecosystem", "సైన్స్ & టెక్"),
+    (r"\brbi\b|ఆర్బీఐ|\bgst\b|జీఎస్టీ|బ్యాంక్|bank|pay commission|రెపో|repo", "ఆర్థికం"),
+    (r"\bnh-65\b|జాతీయ రహదారుల|national highway", "జాతీయం"),
 ]
 
-STRICT_ALLOW = [
-    "పథకం", "బిల్లు", "చట్టం", "రాజ్యాంగ సవరణ", "ఆర్టికల్", "సుప్రీంకోర్టు తీర్పు",
-    "రాజ్యాంగ ధర్మాసనం", "ఆర్డినెన్స్", "కమిటీ", "కమిషన్", "నివేదిక", "సూచీ",
-    "ర్యాంక్", "నోబెల్", "పద్మ", "భారతరత్న", "జ్ఞానపీఠ", "సాహిత్య అకాడమీ",
-    "పురస్కారం", "అవార్డు", "నియామకం", "గవర్నర్", "ప్రధాన న్యాయమూర్తి",
-    "సదస్సు", "ఒప్పందం", "ఎంఓయూ", "ఇస్రో", "డీఆర్డీఓ", "ఉపగ్రహం", "క్షిపణి",
-    "క్వాంటం", "సెమీకండక్టర్", "బడ్జెట్", "ఆర్థిక సర్వే", "ఆర్బీఐ", "రెపో రేటు",
-    "సెబీ", "జీడీపీ", "జీఎస్టీ", "ద్రవ్యోల్బణం", "రామ్సర్", "రామ్‌సర్",
-    "పులుల అభయారణ్యం", "జాతీయ ఉద్యానవనం", "జీఐ ట్యాగ్", "యునెస్కో",
-    "ఒలింపిక్స్", "ఆసియా క్రీడలు", "ప్రపంచకప్", "ఛాంపియన్", "టైటిల్", "పతకం",
-    "నోటిఫికేషన్", "భర్తీ", "పోస్టుల", "ప్రాజెక్టు", "జాతీయ రహదారి", "రైల్వే",
-    "మెట్రో", "సాగునీటి", "tgpsc", "appsc", "dsc", "tet", "upsc", "ssc", "rrb",
-    "scheme", "yojana", "bill passed", "bill", "act,", "act ", "amendment",
-    "article ", "supreme court", "high court", "constitution bench", "ordinance",
-    "committee", "commission", "index", "ranking", "nobel", "padma", "bharat ratna",
-    "jnanpith", "sahitya akademi", "puraskar", "appointed", "chief justice",
-    "summit", "mou", "treaty", "isro", "drdo", "satellite", "missile", "pslv",
-    "gslv", "gaganyaan", "quantum", "semiconductor", "union budget", "budget",
-    "economic survey", "rbi", "repo rate", "sebi", "gdp", "gst", "inflation",
-    "ramsar", "tiger reserve", "national park", "gi tag", "unesco", "olympics",
-    "asian games", "world cup", "gold medal", "notification", "recruitment",
-    "niti aayog", "shanti act", "nh-65", "apredc", "polavaram", "kaleshwaram",
-    "palamuru", "cabinet", "project"
+DATE_MAP = {
+    "25 డిసెంబర్ 2026": "2026-12-25",
+    "25 December 2026": "2026-12-25",
+    "26 డిసెంబర్ 2026": "2026-12-26",
+    "26 December 2026": "2026-12-26",
+    "29 December 2026": "2026-12-29",
+}
+TOPIC_RULES = [
+    (
+        [r"up gangsters act", r"గ్యాంగ్‌?స్టర్స్ చట్టం"],
+        "భారత రాజ్యాంగంలో శాసనాల న్యాయ సమీక్ష (Judicial Review) అధికారాన్ని ఏ ఆర్టికల్స్ కల్పిస్తాయి?",
+        "ఆర్టికల్ 13, ఆర్టికల్ 32 మరియు ఆర్టికల్ 226",
+        "Which Articles of the Indian Constitution empower courts to exercise judicial review over legislation?",
+        "Articles 13, 32, and 226",
+    ),
+    (
+        [r"digital payment circulars", r"\bfastag\b", r"\bupi\b"],
+        "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను ఏ చట్టం కింద RBI నియంత్రిస్తుంది?",
+        "పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007",
+        "Under which statute does the RBI regulate payment and settlement systems in India?",
+        "Payment and Settlement Systems Act, 2007",
+    ),
+    (
+        [r"\bsebi\b", r"సెబీ"],
+        "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI)కు చట్టబద్ధ హోదా ఏ చట్టం ద్వారా లభించింది?",
+        "SEBI చట్టం, 1992",
+        "Which Act granted statutory status to the Securities and Exchange Board of India (SEBI)?",
+        "SEBI Act, 1992",
+    ),
+    (
+        [r"finance commission", r"ఆర్థిక సంఘం"],
+        "భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు?",
+        "ఆర్టికల్ 280",
+        "Under which Article of the Indian Constitution does the President constitute the Finance Commission?",
+        "Article 280",
+    ),
+    (
+        [r"monetary policy committee", r"\bmpc\b", r"ద్రవ్య విధాన కమిటీ"],
+        "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం ఎంత మంది సభ్యులు ఉంటారు?",
+        "6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు)",
+        "How many total members serve on the RBI Monetary Policy Committee (MPC)?",
+        "6 members (3 from RBI and 3 Government nominees)",
+    ),
+    (
+        [r"\bpesa\b", r"పెసా", r"పీసా"],
+        "షెడ్యూల్డ్ ప్రాంతాలకు పంచాయతీరాజ్ విస్తరణ (PESA) చట్టం ఏ సంవత్సరంలో చేయబడింది?",
+        "1996 (దిలీప్ సింగ్ భూరియా కమిటీ సిఫార్సులతో)",
+        "In which year was the Panchayats (Extension to Scheduled Areas) Act (PESA) enacted?",
+        "1996 (based on the Bhuria Committee recommendations)",
+    ),
+    (
+        [r"gst council", r"\bgst\b", r"జీఎస్టీ"],
+        "వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్‌ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు?",
+        "ఆర్టికల్ 279A (101వ రాజ్యాంగ సవరణ)",
+        "Under which Constitutional Article is the Goods and Services Tax (GST) Council constituted?",
+        "Article 279A (101st Constitutional Amendment Act, 2016)",
+    ),
+    (
+        [r"tiger reserve", r"project tiger", r"టైగర్ రిజర్వ్"],
+        "భారతదేశంలో పులుల సంరక్షణ కోసం 'ప్రాజెక్ట్ టైగర్' ఏ సంవత్సరంలో ప్రారంభమైంది?",
+        "1973 (జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో)",
+        "In which year was Project Tiger launched in India for tiger conservation?",
+        "1973 (at Jim Corbett National Park)",
+    ),
+    (
+        [r"ఎల్‌?నినో", r"\bel[\s-]nino\b"],
+        "ఎల్‌నినో (El Nino) ప్రభావం సాధారణంగా భారత నైరుతి రుతుపవనాలపై ఎలాంటి మార్పును కలిగిస్తుంది?",
+        "పసిఫిక్ మహాసముద్ర ఉపరితల జలాలు వేడెక్కి భారతదేశంలో వర్షపాతం తగ్గే అవకాశం పెరుగుతుంది",
+        "How does El Nino typically affect the Indian southwest monsoon?",
+        "Warming of central/eastern Pacific waters tends to weaken monsoon rainfall over India",
+    ),
+    (
+        [r"మంజీరా", r"సింగూరు", r"\bmanjeera\b", r"\bsingur\b"],
+        "సింగూరు ఆనకట్ట ఏ నదిపై నిర్మించబడింది (ఇది హైదరాబాద్ తాగునీటి సరఫరాకు కీలకం)?",
+        "మంజీరా నది (గోదావరి ఉపనది)",
+        "On which river is the Singur Dam built, serving as a key drinking-water source for Hyderabad?",
+        "Manjeera River (a tributary of the Godavari)",
+    ),
+    (
+        [r"హైవే", r"టోల్", r"\bnh-65\b", r"\bnhai\b", r"\bhighway\b", r"\btoll\b"],
+        "భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది?",
+        "భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం కింద)",
+        "Which statutory authority oversees national highway development and tolling in India?",
+        "National Highways Authority of India (NHAI, established under the 1988 Act)",
+    ),
+    (
+        [r"\btgpsc\b", r"\btspsc\b"],
+        "తెలంగాణ పబ్లిక్ సర్వీస్ కమిషన్ (TGPSC) వంటి రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ ప్రకారం ఏర్పాటు చేస్తారు?",
+        "ఆర్టికల్ 315",
+        "Under which Article of the Indian Constitution are State Public Service Commissions like TGPSC established?",
+        "Article 315",
+    ),
+    (
+        [r"\bappsc\b"],
+        "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ (APPSC) చైర్మన్ మరియు సభ్యులను ఎవరు నియమిస్తారు?",
+        "రాష్ట్ర గవర్నర్",
+        "Who appoints the Chairperson and members of a State Public Service Commission like APPSC?",
+        "The Governor of the State",
+    ),
+    (
+        [r"రాష్ట్ర పబ్లిక్ సర్వీస్", r"\bstate psc\b", r"గ్రూప్-1", r"గ్రూప్-2", r"\bgroup-1\b", r"\bgroup-2\b"],
+        "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్ సభ్యుల పదవీకాలం లేదా గరిష్ట వయోపరిమితి ఎంత?",
+        "6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది)",
+        "What is the tenure or upper age limit of a State Public Service Commission member?",
+        "6 years or 62 years of age (whichever is earlier)",
+    ),
+    (
+        [r"పాలమూరు", r"palamuru", r"\bprlis\b"],
+        "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) ఏ నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు?",
+        "కృష్ణా నది",
+        "From which river does the Palamuru-Rangareddy Lift Irrigation Scheme (PRLIS) lift flood water?",
+        "Krishna River",
+    ),
+    (
+        [r"కాళేశ్వరం", r"kaleshwaram", r"మేడిగడ్డ", r"medigadda"],
+        "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) ఏ నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం?",
+        "గోదావరి నది",
+        "On which river is the multi-stage Kaleshwaram Lift Irrigation Project (KLIP) built?",
+        "Godavari River",
+    ),
+    (
+        [r"పోలవరం", r"polavaram"],
+        "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు ఏ నదిపై ఉంది?",
+        "గోదావరి నది",
+        "On which river is the Polavaram Irrigation Project (declared a National Project under the AP Reorganisation Act, 2014) located?",
+        "Godavari River",
+    ),
+    (
+        [r"కొలీజియం", r"collegium"],
+        "సుప్రీంకోర్టు న్యాయమూర్తుల నియామకాలకు సిఫార్సు చేసే కొలీజియంలో ఎవరు ఉంటారు?",
+        "భారత ప్రధాన న్యాయమూర్తి (CJI) మరియు నలుగురు సీనియర్ సుప్రీంకోర్టు న్యాయమూర్తులు",
+        "Who comprises the Supreme Court Collegium that recommends judicial appointments?",
+        "The Chief Justice of India (CJI) and the four senior-most Supreme Court judges",
+    ),
+    (
+        [r"రాజ్యాంగ ధర్మాసనం", r"రాజ్యాంగ బెంచ్", r"constitution bench"],
+        "రాజ్యాంగ వివరణతో కూడిన కేసులను విచారించే సుప్రీంకోర్టు రాజ్యాంగ ధర్మాసనంలో కనీసం ఎంత మంది న్యాయమూర్తులు ఉండాలి?",
+        "కనీసం 5 మంది న్యాయమూర్తులు (ఆర్టికల్ 145(3))",
+        "What is the minimum number of judges required on a Supreme Court Constitution Bench?",
+        "At least 5 judges (under Article 145(3) of the Constitution)",
+    ),
+    (
+        [r"ఎన్నికల కమిషనర్", r"election commissioner", r"election commission of india"],
+        "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను ఏ చట్టం నియంత్రిస్తుంది?",
+        "ప్రధాన ఎన్నికల కమిషనర్ మరియు ఇతర ఎన్నికల కమిషనర్ల నియామక చట్టం, 2023",
+        "Which law governs the appointment of the Chief Election Commissioner and Election Commissioners?",
+        "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023",
+    ),
+    (
+        [r"42వ సవరణ", r"42nd amendment", r"\bsecular\b", r"సెక్యులర్"],
+        "భారత రాజ్యాంగ ప్రవేశికలో 'సోషలిస్ట్', 'సెక్యులర్', 'సమగ్రత' పదాలను ఏ రాజ్యాంగ సవరణ ద్వారా చేర్చారు?",
+        "42వ రాజ్యాంగ సవరణ చట్టం, 1976",
+        "Which constitutional amendment added the words 'Socialist', 'Secular', and 'Integrity' to the Preamble?",
+        "42nd Constitutional Amendment Act, 1976",
+    ),
+    (
+        [r"రెపో రేటు", r"repo rate"],
+        "ద్రవ్యోల్బణాన్ని నియంత్రించేందుకు RBI రెపో రేటును పెంచినప్పుడు రుణ వడ్డీ రేట్లపై ఎలాంటి ప్రభావం ఉంటుంది?",
+        "బ్యాంకుల రుణ వ్యయం పెరిగి గృహ, వాహన రుణాల వడ్డీ రేట్లు మరియు EMIలు పెరుగుతాయి",
+        "How does an RBI repo rate hike to curb inflation affect commercial bank lending rates?",
+        "Borrowing costs rise for banks, pushing up loan interest rates and EMIs",
+    ),
+    (
+        [r"రామ్‌?సర్", r"\bramsar\b", r"చిత్తడి నేల"],
+        "అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
+        "1971 (ఇరాన్‌లోని రామ్‌సర్ నగరంలో)",
+        "In which year was the Ramsar Convention on Wetlands of International Importance signed?",
+        "1971 (in Ramsar, Iran)",
+    ),
+    (
+        [r"\bnavic\b", r"\bnvs-03\b", r"\bgslv\b"],
+        "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ (NavIC) ను ఏ అంతరిక్ష సంస్థ నిర్వహిస్తోంది?",
+        "భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO)",
+        "Which agency operates India's regional navigation satellite system NavIC?",
+        "Indian Space Research Organisation (ISRO)",
+    ),
+    (
+        [r"\basat\b", r"మిషన్ శక్తి", r"mission shakti"],
+        "తక్కువ భూకక్ష్యలోని ఉపగ్రహాన్ని క్షిపణితో కూల్చివేసే భారత యాంటీ-శాటిలైట్ పరీక్ష పేరు ఏమిటి?",
+        "మిషన్ శక్తి (DRDO మరియు ISRO సంయుక్త సాంకేతికత)",
+        "What is the name of India's anti-satellite (ASAT) missile test capability?",
+        "Mission Shakti (developed by DRDO)",
+    ),
+    (
+        [r"క్వాంటం", r"\bquantum\b"],
+        "భారతదేశంలో క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం ఏది?",
+        "నేషనల్ క్వాంటం మిషన్ (NQM)",
+        "Which national programme promotes quantum computing and communication R&D in India?",
+        "National Quantum Mission (NQM)",
+    ),
+    (
+        [r"బ్రిక్స్", r"\bbrics\b"],
+        "బ్రిక్స్ (BRICS) కూటమిలోని ఐదు స్థాపక సభ్య దేశాలు ఏవి?",
+        "బ్రెజిల్, రష్యా, భారత్, చైనా, దక్షిణాఫ్రికా",
+        "Which five countries form the original BRICS grouping?",
+        "Brazil, Russia, India, China, and South Africa",
+    ),
+    (
+        [r"\bg20\b", r"జి20", r"జీ20"],
+        "అంతర్జాతీయ ఆర్థిక సహకారానికి సంబంధించిన G20 కూటమిలో యూరోపియన్ యూనియన్‌తో పాటు ఏ ప్రాంతీయ కూటమి సభ్యత్వం పొందింది?",
+        "ఆఫ్రికన్ యూనియన్ (AU)",
+        "Alongside the European Union, which regional bloc is a permanent member of the G20?",
+        "African Union (AU)",
+    ),
+    (
+        [r"బాల్ పురస్కార్", r"బాల పురస్కార్", r"bal puraskar"],
+        "వివిధ రంగాల్లో విశేష ప్రతిభ కనబరిచిన చిన్నారులకు ప్రధానమంత్రి రాష్ట్రీయ బాల్ పురస్కార్‌ను ఎవరు ప్రదానం చేస్తారు?",
+        "భారత రాష్ట్రపతి (వీర్ బాల్ దివస్ సందర్భంగా)",
+        "Who confers the Pradhan Mantri Rashtriya Bal Puraskar on young achievers?",
+        "The President of India (on Veer Bal Diwas)",
+    ),
+    (
+        [r"ఆసియా క్రీడలు", r"asian games"],
+        "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ఎన్ని సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు?",
+        "ప్రతి 4 సంవత్సరాలకు ఒకసారి",
+        "How often are the Asian Games normally held?",
+        "Once every 4 years",
+    ),
 ]
-def is_strict_exam(text: str) -> bool:
-    raw = (text or "").strip()
-    if not raw:
-        return False
-    tl = raw.lower()
-    if any(b in tl for b in STRICT_BLOCK):
-        return False
-    return any(a in tl for a in STRICT_ALLOW)
+def clean_title(text: str) -> str:
+    t = BIT_PREFIX_RE.sub("", str(text or "").strip())
+    t = re.sub(r"^[A-Za-z][A-Za-z0-9\s:&'-]{1,28}\s*\|\s*", "", t).strip()
+    return t
 
-def gtrans(text: str, sl: str, tl: str) -> str:
-    clean = re.sub(r"<[^>]+>", "", text or "").strip()
-    if not clean:
-        return ""
-    params = urlencode({"client": "gtx", "sl": sl, "tl": tl, "dt": "t", "q": clean})
-    url = urlunsplit(("https", "translate." + "googleapis.com", "/translate_a/single", params, ""))
-    req = Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    try:
-        with urlopen(req, timeout=8) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-        text_out = "".join(part[0] for part in data[0] if part and part[0]).strip()
-        return text_out.replace("ఎదురుగా సభ్యులు", "ప్రతిపక్ష సభ్యులు")
-    except Exception:
-        return clean
 
-def gnews_rss(query: str, lang: str = "te") -> str:
-    params = (
-        {"q": query, "hl": "te", "gl": "IN", "ceid": "IN:te"}
-        if lang == "te"
-        else {"q": query, "hl": "en-IN", "gl": "IN", "ceid": "IN:en"}
+def is_handwritten_qa(q_text: str, a_text: str) -> bool:
+    q = str(q_text or "").strip()
+    a = str(a_text or "").strip()
+    if not q or not a:
+        return False
+    return not GENERIC_QA_RE.search(f"{q} {a}")
+
+
+def extract_source(item: dict) -> str:
+    if item.get("source"):
+        return str(item["source"]).strip()
+    for key in ("summary_en", "summary_te", "summary"):
+        val = str(item.get(key) or "").strip()
+        val = re.sub(r"^(?:మూలం|Source)\s*:\s*", "", val, flags=re.IGNORECASE).strip()
+        if val:
+            return val
+    return "PIB"
+
+
+def make_exam_qa(category: str, probe: str, source: str) -> tuple[str, str, str, str]:
+    low = probe.lower()
+    cat_en = CAT_EN.get(category, "Current Affairs")
+
+    for patterns, q_te, a_te, q_en, a_en in TOPIC_RULES:
+        if any(re.search(pat, low, flags=re.IGNORECASE) for pat in patterns):
+            return q_te, f"{a_te} (మూలం: {source})", q_en, f"{a_en} (Source: {source})"
+
+    if re.search(r"హైకోర్టు|\bhigh court\b", low, flags=re.IGNORECASE):
+        return (
+            "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
+            f"ఆర్టికల్ 226 (మూలం: {source})",
+            "Under which Article of the Constitution do High Courts issue writs?",
+            f"Article 226 (Source: {source})",
+        )
+
+    if re.search(r"niti aayog|నీతి ఆయోగ్", low, flags=re.IGNORECASE):
+        return (
+            "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు?",
+            f"భారత ప్రధానమంత్రి (మూలం: {source})",
+            "Who serves as the ex-officio Chairperson of NITI Aayog?",
+            f"The Prime Minister of India (Source: {source})",
+        )
+
+    return (
+        f"{source} కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
+        f"{category} పరీక్షా అంశం (మూలం: {source})",
+        f"What key development was reported by {source}?",
+        f"{cat_en} exam note (Source: {source})",
     )
-    return urlunsplit(("https", "news." + "google.com", "/rss/search", urlencode(params), ""))
-
-TE_PAPERS = "(site:eenadu.net OR site:sakshi.com OR site:andhrajyothy.com OR site:ntnews.com OR site:v6velugu.com OR site:dishadaily.com)"
-EN_PAPERS = "(site:pib.gov.in OR site:thehindu.com OR site:indianexpress.com OR site:livemint.com OR site:business-standard.com OR site:livelaw.in)"
-
-RSS_FEEDS = [
-    {"source": "Eenadu", "category": "తెలంగాణ", "lang": "te", "url": gnews_rss(f"{TE_PAPERS} తెలంగాణ (పథకం OR పాలమూరు OR కాళేశ్వరం OR నోటిఫికేషన్ OR TGPSC OR బడ్జెట్ OR జీఐ ట్యాగ్ OR క్యాబినెట్ OR ప్రాజెక్టు) when:7d", "te")},
-    {"source": "The Hindu", "category": "తెలంగాణ", "lang": "en", "url": gnews_rss('(site:pib.gov.in OR site:thehindu.com OR site:indianexpress.com) AND ("Telangana" OR "Hyderabad") AND (Cabinet OR Bill OR scheme OR irrigation OR TGPSC OR budget OR project) when:7d', "en")},
-    {"source": "Sakshi", "category": "ఆంధ్రప్రదేశ్", "lang": "te", "url": gnews_rss(f"{TE_PAPERS} ఆంధ్రప్రదేశ్ (పథకం OR పోలవరం OR అమరావతి OR నోటిఫికేషన్ OR APPSC OR బడ్జెట్ OR జీఐ ట్యాగ్ OR క్యాబినెట్ OR ప్రాజెక్టు) when:7d", "te")},
-    {"source": "The Hindu", "category": "ఆంధ్రప్రదేశ్", "lang": "en", "url": gnews_rss('(site:pib.gov.in OR site:thehindu.com OR site:indianexpress.com) AND ("Andhra Pradesh" OR "Amaravati" OR "Visakhapatnam") AND (Cabinet OR Bill OR scheme OR Polavaram OR APPSC OR budget OR project) when:7d', "en")},
-    {"source": "PIB", "category": "జాతీయం", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} (scheme OR bill OR amendment OR NITI Aayog OR commission OR index) India", "en")},
-    {"source": "The Hindu", "category": "అంతర్జాతీయం", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} India (MoU OR treaty OR BRICS OR G20 OR summit OR UNESCO)", "en")},
-    {"source": "PIB", "category": "సైన్స్ & టెక్", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} (ISRO OR DRDO OR NavIC OR ASAT OR satellite OR missile OR quantum) India", "en")},
-    {"source": "Mint", "category": "ఆర్థికం", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} (RBI OR repo rate OR SEBI OR GDP OR GST OR inflation OR Union Budget) India", "en")},
-    {"source": "The Hindu", "category": "క్రీడలు", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} India (Asian Games OR Olympics OR World Cup OR gold medal OR title)", "en")},
-    {"source": "PIB", "category": "అవార్డులు", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} (Padma OR Nobel OR Bharat Ratna OR Jnanpith OR Sahitya Akademi OR Bal Puraskar)", "en")},
-    {"source": "PIB", "category": "పర్యావరణం & భౌగోళికం", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} (Ramsar OR tiger reserve OR national park OR GI tag OR UNESCO) India", "en")},
-    {"source": "PIB", "category": "విద్య & ఉద్యోగాలు", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} (UPSC OR SSC OR RRB OR TGPSC OR APPSC OR DSC OR TET) notification OR recruitment", "en")},
-    {"source": "The Hindu", "category": "రాజ్యాంగం & పాలన", "lang": "en", "url": gnews_rss(f"{EN_PAPERS} (Supreme Court OR Constitution Bench OR Collegium OR Article OR ordinance OR Election Commissioner) India", "en")},
-]
-def load_existing() -> list:
-    if not FEED_FILE.exists():
-        return []
-    raw = FEED_FILE.read_text(encoding="utf-8")
-    start = raw.find("[")
-    if start < 0:
-        return []
-    try:
-        data, _ = json.JSONDecoder().raw_decode(raw[start:])
-        if not isinstance(data, list):
-            return []
-        cleaned = []
-        for it in data:
-            if not isinstance(it, dict):
-                continue
-            combined = f"{it.get('title_te', '')} {it.get('title_en', '')} {it.get('title', '')}"
-            if is_strict_exam(combined):
-                cleaned.append(it)
-        return cleaned
-    except Exception:
-        return []
-
-def short_key(text: str) -> str:
-    return " ".join(re.sub(r"[^a-z0-9\u0c00-\u0c7f\s]", " ", str(text or "").lower()).split()[:7])
-
-def trim_words(text: str, limit: int) -> str:
-    clean = re.sub(r"\s+", " ", str(text or "")).strip()
-    if len(clean) <= limit:
-        return clean
-    cut = clean[:limit].rsplit(" ", 1)[0].rstrip(" ,.;:-–—")
-    return cut or clean[:limit]
 
 
-def update_daily_feed():
-    items = load_existing()
-    seen = set()
-    for it in items:
-        for val in (it.get("link"), it.get("title_en"), it.get("title_te"), it.get("examQ")):
-            if val:
-                seen.add(str(val).strip().lower())
-                sk = short_key(val)
-                if sk:
-                    seen.add(sk)
-
-    today_iso = datetime.date.today().isoformat()
-    added = 0
-
-    for feed_info in RSS_FEEDS:
+def load_items() -> list[dict]:
+    raw = FEED_PATH.read_text(encoding="utf-8-sig")
+    items, _ = json.JSONDecoder().raw_decode(raw[raw.index("["):])
+    for jf in sorted(BASE_DIR.glob("*.json")):
         try:
-            print(f"Fetching: {feed_info['category']} ({feed_info['lang']})...", flush=True)
-            req = Request(feed_info["url"], headers={"User-Agent": "Mozilla/5.0"})
-            with urlopen(req, timeout=8) as resp:
-                parsed = feedparser.parse(resp.read())
-        except Exception as exc:
-            print(f"  Skipped: {exc}", flush=True)
+            data = json.loads(jf.read_text(encoding="utf-8-sig"))
+            if isinstance(data, dict) and isinstance(data.get("customNews"), list):
+                items.extend(data["customNews"])
+        except (OSError, json.JSONDecodeError):
+            continue
+    return items
+
+
+def topic_key(date_iso: str, probe: str) -> str:
+    low = probe.lower()
+    for tag in ("nh-65", "apredc", "irts", "ebola", "bal puraskar", "ramsar", "shanti"):
+        if tag in low:
+            return f"{date_iso}_{tag}"
+    if "drdo" in low and ("deep dive" in low or "deep-dive" in low):
+        return f"{date_iso}_drdo_auv_deep_dive"
+    return " ".join(re.sub(r"[^a-z0-9\u0c00-\u0c7f\s]", " ", low).split()[:7])
+def main() -> None:
+    items = load_items()
+    merged: dict[str, dict] = {}
+
+    for it in items:
+        if not isinstance(it, dict):
+            continue
+        lang = str(it.get("lang") or "").lower()
+        raw_te = str(it.get("title_te") or (it.get("title") if lang == "te" else "") or "").strip()
+        raw_en = str(it.get("title_en") or (it.get("title") if lang == "en" else "") or "").strip()
+        fallback = str(it.get("title") or "").strip()
+        probe = f"{raw_te} {raw_en} {fallback}"
+        if BLOCKED_RE.search(probe):
             continue
 
-        cat_added = 0
-        for entry in parsed.entries[:40]:
-            if cat_added >= 12:
+        t_te = clean_title(raw_te)
+        t_en = clean_title(raw_en)
+        date_raw = str(it.get("date") or "").strip()
+        date_iso = DATE_MAP.get(date_raw, date_raw)
+        key = topic_key(date_iso, probe)
+        if not key:
+            continue
+
+        in_q = str(it.get("examQ") or "").strip()
+        in_a = str(it.get("examA") or "").strip()
+        in_q_en = str(it.get("examQEn") or "").strip()
+        in_a_en = str(it.get("examAEn") or "").strip()
+
+        if lang == "en" and in_q and not in_q_en and re.search(r"[A-Za-z]", in_q):
+            in_q_en, in_a_en = in_q, in_a
+            in_q, in_a = "", ""
+
+        if key in merged:
+            rec = merged[key]
+            if t_te and not rec.get("title_te"):
+                rec["title_te"] = t_te
+            if t_en and not rec.get("title_en"):
+                rec["title_en"] = t_en
+            if is_handwritten_qa(in_q, in_a):
+                rec["examQ"], rec["examA"] = in_q, in_a
+            if is_handwritten_qa(in_q_en, in_a_en):
+                rec["examQEn"], rec["examAEn"] = in_q_en, in_a_en
+            continue
+
+        raw_cat = str(it.get("category") or "జాతీయం").strip()
+        cat_te = SLUG_TO_TE.get(raw_cat.lower(), raw_cat)
+        for pat, target in CATEGORY_FIXES:
+            if re.search(pat, probe, flags=re.IGNORECASE):
+                cat_te = target
                 break
-            link = (entry.get("link") or "").strip()
-            raw_title = (entry.get("title") or "").split(" - ")[0].strip()
-            if not is_strict_exam(raw_title):
-                continue
 
-            key = (link or raw_title).lower()
-            t_short = short_key(raw_title)
-            if key in seen or (t_short and t_short in seen):
-                continue
+        src = extract_source(it)
+        gen_q_te, gen_a_te, gen_q_en, gen_a_en = make_exam_qa(cat_te, probe, src)
 
-            q_pre_te, _, q_pre_en, _ = make_exam_qa(feed_info["category"], raw_title, raw_title, feed_info["source"])
-            if short_key(q_pre_te) in seen or short_key(q_pre_en) in seen:
-                continue
+        rec = dict(it)
+        rec["date"] = date_iso
+        rec["category"] = cat_te
+        rec["source"] = src
+        if t_te:
+            rec["title_te"] = t_te
+        if t_en:
+            rec["title_en"] = t_en
+        if "title" in rec:
+            rec["title"] = t_te or t_en or clean_title(fallback)
 
-            is_te = feed_info["lang"] == "te" or bool(TE_RE.search(raw_title))
-            if is_te:
-                title_te = raw_title
-                title_en = gtrans(raw_title, "te", "en")
-            else:
-                title_en = raw_title
-                title_te = gtrans(raw_title, "en", "te")
+        if is_handwritten_qa(in_q, in_a):
+            rec["examQ"], rec["examA"] = in_q, in_a
+        else:
+            rec["examQ"], rec["examA"] = gen_q_te, gen_a_te
 
-            src_obj = entry.get("source")
-            actual_source = (
-                src_obj.get("title", "").strip()
-                if isinstance(src_obj, dict)
-                else ""
-            ) or feed_info["source"]
+        if is_handwritten_qa(in_q_en, in_a_en):
+            rec["examQEn"], rec["examAEn"] = in_q_en, in_a_en
+        else:
+            rec["examQEn"], rec["examAEn"] = gen_q_en, gen_a_en
 
-            q_te, a_te, q_en, a_en = make_exam_qa(feed_info["category"], title_te, title_en, actual_source)
-            is_generic = "కథనం ప్రకారం ఇటీవల నమోదైన" in q_te or "key development was reported by" in q_en
-            if is_generic:
-                continue
+        merged[key] = rec
 
-            items.insert(0, {
-                "title_te": title_te,
-                "title_en": title_en,
-                "summary_te": f"మూలం: {actual_source}",
-                "summary_en": f"Source: {actual_source}",
-                "examQ": q_te,
-                "examA": a_te,
-                "examQEn": q_en,
-                "examAEn": a_en,
-                "date": today_iso,
-                "category": feed_info["category"],
-                "source": actual_source,
-                "link": link,
-            })
-
-            for val in (key, t_short, short_key(title_te), short_key(title_en), short_key(q_te)):
-                if val:
-                    seen.add(val)
-            added += 1
-            cat_added += 1
-
-    FEED_FILE.write_text(
-        "window.LOCAL_DAILY_NEWS = " + json.dumps(items[:200], ensure_ascii=False, indent=2) + ";\n",
+    out = sorted(merged.values(), key=lambda x: str(x.get("date") or ""), reverse=True)
+    FEED_PATH.write_text(
+        "window.LOCAL_DAILY_NEWS = " + json.dumps(out, ensure_ascii=False, indent=2) + ";\n",
         encoding="utf-8",
     )
-    print(f"STRICT EXAM ONLY: kept {len(items)} items (added {added} for {today_iso})", flush=True)
+    print(f"Synced & cleaned daily-feed.js: {len(items)} -> {len(out)} items")
+
 
 if __name__ == "__main__":
-    update_daily_feed()
+    main()
