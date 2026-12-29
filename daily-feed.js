@@ -1,6 +1,6 @@
 window.LOCAL_DAILY_NEWS = [
   {
-    "title_te": "హిమాచల్ సీఎం సుఖ్‌విందర్ సుఖు సలహాదారు రాష్ట్ర ఎన్నికల కమిషనర్‌గా నియమితులయ్యారు",
+    "title_te": "హిమాచల్ సీఎం సుఖ్విందర్ సుఖు సలహాదారు రాష్ట్ర ఎన్నికల కమిషనర్గా నియమితులయ్యారు",
     "title_en": "Himachal CM Sukhvinder Sukhu’s adviser appointed State Election Commissioner",
     "summary_te": "మూలం: The Indian Express",
     "summary_en": "Source: The Indian Express",
@@ -28,11 +28,11 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUpkSmk3Mk50ZTdleU5EME9qWFBIZno1d2RTdFRVcjRPUHJVT191eU1QeUk0OHZUWk1OV0ItZ0lseDJwOHhGVGwwWjk4cUw3ZjFkT0FzVzJhUDRVeEtpUmFEdnlmSkZ2MXVFUWRIOXRfdTJLdE96YjVZdXllamtlWDRVZjhydVl4ZzBKaURCb0ZrUjJBbGJxODJrR3BsZHB5MnIwZ180MmROR1R4TXF2alpnSUotcGV0RmhORGNmQdIBxgFBVV95cUxNQzhpMXJjT1pJQkc4ZGV4TURzVjNHZDRCTG1vVTh4N2tkVklzWE83MFZIeFJhNmw4ZnNnR1psbElMeHl2dHJJUDhackhkWjV3LUVyV3ppWnlsdmEybVdrbXFpOGo5d1pOckZERmRDaV84ekZya3JzM1I1dVZ6S2JjdFFoT0FiQ3U2c2h2SVJ5ZFl5ZzdieDhvMnVROVljM256azhnMENqRHRpYnowWFN1czlWSVhDeExFVnVPdVVUUXhpM3VGSGc?oc=5"
   },
   {
-    "title_te": "అస్సాంలోని మానస్ టైగర్ రిజర్వ్‌లో 63% సిబ్బంది కొరత ఉందని కార్యకర్త పర్యావరణ మంత్రికి చెప్పారు",
+    "title_te": "అస్సాంలోని మానస్ టైగర్ రిజర్వ్లో 63% సిబ్బంది కొరత ఉందని కార్యకర్త పర్యావరణ మంత్రికి చెప్పారు",
     "title_en": "Assam’s Manas Tiger Reserve 63% short of staff, activist tells Environment Minister",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "'అస్సాంలోని మానస్ టైగర్ రిజర్వ్‌లో 63% సిబ్బంది కొరత ఉందని కార్యకర్త' ఏ సంవత్సరంలో ప్రారంభమైంది?",
+    "examQ": "'అస్సాంలోని మానస్ టైగర్ రిజర్వ్లో 63% సిబ్బంది కొరత ఉందని కార్యకర్త' ఏ సంవత్సరంలో ప్రారంభమైంది?",
     "examA": "1973 (జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో) (మూలం: The Hindu)",
     "examQEn": "In which year was Project Tiger launched in India for tiger conservation?",
     "examAEn": "1973 (at Jim Corbett National Park) (Source: The Hindu)",
@@ -56,7 +56,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnJ0SU5GR1RsejRQcy03WnMyb29vUi1Mbk83dUNhZmkwMFhEQ2xUNWZlSkZlZkNXWlFNa0UxTnM2X1c5NkMxalZfZmZrRE5CSzBaY1cyNEEyTlhtbngwaGI1aUVvV0JpTDJfdFMwRS0yajhGbWJ3bmVqbjBfdi1kRmRYeUJrd2J6UDlqUkRCZDZFdmZHSGlrZVdtbnNscnREb0NtalhobkFPU3BDTXNpaXZhUlcyNzVUQmxFTXhtWGlKUUdpSjlMYXplOFN2eHQ3?oc=5"
   },
   {
-    "title_te": "సెబీ 7 స్ట్రీమ్‌లలో 184 అసిస్టెంట్ మేనేజర్ పోస్టుల కోసం దరఖాస్తులను ఆహ్వానిస్తుంది",
+    "title_te": "సెబీ 7 స్ట్రీమ్లలో 184 అసిస్టెంట్ మేనేజర్ పోస్టుల కోసం దరఖాస్తులను ఆహ్వానిస్తుంది",
     "title_en": "Sebi invites applications for 184 Assistant Manager posts across 7 streams",
     "summary_te": "మూలం: Business Standard",
     "summary_en": "Source: Business Standard",
@@ -70,12 +70,12 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTkRydnVuSHlWZEdoa2FVX0hjamNfSnhwcnFmUDljaWd6MWlEbWc0NkM4SG1iNEpFaHJNWlhTRzFZNlhGbllHX1FSenh6cU1WU2lKeFlQMmZQU21JUUdMR0RYX2sxUzZRXzUzbFp1NWdSTHNfY01lQVVQcW1sMk51NkY2blVVdGx5bWxoTVlZbFJLZDJfSnpHQXdRRHhDaEFZblY3UC11XzIwSlMzTll0ZDFWdnp0Vlc1MXdJcHlPWC1KN18xQURjekR5aDAwUE1WYl9YcTl30gHbAUFVX3lxTE9uTHFnYXR3NVgybklHZzRNb3ZpMkVlVU11V0ZkS0RVdDVSSVlHaHJrSHZvd0pGQ3h6SUFqM084TjU5SXZLSU11T3ZiV2xqNy1UdjJwbnBPM2FmWEJkTG91R1BYWm1XN1ZHaWxqbHprMnVGSGhXOTVnS3dmSV9IVDBic18wVTktS0hIYjFlZHJqLVBPU3VmZnBzNmhOdHZEWXl0dTBDZENBUjJBd0ZWb2JtQnJmeV9fYjNud2o4NjQteHN1OGhvRXNYbXBjRkVzZllfaDhFVlJEZWxhcw?oc=5"
   },
   {
-    "title_te": "సుల్తాన్‌పూర్ నేషనల్ పార్క్‌లో ప్రపంచ చిత్తడి నేలల దినోత్సవాన్ని జరుపుకున్నారు",
+    "title_te": "సుల్తాన్పూర్ నేషనల్ పార్క్లో ప్రపంచ చిత్తడి నేలల దినోత్సవాన్ని జరుపుకున్నారు",
     "title_en": "World Wetlands Day celebrated at Sultanpur National Park",
     "summary_te": "మూలం: Press Information Bureau",
     "summary_en": "Source: Press Information Bureau",
-    "examQ": "అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
-    "examA": "1971 (ఇరాన్‌లోని రామ్‌సర్ నగరంలో) (మూలం: Press Information Bureau)",
+    "examQ": "అంతర్జాతీయ ప్రాముఖ్యత గల చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్సర్ ఒప్పందం ఏ సంవత్సరంలో కుదిరింది?",
+    "examA": "1971 (ఇరాన్లోని రామ్సర్ నగరంలో) (మూలం: Press Information Bureau)",
     "examQEn": "In which year was the Ramsar Convention on Wetlands of International Importance signed?",
     "examAEn": "1971 (in Ramsar, Iran) (Source: Press Information Bureau)",
     "date": "2026-12-29",
@@ -88,7 +88,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Calcutta High Court Upholds Life Sentence For Man Who Threw Acid At Rescuer, Causing Permanent Loss Of...",
     "summary_te": "మూలం: Live Law",
     "summary_en": "Source: Live Law",
-    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
+    "examQ": "రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్లు జారీ చేసే అధికారం ఉంటుంది?",
     "examA": "ఆర్టికల్ 226 (మూలం: Live Law)",
     "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
     "examAEn": "Article 226 (Source: Live Law)",
@@ -112,11 +112,11 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSmFGTmtONk9qeURyUWFtRU1RVnp1dDlvUnNJRFlmN1Z2N193V2ZhWnJOakdtSGpBMnFOb2xtSmVsLUJ6NDdpdXQ0RlAta1JuazFTcEhPXzRoTG92dmJCaHl4b01iS1JDYXdKQzZZaFNSUHZ2bldrR3BJejhrckZxeC1tQ254MEI2d1ZDWHdzeW55TWNDUFJaSWNsUThTU2JEbG5pRTNrLVl2ZGxoNzBnM21Eb0dCZnRSX1lOcDRNMV8xY25lYUJ0ODlQY01EcTQtZHfSAdgBQVVfeXFMUHlOUTdsN3hrZEhXUW9NVGRMcEpveXJzT0NEUEw5Y05LZEo0el80V3docEdYRElXNnNxTXUzX0ZyVDlVVHczRjRoaWhtSktHaW13NlRaT1BVT0pNbUp6RW5OODFYTjI4TXlYOU9ESFN1dThQZW9IOURmTGFVWTd4UU5kSTBGS2g2Zl9YYk15OG1Xb1hqR2FRYkpnV0E4LUkyY0xqS3hUZHdBcE1YVG1PZG83cERUQVhObUZtTDNfSXh6bUY3TzlyLUlOU0hTN2ZiZzVqYVNtMzN0?oc=5"
   },
   {
-    "title_te": "SC యొక్క 'చిన్న జన్మ' తీర్పు తర్వాత UP గ్యాంగ్‌స్టర్స్ చట్టం అమలులో కొనసాగుతుందా: హైకోర్టు సూచన...",
+    "title_te": "SC యొక్క 'చిన్న జన్మ' తీర్పు తర్వాత UP గ్యాంగ్స్టర్స్ చట్టం అమలులో కొనసాగుతుందా: హైకోర్టు సూచన...",
     "title_en": "Whether UP Gangsters Act Continues To Remain In Force After SC's 'Stillborn' Ruling: High Court Refers...",
     "summary_te": "మూలం: Live Law",
     "summary_en": "Source: Live Law",
-    "examQ": "వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్‌ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు?",
+    "examQ": "వస్తు మరియు సేవల పన్ను (GST) కౌన్సిల్ను ఏ రాజ్యాంగ ఆర్టికల్ కింద ఏర్పాటు చేశారు?",
     "examA": "ఆర్టికల్ 279A (101వ రాజ్యాంగ సవరణ) (మూలం: Live Law)",
     "examQEn": "Under which Constitutional Article is the Goods and Services Tax (GST) Council constituted?",
     "examAEn": "Article 279A (101st Constitutional Amendment Act, 2016) (Source: Live Law)",
@@ -140,7 +140,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaEhnOVd5ZDFBVEp6YzdiVk95SEh6bnFVWERXUF9uYWd0Sm5FVG4zOWpwQU1zSjVoQnFrUmpEdElramJsUm0yS216U1J5OGJPZm9EQVdFMGF1N3dBcGR1dmh6dG0zWFlFS0oydHZwT3JfeHhWdkVfLU81QV9ZX2dPaWRKeldFSEYtY3o2bzRhaUpOQTlTWnk5TGt4SUtUSTNrMDVmSEpLeWE3aERLQVBmMVdSSU1qNGdpQV9OVjRBMTUyeW81WVFSWXkyWnpGQ0VoaTFhWDBB0gHcAUFVX3lxTE1CQ1BOczJuV3RoZ09ucXFBaHFoRFVHOVhQNGVlN0VsWmdPY2YtQzJrOThvVnIxaEVEbUVmZk50MUltd0EwdHNxeUVlZTRRUXdpUmlxcUFiSEFVWXFTSFV2ZU5ndzJKSjgzUVJ0UU5YaWM0eEdoZUpUSTdUNW9PMEtFeEVuZVkteXJMU2ZUaVRwY0Z2LUROVzg1Tk9RUVdvWXU2MmV5cUFGUTQ4Z0dtWTR2V3NGcDF6QmtqOUFBUFp3b3hqRXdmLWtxbV9oaDRnZVBFbFNrWVNxN1lnNWo?oc=5"
   },
   {
-    "title_te": "మోసం నివారణ: RBI 10 డిజిటల్ చెల్లింపు సర్క్యులర్‌లను ఒకే నియంత్రణ ఫ్రేమ్‌వర్క్ కిందకు తీసుకువస్తుంది; FASTag, UPI, QR కోడ్‌లు కవర్ చేయబడ్డాయి",
+    "title_te": "మోసం నివారణ: RBI 10 డిజిటల్ చెల్లింపు సర్క్యులర్లను ఒకే నియంత్రణ ఫ్రేమ్వర్క్ కిందకు తీసుకువస్తుంది; FASTag, UPI, QR కోడ్లు కవర్ చేయబడ్డాయి",
     "title_en": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
     "summary_te": "మూలం: Livemint",
     "summary_en": "Source: Livemint",
@@ -158,7 +158,7 @@ window.LOCAL_DAILY_NEWS = [
     "title_en": "Visually impaired tribal girl from A.P. receives Pradhan Mantri Bal Puraskar",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
-    "examQ": "వివిధ రంగాల్లో విశేష ప్రతిభ కనబరిచిన చిన్నారులకు ప్రధానమంత్రి రాష్ట్రీయ బాల్ పురస్కార్‌ను ఎవరు ప్రదానం చేస్తారు?",
+    "examQ": "వివిధ రంగాల్లో విశేష ప్రతిభ కనబరిచిన చిన్నారులకు ప్రధానమంత్రి రాష్ట్రీయ బాల్ పురస్కార్ను ఎవరు ప్రదానం చేస్తారు?",
     "examA": "భారత రాష్ట్రపతి (వీర్ బాల్ దివస్ సందర్భంగా) (మూలం: The Hindu)",
     "examQEn": "Who confers the Pradhan Mantri Rashtriya Bal Puraskar on young achievers?",
     "examAEn": "The President of India (on Veer Bal Diwas) (Source: The Hindu)",
@@ -168,7 +168,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZG82U1ViS1c4Q1VoVTlpQk9jaDI0UWYtaFV3Tlp3dmhsLWpyYndkRk9lUnhsY1FIN1ptZ29GWHBDQUF4U1czakl5Y0tTeHZFY19uWDY1RElqaUJQdnU1WUl0NjBCV1EzQXo1WUZIVi1odUFQWTEzTW1zUGxEa25VN0VOeDRSZ2FzZVFEdWJlTGJoLWxTMWYxUWVDS0JDeF9UZlRIS3RGS3ZKc0FFMk9DdUprTEJsUnN2NlZrTXFGNUZodFR5aG5xTWtXaTFjbktlSkthcW1CeVZ2SnhUaWJ4NmtB0gHoAUFVX3lxTFBuMUlQRkZGSjMxSmxuYnM0ZWstZ2UxNjJ0eXZNaXdZaUxmSS1GcThvXy1WRkdMZXRicU5mV1dvZEN3cVBTV3FzQnB3RVZwOU1EaGJPSHBsY1J4azRtbUdyS2lFcFd3T2IyVHpDOWN3ZVZGcU5ZYUNhN0EtOFR6cXFhQVUyVnZINno2YTh3QWsxelhKTU5nUmdzSFVTYWZNQU9MWGFZRDJQbzUzSzBQMjlHMllHVmxwM1V1OHRaZU55Tm1PYV9FMVpCYjZLdXIzNk1EV01mUDQtOC1jYnMtTjRoSUktM1prd3k?oc=5"
   },
   {
-    "title_te": "అమరావతి క్వాంటమ్ వ్యాలీ 100 స్టార్టప్‌లు, 1 బిలియన్ డాలర్ల పెట్టుబడులను లక్ష్యంగా చేసుకుంది",
+    "title_te": "అమరావతి క్వాంటమ్ వ్యాలీ 100 స్టార్టప్లు, 1 బిలియన్ డాలర్ల పెట్టుబడులను లక్ష్యంగా చేసుకుంది",
     "title_en": "Amaravati Quantum Valley targets 100 startups, $1-bn investments",
     "summary_te": "మూలం: The Hindu",
     "summary_en": "Source: The Hindu",
@@ -182,7 +182,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNd1hXX3JGOTE2cEVyNjR2MXVhdzJFZGNqU0NicV9UelkwVVlPZjZVRkFhUUcxdC0zM2U1ckw5WEctWWlFN3ZxVE5DQjA0TWYzeWVxRGtSVkwwZVZwUWVfbVpsX2l4bGlTR3ZEOS1yNEdrRGtLNXFybTRRZThTbTliVnN3cWtUUklveW9aRkdLTkxDeXk1c2JUbG1EVXVRT251YlN0OWZxdGNmNENqY2JaQXd2blZPdkZ3QkpTR3hSQjd5ckhHSk5UUG1Jb1o4VFd0a0HSAdgBQVVfeXFMTU5CTU9YOEVOWGk3T1hvY05Zajh3RnVBWmxxcTl1ME5ESGc2OVM0QURzZmJSdFJhQVNsZXRpX295QWlsSnZYU3lNVl83NFgzLTMzWTZHVE53RkFwbC1oZ29kS1pkWG1QN0ljMDB2WW1SS1ZFcUZKRE02akFTekVzSzExYlpjcVRwbmtuaTZpdGpxdEh4Z2lBYkdDbnl6V3RNSnBDbEZKd0xscldIRkpQSTZfR0txWHpBMlNzN05LbFA1djdxN1FHNmo4NkU0YnpoempoS3RxR2RR?oc=5"
   },
   {
-    "title_te": "పాలమూరు డీపీఆర్‌ను వెన‌క్కి పంపాం :కేంద్ర జ‌ల‌శ‌క్తిశాఖ‌",
+    "title_te": "పాలమూరు డీపీఆర్ను వెనక్కి పంపాం: కేంద్ర జలశక్తిశాఖ",
     "title_en": "Palamuru DPR sent back: Central Hydropower Department",
     "summary_te": "మూలం: Namasthe Telangana",
     "summary_en": "Source: Namasthe Telangana",
@@ -196,7 +196,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOenQyWnpSZjBOOTVqcjRaTWRLT2ZUckp0bUdLNHJlZjJOZTE4bzNDcTZtTnk5eWhIa0hoeWpTUG8xc2dueWZkSW5OSnRpM0V5WkFQY1htc0QzV09oOEViTm5ldlY3YTNQdWpSQ0JZZUVDX3RnYnBRaFVkR1lZVjdidUdMTHBNYnI2UTBRbm52VmV4WnhmaHFN?oc=5"
   },
   {
-    "title_te": "పోలవరం ప్రాజెక్టు మీదుగా.. అమరావతి-ఖరగ్‌పూర్‌ ఎకనామిక్‌ కారిడార్‌",
+    "title_te": "పోలవరం ప్రాజెక్టు మీదుగా.. అమరావతి-ఖరగ్పూర్ ఎకనామిక్ కారిడార్",
     "title_en": "Amaravati-Kharagpur Economic Corridor through Polavaram Project",
     "summary_te": "మూలం: Andhrajyothy",
     "summary_en": "Source: Andhrajyothy",
@@ -224,11 +224,11 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaEdrLUlfTHo2aDZCQThUWUNQNU1YeDItUnA1TnhUNF9vVDlKSzRKblo2QkltdU5QbmZaS0QxcHQwVGlXaGJaTGpDN3pYUTVWNU5KRUY3NlR2NzhvdFhObC1LeW5vVmZUNjRmVzlsdXYtcG9FcE5QeUE2VUhGZlV5NFBBSUJVdVh0TlhaVUZNTGPSAZYBQVVfeXFMTXhoMGp3aDNFaDFleENGbGRCM3FkR2x5bVc3RkY5TGI5OUZjeTJnSVM4T0JrUEs4MkZGRzhsbFlUcFdzRVRIXzVsZWZnMGtGR3FsVjRvdXNDSmpodTFrR3VCNlZUZWh5bDAxSVNqSTZfS1F1VXZHdkVPUTNxOTNlWXdXSEN1R2RCdVBlNmNnOWhweWRhMVpB?oc=5"
   },
   {
-    "title_te": "NITI ఆయోగ్ టాప్ ఇన్‌స్టిట్యూట్‌లకు మించి పరిశోధన అనువాదాన్ని విస్తృతం చేయాలని చూస్తోంది",
+    "title_te": "NITI ఆయోగ్ టాప్ ఇన్స్టిట్యూట్లకు మించి పరిశోధన అనువాదాన్ని విస్తృతం చేయాలని చూస్తోంది",
     "title_en": "NITI Aayog looks to widen research translation beyond top institutes",
     "summary_te": "మూలం: Business Standard",
     "summary_en": "Source: Business Standard",
-    "examQ": "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు?",
+    "examQ": "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్కు ఎక్స్-అఫీషియో చైర్పర్సన్ ఎవరు?",
     "examA": "భారత ప్రధానమంత్రి (మూలం: Business Standard)",
     "examQEn": "Who serves as the ex-officio Chairperson of NITI Aayog?",
     "examAEn": "The Prime Minister of India (Source: Business Standard)",
