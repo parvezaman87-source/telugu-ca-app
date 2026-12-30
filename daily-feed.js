@@ -1,6 +1,6 @@
 window.LOCAL_DAILY_NEWS = [
   {
-    "id": 202612300002,
+    "id": 202612300003,
     "category": "తెలంగాణ",
     "examTag": "TGPSC / SI / Constable / Group-1,2,3,4",
     "lang": "te",
@@ -12,7 +12,7 @@ window.LOCAL_DAILY_NEWS = [
     "isCustom": true
   },
   {
-    "id": 202612300004,
+    "id": 202612300005,
     "category": "తెలంగాణ",
     "examTag": "TGPSC / SI / Constable / Group-1,2,3,4",
     "lang": "te",
@@ -24,7 +24,7 @@ window.LOCAL_DAILY_NEWS = [
     "isCustom": true
   },
   {
-    "id": 202612300006,
+    "id": 202612300008,
     "category": "తెలంగాణ",
     "examTag": "TGPSC / SI / Constable / Group-1,2,3,4",
     "lang": "te",
@@ -36,7 +36,7 @@ window.LOCAL_DAILY_NEWS = [
     "isCustom": true
   },
   {
-    "id": 202612300009,
+    "id": 202612300010,
     "category": "తెలంగాణ",
     "examTag": "TGPSC / SI / Constable / Group-1,2,3,4",
     "lang": "te",
@@ -48,7 +48,7 @@ window.LOCAL_DAILY_NEWS = [
     "isCustom": true
   },
   {
-    "id": 202612300014,
+    "id": 202612300016,
     "category": "తెలంగాణ",
     "examTag": "TGPSC / SI / Constable / Group-1,2,3,4",
     "lang": "te",
@@ -132,7 +132,7 @@ window.LOCAL_DAILY_NEWS = [
     "isCustom": true
   },
   {
-    "id": 202612300169,
+    "id": 202612300170,
     "category": "పర్యావరణం & భౌగోళికం",
     "examTag": "UPSC Environment / Groups",
     "lang": "en",
@@ -156,7 +156,7 @@ window.LOCAL_DAILY_NEWS = [
     "isCustom": true
   },
   {
-    "id": 202612300185,
+    "id": 202612300186,
     "category": "విద్య & ఉద్యోగాలు",
     "examTag": "TGPSC / APPSC / DSC / Appointments",
     "lang": "te",
@@ -168,7 +168,7 @@ window.LOCAL_DAILY_NEWS = [
     "isCustom": true
   },
   {
-    "id": 202612300187,
+    "id": 202612300188,
     "category": "విద్య & ఉద్యోగాలు",
     "examTag": "TGPSC / APPSC / DSC / Appointments",
     "lang": "te",
