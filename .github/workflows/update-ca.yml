@@ -148,6 +148,28 @@ jobs:
           if [ -f fix_qa_style.py ]; then
             python3 fix_qa_style.py
           fi
+      - name: Auto cache-bust index.html
+        run: |
+          python3 - <<'PY'
+          import datetime
+          import pathlib
+          import re
+
+          p = pathlib.Path("index.html")
+          if not p.exists():
+              raise SystemExit("index.html not found")
+
+          ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+          ver = datetime.datetime.now(ist).strftime("%Y%m%d%H%M")
+          html = p.read_text(encoding="utf-8")
+
+          for fname in ("daily-feed.js", "script.js"):
+              pattern = re.compile(rf'({re.escape(fname)})(?:\?v=[0-9A-Za-z._-]+)?')
+              html = pattern.sub(rf'\1?v={ver}', html)
+
+          p.write_text(html, encoding="utf-8")
+          print(f"Updated index.html cache version to v={ver}")
+          PY
 
       - name: Commit updated daily-feed.js
         run: |
