@@ -9,11 +9,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైదరాబాద్‌ విజయవాడ హైవే ఆరు లేన్లకు కేంద్రం ఓకే",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUEdBQ21Qb2Rob0w0Qzc0Z3dMVGVvcTIzV2xtTTF0cnZ6MGx5d3duNnVkVmdvcUQ5RHhVOWpHdXdFamptRC1vcG1PS3BfSUl4SnlCRmpFdl9GU0tzc3VSNHpUd010NHR2SGNSZE8wZHhnbTZ4aXRkXy1HYjZMSGMxRmdwZk0wVjkxdDczZmYzeVI2di0xM2Y4MlRUZ0E5TlhUdVMwZW5KSi1jcWRlT0x2TlYzOTB1VjNNMmM3bG10aENLYi10ck5aYTdR?oc=5",
-    "isCustom": true,
-    "examQ": "భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది?",
-    "examA": "భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం కింద) (మూలం: Andhrajyothy)",
-    "examQEn": "Which statutory authority oversees national highway development and tolling in India?",
-    "examAEn": "National Highways Authority of India (NHAI, established under the 1988 Act) (Source: Andhrajyothy)"
+    "isCustom": true
   },
   {
     "id": 202612300004,
@@ -25,11 +21,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆరు వరుసలకే కేంద్రం ఓకే.. కావాల్సింది ఎనిమిది!",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdzdPWHdLTDFYYkhJM3JuWGJHUi11UEV3RkJZSU1QUHJfY0NQVFg5YUE2ZmdVRElMVnpIT0FtNWpxQW5wX2lFcHhoektjX3VFbEh2SkljbXZWWnVtX0hfNF9WRW1ma0FEQVdVQlMyY0ltWEFRdmtmQXJPTmg3cExnMnlsanhZR250R2NrZVpzUE1VdEttMkxyTFpJcVhfOE93NTRkMzc0WURnY2UyV292RWVCOWZhdjFEUlFYZ3hCa1FIMDMtVlE?oc=5",
-    "isCustom": true,
-    "examQ": "Andhrajyothy కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "తెలంగాణ పరీక్షా అంశం (మూలం: Andhrajyothy)",
-    "examQEn": "What key development was reported by Andhrajyothy?",
-    "examAEn": "Telangana exam note (Source: Andhrajyothy)"
+    "isCustom": true
   },
   {
     "id": 202612300006,
@@ -41,11 +33,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ట్రిపుల్‌ ఆర్, మెట్రో ఫేజ్‌–2కు మోదీ గ్రీన్‌ సిగ్నల్‌",
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeXFyZ1E5dEhYNDR5d0JkMGd3bm91SC16MW40eGI0cHZ3d3lTZERVR2dlcGZSbmludDZTazctbVBCaDI0Nkl4VUVYSmh5VkVkUG1DZVZKc1R3T3RrQV9QcHVKRk9OeGtNUm1jbVVLOGcwcXUtR1JZekprTElGZXpQZ3RkcGlxcXczU2c?oc=5",
-    "isCustom": true,
-    "examQ": "Sakshi కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "తెలంగాణ పరీక్షా అంశం (మూలం: Sakshi)",
-    "examQEn": "What key development was reported by Sakshi?",
-    "examAEn": "Telangana exam note (Source: Sakshi)"
+    "isCustom": true
   },
   {
     "id": 202612300009,
@@ -57,11 +45,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "అండాల సేకరణపై మహిళా కమిషన్‌ ఆరా",
     "summary": "మూలం: Namasthe Telangana",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUlRnQVdGZlBrX3VDMTFoZmRxRk9kdFhLUXp5cjZwWGpfRnhnRnhvdnQtYjM1NFhJZ2JIU1U0NDQzMVRUNWxuU3RhUlhES041Y0NuNUw1aEZTdlB4eUVGYW5TSHg3cF8xTXRVSWxaek9meFozYlRqcm5oS3NJeTNBVmd3TVZpeUxtRm1MLUlDM3p1dXJpOFRvT0prYkNJdVZsLVc5VUdQRWlVVHlZSzZrUEplMUhiMnR6SkZQc3hMbmV4QXdnUFdlR3JnbkpMQQ?oc=5",
-    "isCustom": true,
-    "examQ": "Namasthe Telangana కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "తెలంగాణ పరీక్షా అంశం (మూలం: Namasthe Telangana)",
-    "examQEn": "What key development was reported by Namasthe Telangana?",
-    "examAEn": "Telangana exam note (Source: Namasthe Telangana)"
+    "isCustom": true
   },
   {
     "id": 202612300014,
@@ -73,11 +57,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "NH-65: హైదరాబాద్-విజయవాడ హైవేపై కేంద్రం గుడ్ న్యూస్",
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMjkzeFJCZkgtaGItVFJfdjJ4ZGdFdWM0TTlOT2ZOWG5XdWZXYW95aktzVU4tdFVjYWlDbmFkbTNLWERVSjlfN0ZSTEtLM3RYVkRKSktwMzBfcWxtc1ZGcEFyeHpRdzBBVzVtbzJXVkx5NksyRjVMY09zSGI3YmFERjM1SEUzWnh0bTRXUWNTbFlJeXZQSnp1UzlfRV9TUEtud1dTQ2NWYnFfYmdsU3ZnbnlR?oc=5",
-    "isCustom": true,
-    "examQ": "భారతదేశంలో జాతీయ రహదారుల అభివృద్ధి మరియు టోల్ నిర్వహణను ఏ చట్టబద్ధ సంస్థ పర్యవేక్షిస్తుంది?",
-    "examA": "భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం కింద) (మూలం: Sakshi)",
-    "examQEn": "Which statutory authority oversees national highway development and tolling in India?",
-    "examAEn": "National Highways Authority of India (NHAI, established under the 1988 Act) (Source: Sakshi)"
+    "isCustom": true
   },
   {
     "id": 202612300047,
@@ -89,11 +69,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "పోలవరం జిల్లాలో మావోయిస్టులకు ఎదురుదెబ్బ.. భారీగా ఆయుధాల స్వాధీనం",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQczRuSEhtaE1xcDZNWmlVbnNrQTNNbmVNUnlSTjZUUDVtVHhLMi1LTEdJb2lucll3SllRVkF6Vm9oanlYd0JwZy1jWGVZWkJsSUpTMjVyOXI5UC1UWlM1TS1qekhVRlMtQ2tyYUg2V0xyWUV4dDljc0tmUjBuMXd3ejREaW1vQm9saVV6V1BNZGJUZDB5aURHOG5rT0F3V2JveFZvVFNqWW5fQ3RYTXdBYkNvWTZwSXY3Y3ZMYlJTWGJWS0Y2d3hWMUxIR2lqc2dyTEc0?oc=5",
-    "isCustom": true,
-    "examQ": "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు ఏ నదిపై ఉంది?",
-    "examA": "గోదావరి నది (మూలం: Andhrajyothy)",
-    "examQEn": "On which river is the Polavaram Irrigation Project (declared a National Project under the AP Reorganisation Act, 2014) located?",
-    "examAEn": "Godavari River (Source: Andhrajyothy)"
+    "isCustom": true
   },
   {
     "id": 202612300075,
@@ -105,11 +81,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "పీఎం-కిసాన్‌తో రైతుల ఆదాయం, ఆర్థిక స్థిరత్వం పెరిగింది.. నీతి ఆయోగ్ అధ్యయనం",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ1lNLW9jZ3FvU3ppanNmWXN5RWMwRmRmT2VLY0ttbGM1T0JHcWRCNGlGdnlEMUZWdm5yVjFuczBQM25Vei02VDlZbVVKQTV6eWZjTE9xNzEySVR6QktoR1dPcjNrSGloYlpqUzZTcmJ2Z1ZKUms2S0I4a1ZlMW5QRGlqX09CZkt0Y3JSTDBndTJwenlhSWs4cDBzcW5qMzdWOVg5RzJSSXd6b25pRmRycENqOXFHc2c2SWZ1SDZGcDZXOS1McU1CUGVnQm9SWjAwTERqRWtGbDVySXNmVE1Z?oc=5",
-    "isCustom": true,
-    "examQ": "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్ ఎవరు?",
-    "examA": "భారత ప్రధానమంత్రి (మూలం: Andhrajyothy)",
-    "examQEn": "Who serves as the ex-officio Chairperson of NITI Aayog?",
-    "examAEn": "The Prime Minister of India (Source: Andhrajyothy)"
+    "isCustom": true
   },
   {
     "id": 202612300090,
@@ -121,11 +93,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఉద్యోగుల ప్రయోజనాల పరిరక్షణకు కట్టుబడి ఉన్నాం",
     "summary": "మూలం: Andhrajyothy",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRzJKWDNHaHFiaFVpdWp3MHFkakpwSjRQajZkYldXVHNQX2U4ejdqZ0hWVjhSd0xDYklIZUJxYXpkOUk2ZS04SUNDTDhybGVZWU1xd0RjVmRpTldicFlvZlBPQzh4Zk1DWlJseXNRdElpR3l2UlA0d042YzFtTkxvVXRnOUgtdWNDYU5XRDlpX1Q5bzZmRWIzbEdVNjM2Z3hWbDZRUzV6S3FxaGdXS21YWHJJVk1yUnpXSVVlVEpHNFBlUVRkekxERV84M09rb2JoN0JFUA?oc=5",
-    "isCustom": true,
-    "examQ": "Andhrajyothy కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "జాతీయం పరీక్షా అంశం (మూలం: Andhrajyothy)",
-    "examQEn": "What key development was reported by Andhrajyothy?",
-    "examAEn": "National exam note (Source: Andhrajyothy)"
+    "isCustom": true
   },
   {
     "id": 202612300093,
@@ -137,11 +105,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఉడాన్‌ పథకం అట్టర్‌ఫ్లాప్‌!",
     "summary": "మూలం: Namasthe Telangana",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS0xKcTRuRlZDLWxTeFUxRmFydWZjdFo1WmxJeC1jOWhfcnNZbUVjV2ZIbkZ1b0ZOa2lmbm1yTTZMWjNWcENvR0R0UnRqeV9tamZXTDRELTlhQ3JxZzZZNWlTSktoVVlzVVZmMTNkYnJlWEdUM082Szg1RTNEWDg3QmZjRHBEZE9CakUxYUloR256LWVub29JWkt6dWRVRkQzWEx0X2RIZkZYS3M5YzktUkNMcFVxdw?oc=5",
-    "isCustom": true,
-    "examQ": "Namasthe Telangana కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "జాతీయం పరీక్షా అంశం (మూలం: Namasthe Telangana)",
-    "examQEn": "What key development was reported by Namasthe Telangana?",
-    "examAEn": "National exam note (Source: Namasthe Telangana)"
+    "isCustom": true
   },
   {
     "id": 202612300128,
@@ -153,14 +117,10 @@ window.LOCAL_DAILY_NEWS = [
     "title": "INFLATION & BUSINESS CYCLE",
     "summary": "మూలం: eenadu pratibha",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOakl4SVJ1TVBiZE9OblJUUXFIN21jb0hTVmNwRHpqTDV6bVZQZGxjM0tpWk95YWxmS0k5d2hoLUl1MnZEV1F3TWxpN01VTUNLZHltSHdhRXdTd0Y0X09hck1CNnZaYUpQUm9JZWlmekp5QU1RQS02enJsbDY2ekNycGxkNmV6NGtUYWlkR0VpcS1PVTkxNEVkZDBfclRITlZaX1JsT1diVDNkX0F6bDBucndhQ1pUbzltcVFsbGpzeWNyRlA3ejZmRTNVa2U1emk4Z2dBM0duSlBvbVg4?oc=5",
-    "isCustom": true,
-    "examQ": "eenadu pratibha కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "ఆర్థికం పరీక్షా అంశం (మూలం: eenadu pratibha)",
-    "examQEn": "What key development was reported by eenadu pratibha?",
-    "examAEn": "Economy exam note (Source: eenadu pratibha)"
+    "isCustom": true
   },
   {
-    "id": 202612300155,
+    "id": 202612300154,
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / Defence / RRB / SSC",
     "lang": "en",
@@ -169,14 +129,10 @@ window.LOCAL_DAILY_NEWS = [
     "title": "NABARD Recruitment 2026-27 : 158 Assistant Manager Posts",
     "summary": "మూలం: eenadu pratibha",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZTZUa3lBTG9QWWJUZ1pEdUV0WXJYQUJYTFk5SkkzZFVkcUR3ZzNMcGJKVnp4U0pxSklRV0lOcW1TR3NMQlRvUV9YdkFvb095a2p6U0dWUGxaOWNhNjc3RXRJbHJZV2t4Nm5uYnNvUTZfV2lRS0p5TXJSdmp2TXBzY1VGX2tkdDd0cnA1eGt6T0pqaWI3dXdlMzMxNjI0ajNlM2dULWdRRExWUEkwZlRZeHl6THIyQ2VvVUo5R2JsZE9EZlVvS0E?oc=5",
-    "isCustom": true,
-    "examQ": "eenadu pratibha కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "సైన్స్ & టెక్ పరీక్షా అంశం (మూలం: eenadu pratibha)",
-    "examQEn": "What key development was reported by eenadu pratibha?",
-    "examAEn": "Science & Tech exam note (Source: eenadu pratibha)"
+    "isCustom": true
   },
   {
-    "id": 202612300171,
+    "id": 202612300169,
     "category": "పర్యావరణం & భౌగోళికం",
     "examTag": "UPSC Environment / Groups",
     "lang": "en",
@@ -185,14 +141,10 @@ window.LOCAL_DAILY_NEWS = [
     "title": "AP DSC jobs English Bit Bank (content) | Eenadu Pratibha Study Material",
     "summary": "మూలం: eenadu pratibha",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb0UwbkNGeUdQUFRQbEtOdzBHN21fbXlmZnkxb2ktQlJIU2paSlBBWVBWMlpUMUwzNnZOdGY3NDlwMFpQbDhGNUFaVmFpZ3BQQmpGWmEzbDMybHJ5TmlzaEVfZ2wxY3RkeUlaVnppYy1sQlBnemtFUUdWMGVCX3VoNkhydk9ldUN6QkY2WFFITXptTWZONzBQd1plb3BiR1ZkWnlEZF9UTkV2Yi1uOHB6UVhXeVJsME5hemJNNFBpQWNkT1U?oc=5",
-    "isCustom": true,
-    "examQ": "eenadu pratibha కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "పర్యావరణం & భౌగోళికం పరీక్షా అంశం (మూలం: eenadu pratibha)",
-    "examQEn": "What key development was reported by eenadu pratibha?",
-    "examAEn": "Environment & Geography exam note (Source: eenadu pratibha)"
+    "isCustom": true
   },
   {
-    "id": 202612300184,
+    "id": 202612300183,
     "category": "విద్య & ఉద్యోగాలు",
     "examTag": "TGPSC / APPSC / DSC / Appointments",
     "lang": "te",
@@ -201,14 +153,10 @@ window.LOCAL_DAILY_NEWS = [
     "title": "‘కేంద్రియ’లో ప్రవేశాలకు నోటిఫికేషన్‌",
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lSkRxTWNiVV9yaVlaM2dCLW9IZF9jRFFzUUlFRHI0VjFWME9fbUxmejJMSldsNWROT3RZUTd3UzFJLXFmdXVOZERNMHoxcjJMaEYydzhLcjNUSmNOTGdhX0tGaFhZN1Ji?oc=5",
-    "isCustom": true,
-    "examQ": "Sakshi కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "విద్య & ఉద్యోగాలు పరీక్షా అంశం (మూలం: Sakshi)",
-    "examQEn": "What key development was reported by Sakshi?",
-    "examAEn": "Education & Jobs exam note (Source: Sakshi)"
+    "isCustom": true
   },
   {
-    "id": 202612300186,
+    "id": 202612300185,
     "category": "విద్య & ఉద్యోగాలు",
     "examTag": "TGPSC / APPSC / DSC / Appointments",
     "lang": "te",
@@ -217,14 +165,10 @@ window.LOCAL_DAILY_NEWS = [
     "title": "స్మార్ట్‌ ఫోన్‌ నోటిఫికేషన్స్‌తో తంటాలెన్నో తెలిస్తే షాకవుతారు!",
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZUxxTm82N0tTbnBnd3ExT1BiRTNzRXdQWlFuM3NubzJScHRoSE9RNk1pQlBvVzZEOUZ6dWlSYnF2WlNNLXNjZUhpMkdKdTNnMjl1WVluSUsyWFNvcXBmQldfZ0RLRFdsR010elZPcGpfbEVtUmVSWTdaX25OSmZzUGdCb0pvS3BnYVRZbEItMWFrV0RuX2U2VzN3cVBOVnQ0ZTQ1TndhRm5ycWFLa0xzSzlUaW9rekNlMTlZ?oc=5",
-    "isCustom": true,
-    "examQ": "Sakshi కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "విద్య & ఉద్యోగాలు పరీక్షా అంశం (మూలం: Sakshi)",
-    "examQEn": "What key development was reported by Sakshi?",
-    "examAEn": "Education & Jobs exam note (Source: Sakshi)"
+    "isCustom": true
   },
   {
-    "id": 202612300188,
+    "id": 202612300187,
     "category": "విద్య & ఉద్యోగాలు",
     "examTag": "TGPSC / APPSC / DSC / Appointments",
     "lang": "te",
@@ -233,14 +177,10 @@ window.LOCAL_DAILY_NEWS = [
     "title": "సుడా కార్యవర్గం నియామకం",
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qQ3NOdUZKWWlpZ2lZWmZObWdEdHlzczFWX2hnVlEtVmtyNWRKeTVNUDZ6YUhsTWRackRCUzQtclJacVhxN3U5a3pMT2NSUnV0Ynd4aFhBRDhaUUlPSUdVQnVR?oc=5",
-    "isCustom": true,
-    "examQ": "Sakshi కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "విద్య & ఉద్యోగాలు పరీక్షా అంశం (మూలం: Sakshi)",
-    "examQEn": "What key development was reported by Sakshi?",
-    "examAEn": "Education & Jobs exam note (Source: Sakshi)"
+    "isCustom": true
   },
   {
-    "id": 202612300195,
+    "id": 202612300194,
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable",
     "lang": "en",
@@ -249,14 +189,10 @@ window.LOCAL_DAILY_NEWS = [
     "title": "Suchika Tariyal claims historic MMA bronze at Asian Games",
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVmlobVg4Sm1LNzV5LVlNdEtlZ1puTnBPNVYwNmVCTGpPQWZtaUNmTEFYS3dGdHFvRkQzeDQxU1pmdnBHWHREZ25lUnVRVUZpZTh0enFvTklCZ3dlcXRiM3BoLUh1WE5vdkRhcGVTVTNyM1FoWDUwV0VOQ2g0WFZuNU5TcDhEcTc4T0JKOFVCX1Zod1AzM0sxakUtY2w2ejdNcHd3MDlKNA?oc=5",
-    "isCustom": true,
-    "examQ": "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ఎన్ని సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు?",
-    "examA": "ప్రతి 4 సంవత్సరాలకు ఒకసారి (మూలం: Sakshi)",
-    "examQEn": "How often are the Asian Games normally held?",
-    "examAEn": "Once every 4 years (Source: Sakshi)"
+    "isCustom": true
   },
   {
-    "id": 202612300204,
+    "id": 202612300203,
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable",
     "lang": "te",
@@ -265,14 +201,10 @@ window.LOCAL_DAILY_NEWS = [
     "title": "LIVE: పోలవరంతో జగన్‌ ఆడుకుంటున్నారు: దేవినేని",
     "summary": "మూలం: Eenadu",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOEdnT0ZrT3ZtSXVFNGtiUjJQOXY2MWpBcTdSS1VJaVgtTG1fRlc5bUZlRnZPenVwZXVTQmwyVHA4WHBKMHAwNUx4N2VHelcxbFJpRGR2OFRVcDlFRzBQWVBSVFhTdEE5YlMtR2dGUGhkOTVPcVhTcWN6RnVQU2xSbHhHSlNMMGQ10gGIAUFVX3lxTFA4R2dPRmtPdm1JdUU0a2JSMlA5djYxakFxN1JLVUlpWC1MbV9GVzltRmVGdk96dXBldVNCbDJUcDhYcEowcDA1THg3ZUd6VzFsUmlEZHY4VFVwOUVHMFBZUFJUWFN0QTliUy1HZ0ZQaGQ5NU9xWFNxY3pGdVBTbFJseEdKU0wwZDU?oc=5",
-    "isCustom": true,
-    "examQ": "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు ఏ నదిపై ఉంది?",
-    "examA": "గోదావరి నది (మూలం: Eenadu)",
-    "examQEn": "On which river is the Polavaram Irrigation Project (declared a National Project under the AP Reorganisation Act, 2014) located?",
-    "examAEn": "Godavari River (Source: Eenadu)"
+    "isCustom": true
   },
   {
-    "id": 202612300221,
+    "id": 202612300220,
     "category": "అవార్డులు",
     "examTag": "UPSC / SSC / RRB / Groups",
     "lang": "te",
@@ -281,14 +213,10 @@ window.LOCAL_DAILY_NEWS = [
     "title": "‘పద్మశ్రీ’ ప్రొఫెసర్‌ జగదీష్‌కుమార్‌",
     "summary": "మూలం: Sakshi",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NbU0xTjdvaGpaN240bDdyT0RCbkFzRXdRb0NTVWVBTV8wTkpHUjl1azJ5VkJGdjg3Mmp5TWRqUHRBSWtLSGZqU2p3ZVBOTTBIZDZ4OUlkdDFYWEVfZzN3Xw?oc=5",
-    "isCustom": true,
-    "examQ": "Sakshi కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "అవార్డులు పరీక్షా అంశం (మూలం: Sakshi)",
-    "examQEn": "What key development was reported by Sakshi?",
-    "examAEn": "Awards exam note (Source: Sakshi)"
+    "isCustom": true
   },
   {
-    "id": 202612300238,
+    "id": 202612300237,
     "category": "అంతర్జాతీయం",
     "examTag": "UPSC IR / Indices / Reports",
     "lang": "en",
@@ -297,10 +225,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RAKESH ASTHANA WAS APPOINTED AS...",
     "summary": "మూలం: eenadu pratibha",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM3VFN1prRlJxR3duNXpvUGFJcVFPSm5wRHhJMzBhY00tS0JiMm92UGJqbUtDZW9DS0dxVVJTOHRuZDBXb1BfclVfWFp6VzQ3UWpwM3JISVl1ZjBhZ1JhbVN6cVc2WHgxMk1ueTJSVzNmVGl5WWNoRmhQMlBBamd3am1PNzA5aDlPR2hmcl9EMmhMOHM0a2RocHowR0hsRGdxVzdIc3pxTThVdnpIRTlITDdYU0dRUTd4ZGs4?oc=5",
-    "isCustom": true,
-    "examQ": "eenadu pratibha కథనం ప్రకారం ఇటీవల నమోదైన ప్రధాన పరిణామం ఏమిటి?",
-    "examA": "అంతర్జాతీయం పరీక్షా అంశం (మూలం: eenadu pratibha)",
-    "examQEn": "What key development was reported by eenadu pratibha?",
-    "examAEn": "International exam note (Source: eenadu pratibha)"
+    "isCustom": true
   }
 ];
+window.LOCAL_DAILY_QUIZ = [];
