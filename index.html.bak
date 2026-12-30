@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>డైలీ కరెంట్ అఫైర్స్ (తెలుగు)</title>
+        <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css?v=202612301050" />
+
+    <style>
+    *,
+    *::before,
+    *::after {
+      font-family: "Noto Sans Telugu", "Google Sans", "Nirmala UI", sans-serif !important;
+      letter-spacing: 0 !important;
+      word-spacing: 0 !important;
+      font-kerning: normal !important;
+      font-variant-ligatures: normal !important;
+    }
+
+    body,
+    p,
+    span,
+    div,
+    a,
+    button,
+    input,
+    select,
+    textarea {
+      font-weight: 400 !important;
+    }
+
+    .news-title,
+    .card h2,
+    .card h3,
+    strong,
+    b {
+      font-weight: 700 !important;
+      font-synthesis-weight: auto !important;
+      -webkit-text-stroke: 0.35px currentColor !important;
+      line-height: 1.5 !important;
+      text-align: left !important;
+    }
+  </style>
+
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;600;700&display=swap" rel="stylesheet" />
+<style id="te-font-style">
+*, *::before, *::after {
+  font-family: "Noto Sans Telugu", "Google Sans", "Nirmala UI", sans-serif !important;
+  letter-spacing: 0 !important;
+  word-spacing: 0 !important;
+  font-kerning: normal !important;
+  font-variant-ligatures: normal !important;
+}
+body, p, span, div, a, button, input, select, textarea {
+  font-weight: 400 !important;
+}
+.news-title, .card h2, .card h3, strong, b {
+  font-weight: 700 !important;
+  font-synthesis-weight: auto !important;
+  -webkit-text-stroke: 0.35px currentColor !important;
+  line-height: 1.5 !important;
+  text-align: left !important;
+}
+</style>
+</head>
+<script>
+(() => {
+  if (!("speechSynthesis" in window)) return;
+
+  const synth = window.speechSynthesis;
+  let activeBtn = null;
+
+  function resetBtn() {
+    if (activeBtn) {
+      activeBtn.textContent = "🔊 వినండి";
+      activeBtn.classList.remove("speaking");
+      activeBtn = null;
+    }
+  }
+
+  function pickVoice(langCode) {
+    const voices = synth.getVoices() || [];
+    const exact = voices.find(v => v.lang && v.lang.toLowerCase() === langCode.toLowerCase());
+    if (exact) return exact;
+    const prefix = langCode.slice(0, 2).toLowerCase();
+    return voices.find(v => v.lang && v.lang.toLowerCase().startsWith(prefix)) || null;
+  }
+
+  function readCard(card, btn) {
+    if (activeBtn === btn) {
+      synth.cancel();
+      resetBtn();
+      return;
+    }
+
+    synth.cancel();
+    resetBtn();
+
+    const titleEl = card.querySelector("h3, h2, .news-title");
+    const qaEl = card.querySelector(".card-qa-box");
+    const titleText = titleEl ? titleEl.innerText.trim() : "";
+    const qaText = qaEl
+      ? qaEl.innerText.replace(/జవాబు చూపు|జవాబు దాచు/g, "").trim()
+      : "";
+    const fullText = [titleText, qaText].filter(Boolean).join(". ");
+    if (!fullText) return;
+
+    const isTelugu = /[\u0C00-\u0C7F]/.test(fullText);
+    const langCode = isTelugu ? "te-IN" : "en-IN";
+    const utter = new SpeechSynthesisUtterance(fullText);
+    utter.lang = langCode;
+    utter.rate = 0.95;
+
+    const voice = pickVoice(langCode);
+    if (voice) utter.voice = voice;
+
+    activeBtn = btn;
+    btn.textContent = "⏹ ఆపు";
+    btn.classList.add("speaking");
+
+    utter.onend = resetBtn;
+    utter.onerror = resetBtn;
+    synth.speak(utter);
+  }
+
+  function attachButtons() {
+    document.querySelectorAll(".bookmark-btn:not(.tts-btn)").forEach(bmBtn => {
+      const card = bmBtn.closest(".card") || bmBtn.parentElement?.parentElement;
+      if (!card || card.querySelector(".tts-btn")) return;
+
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "bookmark-btn tts-btn";
+      btn.style.marginRight = "6px";
+      btn.textContent = "🔊 వినండి";
+      btn.addEventListener("click", () => readCard(card, btn));
+
+      bmBtn.parentNode.insertBefore(btn, bmBtn);
+    });
+  }
+
+  new MutationObserver(attachButtons).observe(document.body, {
+    childList: true,
+    subtree: true,
+  });
+  window.addEventListener("beforeunload", () => synth.cancel());
+  setInterval(attachButtons, 800);
+  attachButtons();
+})();
+</script>
+
+
+<body>
+  <header>
+    <h1>డైలీ కరెంట్ అఫైర్స్ (తెలుగు)</h1>
+    <p>UPSC, TGPSC, APPSC, SI, DSC, SSC &amp; RRB ప్రాక్టీస్ యాప్</p>
+    <div class="header-controls">
+      <button type="button" id="font-dec" class="ctrl-btn">A-</button>
+      <button type="button" id="font-inc" class="ctrl-btn">A+</button>
+      <button type="button" id="theme-toggle" class="ctrl-btn">డార్క్ మోడ్</button>
+      <button type="button" id="pdf-btn" class="ctrl-btn">PDF సేవ్</button>
+    </div>
+  </header>
+  <main class="container">
+    <nav class="tabs">
+      <button type="button" class="tab-btn active" data-tab="news">వార్తలు</button>
+      <button type="button" class="tab-btn" data-tab="bookmarks">బుక్‌మార్క్స్ (<span id="bm-count">0</span>)</button>
+      <button type="button" class="tab-btn" data-tab="quiz">MCQ క్విజ్</button>
+      <button type="button" class="tab-btn" data-tab="add">+ వార్త చేర్చు</button>
+    </nav>
+
+    <div id="print-header" class="print-only">
+      <h2>డైలీ కరెంట్ అఫైర్స్ (తెలుగు)</h2>
+      <p id="print-meta"></p>
+    </div>
+
+    <section id="news-section" class="tab-panel">
+      <input type="search" id="search-input" class="search-box" placeholder="అంశం లేదా కీవర్డ్‌తో వెతకండి..." />
+      <div id="category-filters" class="filters"></div>
+      <div id="news-list"></div>
+    </section>
+
+    <section id="quiz-section" class="tab-panel hidden">
+      <div class="score-box">
+        <span>స్కోర్: <span id="score">0</span> / <span id="total-q">0</span></span>
+        <button type="button" id="reset-quiz" class="reset-btn">మళ్లీ రాయండి</button>
+      </div>
+      <div id="quiz-list"></div>
+      <div id="print-answer-key" class="print-only"></div>
+    </section>
+    <section id="add-section" class="tab-panel hidden">
+      <div class="card backup-card">
+        <h3>డేటా బ్యాకప్ (Export / Import)</h3>
+        <p>మీరు సేవ్ చేసిన వార్తలు, MCQ ప్రశ్నలు, బుక్‌మార్క్స్‌ను JSON ఫైల్‌గా దాచుకోండి.</p>
+        <div class="backup-actions">
+          <button type="button" id="export-btn" class="backup-btn export">JSON డౌన్‌లోడ్ (Export)</button>
+          <label class="backup-btn import" for="import-file">JSON అప్‌లోడ్ (Import)</label>
+          <input type="file" id="import-file" accept="application/json,.json" class="hidden" />
+        </div>
+        <div id="backup-msg" class="form-msg"></div>
+      </div>
+
+      <form id="add-news-form" class="card form-card">
+        <h3>కొత్త కరెంట్ అఫైర్స్ వార్త జోడించండి</h3>
+        <label for="news-title">శీర్షిక (Title)</label>
+        <input type="text" id="news-title" class="form-input" required />
+
+        <label for="news-category">విభాగం (Category)</label>
+        <select id="news-category" class="form-input">
+          <option value="తెలంగాణ">తెలంగాణ</option>
+          <option value="ఆంధ్రప్రదేశ్">ఆంధ్రప్రదేశ్</option>
+          <option value="జాతీయం">జాతీయం</option>
+          <option value="అంతర్జాతీయం">అంతర్జాతీయం</option>
+          <option value="సైన్స్ &amp; టెక్">సైన్స్ &amp; టెక్</option>
+          <option value="ఆర్థికం">ఆర్థికం</option>
+          <option value="క్రీడలు">క్రీడలు</option>
+          <option value="అవార్డులు">అవార్డులు</option>
+          <option value="విద్య &amp; ఉద్యోగాలు">విద్య &amp; ఉద్యోగాలు</option>
+          <option value="పర్యావరణం &amp; భౌగోళికం">పర్యావరణం &amp; భౌగోళికం</option>
+          <option value="రాజ్యాంగం &amp; పాలన">రాజ్యాంగం &amp; పాలన</option>
+        </select>
+
+        <label for="news-date">తేదీ (Date)</label>
+        <input type="date" id="news-date" class="form-input" />
+
+        <label for="news-summary">సారాంశం (Summary)</label>
+        <textarea id="news-summary" rows="3" class="form-input form-textarea" required></textarea>
+
+        <button type="submit" class="submit-btn">వార్త సేవ్ చేయండి</button>
+        <div id="form-msg" class="form-msg"></div>
+      </form>
+
+      <form id="add-quiz-form" class="card form-card">
+        <h3>కొత్త MCQ ప్రశ్న జోడించండి</h3>
+        <label for="quiz-q">ప్రశ్న (Question)</label>
+        <input type="text" id="quiz-q" class="form-input" required />
+
+        <label for="opt-0">ఆప్షన్ 1</label>
+        <input type="text" id="opt-0" class="form-input" required />
+
+        <label for="opt-1">ఆప్షన్ 2</label>
+        <input type="text" id="opt-1" class="form-input" required />
+
+        <label for="opt-2">ఆప్షన్ 3</label>
+        <input type="text" id="opt-2" class="form-input" required />
+
+        <label for="opt-3">ఆప్షన్ 4</label>
+        <input type="text" id="opt-3" class="form-input" required />
+
+        <label for="quiz-answer">సరైన ఆప్షన్</label>
+        <select id="quiz-answer" class="form-input">
+          <option value="0">ఆప్షన్ 1</option>
+          <option value="1">ఆప్షన్ 2</option>
+          <option value="2">ఆప్షన్ 3</option>
+          <option value="3">ఆప్షన్ 4</option>
+        </select>
+
+        <button type="submit" class="submit-btn">ప్రశ్న సేవ్ చేయండి</button>
+        <div id="quiz-msg" class="form-msg"></div>
+      </form>
+    </section>
+
+    <p class="date">
+      గమనిక: ఇందులోని ప్రశ్నలు మరియు స్టడీ నోట్స్ పోటీ పరీక్షల (UPSC, TGPSC, APPSC, SI, DSC, SSC, RRB) విద్యా అవసరాల కోసం స్వంతంగా రూపొందించబడినవి. పూర్తి కథనాల హక్కులు ఆయా మూల వార్తా సంస్థలకే చెందుతాయి; ప్రతి కార్డులో మూలం పేరు మరియు నేరుగా అసలు కథనం లింక్ ఇవ్వబడింది.
+    </p>
+  </main>
+
+  <script src="script.js?v=202612301024"></script>
+<script id="te-tts-script">
+(() => {
+  const synth = window.speechSynthesis;
+  if (!synth) return;
+  let ab = null;
+  const PLAY = "\uD83D\uDD0A \u0C35\u0C3F\u0C28\u0C02\u0C21\u0C3F";
+  const STOP = "\u23F9 \u0C06\u0C2A\u0C41";
+  const BM1 = "\u0C2C\u0C41\u0C15\u0C4D\u0C2E\u0C3E\u0C30\u0C4D\u0C15\u0C4D";
+  const BM2 = "\u0C38\u0C47\u0C35\u0C4D \u0C05\u0C2F\u0C3F\u0C02\u0C26\u0C3F";
+  const SHOW = "\u0C1C\u0C35\u0C3E\u0C2C\u0C41 \u0C1A\u0C42\u0C2A\u0C41";
+  const HIDE = "\u0C1C\u0C35\u0C3E\u0C2C\u0C41 \u0C26\u0C3E\u0C1A\u0C41";
+  const W_MARIYU = "\u0C2E\u0C30\u0C3F\u0C2F\u0C41";
+  const ONES = [
+    "\u0C38\u0C41\u0C28\u0C4D\u0C28\u0C3E","\u0C12\u0C15\u0C1F\u0C3F",
+    "\u0C30\u0C46\u0C02\u0C21\u0C41","\u0C2E\u0C42\u0C21\u0C41",
+    "\u0C28\u0C3E\u0C32\u0C41\u0C17\u0C41","\u0C10\u0C26\u0C41",
+    "\u0C06\u0C30\u0C41","\u0C0F\u0C21\u0C41",
+    "\u0C0E\u0C28\u0C3F\u0C2E\u0C3F\u0C26\u0C3F","\u0C24\u0C4A\u0C2E\u0C4D\u0C2E\u0C3F\u0C26\u0C3F",
+    "\u0C2A\u0C26\u0C3F","\u0C2A\u0C26\u0C15\u0C4A\u0C02\u0C21\u0C41",
+    "\u0C2A\u0C28\u0C4D\u0C28\u0C46\u0C02\u0C21\u0C41","\u0C2A\u0C26\u0C2E\u0C42\u0C21\u0C41",
+    "\u0C2A\u0C26\u0C4D\u0C28\u0C3E\u0C32\u0C41\u0C17\u0C41","\u0C2A\u0C26\u0C3F\u0C39\u0C47\u0C28\u0C41",
+    "\u0C2A\u0C26\u0C39\u0C3E\u0C30\u0C41","\u0C2A\u0C26\u0C3F\u0C39\u0C47\u0C21\u0C41",
+    "\u0C2A\u0C26\u0C4D\u0C26\u0C46\u0C28\u0C3F\u0C2E\u0C3F\u0C26\u0C3F","\u0C2A\u0C02\u0C26\u0C4A\u0C2E\u0C4D\u0C2E\u0C3F\u0C26\u0C3F"
+  ];
+  const TENS = [
+    "","","\u0C07\u0C30\u0C35\u0C48","\u0C2E\u0C41\u0C2A\u0C4D\u0C2A\u0C48",
+    "\u0C28\u0C32\u0C2D\u0C48","\u0C2F\u0C3E\u0C2D\u0C48",
+    "\u0C05\u0C30\u0C35\u0C48","\u0C21\u0C46\u0C2C\u0C4D\u0C2C\u0C48",
+    "\u0C0E\u0C28\u0C2D\u0C48","\u0C24\u0C4A\u0C02\u0C2D\u0C48"
+  ];
+  const HUND = [
+    "","\u0C12\u0C15","\u0C30\u0C46\u0C02\u0C21\u0C41","\u0C2E\u0C42\u0C21\u0C41",
+    "\u0C28\u0C3E\u0C32\u0C41\u0C17\u0C41","\u0C10\u0C26\u0C41","\u0C06\u0C30\u0C41",
+    "\u0C0F\u0C21\u0C41","\u0C0E\u0C28\u0C3F\u0C2E\u0C3F\u0C26\u0C3F","\u0C24\u0C4A\u0C2E\u0C4D\u0C2E\u0C3F\u0C26\u0C3F"
+  ];
+  function u100(n) {
+    if (n < 20) return ONES[n];
+    const t = Math.floor(n / 10);
+    const r = n % 10;
+    return r === 0 ? TENS[t] : TENS[t] + " " + ONES[r];
+  }
+  function u1000(n) {
+    if (n < 100) return u100(n);
+    const h = Math.floor(n / 100);
+    const r = n % 100;
+    if (r === 0) return h === 1 ? "\u0C35\u0C02\u0C26" : HUND[h] + " \u0C35\u0C02\u0C26\u0C32\u0C41";
+    return (h === 1 ? "\u0C35\u0C02\u0C26" : HUND[h] + " \u0C35\u0C02\u0C26\u0C32") + " " + u100(r);
+  }
+  function numToTe(n) {
+    if (n < 1000) return u1000(n);
+    const th = Math.floor(n / 1000);
+    const r = n % 1000;
+    const tw = th === 1 ? "\u0C35\u0C46\u0C2F\u0C4D\u0C2F\u0C3F" : u1000(th) + " " + (r === 0 ? "\u0C35\u0C47\u0C32\u0C41" : "\u0C35\u0C47\u0C32");
+    return r === 0 ? tw : tw + " " + u1000(r);
+  }
+  function cleanSpeech(str) {
+    return str
+      .replace(/\s*&\s*/g, " " + W_MARIYU + " ")
+      .replace(/[0-9\u0C66-\u0C6F]+/g, m => {
+        const nm = Array.from(m).map(ch => {
+          const c = ch.charCodeAt(0);
+          return c >= 0x0C66 ? String(c - 0x0C66) : ch;
+        }).join("");
+        if (nm.length > 6) return nm;
+        return numToTe(Number(nm));
+      })
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+  function rb() {
+    if (ab) {
+      ab.textContent = PLAY;
+      ab = null;
+    }
+  }
+  function pickGirl() {
+    const vs = synth.getVoices() || [];
+    const te = vs.filter(v => (v.lang || "").toLowerCase().replace("_", "-") === "te-in");
+    if (!te.length) return null;
+    return (
+      te.find(v => /shruti/i.test(v.name)) ||
+      te.find(v => /chitra/i.test(v.name)) ||
+      te.find(v => /female/i.test(v.name)) ||
+      te.find(v => !/mohan/i.test(v.name)) ||
+      te[0]
+    );
+  }
+  synth.getVoices();
+  if (synth.onvoiceschanged !== undefined) {
+    synth.onvoiceschanged = () => synth.getVoices();
+  }
+  function add() {
+    document.querySelectorAll("button").forEach(b => {
+      if (b.classList.contains("tts-btn")) return;
+      const t = (b.textContent || "").replace(/\u200C/g, "").trim();
+      if (t !== BM1 && t !== BM2 && t !== "Bookmark" && t !== "Saved") return;
+      const card = b.closest(".card") || b.parentElement.parentElement;
+      if (!card || card.querySelector(".tts-btn")) return;
+      const n = document.createElement("button");
+      n.type = "button";
+      n.className = b.className + " tts-btn";
+      n.style.marginLeft = "auto";
+      n.style.marginRight = "6px";
+      n.textContent = PLAY;
+      n.onclick = () => {
+        if (ab === n) {
+          synth.cancel();
+          rb();
+          return;
+        }
+        synth.cancel();
+        rb();
+        const h = card.querySelector("h3,h2");
+        const q = card.querySelector(".card-qa-box");
+        let qt = "";
+        if (q) {
+          const cl = q.cloneNode(true);
+          cl.querySelectorAll("button").forEach(x => x.remove());
+          qt = (cl.textContent || "").split(SHOW).join("").split(HIDE).join("").replace(/\s+/g, " ").trim();
+        }
+        const ht = h ? h.textContent.trim() : "";
+        const raw = (ht + (qt ? ". " + qt : "")).trim();
+        if (!raw) return;
+        const txt = cleanSpeech(raw);
+        const tv = pickGirl();
+        if (!tv) return;
+        const u = new SpeechSynthesisUtterance(txt);
+        u.voice = tv;
+        u.lang = "te-IN";
+        u.pitch = 1.22;
+        u.rate = 1.02;
+        ab = n;
+        n.textContent = STOP;
+        u.onend = rb;
+        u.onerror = rb;
+        synth.speak(u);
+      };
+      b.parentNode.insertBefore(n, b);
+    });
+  }
+  setInterval(add, 500);
+  add();
+})();
+</script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-﻿import json
+import json
 import pathlib
 import re
 from deep_translator import GoogleTranslator

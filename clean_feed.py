@@ -13,6 +13,8 @@ HARD_BLOCK = (
     "ప్రమాదం", "మృతి", "హత్య", "ఆత్మహత్య", "అరెస్ట్", "దొంగతనం", "మోసం", "కేసు",
     "సినిమా", "ట్రైలర్", "టీజర్", "ఓటీటీ", "సీరియల్", "బిగ్ బాస్", "రాశిఫలాలు",
     "బంగారం ధర", "వెండి ధర", "పెట్రోల్", "డీజిల్", "కూరగాయల", "ట్రాఫిక్",
+    "ఆరా", "విచారణ", "అండాల", "సరోగసీ", "క్లినిక్", "దర్యాప్తు", "నోటీసులు",
+
     "protest", "slams", "hits out", "alleges", "accuses", "demands", "urges",
     "row over", "clash", "arrested", "murder", "suicide", "accident", "dies",
     "movie", "trailer", "box office", "ott", "serial", "horoscope", "gossip",
@@ -108,4 +110,43 @@ def main() -> None:
     print(f"Pure exam filter: {before} -> {len(kept)} items (dropped {before - len(kept)} general items)")
 
 if __name__ == "__main__":
-    main()
+  main()
+
+    feed_path = Path(__file__).resolve().parent / "daily-feed.js"
+    raw = feed_path.read_text(encoding="utf-8-sig")
+    items, _ = json.JSONDecoder().raw_decode(raw[raw.index("["):])
+
+    quiz = []
+    q_match = re.search(r"window\.LOCAL_DAILY_QUIZ\s*=\s*", raw)
+    if q_match:
+        q_pos = q_match.end()
+        while q_pos < len(raw) and raw[q_pos].isspace():
+            q_pos += 1
+        if q_pos < len(raw) and raw[q_pos] == "[":
+            quiz, _ = json.JSONDecoder().raw_decode(raw[q_pos:])
+
+    for it in items:
+        raw_cat = str(it.get("category", "జాతీయం")).strip()
+        cat_te = SLUG_TO_TE.get(raw_cat.lower(), raw_cat)
+        it["category"] = cat_te
+        q_te, a_te, q_en, a_en = make_exam_qa(
+            cat_te,
+            it.get("title_te", it.get("title", "")),
+            it.get("title_en", it.get("title", "")),
+            it.get("source", "PIB"),
+        )
+        it["examQ"] = q_te
+        it["examA"] = a_te
+        it["examQEn"] = q_en
+        it["examAEn"] = a_en
+
+    out = (
+        "window.LOCAL_DAILY_NEWS = "
+        + json.dumps(items, ensure_ascii=False, indent=2)
+        + ";\nwindow.LOCAL_DAILY_QUIZ = "
+        + json.dumps(quiz, ensure_ascii=False, indent=2)
+        + ";\n"
+    )
+    feed_path.write_text(out, encoding="utf-8")
+    print(f"Updated {len(items)} items with exam-grade questions")
+

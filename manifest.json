@@ -3,8 +3,8 @@
   "short_name": "Current Affairs",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#1d4ed8",
-  "theme_color": "#1d4ed8",
+  "background_color": "#00b4bd",
+  "theme_color": "#00b4bd",
   "icons": [
     {
       "src": "./icon.png?v=14",
