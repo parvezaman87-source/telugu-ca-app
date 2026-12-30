@@ -688,7 +688,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 2026122405,
     "lang": "te",
-    "category": "జాతీయం",
+    "category": "ఆర్థికం",
     "date": "2026-12-26",
     "title": "NITI Aayog తొలి IRTS నివేదికలో IIT-బాంబే, IISc బెంగళూరు అగ్రస్థానం",
     "summary": "మూలం: PIB",
