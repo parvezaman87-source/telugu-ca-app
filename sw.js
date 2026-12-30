@@ -1,11 +1,11 @@
-const CACHE_NAME = "te-current-affairs-v1798534904";
+const CACHE_NAME = "te-current-affairs-v202612301058";
 
 const APP_FILES = [
   "./",
   "./index.html",
   "./style.css",
-  "./script.js?v=1798534904",
-  "./daily-feed.js?v=1798534904",
+  "./script.js?v=202612301058",
+  "./daily-feed.js?v=202612301058",
   "./manifest.json",
   "./icon.png?v=14"
 ];
@@ -33,7 +33,7 @@ self.addEventListener("activate", event => {
 self.addEventListener("fetch", event => {
   if (event.request.method !== "GET") return;
   event.respondWith(
-    fetch(event.request)
+    fetch(event.request, { cache: "no-store" })
       .then(response => {
         if (response && response.ok) {
           const copy = response.clone();

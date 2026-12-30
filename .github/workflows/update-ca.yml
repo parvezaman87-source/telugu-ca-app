@@ -1,4 +1,4 @@
-name: Update Daily Current Affairs
+﻿name: Update Daily Current Affairs
 
 on:
   schedule:
@@ -11,11 +11,6 @@ permissions:
 jobs:
   update-feed:
     runs-on: ubuntu-latest
-    env:
-      TZ: Asia/Kolkata
-      PYTHONUTF8: "1"
-      PYTHONIOENCODING: utf-8
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -63,8 +58,9 @@ jobs:
               ("Padma OR Nobel OR Indira Gandhi Prize OR Sahitya Akademi award India", "en-IN", "IN", "IN:en", "అవార్డులు", "UPSC / SSC Bit"),
               ("BRICS OR G20 OR United Nations OR India summit treaty", "en-IN", "IN", "IN:en", "అంతర్జాతీయం", "UPSC / SSC Bit"),
               ("(భారత్ OR కేంద్ర ప్రభుత్వం OR కేంద్ర కేబినెట్ OR ప్రధాని OR రాష్ట్రపతి OR నీతి ఆయోగ్) when:1d", "te", "IN", "IN:te", "జాతీయం", "UPSC / SSC Bit"),
-              ("ఆంధ్రప్రదేశ్ ప్రభుత్వం OR APPSC OR కేబినెట్ OR పథకం", "te", "IN", "IN:te", "ఆంధ్రప్రదేశ్", "APPSC / DSC Bit"),
+              ("ఆంధ్రప్రదేశ్ ప్రభుత్వం OR APPSC OR కేబినెట్ OR పథకం", "te", "IN", "IN:te", "జాతీయం", "UPSC / SSC Bit"),
           ]
+
 
           rss_host = "news." + "google." + "com"
           news = []
@@ -140,46 +136,15 @@ jobs:
           print(f"Updated daily-feed.js with {len(news)} items.")
           PY
 
-      - name: Run clean_feed.py and fix_qa_style.py
-        run: |
-          if [ -f clean_feed.py ]; then
-            python3 clean_feed.py
-          fi
-          if [ -f fix_qa_style.py ]; then
-            python3 fix_qa_style.py
-          fi
-      - name: Auto cache-bust index.html
-        run: |
-          python3 - <<'PY'
-          import datetime
-          import pathlib
-          import re
-
-          p = pathlib.Path("index.html")
-          if not p.exists():
-              raise SystemExit("index.html not found")
-
-          ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
-          ver = datetime.datetime.now(ist).strftime("%Y%m%d%H%M")
-          html = p.read_text(encoding="utf-8")
-
-          for fname in ("daily-feed.js", "script.js"):
-              pattern = re.compile(rf'({re.escape(fname)})(?:\?v=[0-9A-Za-z._-]+)?')
-              html = pattern.sub(rf'\1?v={ver}', html)
-
-          p.write_text(html, encoding="utf-8")
-          print(f"Updated index.html cache version to v={ver}")
-          PY
-
       - name: Commit updated daily-feed.js
         run: |
-          if [ -z "$(git status --porcelain daily-feed.js index.html)" ]; then
+          if git diff --quiet daily-feed.js; then
             echo "No changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@https://github.com"
-          git add daily-feed.js index.html
+          git add daily-feed.js
           git commit -m "chore: update daily-feed.js"
-          git pull --rebase origin main
-          git push origin main
+          git push
+          

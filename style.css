@@ -1,3 +1,15 @@
+.tts-btn.speaking {
+  background: #dbeafe !important;
+  border-color: #1d4ed8 !important;
+  color: #1e40af !important;
+  font-weight: 600 !important;
+}
+
+@media print {
+  .tts-btn {
+    display: none !important;
+  }
+}
 .print-only {
   display: none;
 }
@@ -176,7 +188,6 @@ header p {
   color: #1d4ed8;
   font-weight: 600;
 }
-
 .card {
   background: #fff;
   border-radius: 12px;
@@ -707,3 +718,28 @@ main {
     display: block !important;
   }
 }
+body,
+button,
+input,
+select,
+textarea {
+  font-family: "Noto Sans Telugu", "Nirmala UI", sans-serif !important;
+}
+
+.news-title,
+.card h2,
+.card h3,
+h2,
+h3 {
+  font-family: "Noto Sans Telugu", "Google Sans", "Nirmala UI", sans-serif !important;
+  font-weight: 700 !important;
+  font-synthesis-weight: auto !important;
+  -webkit-text-stroke: 0.35px currentColor !important;
+  text-align: left !important;
+  word-spacing: 0 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.5 !important;
+  font-kerning: normal !important;
+  font-variant-ligatures: normal !important;
+}
+
