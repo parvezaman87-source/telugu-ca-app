@@ -3711,6 +3711,97 @@ if (window.console && console.info) {
 })();
 
 
+/* === PART 132: AUTO-DETECT AUDIO-MAP & FORCE ANDROID GOOGLE TE-IN === */
+(function () {
+  function scanAnyAudioMap(textKey, hasTe) {
+    var wantPrefix = hasTe ? "te_" : "en_";
+    var needle = textKey.replace(/[^\u0C00-\u0C7Fa-zA-Z0-9]/g, "").toLowerCase().slice(0, 16);
+    var names = Object.keys(window);
+    for (var n = 0; n < names.length; n++) {
+      var obj;
+      try { obj = window[names[n]]; } catch (e) { continue; }
+      if (!obj || typeof obj !== "object" || Array.isArray(obj)) continue;
+      if (names[n] === "LOCAL_DAILY_NEWS" || names[n] === "LOCAL_DAILY_QUIZ") continue;
+      var ks = Object.keys(obj);
+      if (!ks.length || ks.length > 5000) continue;
+      for (var i = 0; i < ks.length; i++) {
+        var v = obj[ks[i]];
+        if (typeof v !== "string" || v.indexOf(".mp3") === -1) continue;
+        var normK = String(ks[i]).replace(/[^\u0C00-\u0C7Fa-zA-Z0-9]/g, "").toLowerCase();
+        if (needle && normK.indexOf(needle) !== -1 && v.toLowerCase().indexOf(wantPrefix) !== -1) {
+          return "./" + v.replace(/^\.?\//, "");
+        }
+      }
+    }
+    return "";
+  }
+
+  function pickAndroidVoice(hasTe) {
+    if (!window.speechSynthesis) return null;
+    var list = window.speechSynthesis.getVoices() || [];
+    var target = hasTe ? "te" : "en";
+    var matches = list.filter(function (v) {
+      var l = String(v.lang || "").toLowerCase().replace("_", "-");
+      return l === (hasTe ? "te-in" : "en-in") || l.indexOf(target + "-") === 0;
+    });
+    if (!matches.length) return null;
+    return (
+      matches.find(function (v) { return /shruti|neerja|google/i.test(v.name) && !/male|mohan|ravi|prabhat/i.test(v.name); }) ||
+      matches.find(function (v) { return !/male|mohan|ravi|prabhat/i.test(v.name); }) ||
+      matches[0]
+    );
+  }
+
+  speakSmart = function (text, defaultLang, btnEl) {
+    var key = String(text || "").replace(/\s+/g, " ").trim();
+    if (!key) return;
+    var hasTe = /[\u0C00-\u0C7F]/.test(key);
+    if (btnEl) btnEl.setAttribute("data-listen-btn", "1");
+
+    if (activeSpeakKey === key && ((yunAudioEl && !yunAudioEl.paused) || (window.speechSynthesis && window.speechSynthesis.speaking))) {
+      stopYunMp3();
+      stopAllSpeech();
+      return;
+    }
+
+    stopYunMp3();
+    stopAllSpeech();
+
+    var mp3 = scanAnyAudioMap(key, hasTe);
+    function fallbackSpeech() {
+      if (!window.speechSynthesis) return;
+      activeSpeakKey = key;
+      if (btnEl) btnEl.textContent = hasTe ? "ఆపు" : "Stop";
+      var v = pickAndroidVoice(hasTe);
+      var chunks = breakLongChunks([{ lang: hasTe ? "te-IN" : "en-IN", text: formatEnglishNumbersForSpeech(key) }], 140);
+      var idx = 0;
+      function next() {
+        if (activeSpeakKey !== key) return;
+        if (idx >= chunks.length) { stopAllSpeech(); return; }
+        var u = new SpeechSynthesisUtterance(chunks[idx++].text);
+        u.lang = hasTe ? "te-IN" : "en-IN";
+        if (v) u.voice = v;
+        u.rate = hasTe ? 0.92 : 0.98;
+        u.onend = next;
+        u.onerror = stopAllSpeech;
+        window.speechSynthesis.speak(u);
+      }
+      next();
+    }
+
+    if (mp3) {
+      activeSpeakKey = key;
+      if (btnEl) btnEl.textContent = hasTe ? "ఆపు" : "Stop";
+      yunAudioEl = new Audio(mp3);
+      yunAudioEl.playbackRate = window.audioPlaybackSpeed114 || 1.0;
+      yunAudioEl.onended = function () { stopYunMp3(); stopAllSpeech(); };
+      yunAudioEl.onerror = function () { stopYunMp3(); fallbackSpeech(); };
+      yunAudioEl.play().catch(function () { stopYunMp3(); fallbackSpeech(); });
+      return;
+    }
+    fallbackSpeech();
+  };
+})();
 
 
 
