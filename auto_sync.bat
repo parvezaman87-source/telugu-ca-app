@@ -56,5 +56,5 @@ if errorlevel 1 (
 )
 echo [%date% %time%] Auto sync finished >> "%LOG_FILE%"
 endlocal
-exit /b 0
 python filter_non_exam.py
+exit /b 0
