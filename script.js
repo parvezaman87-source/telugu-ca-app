@@ -1,3 +1,24 @@
+/* === NORMALIZE_INTL_CATEGORY === */
+if (Array.isArray(window.LOCAL_DAILY_NEWS)) {
+  window.LOCAL_DAILY_NEWS.forEach(function (it) {
+    if (!it) return;
+    var c = String(it.category || "").trim().toLowerCase();
+    if (c === "international" || c === "world" || c === "global" || c.indexOf("\u0c05\u0c02\u0c24\u0c30\u0c4d\u0c1c\u0c3e\u0c24") !== -1) {
+      it.category = "అంతర్జాతీయం";
+    }
+  });
+}
+if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
+  navigator.serviceWorker.getRegistrations().then(function (regs) {
+    regs.forEach(function (r) { r.unregister(); });
+  });
+}
+if (window.caches && caches.keys) {
+  caches.keys().then(function (keys) {
+    keys.forEach(function (k) { caches.delete(k); });
+  });
+}
+
 var VALID_CATS = [
   "తెలంగాణ",
   "ఆంధ్రప్రదేశ్",
@@ -1926,3 +1947,4 @@ speakSmart = function (text, defaultLang, btnEl) {
 
   origSpeakSmartBeforeMp3(text, defaultLang, btnEl);
 };
+
