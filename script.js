@@ -3337,6 +3337,48 @@ if (window.console && console.info) {
 })();
 
 
+/* === PART 124: NO HORIZONTAL SCROLL ON MOBILE (CLEAN GRID) === */
+(function () {
+  var old = document.getElementById("ca-no-scroll-grid-style");
+  if (old) old.remove();
+  var st = document.createElement("style");
+  st.id = "ca-no-scroll-grid-style";
+  st.textContent =
+    "html, body { max-width: 100%; overflow-x: hidden !important; }" +
+    "#extra-filters-bar, #category-filters {" +
+    "  display: grid !important;" +
+    "  grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));" +
+    "  gap: 6px !important;" +
+    "  overflow-x: visible !important;" +
+    "  flex-wrap: wrap !important;" +
+    "  width: 100%;" +
+    "  box-sizing: border-box;" +
+    "}" +
+    "#extra-filters-bar > *, #category-filters > .filter-btn {" +
+    "  width: 100% !important;" +
+    "  min-width: 0 !important;" +
+    "  margin: 0 !important;" +
+    "  padding: 6px 4px !important;" +
+    "  font-size: 12px !important;" +
+    "  line-height: 1.25;" +
+    "  text-align: center;" +
+    "  white-space: normal !important;" +
+    "  word-break: break-word;" +
+    "  box-sizing: border-box;" +
+    "}" +
+    "@media (max-width: 640px) {" +
+    "  #extra-filters-bar, #category-filters {" +
+    "    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;" +
+    "    gap: 5px !important;" +
+    "    overflow-x: visible !important;" +
+    "  }" +
+    "  #extra-filters-bar > *, #category-filters > .filter-btn {" +
+    "    font-size: 11px !important;" +
+    "    padding: 6px 3px !important;" +
+    "  }" +
+    "}";
+  document.head.appendChild(st);
+})();
 
 
 
