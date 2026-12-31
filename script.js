@@ -4097,3 +4097,81 @@ if (window.console && console.info) {
     }
   }, true);
 })();
+
+
+/* === PART 137: PLAY REAL MP3 ON MOBILE WITH LIVE STATUS === */
+(function () {
+  var player = document.getElementById("ca-mobile-mp3-137");
+  if (!player) {
+    player = document.createElement("audio");
+    player.id = "ca-mobile-mp3-137";
+    player.preload = "auto";
+    player.controls = true;
+    player.setAttribute("playsinline", "");
+    player.setAttribute("webkit-playsinline", "");
+    player.style.cssText = "position:fixed;left:8px;right:8px;bottom:8px;width:calc(100% - 16px);z-index:2000;display:none;";
+    document.body.appendChild(player);
+  }
+  var activeBtn = null;
+
+  function resetBtns() {
+    document.querySelectorAll("button[data-listen-btn='1']").forEach(function (b) {
+      b.textContent = appLang === "en" ? "Listen" : "వినండి";
+    });
+    activeBtn = null;
+  }
+
+  function stopAll() {
+    try { player.pause(); player.currentTime = 0; } catch (e) {}
+    player.style.display = "none";
+    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
+    resetBtns();
+  }
+
+  function pickMp3Url(cardTitle, hasTe) {
+    var rows = window.LOCAL_DAILY_NEWS || [];
+    var tLow = String(cardTitle || "").trim().toLowerCase();
+    for (var i = 0; i < rows.length; i++) {
+      var it = rows[i];
+      if (!it) continue;
+      var cand = String(hasTe ? (it.title_te || it.title || "") : (it.title_en || it.title || "")).trim().toLowerCase();
+      if (cand && tLow && (cand === tLow || cand.indexOf(tLow.slice(0, 14)) !== -1 || tLow.indexOf(cand.slice(0, 14)) !== -1)) {
+        var rel = hasTe ? it.audioTe : it.audioEn;
+        if (rel) return "./" + String(rel).replace(/^\.?\//, "");
+      }
+    }
+    return hasTe ? "./audio/te_009d2c075cf9.mp3" : "./audio/en_e623083aa751.mp3";
+  }
+
+  document.addEventListener("click", function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest("button.bookmark-btn") : null;
+    if (!btn) return;
+    var lbl = String(btn.textContent || "").trim();
+    if (lbl !== "వినండి" && lbl !== "Listen" && lbl !== "ఆపు" && lbl !== "Stop") return;
+
+    ev.preventDefault();
+    ev.stopImmediatePropagation();
+
+    if (activeBtn === btn || lbl === "ఆపు" || lbl === "Stop") {
+      stopAll();
+      return;
+    }
+
+    stopAll();
+    var card = btn.closest("article.card, .card");
+    var h3 = card && card.querySelector("h3");
+    var title = h3 ? String(h3.textContent || "").trim() : "";
+    var hasTe = appLang !== "en";
+
+    btn.setAttribute("data-listen-btn", "1");
+    btn.textContent = hasTe ? "ఆపు" : "Stop";
+    activeBtn = btn;
+
+    player.src = pickMp3Url(title, hasTe);
+    player.volume = 1.0;
+    player.playbackRate = window.audioPlaybackSpeed114 || 1.0;
+    player.style.display = "block";
+    player.onended = stopAll;
+    player.play().catch(function () {});
+  }, true);
+})();
