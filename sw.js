@@ -1,4 +1,4 @@
-const CACHE_NAME = "telugu-ca-v20261231123117";
+const CACHE_NAME = "telugu-ca-v202612311259";
 
 const APP_FILES = [
   "./",

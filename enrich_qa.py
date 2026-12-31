@@ -1,6 +1,4 @@
-﻿powershell -NoProfile -Command "Get-Clipboard -Raw | Set-Content -Path enrich_qa.py -Encoding UTF8" && python enrich_qa.py
-
-import json
+﻿import json
 import re
 from pathlib import Path
 
@@ -51,46 +49,48 @@ def make_qa(cat, t1, t2, src):
     low = f"{t1} {t2}".lower()
     for ks, ate, aen in TOPIC_RULES:
         if any(k in low for k in ks):
-            return "", f"{ate} (మూలం: {src})", "", f"{aen} (Source: {src})"
+            return f"{ate} (మూలం: {src})", f"{aen} (Source: {src})"
     return (
-        "",
         f"{cat} పరీక్షా అంశం (మూలం: {src})",
-        "",
         f"{CAT_EN.get(cat, 'Current Affairs')} exam note (Source: {src})",
     )
 
 
-p = Path(__file__).resolve().parent / "daily-feed.js"
-raw = p.read_text(encoding="utf-8-sig")
-items, _ = json.JSONDecoder().raw_decode(raw[raw.index("[") :])
-quiz = []
-qm = re.search(r"window\.LOCAL_DAILY_QUIZ\s*=\s*", raw)
-if qm:
-    pos = qm.end()
-    while pos < len(raw) and raw[pos].isspace():
-        pos += 1
-    if pos < len(raw) and raw[pos] == "[":
-        quiz, _ = json.JSONDecoder().raw_decode(raw[pos:])
+def main() -> None:
+    p = Path(__file__).resolve().parent / "daily-feed.js"
+    raw = p.read_text(encoding="utf-8-sig")
+    items, _ = json.JSONDecoder().raw_decode(raw[raw.index("["):])
+    quiz = []
+    qm = re.search(r"window\.LOCAL_DAILY_QUIZ\s*=\s*", raw)
+    if qm:
+        pos = qm.end()
+        while pos < len(raw) and raw[pos].isspace():
+            pos += 1
+        if pos < len(raw) and raw[pos] == "[":
+            quiz, _ = json.JSONDecoder().raw_decode(raw[pos:])
 
-for it in items:
-    cat = str(it.get("category", "జాతీయం")).strip()
-    _, ate, _, aen = make_qa(
-        cat,
-        it.get("title_te", it.get("title", "")),
-        it.get("title_en", it.get("title", "")),
-        it.get("source", "PIB"),
+    for it in items:
+        cat = str(it.get("category", "జాతీయం")).strip()
+        t_te = str(it.get("title_te") or it.get("title") or "").strip()
+        t_en = str(it.get("title_en") or it.get("title") or "").strip()
+        ate, aen = make_qa(cat, t_te, t_en, it.get("source", "PIB"))
+        if not str(it.get("examQ", "")).strip() or str(it.get("examQ", "")).rstrip().endswith("—"):
+            it["examQ"] = f"{t_te}: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?"
+        if not str(it.get("examQEn", "")).strip():
+            it["examQEn"] = f"What is the key exam takeaway from: {t_en}?"
+        it["examA"] = ate
+        it["examAEn"] = aen
+
+    p.write_text(
+        "window.LOCAL_DAILY_NEWS = "
+        + json.dumps(items, ensure_ascii=False, indent=2)
+        + ";\nwindow.LOCAL_DAILY_QUIZ = "
+        + json.dumps(quiz, ensure_ascii=False, indent=2)
+        + ";\n",
+        encoding="utf-8",
     )
-    it["examQ"] = ""
-    it["examA"] = ate
-    it["examQEn"] = ""
-    it["examAEn"] = aen
+    print("OK:", len(items), "items updated")
 
-p.write_text(
-    "window.LOCAL_DAILY_NEWS = "
-    + json.dumps(items, ensure_ascii=False, indent=2)
-    + ";\nwindow.LOCAL_DAILY_QUIZ = "
-    + json.dumps(quiz, ensure_ascii=False, indent=2)
-    + ";\n",
-    encoding="utf-8",
-)
-print("OK:", len(items), "items updated")
+
+if __name__ == "__main__":
+    main()
