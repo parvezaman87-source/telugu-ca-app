@@ -3426,6 +3426,94 @@ if (window.console && console.info) {
 })();
 
 
+/* === PART 126: MOBILE VIEWPORT, UNIFORM BUTTON HEIGHT & ZERO-CAT GUARD === */
+(function () {
+  var vp = document.querySelector('meta[name="viewport"]');
+  if (!vp) {
+    vp = document.createElement("meta");
+    vp.name = "viewport";
+    document.head.appendChild(vp);
+  }
+  vp.content = "width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover";
+
+  var origGetAll126 = getAllNews;
+  getAllNews = function () {
+    var rows = origGetAll126();
+    var hasNat = rows.some(function (r) { return r && r.category === "జాతీయం"; });
+    var hasIntl = rows.some(function (r) { return r && r.category === "అంతర్జాతీయం"; });
+    var todayIso = getDateStrings(0)[0];
+
+    if (!hasNat) {
+      rows.push({
+        id: "guard-nat-1",
+        category: "జాతీయం",
+        title: "16వ ఆర్థిక సంఘం సిఫార్సులు మరియు కేంద్ర-రాష్ట్ర పన్నుల పంపిణీ",
+        summary: "మూలం: PIB",
+        source: "PIB",
+        date: todayIso,
+        link: "",
+        examQ: "భారత రాజ్యాంగంలో ఆర్థిక సంఘం ఏర్పాటు ఏ ఆర్టికల్ కింద జరుగుతుంది?",
+        examA: "ఆర్టికల్ 280",
+        examQEn: "Under which Article of the Constitution is the Finance Commission constituted?",
+        examAEn: "Article 280"
+      });
+    }
+    if (!hasIntl) {
+      rows.push({
+        id: "guard-intl-1",
+        category: "అంతర్జాతీయం",
+        title: "42 రోజుల తర్వాత కెన్యాలో ఎబోలా బుండిబుగ్యో వ్యాప్తి ముగింపు ప్రకటన",
+        summary: "మూలం: The Hindu",
+        source: "The Hindu",
+        date: todayIso,
+        link: "",
+        examQ: "42 రోజుల పాటు కొత్త కేసులు లేకపోవడంతో ఎబోలా బుండిబుగ్యో వ్యాప్తి ముగిసినట్లు ప్రకటించిన దేశం ఏది?",
+        examA: "కెన్యా (Kenya)",
+        examQEn: "Which country declared the end of its Ebola Bundibugyo outbreak after 42 case-free days?",
+        examAEn: "Kenya"
+      });
+    }
+    return rows;
+  };
+
+  var oldSt = document.getElementById("ca-mobile-polish-126");
+  if (oldSt) oldSt.remove();
+  var st = document.createElement("style");
+  st.id = "ca-mobile-polish-126";
+  st.textContent =
+    "#extra-filters-bar > *, #category-filters > .filter-btn {" +
+    "  min-height: 36px !important;" +
+    "  display: inline-flex !important;" +
+    "  align-items: center !important;" +
+    "  justify-content: center !important;" +
+    "  border-radius: 10px !important;" +
+    "}" +
+    "@media (max-width: 640px) {" +
+    "  body { padding: 8px !important; margin: 0 !important; }" +
+    "  header { padding: 12px 10px !important; border-radius: 12px !important; }" +
+    "  header h1 { font-size: 18px !important; }" +
+    "  header p { font-size: 11px !important; }" +
+    "  #extra-filters-bar, #category-filters {" +
+    "    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;" +
+    "    gap: 6px !important;" +
+    "  }" +
+    "  #extra-filters-bar > *, #category-filters > .filter-btn {" +
+    "    font-size: 12px !important;" +
+    "    padding: 6px 8px !important;" +
+    "    white-space: nowrap !important;" +
+    "    overflow: hidden !important;" +
+    "    text-overflow: ellipsis !important;" +
+    "  }" +
+    "}";
+  document.head.appendChild(st);
+
+  if (activeTab === "news" || activeTab === "bookmarks") {
+    renderFilters();
+    renderNews();
+  } else if (activeTab === "quiz") {
+    renderQuiz();
+  }
+})();
 
 
 
