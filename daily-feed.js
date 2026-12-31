@@ -164,35 +164,19 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2026-12-31",
     "category": "తెలంగాణ",
     "examTag": "TGPSC / SI / Constable / Groups",
-    "source": "HMTV",
+    "source": "Eenadu",
     "title_te": "అండాల సేకరణపై మహిళా కమిషన్ ఆరా",
-    "title_en": "అండాల దందా గుట్టు విప్పేందుకు రంగంలోకి మహిళా కమిషన్!",
-    "summary_te": "• అండాల సేకరణపై మహిళా కమిషన్ ఆరా: అండాల సేకరణ వ్యవహారంపై మహిళా కమిషన్ విచారణ చేపట్టింది (మూలం: HMTV).\n\t• పరీక్షా పాయింట్: జాతీయ మహిళా కమిషన్ (NCW) ను నేషనల్ కమిషన్ ఫర్ ఉమెన్ చట్టం, 1990 కింద ఏర్పాటు చేశారు; సంతానోత్పత్తి క్లినిక్‌లు మరియు అండాల సేకరణను అసిస్టెడ్ రిప్రొడక్టివ్ టెక్నాలజీ (రెగ్యులేషన్) చట్టం, 2021 నియంత్రిస్తుంది.",
-    "summary_en": "• అండాల దందా గుట్టు విప్పేందుకు రంగంలోకి మహిళా కమిషన్! (Source: HMTV).\n\t• Exam Point: National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)",
+    "title_en": "TG: మహిళా కమిషన్‌ ఛైర్‌పర్సన్‌గా గద్వాల విజయలక్ష్మి",
+    "summary_te": "• అండాల సేకరణపై మహిళా కమిషన్ ఆరా: అండాల సేకరణ వ్యవహారంపై మహిళా కమిషన్ విచారణ చేపట్టింది (మూలం: Eenadu).\n\t• పరీక్షా పాయింట్: జాతీయ మహిళా కమిషన్ (NCW) ను నేషనల్ కమిషన్ ఫర్ ఉమెన్ చట్టం, 1990 కింద ఏర్పాటు చేశారు; సంతానోత్పత్తి క్లినిక్‌లు మరియు అండాల సేకరణను అసిస్టెడ్ రిప్రొడక్టివ్ టెక్నాలజీ (రెగ్యులేషన్) చట్టం, 2021 నియంత్రిస్తుంది.",
+    "summary_en": "• TG: మహిళా కమిషన్‌ ఛైర్‌పర్సన్‌గా గద్వాల విజయలక్ష్మి (Source: Eenadu).\n\t• Exam Point: National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)",
     "examQ": "అండాల సేకరణపై మహిళా కమిషన్ ఆరా — ",
     "examA": "జాతీయ మహిళా కమిషన్ (NCW) ను నేషనల్ కమిషన్ ఫర్ ఉమెన్ చట్టం, 1990 కింద ఏర్పాటు చేశారు; సంతానోత్పత్తి క్లినిక్‌లు మరియు అండాల సేకరణను అసిస్టెడ్ రిప్రొడక్టివ్ టెక్నాలజీ (రెగ్యులేషన్) చట్టం, 2021 నియంత్రిస్తుంది.",
     "examQEn": "Under which Act was the National Commission for Women (NCW) established?",
     "examAEn": "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT3RTMVhiLXNnc1pwTXZNVVpOS25GSHNzOXhrV0tvVDZnUWZZQ2Q4c2hpTm0yUXd3TEM1OXd1WGlQOFdKNUg3Wk1JTy1jX0lPZW50OWZjcFlBdWd0MHgyTDNjMnBpQ0F6T2xtb2E3eWxZZWppY2JUeDNfWVh4VDVpQXFGN3VfUGFZNVVMcWZBM0RPRHlWSmtua3VQazRBNGhLcV84TmxabmhTRnlKN0JxR2pzWlJiUlp0Ym1MTjB4SdIBxAFBVV95cUxNU0pmRi1adHgyYkNTSmI1RU05VDRhQnZnR0p4YnRYSE9PcnhaRTgzemFxM2I1alMxOU5veWs4eVUwYk94QmNtUzM5emozNnR1RjZHbEcwLWxLYm1qY0xzT21NZjRGb2xEWUJybTg1b0xLbS1GeEk1MHN3TWY3SGgxRU45TTNZX2V6SzNNa0hKaTdFSVhfYmMtVTA2ZnNKOFUxb3AwR2FfSWZ4U1NtMTdpcldYdEY0NktJellqX0JtM1VuZ3VI?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa18yV0xES3haeUdtMnluSzl6ci1LREJ5cjhzWUZ6OTFXZmJfcmdhRnQtYW9CRE5lZFQtZEJicTZjVWxtWEZSNUJkc1JNMFNvbnVsYXF1UXpiMmlkdXAzYTR6VGZHM0VtNTJQOGpPZ0hDdVRrMHA1YWszMnpxdUw2WUVOU1dudXV6LXhSWm96U1VLWEpoNUl4UjlCakhIVUlJOTYydnlXbG9FVmp3OHJwUTlXczZZLUdVQVFzbGNQYnJCamtmLWfSAcYBQVVfeXFMUGtfMldMREt4WnlHbTJ5bks5enItS0RCeXI4c1lGejkxV2ZiX3JnYUZ0LWFvQkROZWRULWRCYnE2Y1VsbVhGUjVCZHNSTTBTb251bGFxdVF6YjJpZHVwM2E0elRmRzNFbTUyUDhqT2dIQ3VUazBwNWFrMzJ6cXVMNllFTlNXbnV1ei14UlpvelNVS1hKaDVJeFI5QmpISFVJSTk2MnZ5V2xvRVZqdzhycFE5V3M2WS1HVUFRc2xjUGJyQmprZi1n?oc=5"
   },
   {
     "id": 202612310012,
-    "date": "2026-12-31",
-    "category": "తెలంగాణ",
-    "examTag": "TGPSC / SI / Constable / Groups",
-    "source": "Namasthe Telangana, ETV Bharat",
-    "title_te": "హైదరాబాద్–విజయవాడ జాతీయ రహదారి (NH-65) విస్తరణ",
-    "title_en": "Vijayawada Highway | 8 లేన్లు కావాల్సిన చోట 6 లేన్లేనా.. విజయవాడ హైదరాబాద్ హైవేపై కేంద్ర, రాష్ట్ర ప్రభుత్వాల నిర్లక్ష్యం?",
-    "summary_te": "• హైదరాబాద్–విజయవాడ జాతీయ రహదారి (NH-65) విస్తరణ: 6 వరుసల విస్తరణకు ₹10,287 కోట్ల అంచనా వ్యయంతో కేంద్ర క్యాబినెట్ ఆమోదం తెలిపింది (మూలం: Namasthe Telangana, ETV Bharat).\n\t• పరీక్షా పాయింట్: జాతీయ రహదారుల అభివృద్ధి, టోల్ నిర్వహణను పర్యవేక్షించే చట్టబద్ధ సంస్థ భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం).",
-    "summary_en": "• Vijayawada Highway | 8 లేన్లు కావాల్సిన చోట 6 లేన్లేనా.. విజయవాడ హైదరాబాద్ హైవేపై కేంద్ర, రాష్ట్ర ప్రభుత్వాల నిర్లక్ష్యం? (Source: Namasthe Telangana, ETV Bharat).\n\t• Exam Point: National Highways Authority of India (NHAI, 1988 Act)",
-    "examQ": "హైదరాబాద్–విజయవాడ జాతీయ రహదారి (NH-65) విస్తరణ — ",
-    "examA": "జాతీయ రహదారుల అభివృద్ధి, టోల్ నిర్వహణను పర్యవేక్షించే చట్టబద్ధ సంస్థ భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం).",
-    "examQEn": "Which statutory authority oversees national highway development and tolling in India?",
-    "examAEn": "National Highways Authority of India (NHAI, 1988 Act)",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSXVIa0xvWVJyejk5eXByM2FPMWFmYUQzT25QZ3BrSnZMSS1xSWJUcTVzWE45cThCOWNBTXJLVlBwdWVfcHB5MHlQX0lMenYxb3pYY0doREl6YW5zME9tZGQtckxhQzZEcldmSVI0eUJtaFJqMUtpRGJuZndEZWxMaU82MkV5dkFibFhtYmQtN0xiZ2R3RFFVTDl4b3pVTGp1U3JBdmY2Y01TX0lxX2h0SnFXYmdKNm5WWVVBTTg3SDBFdTdZODI5bVgzR0hNMmFLYUE?oc=5"
-  },
-  {
-    "id": 202612310013,
     "date": "2026-12-31",
     "category": "తెలంగాణ",
     "examTag": "TGPSC / SI / Constable / Groups",
@@ -208,7 +192,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMTU3ZDl4ZzVoZVFVZk5YVnhmY1dTdktlbGRvXzJxT2t0UGxsS0FPTXduRHVhdjQwcktFMVE5WEdZbDVkUjlPNmRsNGkwUW1UaGJuQU9JVjI5VGktRWJVcmVmTERKWFdtUU5hU1pkZzI4YUtyVkp1b1lGMk1hd1FhUEJjdG5tLXF2bi11V1BycXY4VTFqeDhtWmVodkRRanFJaGRqczZ2ZjhsQnZWUEo2dFlCTlNMSjF1dHQwSndvNEQtbkVHbHJYYUx4dlFnRVF2WWlfOHpyTW1vMzdYWGYtOEZBdDAxbjQxNFZ4LVp0c19IclJqNTJhcERBRFVtOWNh?oc=5"
   },
   {
-    "id": 202612310014,
+    "id": 202612310013,
     "date": "2026-12-31",
     "category": "తెలంగాణ",
     "examTag": "TGPSC / SI / Constable / Groups",
@@ -222,6 +206,22 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which central Acts govern urban metro rail construction and operations in India?",
     "examAEn": "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTElJVVp6ZTBYaU5HeGVKeEZQVzltX3lvLXVoaFdoci1yQjQzR0owbHVmeG1fR1VjeEdsM3RiZXRvMzBLWmRhbzlSZW5QRjBBMmkyWkFENlZPNDJwUVYzekp1T2dlazMyMDdOQXA2VXFpa19tQUY4dWdIU21iSnAyZ015YWZKTEYtR2N2YmY2Q2Z5OGtXYWdwemRfbEp2Z2tzQndzZTRBR2lqVlgyS0E?oc=5"
+  },
+  {
+    "id": 202612310014,
+    "date": "2026-12-31",
+    "category": "తెలంగాణ",
+    "examTag": "TGPSC / SI / Constable / Groups",
+    "source": "Lokal Telugu",
+    "title_te": "హైకోర్టు ప్యానెల్ ఆదేశాలు",
+    "title_en": "ఏపీలో విద్యాహక్కు చట్టం అమలుపై హైకోర్టు కీలక ఆదేశాలు",
+    "summary_te": "• హైకోర్టు ప్యానెల్ ఆదేశాలు: జవాబుదారీతనం నిర్ణయించకపోతే అక్రమ బొగ్గు తవ్వకాలు కొనసాగుతాయని స్పష్టం చేసింది (మూలం: Lokal Telugu).\n\t• పరీక్షా పాయింట్: రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది.",
+    "summary_en": "• ఏపీలో విద్యాహక్కు చట్టం అమలుపై హైకోర్టు కీలక ఆదేశాలు (Source: Lokal Telugu).\n\t• Exam Point: Article 226",
+    "examQ": "హైకోర్టు ప్యానెల్ ఆదేశాలు — ",
+    "examA": "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది.",
+    "examQEn": "Under which Article of the Constitution do High Courts issue writs?",
+    "examAEn": "Article 226",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV1BxSFg5RXJjU3c4emxBT3NVdDVpdUozSmtkNUxGU0g2M3AydVhFLWZDUVZwa2NNSW5JYktPVXNQRUtZbnNhWThZdl9TTmMtTVA5TWd4T2RBdzNpcF9qRkloeVhsRkpHWm50N1VtZFRqSFZDRlpjTkFwVDJHZ0RVeHNqS2VlWGwyM1pBVnZkYlA3TURPTnhNU09ORXBheldlbjdOanRrejRiVlp0QVF6VjJnSmVsblJEbkdGeHNsaTNocFRhMFhYZDNB0gHPAUFVX3lxTE1Ld3NybTVIZVc0UjZZdUM2M3Q4NmYzaEFra2h6ZWxPVXM5MWhRZlJlRXhETWpCWHNTaHdQakNZMnpYX3FSUjNuLTI0MWR0UXlXRVRpQ2xBWUhYWkNLUVhoaDJuUDRfUnh1a2lCeEFCUW5kVUJsV3RCeHlURUZwQkJTNGxiQXJLbHVXVG9JQnd2a0N6dm9tN3AyVUdxV2hjbzhfbWpyVGstTmZrMDNWN1ZPZkl3RElQTGlqaVBNU1U1LTRuVEJEaFhhTnA2aV9zWQ?oc=5"
   },
   {
     "id": 202612310015,
@@ -276,16 +276,16 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2026-12-31",
     "category": "తెలంగాణ",
     "examTag": "TGPSC / SI / Constable / Groups",
-    "source": "Samayam Telugu",
+    "source": "ETV Bharat",
     "title_te": "హైదరాబాద్–విజయవాడ జాతీయ రహదారి (NH-65) విస్తరణ",
-    "title_en": "ఆ జిల్లా వాసులకు శుభవార్త.. హైవే విస్తరణకు ప్రతిపాదనలు.. ఫోర్ లేన్‌‌గా మార్చేందుకు",
-    "summary_te": "• హైదరాబాద్–విజయవాడ జాతీయ రహదారి (NH-65) విస్తరణ: 6 వరుసల విస్తరణకు ₹10,287 కోట్ల అంచనా వ్యయంతో కేంద్ర క్యాబినెట్ ఆమోదం తెలిపింది (మూలం: Samayam Telugu).\n\t• పరీక్షా పాయింట్: జాతీయ రహదారుల అభివృద్ధి, టోల్ నిర్వహణను పర్యవేక్షించే చట్టబద్ధ సంస్థ భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం).",
-    "summary_en": "• ఆ జిల్లా వాసులకు శుభవార్త.. హైవే విస్తరణకు ప్రతిపాదనలు.. ఫోర్ లేన్‌‌గా మార్చేందుకు (Source: Samayam Telugu).\n\t• Exam Point: National Highways Authority of India (NHAI, 1988 Act)",
+    "title_en": "హైదరాబాద్‌ - విజయవాడ హైవే విస్తరణకు ఆమోదం",
+    "summary_te": "• హైదరాబాద్–విజయవాడ జాతీయ రహదారి (NH-65) విస్తరణ: 6 వరుసల విస్తరణకు ₹10,287 కోట్ల అంచనా వ్యయంతో కేంద్ర క్యాబినెట్ ఆమోదం తెలిపింది (మూలం: ETV Bharat).\n\t• పరీక్షా పాయింట్: జాతీయ రహదారుల అభివృద్ధి, టోల్ నిర్వహణను పర్యవేక్షించే చట్టబద్ధ సంస్థ భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం).",
+    "summary_en": "• హైదరాబాద్‌ - విజయవాడ హైవే విస్తరణకు ఆమోదం (Source: ETV Bharat).\n\t• Exam Point: National Highways Authority of India (NHAI, 1988 Act)",
     "examQ": "హైదరాబాద్–విజయవాడ జాతీయ రహదారి (NH-65) విస్తరణ — ",
     "examA": "జాతీయ రహదారుల అభివృద్ధి, టోల్ నిర్వహణను పర్యవేక్షించే చట్టబద్ధ సంస్థ భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం).",
     "examQEn": "Which statutory authority oversees national highway development and tolling in India?",
     "examAEn": "National Highways Authority of India (NHAI, 1988 Act)",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPclF6ZllMNW5sRjI1bGtaNGxTY2RmUlE5b29oRXZ6N2V2US0xVm01cXZUeGJaeXdVQjlyWGVMWDVDSkF2TGNVUmhvdVJMNTVzOFh3eXk4Tnh6eFVSY0U2VldVNmRQZUppSHZpYVhQc0w5T0RfSEdfMGNlV3p3Nk1wRnlxZTZManpJUnBQcnY1NVZiOTRJeURDekJjbDZKSHpXMEE2LTVSVzRKQ3RDTnN2aWl0S29Yb3FnNEJTVXhMcFdNb05tVW9mVUdmUU0yMGtfMzdkY19XMFZWU2FzckJYNW5TYzVVblZyTHfSAe8BQVVfeXFMTmhVZmtLbFR1ZkpYZXpQcDlNbU52bFIyVXFNeTcyN0FBWDZkRzRvb0hySEZqc01HN3EtYWdzdFUwZ1dHVEMzTzhzR2hzQ2c4WFo5SkdaUXVPNWpXUHlZOUV0eV9YYktKM21mM2xMcGhzTUtHbEo4UldLQkpNQ1VtbExmM2JyNkJLVGc4Skp3bnl0S2NBREZmVjlEQXNKeWMyVVdzc2ZKdnc2MVZtWnJZWTdwcFBGeHFtM1BoT3I2NllOMEE1V0Q4V1hNUm1mZHVrSWFPNndVaFFkS2U5U3gtLUtnZFdkd05MdC1FOXpjOUU?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR0prNllWZ2NnUDJLRUM0RWdCSzJwYThhd2x2eXBBTjZDaVRrTWJNNFdXSHpEZVFzcjBPT0ZmX2Fsb3pPOXFHdkhMU0NKbFpGUjZFZXFPMVRxTGE4NTdMMDVfaE9ZaFNZN1VQeVp3X0JYZ3VzaTlmNnp0alZGeFE2R3RNUDdNbk45UTYyS1dEdzZuYkZTcmZ2bDlOOHZrdEVPaUFEQTF2WkVUMmxqbkhwdUpEdDI3NW1wRkUzbkVhcjF1TlhQN0RKTWkyX2xzT21HWU5FT1M4ZUllYmMyZGdsVlQtc9IB6AFBVV95cUxOUnBCQ0VxWUdDbngxdlhvcmsybnBFa3BBTkY4WEp0VkFiZDRpZDd5Q2xoMy12ZmItZkZGVEdiaUdZUzYwakY0cmxoakxDMlM1ZURGWlVReGpnZnB1MngzMGtvcGNYV2pOSGs3QjdMaU5PR1BSc0hNQXZqMHhjSmxudU1zdXpsQ3hJME5kNWcyZWNrS2U1dkZoNUIyNDE5ZDU4UHFRRVRtMDlkVzNFQ1JmNEFUTlhqQ0hJcFExTV9rZ0QwcGR4VmtDdDR6aU85cVZHMDJHT2FZTV8yWnZPSHN5YkRxNDZYczBh?oc=5"
   },
   {
     "id": 202612310019,
@@ -450,7 +450,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310029,
     "date": "2026-12-31",
-    "category": "ఆంధ్రప్రదేశ్",
+    "category": "అంతర్జాతీయం",
     "examTag": "APPSC / DSC / SI / Groups",
     "source": "Andhrajyothy",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
@@ -626,7 +626,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310040,
     "date": "2026-12-31",
-    "category": "ఆంధ్రప్రదేశ్",
+    "category": "అంతర్జాతీయం",
     "examTag": "APPSC / DSC / SI / Groups",
     "source": "Disha daily",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
@@ -658,7 +658,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310042,
     "date": "2026-12-31",
-    "category": "ఆంధ్రప్రదేశ్",
+    "category": "అంతర్జాతీయం",
     "examTag": "APPSC / DSC / SI / Groups",
     "source": "News18 Telugu",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
@@ -690,7 +690,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310044,
     "date": "2026-12-31",
-    "category": "ఆంధ్రప్రదేశ్",
+    "category": "అంతర్జాతీయం",
     "examTag": "APPSC / DSC / SI / Groups",
     "source": "News18 Telugu",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
@@ -722,7 +722,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310046,
     "date": "2026-12-31",
-    "category": "ఆంధ్రప్రదేశ్",
+    "category": "అంతర్జాతీయం",
     "examTag": "APPSC / DSC / SI / Groups",
     "source": "Asianet News Telugu",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
@@ -1266,7 +1266,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310080,
     "date": "2026-12-31",
-    "category": "జాతీయం",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
     "source": "The Hindu",
     "title_te": "హైకోర్టు ప్యానెల్ ఆదేశాలు",
@@ -1474,7 +1474,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310093,
     "date": "2026-12-31",
-    "category": "జాతీయం",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
     "source": "Live Law",
     "title_te": "హైకోర్టు ప్యానెల్ ఆదేశాలు",
@@ -1570,7 +1570,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310099,
     "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "India's World",
     "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
@@ -1588,22 +1588,6 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "orfonline.org",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "AI-enabled Cyberthreats and Post-Quantum Cryptography Migration",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: orfonline.org).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• AI-enabled Cyberthreats and Post-Quantum Cryptography Migration (Source: orfonline.org).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2FWcnlrZVVkc04xbDZsdzlRTV8wRF9JVDUtd3RwVzhkM3E5Rm1yTjJIY1REWk9WNnVIbVdvMVgzdzRaazhIVDA3RThWZEF1V3dVMFEyd3hQR0xnNUxmVnVqM2JDZVoxaEtNaEQ4OV9kYkp3NjUwVmctanhnTVd6b3dlSUExa204cENHUW9KbU9JQnlfcEQ3d0xZWU1VdXJqaDhCVw?oc=5"
-  },
-  {
-    "id": 202612310101,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "National Security Agency (NSA) (.gov)",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
@@ -1616,9 +1600,25 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOXzFDRGFXQ1cyRnkwRVlwcVZneE5iUzJ3ZXlEcjZQUTB3eTBOZHJOSmczSUlsQ05oWVZlRGtaZDZVaFFyNjFMVmdVNjZrSG1WRVRPX2xhVElQR3o1Ti03X01UMEE5SjBRUXdSU2JnOFpZdkZScXUwRU9XRDJpMXdmdlJJdU1ob2dwYkVYd2NzSmVMaFR3S0J1X0RweFdLZ0pvTHJVN3A2TThvclhUUFBQWHlDMFc3LXdaNkcweWJZQVh2dGN1U2NNR09acHpuQ09jY3dnSElpYzQ2MTFaOTVvUTRBcGRJZw?oc=5"
   },
   {
-    "id": 202612310102,
+    "id": 202612310101,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "orfonline.org",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "AI-enabled Cyberthreats and Post-Quantum Cryptography Migration",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: orfonline.org).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• AI-enabled Cyberthreats and Post-Quantum Cryptography Migration (Source: orfonline.org).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2FWcnlrZVVkc04xbDZsdzlRTV8wRF9JVDUtd3RwVzhkM3E5Rm1yTjJIY1REWk9WNnVIbVdvMVgzdzRaazhIVDA3RThWZEF1V3dVMFEyd3hQR0xnNUxmVnVqM2JDZVoxaEtNaEQ4OV9kYkp3NjUwVmctanhnTVd6b3dlSUExa204cENHUW9KbU9JQnlfcEQ3d0xZWU1VdXJqaDhCVw?oc=5"
+  },
+  {
+    "id": 202612310102,
+    "date": "2026-12-31",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "Indian Institute of Technology Madras",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
@@ -1634,7 +1634,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310103,
     "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "News On AIR, tele.net, The Hindu, Goa Chronicle, The Pioneer",
     "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
@@ -1650,7 +1650,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310104,
     "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "Livemint",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
@@ -1812,22 +1812,6 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "CoinDesk",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: CoinDesk).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal (Source: CoinDesk).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNREg5U0RicnVCeFl3UXZ2dFFMMjdpZFBzaWlpUXM4QzU5bXlveVpKRkJNMHhzMllZM012NUZRVEJ2YVBfMWJrZ1JRbk4zX2FYb2JxeEY3RS1jTXZYc2ZWcDNvMmNqZjE0emhYQ3NPWFBSSm1nZTcweDFHVUpsQnFpdFFtX2t1QVRlTXVhTXJLS2dQY2ZTWjJxY25HQjRSQVdON2ZtOW5ZQ1pHdDJra3BOeW8yUHc5TEZSUVBuTnRLdktUdWNpdjUyZUlSTGladnc1dDZSLWFn?oc=5"
-  },
-  {
-    "id": 202612310115,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "TaxGuru",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "Section 271D Penalty Unsustainable During Pendency of Quantum Appeal: Bombay HC",
@@ -1838,6 +1822,22 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOVRBOFF3cDRhUDJCeEdLRXNfel9hbHhwWk9YcDJDa1p5N051SFJ1ckx1TGV2MmROOHc0YmY0Z1VMdWFJOU9rM056Yk9rNnQtdHc5WHllaDZVYVdldTFQaXBPU3hkSmdjbVAxVl94Ui1SV1VLYlZ3SjlfWTlfOVduSHVyT1N5UUZhdHpBUzNzQlpab0RZdnNxZFRWRnNVR2tDSk85SHpR?oc=5"
+  },
+  {
+    "id": 202612310115,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "CoinDesk",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: CoinDesk).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• 'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal (Source: CoinDesk).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNREg5U0RicnVCeFl3UXZ2dFFMMjdpZFBzaWlpUXM4QzU5bXlveVpKRkJNMHhzMllZM012NUZRVEJ2YVBfMWJrZ1JRbk4zX2FYb2JxeEY3RS1jTXZYc2ZWcDNvMmNqZjE0emhYQ3NPWFBSSm1nZTcweDFHVUpsQnFpdFFtX2t1QVRlTXVhTXJLS2dQY2ZTWjJxY25HQjRSQVdON2ZtOW5ZQ1pHdDJra3BOeW8yUHc5TEZSUVBuTnRLdktUdWNpdjUyZUlSTGladnc1dDZSLWFn?oc=5"
   },
   {
     "id": 202612310116,
@@ -1906,7 +1906,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310120,
     "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "Tokyo Brief",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
@@ -1938,7 +1938,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310122,
     "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "Network World",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
@@ -1986,7 +1986,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310125,
     "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "Network World",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
@@ -2018,7 +2018,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310127,
     "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "Nikkei Asia",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
@@ -2226,7 +2226,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310140,
     "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "The Quantum Insider",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
@@ -2306,7 +2306,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310145,
     "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "SpaceNews",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
@@ -2644,22 +2644,6 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "TradingView",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Vitalik Buterin Details Ethereum’s Planned Switch to Quantum-Safe Wallets",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: TradingView).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Vitalik Buterin Details Ethereum’s Planned Switch to Quantum-Safe Wallets (Source: TradingView).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc08zZ2hpbzRNMm1IWERQSG1kcUJGbF9YTjctaHZVR2s4RXBEZU1aX3BjOG9zcDFGTHdlaUl4QUlXRWhPUVlKRWdfVkVVZUZwUXRMZ0JNeF80THdGdzQxblpkOUFwNmt6RVNMZ2FYXzNCY1FBZldBb09uWDMtMnJ4cGxaMF9aLTRCMjg4Yy16M2FTMlFSakRXYlBtS3ViTXNxbk5fNVZrTmdydGZQTS0yTWJTNjNNTDhYZFJjWV9mTlA3M08xYkNRTUQ0bmp5dmR1SUE?oc=5"
-  },
-  {
-    "id": 202612310167,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "Department of Energy (.gov)",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "Quantum in the Palm of Your Hand: The Evolution of Superconducting Qubits",
@@ -2672,9 +2656,25 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT0ZEbGRCTUYzNzBYajFCdnlLYmhYWGh5Z2RhVFY1aWJBTmdDVmhUanE0X2pNc3VFb19FUmpDdFEtZjVEWE83VHh5eFhUR1pPV193NlNCTnBTRWY2VzNZTHdFMzJvdjdTLXpGOUNTVTEtRDZqN2tiQnljdWxaZWZQSkZ3NXI3TDNvMU9tck5qd3FMb21JUmJWbWZGbw?oc=5"
   },
   {
-    "id": 202612310168,
+    "id": 202612310167,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "TradingView",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Vitalik Buterin Details Ethereum’s Planned Switch to Quantum-Safe Wallets",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: TradingView).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Vitalik Buterin Details Ethereum’s Planned Switch to Quantum-Safe Wallets (Source: TradingView).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc08zZ2hpbzRNMm1IWERQSG1kcUJGbF9YTjctaHZVR2s4RXBEZU1aX3BjOG9zcDFGTHdlaUl4QUlXRWhPUVlKRWdfVkVVZUZwUXRMZ0JNeF80THdGdzQxblpkOUFwNmt6RVNMZ2FYXzNCY1FBZldBb09uWDMtMnJ4cGxaMF9aLTRCMjg4Yy16M2FTMlFSakRXYlBtS3ViTXNxbk5fNVZrTmdydGZQTS0yTWJTNjNNTDhYZFJjWV9mTlA3M08xYkNRTUQ0bmp5dmR1SUE?oc=5"
+  },
+  {
+    "id": 202612310168,
+    "date": "2026-12-31",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "Businesskorea",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
@@ -2754,6 +2754,22 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310173,
     "date": "2026-12-31",
+    "category": "అంతర్జాతీయం",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "NewsBytes",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "US warns of encryption flaws, urges shift to quantum-safe systems",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: NewsBytes).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• US warns of encryption flaws, urges shift to quantum-safe systems (Source: NewsBytes).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzh0c25IcHp5RWhtYW9MbHRjWF9kdXdWdjRnb0hnb0RSX3ZoTUV0T3Mtb056VVYwNnRiTE1DR3kxaWJIOHM5R0tfbm1ZYTR0cGNUd0pNdEdGRWFzVWN4NG9ldWE1VmUtMmpma1NKalJUa1NDRGNEck5DSTllc0w5WG12RnQzaG1hVFJnbjNHaG5JS0YtaE1odlV4RjVnOFgtZHRxTzd4MHF6OEJtX3FoSEFB?oc=5"
+  },
+  {
+    "id": 202612310174,
+    "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "CNBC",
@@ -2768,23 +2784,23 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUzFXWnA0bEFfUEtIcndiQURvT0k4aGN5Q3VnaVlOblJyUFN2SXlTdlZMeVhnY2l4TUZOYk1KckZfRGxXMF82c0c4d0lYT1N4VmE0VUFOTFN5NTJjcFlrQUYxcXlSZ0hpSV84R0U5d1RmcFNicmc2XzFDREVyMTAya29XV3gtbV9Cd0FFTjVuSGxXQ3pHZzRseFl5dHk?oc=5"
   },
   {
-    "id": 202612310174,
+    "id": 202612310175,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "NewsBytes",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "US warns of encryption flaws, urges shift to quantum-safe systems",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: NewsBytes).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• US warns of encryption flaws, urges shift to quantum-safe systems (Source: NewsBytes).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzh0c25IcHp5RWhtYW9MbHRjWF9kdXdWdjRnb0hnb0RSX3ZoTUV0T3Mtb056VVYwNnRiTE1DR3kxaWJIOHM5R0tfbm1ZYTR0cGNUd0pNdEdGRWFzVWN4NG9ldWE1VmUtMmpma1NKalJUa1NDRGNEck5DSTllc0w5WG12RnQzaG1hVFJnbjNHaG5JS0YtaE1odlV4RjVnOFgtZHRxTzd4MHF6OEJtX3FoSEFB?oc=5"
+    "source": "ISRO",
+    "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
+    "title_en": "Development of LOX-Methane engine in ISRO",
+    "summary_te": "• ISRO అంతరిక్ష ప్రయోగాలు: స్వదేశీ రాకెట్లు మరియు NavIC నావిగేషన్ ఉపగ్రహ కార్యక్రమాలపై తాజా అప్‌డేట్ వచ్చింది (మూలం: ISRO).\n\t• పరీక్షా పాయింట్: భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+    "summary_en": "• Development of LOX-Methane engine in ISRO (Source: ISRO).\n\t• Exam Point: Indian Space Research Organisation (ISRO)",
+    "examQ": "ISRO అంతరిక్ష ప్రయోగాలు — ",
+    "examA": "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+    "examQEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "examAEn": "Indian Space Research Organisation (ISRO)",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpN0Z4YTBNQ0R3UHZGWnJrandjZkE4RkhIQ0NzZFR5UWt5OVZwVUdYb1VpdWl1X2lubUZ3NlRkNVQwTUVfZEE2TXkybzZlZlVNeWtTYWNQRDFSM2c?oc=5"
   },
   {
-    "id": 202612310175,
+    "id": 202612310176,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2800,7 +2816,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdUx0M1BPRmkyNVJSUUxJZGZBX0t0WUNDaC11Q1VneE1LdzJySHJDM3dybFJ2a3dhYUxyNEw5X3RyS1VKcU9lVXNTb3JSeXNkYnZpcDhFRVM2M0RZQ09wZFU3U1dYVGFVbDhuNWYyZng1Y1FPTFNVOGVNTlJtQlBzc1lUV0ItOUU?oc=5"
   },
   {
-    "id": 202612310176,
+    "id": 202612310177,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2814,22 +2830,6 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMV9VNTl5M0UtVWprTWJicG5vZGhlLVMxbW80dVJDNnU4d3ZIMUxpQnAxSGZQR1ZseUJib2NNYjVOdUViMlUzeERJMWZ6c2JtZ3U5SUkyX2tEZkNfcjZTTjVXMFBIdXl5aWM1NUZ3ZGNKN0hUbTltakZuZWFJalowLXZ1LWktelN0bXkzZQ?oc=5"
-  },
-  {
-    "id": 202612310177,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "ISRO",
-    "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
-    "title_en": "Development of LOX-Methane engine in ISRO",
-    "summary_te": "• ISRO అంతరిక్ష ప్రయోగాలు: స్వదేశీ రాకెట్లు మరియు NavIC నావిగేషన్ ఉపగ్రహ కార్యక్రమాలపై తాజా అప్‌డేట్ వచ్చింది (మూలం: ISRO).\n\t• పరీక్షా పాయింట్: భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-    "summary_en": "• Development of LOX-Methane engine in ISRO (Source: ISRO).\n\t• Exam Point: Indian Space Research Organisation (ISRO)",
-    "examQ": "ISRO అంతరిక్ష ప్రయోగాలు — ",
-    "examA": "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-    "examQEn": "Which agency operates India's regional navigation satellite system NavIC?",
-    "examAEn": "Indian Space Research Organisation (ISRO)",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpN0Z4YTBNQ0R3UHZGWnJrandjZkE4RkhIQ0NzZFR5UWt5OVZwVUdYb1VpdWl1X2lubUZ3NlRkNVQwTUVfZEE2TXkybzZlZlVNeWtTYWNQRDFSM2c?oc=5"
   },
   {
     "id": 202612310178,
@@ -2930,23 +2930,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310184,
     "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "remio",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Shi-Gen Li’s Quantum Training Skips Steady States",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: remio).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Shi-Gen Li’s Quantum Training Skips Steady States (Source: remio).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc1FUR1Rwc3ZvLWpEMkU0UXNTQkRaRHJQZksxVXd5ZVFta2l6NHB1SFRHQ0RCNklIZ2d6b01xaGRrUmpjUDE3YnVGa0dlY0pxZEdWa1NNbzNGTUc3SHU4TExDT3l4VjRLUExBSGQ3OHRWM2h5VC1yR1hlY0FPM1FDaXo4Nm8?oc=5"
-  },
-  {
-    "id": 202612310185,
-    "date": "2026-12-31",
-    "category": "ఆర్థికం",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
     "source": "cfo.economictimes.indiatimes.com, ETHRWorld, Business Standard",
     "title_te": "SEBI నియామకాలు",
@@ -2960,7 +2944,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNM0FpYURpdDdmOFozZDRESi1kdDA1WHpyNGJpSWkxamN3MWhiZWtRRzZNZjMzQk9DbkJHUVMzM2Yxb0VZM3A4NTBDWXdFZUs3OUpoTl83NUNXUXRVdWQyVmI1emZqaXJOSGczY2UwMzE5amMxV3JsNlAyNHZqbFhEYURUUXJMNTRTZmFFMlVXaEtVdTZmUi02UGhXMWo3Y3Z4T19fWUNYNk00ZURNUVNpMDNLbS1lbklTS0FCXzFUeUIxWVJoZmstRG5XYjBGeEh1cWVxcUdleVpSUFFIOG5SN3ZhckZRenIyTDFCVTZWRURLYTVSU3F1Mnk3bGFkN3AyWllvYmVJS1hBU2lJTTQ2SWw4WnZadXFpbWJKb1JYdUpkUlHSAagCQVVfeXFMTlptSF9yNnM1aEN0UU44ek5xdTV1NjBXWWpkY0tlY2VIUnA5SDUzSjQwRG9xVVZ5MTkzXzRSdXBBZkUxT1pqVEVDTmdReTU0QnhWTlVYWHRlckZFQWhVRmpRalY2eWd3MFdxOV9rd3EwNGR5UzYzQ3RLdVBFTUxOYmVNQ3RWUUNEUXNtWWZIbS1LYUdGMWFRT2xNWV9NN2c0TnI2T2Etd2VvdVlFb1hRRzV2OXdQREFRVHRpZnk3cnZxRmtGV2t2LXF5bU5GVnBWY0prUzVJcjBWYjhFaVB5WlZGVWQwM0J1YVhBcFJ6OE9NUlI0QUpJZk5jQ2s1cTl5alFMSHA5WHdKcHhrWktsb2lSSC1iWERnZEduVEpYOXpaQUhoS2taaU8?oc=5"
   },
   {
-    "id": 202612310186,
+    "id": 202612310185,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -2976,9 +2960,9 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdHp1dGRGX2RLYzVDZXJZUm9uUG5SVXRVSFlIcUptY3lPTUxrWHIwOG8tZG5pOEJ4THZ0LTMyRlJlbjQ4elpvTXRzWk9QUndEUV9xVEloOTQ0YndDTVlNOUpZWlJzeFA0c24yaWdKVVJEMHEtckxYLVJHcGFJaGgxY0NsZm55eXh2SjhjNm5mc0NXSVhtT1hhMVkxY0JqeGh0MVRTUF90OHpjTkpSQjBWd3E0akUta0ZYYlBZZGhaMGU4SzJ5a1RTN3hWOTVwWnhSczV3TXp1cldxTHhob1MtaTl2MlgwMVRLMXhkWS1n0gHzAUFVX3lxTE9fMm1tN3k4RTdUc3lJQjVnRlJDdDcwVlcyQktBUUhDeWlmRjFLRnpJTjJjV1pPYWZJUzFBVUljOTFneTk0U1I5R3Uyd0Q1WGY0MzltS19aYUktYlVSeXpXMjA3VjhvNGwzd1VQb0NHbU41VWJVaGlRVVNxck1KZE9JM2hDSmNyVnVrcWZzMGNFR18wekJNcDF2MGc1cVM3Wi1rRnNvcDVpQTNRT3YyTWhhWjd1aXM0S3BPRE5meWpVLWdDYm1hT2RST0RkS0FRazhQWEQ0UmVheUM5eFpQcGJsSGFDTXR1bGV3R3pSRnlGMzNXbw?oc=5"
   },
   {
-    "id": 202612310187,
+    "id": 202612310186,
     "date": "2026-12-31",
-    "category": "ఆర్థికం",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
     "source": "cfo.economictimes.indiatimes.com, ETLegalWorld",
     "title_te": "GST కౌన్సిల్ నిర్ణయాలు",
@@ -2992,7 +2976,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFZmNUZNdHlpWmRqMWtUOGJVTXRQblREbFMtYk1YMkhPUmQxZ1RnZnpiSFBaY0F5Z25veVZwN0pQV1l5Y01fRGczZ3E1ZVNsbmZnazBvTDhkUndhZ3FqV2MwSGpJS3cyd2w2ckg3dGY3TFZ6WVZzRVFBeVJlMXdhZlpzckVSTk8zNzgyeTBtWnctZGxqWHNzakdCNkNoVzVtcXhURTF2cFhUcjlBY0NnX3ZvMNIBuAFBVV95cUxNTWZtNnRIYVB1b2JDNWRXZlVRNkVlR0M2eE9wWWJVR3JJRTJ3N0dqQkpzVllJc2V5Y3BfUVNvcjdsQW9JN3ZKRXhOZTRHWVptRWtOUzdoZ0U1a1AwSndqYzdVRFM5QktkWVpWVm1hbGd6U285X3dDSFM2ZW4yYWlLa01NLW5QaHhOQnVtR0xiQXk4eHJhOWNEYzFlNmxrUUZnbGZoVEJTRXdoLUxoM1dRam5sdzFPNFBE?oc=5"
   },
   {
-    "id": 202612310188,
+    "id": 202612310187,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3008,7 +2992,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbnZROEJQSUpoT0dDNmd3dFFkOXczdF95Ui03UWk3cU1ZNXZMbjNTS3JiWmtZVUNENE5hYXdReEpQR05jVkJEeWJWQXp4WnE2bUg3VkpBTXVhUGpMS1IwNFZMWFg4dEh2X3ltSU14SV9yUmpDYWR3TE5PREsteUhtMzNwT0hUc2FCYl9Jc1RnVTVVeTAwd2hHTkJHRUVnaXJwRlhCLWhLTHdCaHpRT0U0WmVoc0VMVG5qbXZFRnZrSGdQeGZnRXBtVnh5bUF3d3ZKamhCemZuRXRLcVVld2Z3ajdB0gHnAUFVX3lxTE1XV2g1dnhiZkh6UWlIdGJGdXlJYUNObVoyNWhCckdyaE9fQ0lsMHVSV2otSnVnYWJwWGE1WEFZd0xGU0dDdmdGaWtISHpBLWpKS2NOb1RLaHR0NTYxdVZaSThzdFdEcFZwRVkwV0FhbW1lNU1TOGNXTnVDX1VtVVhiOUNRemlhZ3p6WDNndTZ5SkJRcnRvSFZkNnkxSEZrMjdCOFZ5ZUplYXVqV3FlMlZ0ZHBibmlOYjBQalpCSmdPWEFYSm5VOXUteHItX1o4blZVV0lsRjVIRjFKMzJ6U0xSU3NJcmpPbw?oc=5"
   },
   {
-    "id": 202612310189,
+    "id": 202612310188,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3024,7 +3008,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQTnpBbDdiOUxSVmFfTUg5WHFHOEdJTE9lTzN3R3JBY24zZ0NmUFRCbUR6Q0ZjWlJyLXNSR0tSNG5tekk4cGl1d1B3NFZGWllKRHhaWGVnWVhjSHVSaWxQcFZyQkw0M0t3TFpIT1dSYkhnYmI1MFhsUTFHVUwzQ0hxOVpyUWpvQWZvLXpZSFQ4MmItWEIydnFtRm9YaGdXS01VWnMzSU04X2w0a3Fidnh5QlEtVmo3aWQxa2E1WWJSZVRuWDZGSWxLUWZCTlh1Y3ZubjVYOFdKQS1KM3VBd2lsQTZRU0FCNmZKTHBwam40eUhOQkYtbWV1cE9LdEtrWXhxY2tfV1dtbWlnS3J1WmlZ0gGUAkFVX3lxTE9qOGI0UVE2enM4MEhTZGJod0ZRMmtwSV9KZ01zcWxPd190d0RNajA3ejBZQkJ1SVI1aGE4S0Q5eWdvNWdOb01lNzZhTFRmMmloTHZYcWdmZm5xQnExcFRWRWI0MmVrazV3NVlrM0l6Q3JTZTdZMDlqWS1VeFFwNUQ4dERqby1xQTVzbmZHaGx5LXNBZ3h2NXhNc1MwcXIxdUp4VUlYN1dJSktoYUs4b1Y4b1FSRXJqTldsOGY1T05xeFlGUDM2TTNveE9QbTdOSFN0Yjg5LUNUSFJSbVp4Sk8tWi1XVTdpMVlmUDU1ZnIwWXVsRkluTGRwYXpuREt2RjZkTlZFaTBFZV9QdHN4emdZQ1VpNQ?oc=5"
   },
   {
-    "id": 202612310190,
+    "id": 202612310189,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3040,7 +3024,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNQnVPX3NVOHRtdGhoV1JXaVg1N3FqNlRJRkstZ21OVTQ5elRsMGdJaXJpY3lfY21SbmRVYlFTRFlSZWN6UkRjbnRGek9QQjVsOEtMVU9JSlRjUlRZc3VKRm9QMXpEUlIteTlNTG9XTEN2dk1WREpwemhqamkycnNvdXRNclBiMVNZdDgyU1V1MmZQelZGaUlEb2VIMk5wa08zcnNRazQ5MnQ5bUJYZ3hkQlp1SzhBNTVURXpqcS1YcnJIOFJBdEM5QndvZ0FOMWppNGlCbXVsQzl3Z1NCSFhlenhNQjM5NHhucnFFcFVmYm1kM1JmWnBoNTY3NFNfSGRrMnNIZGRIVWNYTkZn0gGSAkFVX3lxTE4yTUZJeU84eXJvcGkydEZNdjhsNkhQMThrSzUzYmVvZ0ZHa0tWNGpBUDJXazBiVE1aeUZ4TkEtbFc3YkZBZ0JWR3hxdlFrRFRtTjBoekFoUFl6Qk5JN2NoekxBVE40ajI5aHU5bDJJb1J6eUNOSk81NWJwQ1pWQkplY2FkbjhwNXd1SWFtdDNuUWV0QkJnN3RUazEtaFJScGNxblJ2Y0dpcG1KVnczdlZOU0FIOEQ4RE9KdnRPY0EtVDYwZlo4NFBIOHVxM2ZSX0ZEaXcxbEk4Mm1EMFRiT3dmMEZ1ZTJPTmNnYndPenNHa19PN2NtY1AtQnpQSEdIRFIySkJfd09zSVRFamhUZk4tMkE?oc=5"
   },
   {
-    "id": 202612310191,
+    "id": 202612310190,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3056,9 +3040,9 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQdTdhY0VWUkNYcTVzeGNQb2ZySHJ1Vk5obHBmSC1ZV3NGdHFtSFlNSlU4QmQtUVV1QkRSSHc4Q1lTM1dRcmtSRHlWR2EzNDdBZVZzUHhBYTVFaWZpV0M2RzdpaDBpbzJ6M0NqUmJaY0xIal80c2FFaTVDcWZzc09LZWRHMlZ5RVRINFg3SVAzR3BjUk0xblY1LUUxOFZhbjZXTkxMajZpM0I5U3BQZWREMS1OZzJuWWFKNlN1QUdMMklSM2NORmxrZzJXNjVNTjRwYVRsUVJubGpUamFSd1B2UXQyLXIya3B4ZGhSTzhUamwxZ1J4ZVVUT3hYaWZvbnFhZzMxU252Zi3SAY4CQVVfeXFMT2N3Uld6UXZzSDlZWWJhdV91TXRXaEM2ZlJtcHlnZVZLckMzUl90aUYxc2JlWU5IZ0lnRXBxR2ZoTEhTaG9XbDE4RGRSc1d4ZW5ieC1FaGhVQi1uSkdMbWN5MnUyNFBRRHpUMGNudDBPdW1CNmJnOGZwOUtRb3hoQ1NrTURZUkJsc1pfY1ltWnJLdmJCYWRkdUF5M2thNnc4elZ6bHhaNmRsUXh2TmFGUld4eGVxa19BWnRENU5uRGc0MTlVQXFESG5VM21EV2k1bnpMajR5dkE2ZHZ4NUtNVEJIbVJyekFwX1Y2dGpBMjRzdWJRclFUbUtqZVNoMmptRW5abXd1NzRBLWNaV3F3?oc=5"
   },
   {
-    "id": 202612310192,
+    "id": 202612310191,
     "date": "2026-12-31",
-    "category": "ఆర్థికం",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
     "source": "ETLegalWorld",
     "title_te": "SEBI నియామకాలు",
@@ -3072,7 +3056,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTGMxQno1RGc4NjJWaVIzNEZNQTM5ZVpJbG8wMXNWbHNZSlZnRXp0d2RrZW0wNkE5QUpBLTJsVF9xSUZhSE12VnRhSHRTMExBYktBM0tXd0tOX3RmQXlzTGZ4NTVlVE8wOEdNRnBEWlFiZ2hBMmpWT0txMGVLSlludXM0VnZwaTEzcjNDUzlSSVg3c3Y0TTN5akdhSXlWZ0U4TjJnVUpkMWoyZU94S2lReDBBa3dneExSRTJVMklEX2FEZGVxZ3IybFhIZldRUGRndkp5dVZEMjBwTFZoM0pKVW5SdFBIVmtvVWE0OWVsUUhmMV9RLWfSAfsBQVVfeXFMTUJnQVpnWXBuVzhhVWxzSzl1S0d2b1pJRS1GeTZsYUlNVVhCOXVnYVAxYkZuWHhpUzZJR3ZWYW5zOHRiVktFM00xTk5FSm5YS1RJSDk3N1l3dGNGejlsa2pjdk5kQmkzYVRpLWlZQ1I4bDBWTE1pVFVXYktkMWJDaTRxMU54RlJZelRJZWhYMnpvUzh2bEJZV0lQTEJIbUV0SFVYZmc2UUYtb0lyOEpjY0VBek1UNlFyWHZ1S25jRWNDNWhDX3I0ME5KNndyakZWU2I3bElYeEljTXFtcjJnZUFPOVpsOWM4QVQ1MmNJS0Z3Yjd6VG9LNnB1Qjg?oc=5"
   },
   {
-    "id": 202612310193,
+    "id": 202612310192,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3088,7 +3072,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMFZHSmJoSkUzVlZzMHZIU09TNUxqR1FLZnRUalJ3RmVoMmZPWVBnRWRwZkt6Y2hZeHNjQVpnZVpVSXBJU0NoM2tGZ1J6Vm9HUGtqTUVneWNSajVsNHc2eGFBMm9IR2tDamVSNmxUTVJqTlZGUWNPWHBkVWxTU0hfVGRMTDF5UjR4Z2dqdEFNM09DcEFwYVBYMXd5cGcxWDZPV25pTHhPdFJtbXN1OEZSbVhKc0JMejQ2NXZTZTFpVnBxZ19i0gHKAUFVX3lxTE1URHZqRm1iVzJnS09Va0w4eDBwLXFDV2lsMFo3bWpGb0kzLUhnSU5HYlVPY2xZOUFFRXNjeEtJd295QTlnQ0E4aHRxMlFRX18wSkZDZl9JRlg4aV9xZG9TQlBNX250UTRSUHVYc1pRTkV1anhlTVNwTjU4UC0wRElFUzFCZ0QwSUxCWF9DRXI1NldPUGN4c0NodmhFWDRwczZJT19OUDdvZm1IQkphLXdnR2J3bExvdFpGLW9XUDFDUmxTS1Fzek9aU2c?oc=5"
   },
   {
-    "id": 202612310194,
+    "id": 202612310193,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3104,7 +3088,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdVFCNTBxRkIxWFJYVUNOQmdsNjNtNExIU3dvQm5FRGZMWExRSjJPSjVvM2sydVJHd1BYN2NnNjJ4SUF0b1AyNVZzam9DSEJOaWg0czdFRWFINGU4QTRZTmNqVEJmYWVTYzEtbWdqYzRTZzNfSWo3Q1p1TVJ6a2RkSkVoSVJXdmw4ay1PVW5sTnJNQ3VWYjFNcHQ0aTZHVENTdll5WnBvR28xQnpMeHhBYTJGSHNreTh4ZjZLa0JuOHo1UkExR2xNenlJVFNqazdUQnNvbkM5c1JnS3lLM0VOakZMb0JDbHVi0gHuAUFVX3lxTE9HYUlzbTU4blh5bzVPMUlvLThCdE9mMWxLeWk5Y1M5bDl1Qk5EVTBVREVEZHNmTE92WTJIeU1CeVFZZjhMdWJVSHMzdTdmU0NnV1pCempnSGl4dlVZeW56VmdGRVE2MU1jMUdTbzRYNXJUemx5Z2w2N1BXMUxjUEVkakFpU1hwS3MtVjVMTktfSGw5dE0xYVRJbWhBbDlvbHl0QkxNcGplVHEzWFl5TlNaMnNXVkFWN2VIYTZ5NXJ1ZUttWFBuVjBGNFV6S0lWWXZCbUtaSWwwUU5GYlo3LTk1VEtPTDAxYUZ1aTBlZnc?oc=5"
   },
   {
-    "id": 202612310195,
+    "id": 202612310194,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3120,9 +3104,9 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWkJiNG0tejBGOUo3YV9rSkFacVBKRTZ3MzBqSXJheHU0SUE4bThuVjh5aUk0aWoyUXBVMU5UU1YyeEFNUWRHV1JGTFRjWkdUTkZGaXdLb3l5Vjg1alhjcC1hUld1cUhpUDBodWY3LWNFRURVNTU5b0RMcENfVTBlZWdjeVUtRXVvejBBTFZTY0JGTHB5c3NSbHE4Umpfdm9USFJ0YnMwdWRsOFhuNXo1eGhnRFQxV0pGdU1xY3NRUk1FNl9D0gHKAUFVX3lxTE94RlVBMFZwaGlpTlFZYzM4NkJBMlhBYk1RbnpzbzNlb3hRWHdJVkFxejgyVW1iQXgtQkM1RXhjWlVYdzRscG9mMWs5MHRZb1ZxQ055TmpxRWFLYU1kVldyUWw5YUJMQTRfclNibmdKOWF4VjdtX2RDOFdYcjdBMWJoc09ya0RSbUx3R1E1dGtRMHVrbDR5dVB5ZmFmZENabHFIVC1yMEdPbEIwRWJPclo5ODh4ZGdCMkUya3JxTzZ3cUZkYUVRZGtCNEE?oc=5"
   },
   {
-    "id": 202612310196,
+    "id": 202612310195,
     "date": "2026-12-31",
-    "category": "ఆర్థికం",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
     "source": "cfo.economictimes.indiatimes.com, ETLegalWorld, ET Government",
     "title_te": "GST కౌన్సిల్ నిర్ణయాలు",
@@ -3134,6 +3118,22 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Under which Constitutional Article is the GST Council constituted?",
     "examAEn": "Article 279A (101st Constitutional Amendment Act, 2016)",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVS1wNDJmcmU2TmJkTDRkeVc5bFc3N0o1ZzczUmM5b2Rrc0VsaUZIM2xUeWdHWVE4VXR2b09Zb2tBVHd2aDh3NzRQY2N2UGhzck90UnVVVndBSzV2TTlVdVJ3N1hLYlVaU0MyTnl2NzI2YVZHeXU3VGJKVDM2RlhQZEhMdFlCSm1uclVaa3g0aEZsRHR0azJaUUkxU0R4R0ZacEY0U3JMbWFTMmdGZGdfQmdrTy1DYWtwbmfSAb8BQVVfeXFMTXhsdWJELVo5V1BUUE84YlEyWGpLLWs5R0g1UjZZQnNETk9CVFNkVFg2M29nS1lGZ1N6dm0xSW5KRjA3RXEyUW0zU3lDVk94ZTJPODg4Y0VWeUhWbVpHV19Td2JfSFA1Zmd5VHFhRWdNb0FhY2lRRzlTMGpQVm54RzN6WXhhQnlEd3V2VTYzdDY0VllUOXFBLURsaDRPNGVZT2gtQVVvUkhFelpqNU04TnVubDRlRVlLU2M1bFlNc00?oc=5"
+  },
+  {
+    "id": 202612310196,
+    "date": "2026-12-31",
+    "category": "ఆర్థికం",
+    "examTag": "UPSC Economy / RBI / Banking / SSC",
+    "source": "Livemint",
+    "title_te": "GST కౌన్సిల్ నిర్ణయాలు",
+    "title_en": "IRFC GST notice tax demand cut to ₹50,000 from ₹397 crore; stock rises 3%: Buy, sell or hold before Budget 2027?",
+    "summary_te": "• GST కౌన్సిల్ నిర్ణయాలు: పన్ను రేట్ల హేతుబద్ధీకరణ మరియు వసూళ్లపై తాజా వివరాలు వెలువడ్డాయి (మూలం: Livemint).\n\t• పరీక్షా పాయింట్: 101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
+    "summary_en": "• IRFC GST notice tax demand cut to ₹50,000 from ₹397 crore; stock rises 3%: Buy, sell or hold before Budget 2027? (Source: Livemint).\n\t• Exam Point: Article 279A (101st Constitutional Amendment Act, 2016)",
+    "examQ": "GST కౌన్సిల్ నిర్ణయాలు — ",
+    "examA": "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
+    "examQEn": "Under which Constitutional Article is the GST Council constituted?",
+    "examAEn": "Article 279A (101st Constitutional Amendment Act, 2016)",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRnptMlpJUTlHekhSSzBORERXTGlSQjB4eFFnSG9lVWpXN1d6LVpfV2Y5Z2M1ZlgzQWZZaDNTRFNYV05QWkRoODFnRjlnVmxLNHlhLTJEbDBNLWRVWEdXZjd1NDRvVEMyMEtvRVJnNTJ6T21TZFJGZDVBcU1fbGxZak9UOUt4U0FnWWxZeDE4bEpfOXJMUXZLVVN6eXdLd2FWbzV0Ykx6Vk95b1hWWURLZ2hXenZ6c25HMUo0cUkyeDczV3R2eXB0cTV2blZ3THpqVk9PeXN1ZDl1a0EtZzF6VGV6dDBDMGdjQy1FcDRueUdicFdxRTVJbFk2bmVOZ3hOaTByWUtjTFlfTkpsNWfSAZMCQVVfeXFMTVdEYS1md1lqTWFVLTZSaXVGY2ZmTnJaUGU0dEQ1Ry1GWXVxMzMwdXJQZFdaVFFWcEFZM2F1WFhzMVZmN2JING9hd0ZNaGZFa1ViMEpiemo3VnRMZ21wRzFFeVV1OHo4aWYxWUZlRTFHdHBDMDFVQjNQRU9YUWtURXNjaGFuNkN0YzZSOUZHeGJrWHVvUXVDZGpvNWZhbkg5X2NWazJ3UDc3NFpIUEJSMTdyQnRvMHdjZ3VSRVNjMC05aFFmU1A2aEVjbXl6dUpiN1piX3pEZEpfcVl3THFteEZMNFB0TnZ3bmhWOXFjS1NXZEowcXF3OWFFUEpEZDlRSE1tWWFiVmtmdl9nQmh6NllRaWs?oc=5"
   },
   {
     "id": 202612310197,
@@ -3154,23 +3154,7 @@ window.LOCAL_DAILY_NEWS = [
   {
     "id": 202612310198,
     "date": "2026-12-31",
-    "category": "ఆర్థికం",
-    "examTag": "UPSC Economy / RBI / Banking / SSC",
-    "source": "Livemint",
-    "title_te": "GST కౌన్సిల్ నిర్ణయాలు",
-    "title_en": "IRFC GST notice tax demand cut to ₹50,000 from ₹397 crore; stock rises 3%: Buy, sell or hold before Budget 2027?",
-    "summary_te": "• GST కౌన్సిల్ నిర్ణయాలు: పన్ను రేట్ల హేతుబద్ధీకరణ మరియు వసూళ్లపై తాజా వివరాలు వెలువడ్డాయి (మూలం: Livemint).\n\t• పరీక్షా పాయింట్: 101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
-    "summary_en": "• IRFC GST notice tax demand cut to ₹50,000 from ₹397 crore; stock rises 3%: Buy, sell or hold before Budget 2027? (Source: Livemint).\n\t• Exam Point: Article 279A (101st Constitutional Amendment Act, 2016)",
-    "examQ": "GST కౌన్సిల్ నిర్ణయాలు — ",
-    "examA": "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
-    "examQEn": "Under which Constitutional Article is the GST Council constituted?",
-    "examAEn": "Article 279A (101st Constitutional Amendment Act, 2016)",
-    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRnptMlpJUTlHekhSSzBORERXTGlSQjB4eFFnSG9lVWpXN1d6LVpfV2Y5Z2M1ZlgzQWZZaDNTRFNYV05QWkRoODFnRjlnVmxLNHlhLTJEbDBNLWRVWEdXZjd1NDRvVEMyMEtvRVJnNTJ6T21TZFJGZDVBcU1fbGxZak9UOUt4U0FnWWxZeDE4bEpfOXJMUXZLVVN6eXdLd2FWbzV0Ykx6Vk95b1hWWURLZ2hXenZ6c25HMUo0cUkyeDczV3R2eXB0cTV2blZ3THpqVk9PeXN1ZDl1a0EtZzF6VGV6dDBDMGdjQy1FcDRueUdicFdxRTVJbFk2bmVOZ3hOaTByWUtjTFlfTkpsNWfSAZMCQVVfeXFMTVdEYS1md1lqTWFVLTZSaXVGY2ZmTnJaUGU0dEQ1Ry1GWXVxMzMwdXJQZFdaVFFWcEFZM2F1WFhzMVZmN2JING9hd0ZNaGZFa1ViMEpiemo3VnRMZ21wRzFFeVV1OHo4aWYxWUZlRTFHdHBDMDFVQjNQRU9YUWtURXNjaGFuNkN0YzZSOUZHeGJrWHVvUXVDZGpvNWZhbkg5X2NWazJ3UDc3NFpIUEJSMTdyQnRvMHdjZ3VSRVNjMC05aFFmU1A2aEVjbXl6dUpiN1piX3pEZEpfcVl3THFteEZMNFB0TnZ3bmhWOXFjS1NXZEowcXF3OWFFUEpEZDlRSE1tWWFiVmtmdl9nQmh6NllRaWs?oc=5"
-  },
-  {
-    "id": 202612310199,
-    "date": "2026-12-31",
-    "category": "ఆర్థికం",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
     "source": "Livemint",
     "title_te": "GST కౌన్సిల్ నిర్ణయాలు",
@@ -3184,7 +3168,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQRjBsMGg4ZG9hdjRLenJIQkhpd0pwWm5NUDN5S2MyQlJ5MnUyb25hVGstcDJoSE9Ea2RuY2lqTFNYdTlDY0p6bXJ5WGdodlBBeXZXa3JUSk42djlMNTBvSHk5SnJldDRiakFtZnZtSDJyYzFFdUxTcTVjX3pGekVwYWIxdnZsLWVxQ1NXWVNWOXdncEJZOW01NW1wNC1fM2JPYWFxekJEUkh5NWM2NUVPaFpLd3NpdU1SakNzZFBKRnlnelJxYzFtRjhjYm1pYjRNU29RN2I3SEttRjlXOHhNSnRGZk5NVkloRGdSSG9NVWhfUldhRVZsRkt1OVNNZkV0UnV6cndkcTfSAY4CQVVfeXFMTmU5dUFJdzNSYjBZd3N0N1VUWEFsZXlIVUxaZHhIQkFkMkpXUlh2S2g3aC13WUZRMWljQ0hPNnFxZmwtcU9FUmk0MXNfcGl3RHNZVmZoRk5RcFgxWWFpcE42c3JDX2Q5YUVFTXkzdjZOZEIzSGQwS3htT2RaNTlDbnU4dGZ1OEV3Rkt2X2l0ZWRlQkh2Z1NYaWdDSGtvSG5adHowNGVzRlV3dVhUQWhRS1NkeFJZaTh5Z2ZSV2ZSaFFZWmlGcTQwaVNLTmluUkk5bGQtUEptaEZ1Q2tJSXhWaUNBY1c1SlFUc1NBVTRwTTdXVTUtUlJ6d3UxTHF4TTNFREFFaFVMS3JSMVRUQk9n?oc=5"
   },
   {
-    "id": 202612310200,
+    "id": 202612310199,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3200,7 +3184,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWEpROW1vTDF0ZGZpZWN0Q1lqZjRjemFLTmdYWU9RWU5qZ2tCaE9EYU0tRUk4dUpGS2F1ZWxLcnFlREx5WEUxamJ6NFloNXVCM1NLenJzSW5LS2I1S3JKSTdoQ3g2cE0xMkFPNjVFZEtfczVjbGtUcFJIbHZqamxoR2p4U3czaVBIZTFUamJabExab3dEamhGeVlNaXc3azdLcDJ1TS0xY1NkaERsNlBOenpROEFlRzczYVVhZDZHajhhQ3BiTHRkWElRV0hGWWRncEZRLThn0gHbAUFVX3lxTE5HaTl6eDYxRFlvS3gxNzdFMnNzSW5ic2h3dGFncXgxTkNXVWhHN0gxaUswcXVETWFwTlB0V0tkc2R0b3RLVHFzb1hwVGlJUU9HOUV6X285eHFTWHBJTEQzY2tjc3dIcjZkUDJvbWpUMUQwZU52Q0RZNDlrcERUaGQtXzZVVlc1RTVOanZNNW9nWFo4R29qVFZPQWhiWGQ2aVNfUUw2aE5COUxXSWRqZnBWdHBUa0tmR3YtcFA1S0VWcWRWSFJETUh5ckZfa3pQVS1OMWxDYWdLdnlGSQ?oc=5"
   },
   {
-    "id": 202612310201,
+    "id": 202612310200,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3216,7 +3200,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOalFVbzlaYTZUZkpQdHV4YUdBcFUtMGpsV1BDYnNUMXRCbmZ4d2FIV19GUm5ZN01HcGxNMUo5V0gyMkFfMUdySmN1OU5CNnFuX3h5aW1yem8zbS1zb1JuVlJrNjAzbWtQRk9kYTB5Q0RZR3RXOGNNYnY1THlxYmhNSGRhMmp3aUNXWVpCUXVTNnhJeW5GLXExWVN0S2hVSnR3YWRHMExlRDFaeVJET01NbEI3dHctZmVfYjZBa196ek1QdlJocmgwa1NTcWpNR0FhWTBRcjdVWUNBdDBaYi1RZ1h3a3VBM1ZBV3JNQUsyWXRwZTgxQlhWSkZZcXNqcXJxbEZab1dJQV9Kb0lYSGtsNzJNQ3E1QkFGTF9SY1BxeHlad9IB3wFBVV95cUxQS0h2QnJ3RHU0ODZaNUtXMWtLM195Ni0yVTJvTTlLV3hGLVp6SG9YSHlzVm03ZVFZNjhpMWc3WENwQkdnTWJwVjV4bTF2NGluYmgxX0RvMWFkYjRfQXpQdVQtYmtVQ0w4N1laWlFnTk1lNjVsbVFPLWwwdHQ1R3pvYzBzYkpoXzlGNnc5TXRiZFBtSnRzTFRmVkR3N09aaWdOaFBKWDV3TnVpRl9ZazZxZXM0SHlhLWtPeGM1Z1RveUZUMXFmZUNuTEVscmdEOGExTTR5UlNhTFBZZUlTU213?oc=5"
   },
   {
-    "id": 202612310202,
+    "id": 202612310201,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3232,9 +3216,9 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQblZ5OTBvT3VQQTRJYjVuLTNYdVJNMF9lbkp2MUF3elJIY3hfQUpXaUZzZVJxRUVmalRFZmRVNXRsUWFmeURHeXBnX0FNTjBmX2dkdU9lUTlLODlDeVJJMjVnMlp4MGljOVhneHl4ZDR0cFVNQldWMHJZWDI2UTRZU25OTDZJV25OdS13ZmttNjNkNzd5ZnZmVzRrWHJVZ09hWEtCaElJX0p6dldGSFpCNTl2MDhrdmdOQTFBSnBnYmVEd1NhdTRjWWxNbmlaT1V5WkZCamY0SzhmbzFadkFiTVptMkQ1OUNlSjJlb1psSkdfeGF4T1pnekZaTDTSAYICQVVfeXFMUEt1OXFfaHRlekhiRUV6UGxDa0xhVUY3Q3JSa3p4SkQyYkNFOGYwaW1FaG9renlySzE0V0JyUEFMc3U5VG10Vmp0Nk4waEpqcUlVeXg1WkpiV2xlZ3RCbXNoOGFrVGtqclF3dmRUcVFhRjJVZU8xRjFVSTBzX3g3NHZZMG4wMmpWeWx5a2RxVWJIbW5odlh5RXdaVjFrbmthenlVTXpqVk0zNWFqcXpfbWdLVEZFcnZtYjRXdGEyeU9tZV92LUdfUFk4VXJ4OXJfb0ozdnVuMkR6bUw1NEc0QUM3Nm5ubWJ3Q0JJajBQWE5tX2x4ZXlJRzYyUFpyZDRFemFn?oc=5"
   },
   {
-    "id": 202612310203,
+    "id": 202612310202,
     "date": "2026-12-31",
-    "category": "ఆర్థికం",
+    "category": "అంతర్జాతీయం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
     "source": "Livemint",
     "title_te": "GST కౌన్సిల్ నిర్ణయాలు",
@@ -3248,7 +3232,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQLTRXbVV0dkZZRVdTYjNTSm94M3NhOFEwM19VVkFzZThQRGZWVXBlRVF4MGl6VVZVellGWDl5UE9qZTc0WXA0cGJSTVItR2s1UnB6UktkeEw0eWwzVXVUdFBpQ0o3alBaS2E3YTdOQWlpRUNtLUtoS0YtZkNkLUdKeWpidF84ZUlaM2l5S1NqcVU1LWRfRVhWcnJDRWI2ekRDbFlaMk11cXpJekM0dVB5dmxmVHI5X2FwR0stRzBkUzdVdzhnME9zOC1zYXBlRk9hWHlYY3J4U3BvZ1BHMEd4emZwQ1R6cktpaGQxS3IyZ2lCaW1LbUYzSmg3aWROaUtKLUdELXBIbnY1NGFo0gGSAkFVX3lxTFAzblUwaFZnVlRWbzFUcDVZd25DMk03aldPZXdsZFRnTmpUMG1iN2JhYmF5eC1hTF9kUVNGMElQSW9iR09qSnRTRTFQSWxkZUdidDFTdXNTbWpUSEhxclk0NFQxY2NNeHo0UW5sRkFCd2d0RnBIa0tzU2hxRUsyUDllckhzdXJILVdHMm80TXpUMmxHWmlNUzBCZnJVTF94UFdTWFpNeTVicVdDTzRISlc0aFp1bmtvTUo5TnJsdktTZzk2UXZnQ3BsRE1YSy02MzN0SDlrUHhqTi1KRmhWZWNzN2F6RkxrbHg1bVp0eGYtbjhVV1JlZ25PYTk4R3ZrUlh6ZmNWUWJqeFlWSlAxM19PQVE?oc=5"
   },
   {
-    "id": 202612310204,
+    "id": 202612310203,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3264,7 +3248,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNekd5SHJuVmxXOVBFdk0zR1FidVVFUml1Q01tQTA3LVVncmU3MnAzUHF4WGd6WUdIQUhma0M1aGhrWktCVUVMSlkwZ3RKUTRKc1E3NXVfdDA1NW5NSVBMVnRzcXUtRTFnN2JGRTQ0YlFWaEszNU9ZZXRDeFdDbFNtX0FBYTFZQXYxWHhCdnBOVE8tMF9iYXdIU2c5TTdUWUxYLUtmdXpiQ1NnbExBVHk5a3d4SHY0N3dkTC03d3dpa041NVIzZ1pNeE5nSW1xVUo2ZDE0VUVKbkJ4UEJTX0djX1huXy1Tc0xzQnBBb3RPWE5RUVRhSzlJ0gH8AUFVX3lxTE1lQUJOWlpRN0VoamtFZENTdExtQ1JyM1pTQ3poaWdxMmtBbDhsdVdDekIzV0VnZEZrRFBKakk4YXFaNG1CZDJIa1ZNcXRCeXR2R0wyUkFMNzZRS0lDdXBtbGswbUFUdEVwYnJOOXVfMGloVFlURVB3c2VYaFpnbTk0STVLVWlsUXpVa3JIVlNRNUJYQ1JHWnFkaHVORExMUUFrX05TOERrWk1XemJPbzFwV0tZckRlTkNWZ04xMVJjR3ZkZFotaVpoRkJCWXJXcmxMVU1yeVJRLUROc0piS0RUcHJfWEpjaGdiSUM4SkR6NDBhdjFTWUFLY0hXSw?oc=5"
   },
   {
-    "id": 202612310205,
+    "id": 202612310204,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3280,7 +3264,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOHpTeFVsb25obkx1S1VtZGR2RFJ5U1I4SGxCUkRoY1ExT05USmJSWmEtUWxZYUowVUt6NDBvSFFSR1RCSi1KZnpERUhVXzFSZEVPZ0ozTDM0Qkc2VV9DQ0h0VEZPaV9QZWZ3WXUxNU1fYVlzZkxWQXdKS2VTRUlJdVZWalN5VW1XOEVSZnhmWlVoMXJoVjdIN1RZMnNJUVE0YldoWFU2ZHl2a0xUQ1JNU2ljZTlmLTZXNVVBT1l6Q0dZTThnZm9vTUktSGlTQUFE0gHWAUFVX3lxTFBvZFd1UTVRby1CRjJQX2pwNzlvbGt4ZVFuNzIyaEo1OWMyQlFpUUFKakdOeC1SUURiYTNXWm1VcEFMU0dGRXk1bEc2VXRtR1NqR0UwOTdFR2o0WEJ6eWNFNDlTY1pqY0prV3VqV05LalhFVHU3TzZ6ZlQ2S25ZOGFkTDEycEQtUU5OZUJSR0E3cE9YcVpGV3hDUWdpM3BpdFZMcDd1YmNuMWczekkzNjZ6RFE2SVdPdEM2d25xWXRGVm1OTnhrMXRkUHdUMHRSbmJkQmFOWXc?oc=5"
   },
   {
-    "id": 202612310206,
+    "id": 202612310205,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3296,7 +3280,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYnBFdkd6Yzhta0VURklzbHI3MVpoUHVhZTUtc1hXQXNjZkUxQUwtSjlRMDlCVWI0U2dXTTdmSkgzV1VVdHZvRlh4a09CcDJHY29fbldPazN6aEtubFFMY1JjTjlIdXpOeTk1OFRPTW9NWndiblFKbHl6Uk5hNGRDZFRaWVJabHJwN09SM3oydGc1ZnYyMEtwZ29LWlY2WTFmdVpWSVdQWk1sZ2VoQ0ktaU9GSnJ5b3ho0gG-AUFVX3lxTFBldWVJQ2REanFZbjFEaDlfeHZ5emkzVXpJLUdIZFN5eE5Vc0lkYmRYZzJFbmt4UC1VWVNfMjVHcDBrODh3a3M1dS1LSUVxRi1YVWxFR0pXWDBPTDV1TGptRHJXdWFiVm13emFuaG1fNGVqeHFpbGNMMHBNcndSblR0MmE4enhMNktjcDZEeDhLM3pSZVJ5OFM2cEM4Y3BZdXJNWFJpencyaW1ad3hLdmJIZ09tNmxpbkRNUXpjd3c?oc=5"
   },
   {
-    "id": 202612310207,
+    "id": 202612310206,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3312,7 +3296,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYl9COW1KdUxHR3REbmZqcU5sSElJa0V2ZnlSQWs4VTJhRjIxNWMxS29mOUE5d0JDNGNKUkdjZzZDcXRpMmlSMG1lZ0xHZFFUR2NiMkQwMzM3R1FQY2V0bmthSE8xaTNiWDVlU1lPOXV6Y0t2TVlUdlYza1BqZ0NESWZxQldKclNuY0lnQkZpVDl3Y1A4UFliTmZRSGI3YWNVakxyNVVIZWViU3JVOXB1Ukc1SmpjU0FzN0RpNFFsRGtCQkEyYm9TcHRyXzgwRHRfeGVLM0NGb9IB3AFBVV95cUxQNzBFQVRrZE5yX3ByYjREajh3UkJvYnJQTzVWdnE0cWZCQjBfYVRjZzdSV1BPWkpBbWEtejZBQ1gtTnhqWDZSZzlNc2VZRzlXLUxuc0ZFNUJRNWVucDZfci1vRWhhVXFIemZIeDJoNzR3STl6MGRaRVptU0c0RE56UEZodUhlR1E0eUN6Yk1TTHRXcUd1ajg3SXlEUHlTRUpyakhRTGZKaTdEb3dLUzEtT0N6czJua0NZcXMzc3RqU014bU8wZ3dIa2pFNGdwNlg4ZnR4aGxkZjVZa3Bz?oc=5"
   },
   {
-    "id": 202612310208,
+    "id": 202612310207,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3328,7 +3312,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa2JwTDZrNFFIOWRGb3ZVTmJUdk4zZEpyblVCZnA5QjFKYi1DUmQzVTgydGlTcGVIckxQZnJtVGJ0UXVIY1habGhlVW5xY1pnaGtBRUZGVHFTb25XdTBNSkRWQi1VanBCZjJ4SnU0MDR5Q3Z2cDRRSzVHbFpiMXFFU1NoN2NUWmRDTnNxekZOeFF4LVdaY2JpckE5NUpQZzNJVUFMWkt2cllTWTNkYVdacUoydUJidGVQd1UtVzlKaXBQalVocks1RGJqaVlxUllOVVJz0gHYAUFVX3lxTFB3cnJxb0s5TmlyNEEzYnd6Q0F6M3AzODNGdXlTaE5FM194eXhYckZuall0aVNIZXppbmFmeEpCdmxqOG9lTFVFWjY2aUwtcEtIczJGNFp3bGJXbFZHenFQdFNNN1lxYVdac3dxcFRMQUo4X3ZNbGhtWmU2TVRyNlR5SzhlNGFGYktnZ0xzVmdOeXVBLVJaTlh2cmUzWUt2eVY3cEVLdVI4bGNjZGk2V0ZyUm9TVFlTenNyMm9wS0I3T19pNVM5Zmthb3VBMkJGQVFhQ2MyY0ZKRg?oc=5"
   },
   {
-    "id": 202612310209,
+    "id": 202612310208,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3344,7 +3328,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaFRlcHV3Wkhpak53MFlMV09SQUNzMm10dXZOVU1ZMVI3c0NLSkQza0tqLVlSdHlTY2JZX1dNUENRS21fSEFNUXlTTTRwNnE1NGc3NHVGV094NkVuMllvZVgwWFd1V252N2hnWl9vVURQWlVxVGFxVFVUVndTT0dtYUFlcXo1NFRMZUdtZ2pPakw5N3RTOHNNbFZHVGstM1AyS0tXaGJ5RnkxX1AzU08xQ0t5dFVCbmVIdGtjREJsUG00NDlWRVA1SmhqYTRudFhXUTJraTJfSjVZQkNSMDZfMmQyVUFCbkg3Y0FnZlROLTUxYmRxTzhkb3E3N3U5VzjSAYQCQVVfeXFMUEhBdlZxamlQLXdJQ3dEVFRRYUIwbUVrYWEyUnltd25ZLUFqYVJyRnA0MndBUWloQUZ2ZFR2SDd3dmdZdDJ2WWk5RGFXZVl2UmxodDBpZndrTzBvd0NvdVNCTTNfeFl3NmVhc0U1eUJqS0s1bnFBZHR3cFhkeTNwYXl4TTdFcGYxT1NLaGZ1YmFoX3ZVUl83ekE3MGpPWms0dEJkQXJYbXM4Y20yeFZaU2xYUnZNc1ZZQ21UUUNQNEJSYkFnV0RFc1FYdnQ3ZnM3NkJ4NG0tcTVJSVBId21RbV9PUmNNVTJVdTU3NGtROGlCU1dUdWZWY093V1lXM1NoZnpYdEE?oc=5"
   },
   {
-    "id": 202612310210,
+    "id": 202612310209,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3360,7 +3344,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNDZlVlNkTUxwelpaUF9sWEVRSk1uMHZ5d183anVwdlFyLUNHYkwySU5raGlEVW9adjNGeXhaejFrRGpvSTdFUFFiWHBxdXJYQlA4bDRNVGh6ZkZqV2pkVnk5QkNXVDBRa2xEWlFwdmxKS2JfUFpGYTdHOEtWR3pqaE5tS0RvaHpRSmZvcHhCMklqMl83YXIxQ0h1b0s5ZVJjOTVKdTZ0LVJ4bXgtbjNFVnlKYV9xT1NsVnZmYlRaSGNrRXdSbmlwUXhveC1JZHNYbkxnQ9IB2gFBVV95cUxPU05GUmZubU5SRFNGRlEyRGdmYUUyakRuZmN2a1ROVnhheFhBbW4wQkw4WEhkanVvLUFoX0VaaVllNG9WWFlsZzRRcVd5ZHpqTDNfclRJaDNZMURncjJ5N1RyUHcwenRkdXROYXRtZ0hUcWZvWHlXWUhMbGVGV3lWOFBWYUZhbnVQQzJjUFpqRk14aUJ1UnBrT3hXV19kMXk0MzZraWx6anIwaVo4TDZhU21wRXpERkFfMEhpeEk5YW1XTmxVb3dabEFWQi1nR00xRlppMDVSMW5Cdw?oc=5"
   },
   {
-    "id": 202612310211,
+    "id": 202612310210,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3376,7 +3360,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83REY0aTRZcEs3VUlzNDRMWHJ4Ti03T0x3dnlfVnZwbUxYVy1TeUtaOVA4aUJoSnNWWEVzZjJuZGw0NDhlQWRaMDBsSUt2T2NFS3Z2MjhyeEExRTRrY05CTjVZMnI?oc=5"
   },
   {
-    "id": 202612310212,
+    "id": 202612310211,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3392,7 +3376,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeDJNUXJDOUE4WkdSR2R0a25Odk8zSncyNktYVk9sTUxiVXJydW9uRnJ5cGdsNEJDWElnVzhuRDV1NTZjWV9sYlI4QWd0SEp5R3ZOamdvSFNTN3V3MTczSUUwbkNlcTY5ckJYOXE0ZHYzNTE2RWFtLWhzdXlRcFVSdXhxNUxLTWYzNE8yMkxEUjc1SkZDbEZtOHljWlhNOVdObktDcjVvaDctZ1ZrTmtsbtIBsAFBVV95cUxNeDJNUXJDOUE4WkdSR2R0a25Odk8zSncyNktYVk9sTUxiVXJydW9uRnJ5cGdsNEJDWElnVzhuRDV1NTZjWV9sYlI4QWd0SEp5R3ZOamdvSFNTN3V3MTczSUUwbkNlcTY5ckJYOXE0ZHYzNTE2RWFtLWhzdXlRcFVSdXhxNUxLTWYzNE8yMkxEUjc1SkZDbEZtOHljWlhNOVdObktDcjVvaDctZ1ZrTmtsbg?oc=5"
   },
   {
-    "id": 202612310213,
+    "id": 202612310212,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3408,7 +3392,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb0hIOWk0aThfMlpqWW5nd05Rc252Y01jcXhQQV80bS1oNGpEMkxoWVdUYmcydHJ1RXhWM19wU0dDSVRhLWJLUWtXdUhhbDVzVDVwSnlqVWNzWjF3OFZEZU0waFF4ZERMR1RLVFhLa3hTQUkzWE9iT25EUVNUY0gzSlhCeHdIOHAzMDlFNmdFZ1pPSjNHR093c3dqaXVmQ0xwVlNIdUNqRl9rbU9PNERxVUJHQXNfUVlQM3FTT0VtOHF0bUYtTFkwOS1B0gHPAUFVX3lxTE5FYmV5ekx2Y1VYbWdPQVZZVXBfQnVqZ3J3RGdqT0VWSV9vS2h6eGdfa2FKMy11ZzVSVjByemVlVEJxWUstc0JBWlZnZUxNZGRFbXI3ZkYxcndqcnd0bDYyZUFTbXVCci1OTlgtWU1HTUtwcEZtaFdaTlRNOGlpQnhYczE4VHRDbHZLRVNEbThRWjZ1OWJseC02T2FkUUtPUnpwZW5jS0UzdkVNTHNVWHdHZ0Y5OFFaRG1PS0Vmb2F4M0ZlQW9wYW5TVUMzaV9xTQ?oc=5"
   },
   {
-    "id": 202612310214,
+    "id": 202612310213,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3424,7 +3408,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMmd1d20xZnZISUJkeWlTRFhpZkp3MVpDNG5FaWdJRW01eGZLMWZFMG5WX19CR1l6YlR1aGlRMW1hLWd1NzFsQVFJOW14T180WklmZFJhcTIwbUtpNmY2STB1MFVNYk0zWklCT2lfOFNITktaRjVhd3ZIN3d1Z3UydHBhTks4Y29DSDBReHhMbEtMVVJ4TXBraW5sV3B5SS1ZajNiVS1hdXR2MFp2MDllT0M1Y1R2SkoyRkNyaXdpNldJZlVNU1VVRFBJZWplc3hHcXB4bjRvdnY5VGN5Q05Hdm5rbDJCb1AtUjNib2dn0gHuAUFVX3lxTE0yZ3V3bTFmdkhJQmR5aVNEWGlmSncxWkM0bkVpZ0lFbTV4ZksxZkUwblZfX0JHWXpiVHVoaVExbWEtZ3U3MWxBUUk5bXhPXzRaSWZkUmFxMjBtS2k2ZjZJMHUwVU1iTTNaSUJPaV84U0hOS1pGNWF3dkg3d3VndTJ0cGFOSzhjb0NIMFF4eExsS0xVUnhNcGtpbmxXcHlJLVlqM2JVLWF1dHYwWnYwOWVPQzVjVHZKSjJGQ3Jpd2k2V0lmVU1TVVVEUEllamVzeEdxcHhuNG92djlUY3lDTkd2bmtsMkJvUC1SM2JvZ2c?oc=5"
   },
   {
-    "id": 202612310215,
+    "id": 202612310214,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3440,7 +3424,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVXZhaTJnQ01UY2NkeGxLcy1qWjhwMElTZjFMTzlpQlFUSlctdFRaVWs0YnRLRkdRYnhDeTB4cVJOS0VDUWtYUFcyQndPU1lYckk5NTVuWEZNLXpSSTVhU3VxZGlUMUdSNzRUTFhmdWpMWG1RS2hhdWFKMGlROFlNT3h3bm9Tc3dRRWVzN1ItdW9uaTZOR2Y4Wkl5WHZVTmJLTkQzVUtwUEwzMFFZdE0tWmF5M3hsVnFka0RfUzVJZmdsSVQ0bUNWWlB30gHKAUFVX3lxTE1VdmFpMmdDTVRjY2R4bEtzLWpaOHAwSVNmMUxPOWlCUVRKVy10VFpVazRidEtGR1FieEN5MHhxUk5LRUNRa1hQVzJCd09TWVhySTk1NW5YRk0telJJNWFTdXFkaVQxR1I3NFRMWGZ1akxYbVFLaGF1YUowaVE4WU1PeHdub1Nzd1FFZXM3Ui11b25pNk5HZjhaSXlYdlVOYktORDNVS3BQTDMwUVl0TS1aYXkzeGxWcWRrRF9TNUlmZ2xJVDRtQ1ZaUHc?oc=5"
   },
   {
-    "id": 202612310216,
+    "id": 202612310215,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3456,7 +3440,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaVJqYlRBMEVUblhnVk91SFNUR0l3Wlp6V2hLdmVETEQ1STBXUnBZR0hBZnQ3alNfZEZzWEV4X1hJWGdfWXcybnR3bWVRZHdFendXcUx4OGRZbko2WHdPNmZoT1BxUHRSSnZMNGtfLTlIVWRZT0pYRHJ2YmRmdjBDeDJ2NlZmV3JsQ19KTUVPNmo4QTBvUl9Bai1vZWhDeFFxYnRmTmZYMW1oSXhwN3RESXcxbGZrNzNQRGo0LU1aMl94NXk0cUNKVkNwSWI?oc=5"
   },
   {
-    "id": 202612310217,
+    "id": 202612310216,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3472,7 +3456,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDJKZWpjVE1Rc09kLThPZkl0b3Z2TGIwSUtzbVdqNkNRYU1CVkVXYTB3aVl4UElLV0NHTkhaUFZsQjNYSjZOdVByUU0ybV9wYzNOX21FdkZXOGpiUl9oOHV0YlZIRGxfWHVYVmFHaGRHZk85d3E1Rk15STgzb0Z5ZUtXTXhyMkExamZ2TThUVUlXQ2VnTGVUTElxdEg1ZmhFWVHSAaIBQVVfeXFMUDQySmVqY1RNUXNPZC04T2ZJdG92dkxiMElLc21XajZDUWFNQlZFV2Ewd2lZeFBJS1dDR05IWlBWbEIzWEo2TnVQclFNMm1fcGMzTl9tRXZGVzhqYlJfaDh1dGJWSERsX1h1WFZhR2hkR2ZPOXdxNUZNeUk4M29GeWVLV014cjJBMWpmdk04VFVJV0NlZ0xlVExJcXRINWZoRVlR?oc=5"
   },
   {
-    "id": 202612310218,
+    "id": 202612310217,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3488,7 +3472,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOEN1ZlhHN1pSd01yVEZLUnpURmc5SUItU0NNeUc3MkRiV3hQM0Jra0tRVl9XRHVtdHk4SlREMWdMWWVnd1VkcWFEeGNfdTN6S1VLWFpNTGRTMFRpNmhLdmc1MlFrenZHLWJhUU9ZbGhZVWtLMXBFRzM0empmclpzT3RnTEZYV2hielFfTy1KWnJiNTZiYlg0?oc=5"
   },
   {
-    "id": 202612310219,
+    "id": 202612310218,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3504,7 +3488,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFEtVlZUbW9kZEtlUDE1SExWVnhrWVJwcUZpZmpVVG1OTzJzRDQzb1ZBT25HNXNZbDdOVVYwUS1velhaTHJDMlBXMHVwTWNXdXlYblFCT2E4N2dCbUZrRkwxYXg1aHVJMDR6QjNxdjRpNlZRZ1U1RTI3bi11d0ZXOUVudmxsb2N0YjUxcTZ6R3hfdjNG0gGUAUFVX3lxTE9kUS1WVlRtb2RkS2VQMTVITFZWeGtZUnBxRmlmalVUbU5PMnNENDNvVkFPbkc1c1lsN05VVjBRLW96WFpMckMyUFcwdXBNY1d1eVhuUUJPYTg3Z0JtRmtGTDFheDVodUkwNHpCM3F2NGk2VlFnVTVFMjduLXV3Rlc5RW52bGxvY3RiNTFxNnpHeF92M0Y?oc=5"
   },
   {
-    "id": 202612310220,
+    "id": 202612310219,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3520,7 +3504,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSzhQRVV0VzBSQ1ZCSVhiYzlXNzN3NjVPQTljRnh6LTNQYVlYMVlPODhYWlRYSHVsWU9ncGllOGtWWW1MOHZVZVViT1VXeVA5Qk5tX1lzbFZFY2dwMndjLXppaGJ0X3NqXzhqWFpTWWRnR09ORjZma0FtdGdsMDl4alNzajd2aDNVdExFcjI1MVhiOGpERnlUeGYtRTJGVTVXSWFINEV3NXdJU3AtV3lMNWdvT1ZWUXhzMW1z?oc=5"
   },
   {
-    "id": 202612310221,
+    "id": 202612310220,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3536,7 +3520,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcXFKWUpyUDRYclhWOFhKUW96VEhxRGphWmduS1dxc1BRcl94ZXBlWnpGX3VweUtQRk9URXhZN2N4RmxveUNwaUpZUm5LYnd0TzNoY2pqZjhVLWZzVElwUVhpWjN0VnZXQWRTZlliTVVaQ3hRcExfdmdVUTRlQjVTRHg5WTh5NkNaOFpaMnBHOHpRUnBJUGhGZTVjSXNlal9EUUFyTDRZWG1mdG40TG1JQm1KSlNJb2p3QTRkVXZ0dm81LV9iTDBz0gHHAUFVX3lxTFBxcUpZSnJQNFhyWFY4WEpRb3pUSHFEamFaZ25LV3FzUFFyX3hlcGVaekZfdXB5S1BGT1RFeFk3Y3hGbG95Q3BpSllSbktid3RPM2hjampmOFUtZnNUSXBRWGlaM3RWdldBZFNmWWJNVVpDeFFwTF92Z1VRNGVCNVNEeDlZOHk2Q1o4WloycEc4elFScElQaEZlNWNJc2VqX0RRQXJMNFlYbWZ0bjRMbUlCbUpKU0lvandBNGRVdnR2bzUtX2JMMHM?oc=5"
   },
   {
-    "id": 202612310222,
+    "id": 202612310221,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3552,7 +3536,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOHg5SThMYXAwSTlremVuVkk1Z3doQi1LSDdaOS1ONTFtTHNfN3ZOREFNbTFUeWUzRFJQSmJyZ3JfeWlkeUdTLUQ3ckpDc2RLRU1sWTVTUE1IQVVyRFJselVKaGNSd2tsenNHMGVOMVM5M0RpNnlaV2liVW9kb0RDcmZLOVZ0Z3BjaklBRW5Uampha0V6TXFxVk5kVVl3elJIV2tWWTBxSU1sUWstNy04OUVKQ0x6TDJqd3VEbUt3?oc=5"
   },
   {
-    "id": 202612310223,
+    "id": 202612310222,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3568,7 +3552,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNnZmdzFVWDBpOWJCWEFzb0dkUUpiWnhDclFYNnJ2UGxrQ0hLOFlCOC1yTUpuc1NGZ0hOZVhtT3plbG5Db3VBMVQ3dXdXeGpyVGNxSzhhWUlSS2lkMTJCbTZlbkdsWjE4WFpqMmdFUzdYYld5TWsyY25VNHNOQkI2QmlHQW9vMUxNekFkbGdfRFpXVlNpUlZuMlZqSkpZSVh3Qmw5VlhleGpyUlZXSzNrVzNvQdIBswFBVV95cUxNNnZmdzFVWDBpOWJCWEFzb0dkUUpiWnhDclFYNnJ2UGxrQ0hLOFlCOC1yTUpuc1NGZ0hOZVhtT3plbG5Db3VBMVQ3dXdXeGpyVGNxSzhhWUlSS2lkMTJCbTZlbkdsWjE4WFpqMmdFUzdYYld5TWsyY25VNHNOQkI2QmlHQW9vMUxNekFkbGdfRFpXVlNpUlZuMlZqSkpZSVh3Qmw5VlhleGpyUlZXSzNrVzNvQQ?oc=5"
   },
   {
-    "id": 202612310224,
+    "id": 202612310223,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3584,7 +3568,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRTZibzhSNTVjN0NOMFg1cnZyVXhkNm5NYndPdkNEN2dFWHo4M1ZWX3Z4M3FsdnJ2THhkekE5RDg5UzlKY1YtVEJiOGFHYThvV3V1QUd3UzRzTUxLb1BlOGc3UW1CcUtzVzJzRDA5emtPOTUtQkwwU2dDRVE2eEJmQWF2RHBkVVRpS1lWUTgweDRvT0hRa3BiTjlsY3RkdDU1SXdzaUdPUV83Uk8wZEd5eG5Hb9IBuAFBVV95cUxNR1FPR0V4UEtiOGRkc1NqLTcyQnViemNCeFJ2MnkweHNfMWctMlNxQUE3aWU0QkZxek5LYmJaWGNmcWlPc3hSS1Mzc292MDFqbzl4bnU4dEptOWNVejBKaUVYSUhYcFF0Z1VKQ1FBNVlYVzUwdjhoUXZhQW5Ibk1rekVUaGwwUGpaX09SNnUtRzZNY0U3RzItNUtoTXBjcDMzT3lYTUNsU3FhWVFUb2VlRTBuMHJSUHp1?oc=5"
   },
   {
-    "id": 202612310225,
+    "id": 202612310224,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3600,7 +3584,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc3RrRnRmSEtBRm5sdkw1VjI5dXQ1djg5LXpYalBkQmN1Q3k2STNKSU1OTFVDc2FrVjk1cDRkTU9OdVpJZEd0YWJER1N1SkNXTVJVSlhyQWlnMmVsd0h2VE9KR29aZ2xsOXQzaHhCRERqbS1WTDg3Z1FHRTRQTk1JSUN0SDJkR0pMNGdXQlJHM3FXTlBNZnpSLUVZUjZTVFhEMXlESkVLMTNUa1BiRHdJeHhBRGtXY1MwM0dxTnVMa01JR0xw?oc=5"
   },
   {
-    "id": 202612310226,
+    "id": 202612310225,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3616,7 +3600,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQW90VXhRUThUX0gxTkV0dldXLXFXbDRmaXFnTWdoMFhWVW10aVlrNDZLNTNGcS14U0VibmxwTEU2SUEtUEw0YnJYRVh0ZHNkdUZ0NTgwQXJpa0h2a3BuOWFFUG9VMXVUWmZoMjlVSEotcHJlTkxEa3A0YUtBODZoVFlWamg3OFloNlFjb2tvWXBCaDUtWmZVLVIyVjQ5Umh3aVJBczJJR3dpN2xkd19RLWdKaVg1bEhFdUVN0gG7AUFVX3lxTE9Bb3RVeFFROFRfSDFORXR2V1ctcVdsNGZpcWdNZ2gwWFZVbXRpWWs0Nks1M0ZxLXhTRWJubHBMRTZJQS1QTDRiclhFWHRkc2R1RnQ1ODBBcmlrSHZrcG45YUVQb1UxdVRaZmgyOVVISi1wcmVOTERrcDRhS0E4NmhUWVZqaDc4WWg2UWNva29ZcEJoNS1aZlUtUjJWNDlSaHdpUkFzMklHd2k3bGR3X1EtZ0ppWDVsSEV1RU0?oc=5"
   },
   {
-    "id": 202612310227,
+    "id": 202612310226,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3632,7 +3616,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQenZ0Y0I3U3Bwczl4dnBLbDBnbXJCVGlYOWNtOWtGRTdlUVdrMGNVRExuT0tFa29nZnhkSF9INUJ2RnF5LTY5NENzOFlqVV9FemUyeTFGUzJ3UG82V1Z5aHM4bVJ4c1lSZk5DWk5meW5hUmR5Wnc1QUQ2eEZCbjc0bGU3ZlRIRTU0X0RSSzZJUkxvUy1ZMzFRN1diSUZVWHRlX3VmeVFxQjZqQQ?oc=5"
   },
   {
-    "id": 202612310228,
+    "id": 202612310227,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3648,7 +3632,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SNmMwNm43NzdidUJ3dnlUaXlldmhNTDcxZFJKaGtRbUc1OWdqcXU5NENGQlVia1drdWRkS01yX3ZZemRKU0huTVlXVC1TSHBXSjJibFdwQ1VBdw?oc=5"
   },
   {
-    "id": 202612310229,
+    "id": 202612310228,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3664,7 +3648,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNamNJVmwzU29taG1iY0FFeHpaQXNIM2Qtd2dWdkVsUGw3UmNYY3FGbkxuYkx2Q0otVnhYY29uREkxUXZmUllzbzhuWVkwN2JkcVJQM2l1OE9BS2NjSlhHU09GME5lQmRheVVIRGM4WjZEcVZaVjNSWUg5RHAyRkVuYXdwbTFFdEVySkljYmFPWl9ESjVwSXJaTkY4TDZqZXpNdEdyR0YtQkE0T2N5V3Rn?oc=5"
   },
   {
-    "id": 202612310230,
+    "id": 202612310229,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3680,7 +3664,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTDlLSU9JLU14MXhwWjUzVUJZMnR1bGVzRkh2MC1BNi1DNHR1QjZyXy16VGVjOEJWOHZjSW1XTjQwcXNKZHprYzdFLXA5MVE4WFNKU29jSmphSDAzUk04UUtWRnk5VFJ3Yk5jVkJld2picTRsLWlBOGdMMVZCSzFMOGZVWnlSb3dHSUNnRTMtckhsMWVJR2k5YVhzY05HRGdJWHZleks2ZHRKMDUzZDJic2pVSWw2X3N6OHdZUjZ2WmRyWnRpdDB2S05WM3BxcU0?oc=5"
   },
   {
-    "id": 202612310231,
+    "id": 202612310230,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3696,7 +3680,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1E2UmtCdFBTYllKbllRSTh1al9UMC1IM2xVSXd0ME5nS2tZNmF3UHpzWHZxcDQtZGxBU3ZtckU1ZG1aLXlLVmxpQmFwMXVocDRFYVZaQUdkdjRHSVBUYTVRX3hsZjdLV3B6M01kTmFxWDQ3cHZLZTN2WWdydkNKZXpwd2x6cDF2alZqWUVSNkpfSk1HYWtGc1kta2hBamRWTmNtMlRqTnB3b3JWTjVuS1VNREpZMWp6cF9zYnRQaUQ?oc=5"
   },
   {
-    "id": 202612310232,
+    "id": 202612310231,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3712,7 +3696,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVGdkTlFlbjFOckxKS051WTVvVGU2UHFVeTExWnpmd0FVbk82LURxWmxmbWU1NzM0TXpXUVotdGR5Zmg0cXBpSDctT1pEa1RUNHVNWHpRbWxXRVJsX180U1p2MGxsUEtSSlM3dURrSXdkWFpWRWliRFRUc296QTZLa0xpRmdCS2xPakl6X0haSVlTbTc1Ql9ORGItcnhUS0tJWl9pXzZUd1J3Snc1Z2RNWWtMZHc4cmN3bENHQ2p2UXo?oc=5"
   },
   {
-    "id": 202612310233,
+    "id": 202612310232,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3728,7 +3712,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CSWdLeTZFZ1BMa000MWpsemhVTlc1WXpIU0VMMjFORzJ5LXBTYlhBWHVaS2VycmVQYWZXa0F1SGNldXlraXJoTEtGR0h6eUQ2dENPa2tEVmc0dw?oc=5"
   },
   {
-    "id": 202612310234,
+    "id": 202612310233,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3744,7 +3728,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVEV3akxDR1JPOXhub25FaGg0NzRmeU1mYzlVcDlaOThLRjVldTVHYzJlbkowbFhLcHp3dndxOUNfTHZVUWh3NWRyX2JDdjlqT2RZOVBUbUtUOFRJQmxsSGdfekNDaXQxYnRCblBJQUs1N1lKWkZpMnFpU2VGaDYwZFN3c1g0bkJSWl9KM3VOa0FNUVVmcEhuSVV3QXV2WXNZQmYtSHRLMGVKTThub0M1X3QtS1lUNGZtXzN0UE5feERkMG9RUmFUUU5LdXViMy1X0gHQAUFVX3lxTFBURXdqTENHUk85eG5vbkVoaDQ3NGZ5TWZjOVVwOVo5OEtGNWV1NUdjMmVuSjBsWEtwend2d3E5Q19MdlVRaHc1ZHJfYkN2OWpPZFk5UFRtS1Q4VElCbGxIZ196Q0NpdDFidEJuUElBSzU3WUpaRmkycWlTZUZoNjBkU3dzWDRuQlJaX0ozdU5rQU1RVWZwSG5JVXdBdXZZc1lCZi1IdEswZUpNOG5vQzVfdC1LWVQ0Zm1fM3RQTl94RGQwb1FSYVRRTkt1dWIzLVc?oc=5"
   },
   {
-    "id": 202612310235,
+    "id": 202612310234,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3760,7 +3744,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLV9UdU52M2ZLN19xWFVXU18wWjB5MUpYWHVGNDk0Uk1rUlBIel93R1lPNDJUNFlSSGttX0lFd2VUXzFPcTZERTNwT0NtcnB6SjdBUl9IbjJPZ3lrazJ4UzVBdmN5TUwzS2lfYV83blBkOFMxV2lOczlpNkNWQUFaR3dxb2pJMFFMUmpxNkNqMHkzbGlvaWdkZEVfSktRMVBvVVdsdU9rS19VU1NRVnhDS3VnM1BtQQ?oc=5"
   },
   {
-    "id": 202612310236,
+    "id": 202612310235,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3776,7 +3760,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYc0RJSms5d2FqVnNHTTUzN3BlblZWT3ZBUTBlOWxRa3NDRUhmbGhtUVFnQXRxeXpndHhidlVQcjNGUjJYNTB1bzFJZEVESGpCeEh1aWx4M2ZUdw?oc=5"
   },
   {
-    "id": 202612310237,
+    "id": 202612310236,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3792,7 +3776,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX1FiTG5VMHBTTG5HX21PMjdYNzBLeXdkUHRBWEVZRGxUTmVlWkpTWFlicXh0eDVpbFNhcDkyQkNaZi1FSDBORWg1WnUxYmswdk9qY21GSGQ5dTZxVnRHSzkwUDh6eXNwVGYwbnN5R1J0S21zRDJrREZ1UE15OWUxNE9XVzJtQUN3cDRfWG94Rk4zSHdvWldYS01SSjhpZ0FmemItWUFURXR5ZVNUYUHSAa4BQVVfeXFMTV9RYkxuVTBwU0xuR19tTzI3WDcwS3l3ZFB0QVhFWURsVE5lZVpKU1hZYnF4dHg1aWxTYXA5MkJDWmYtRUgwTkVoNVp1MWJrMHZPamNtRkhkOXU2cVZ0R0s5MFA4enlzcFRmMG5zeUdSdEttc0Qya0RGdVBNeTllMTRPV1cybUFDd3A0X1hveEZOM0h3b1pXWEtNUko4aWdBZnpiLVlBVEV0eWVTVGFB?oc=5"
   },
   {
-    "id": 202612310238,
+    "id": 202612310237,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3808,7 +3792,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY19PTTVEenhiWGZvRlI3RWxpbEFaT1h4YkxRNXZOUlBFMVZSd0tRQndkOFBpeFRpb3JUQnlYendnSlJleVRDSU1GeUFUUm1HN2RxazEzbnF6SU5Ic3BXWDQzcG5IN0x2VUVCb00zd1ZydmQ5QndhbkM2SVFmdXVNX1otU3lQamluRTMwRUc1NFE1b3RmQ21hTzJrdw?oc=5"
   },
   {
-    "id": 202612310239,
+    "id": 202612310238,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3824,7 +3808,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZmxqam05d2xOaU9TVkRmM2dqbktGUU4ydFpEbjZYRm90RXJYbTMtcXlzZnBHRUJfdmRIZ0xFSXZwNHZYQkJrTjZNUzNnX2kwd1pWMml0WDZxdXJaU2lDQTVvcUhselJOZVBZNm9ZdkFLZXA3LURBODZmT3p1cjNiS3JmOVBTek0xakxIajFmUjdPNmI1MjFPeUV4V3F4MzQzVGhzU00ySUFWU29RTGJxdzhZdEt2N1d1dUJxQ1lPVDZnZ2pEQWJMd2FGb9IBywFBVV95cUxQZmxqam05d2xOaU9TVkRmM2dqbktGUU4ydFpEbjZYRm90RXJYbTMtcXlzZnBHRUJfdmRIZ0xFSXZwNHZYQkJrTjZNUzNnX2kwd1pWMml0WDZxdXJaU2lDQTVvcUhselJOZVBZNm9ZdkFLZXA3LURBODZmT3p1cjNiS3JmOVBTek0xakxIajFmUjdPNmI1MjFPeUV4V3F4MzQzVGhzU00ySUFWU29RTGJxdzhZdEt2N1d1dUJxQ1lPVDZnZ2pEQWJMd2FGbw?oc=5"
   },
   {
-    "id": 202612310240,
+    "id": 202612310239,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3840,7 +3824,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa1pPRUN5MHZSQmN6dWxSVFcxZi1iM3UtaVZGcjM0OXEtc0l4bDl2eEZIMkd1and5eUw0R3V2NU9nLWk5dno3MVJZd3RwVTlKWWpVZDJIR1dOc2U2NmtGd1ZSZHRtVUxPXzdhUV9ZUl9HYnJSU3JRZnJqWVVHRGNxRklIbjBWNGxYVlowbmlOX2ZLNzgyVjJN?oc=5"
   },
   {
-    "id": 202612310241,
+    "id": 202612310240,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3856,7 +3840,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbl9TOVdRMzZtUGprRi12X1kwVEJLRXN2VmpIdXRxNVNaRjVJTXhtdjR0VVBWVGJrRDNPVmxBUTZlVWNtd3lYR3pXQlRrdnczZG9fWUpyZTJBRmgxOWdmLU1HdFc0RGg5czg1b1FDSTRnTzAxalVDWk41dmxQNHMzYmZMbHhBZEpjRUt6UXR2QktiNkVya201ZEFwWdIBoAFBVV95cUxQaE9NRHNGZkRMeU0ycElZb3NrREdGOWx0TzNuYXlpQWlYOVM1R3piejZETHY1R2VIYklxMnVPSHg4M3hyY2xyZVhwQ0wxMWJIUGg2bGo1WFgxeGhEZUZOQlY3eEhGZkNxWkhEOFBSQkFuMzBfT0ZfWlREV2ZWYzdrcS1oaWdWaldTeEJ6UjVQRHNKeVhOQW00bl9GSkdmUWJI?oc=5"
   },
   {
-    "id": 202612310242,
+    "id": 202612310241,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3872,7 +3856,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY2cwQjhqWEttbzNDSk9aZUUxUlFPQTU3RGlBX3plVVFzWXN2VW41OXBnaTZWa1BYU3pSRkttUWI4anJ6LVctOGs0WEJOaDhkTGt4ajY3NFpUam8yaFRfaU9oUHM0Z2tzcE9HYmhvTXFrb1dISlZJdHZYZkI0TkdBN0JsVFVEalFFNmJzNnFJemMxcTRxN0NuS01hTUdNN3RaM1JrWXV2ZmpKMkVHc2xNU3pCVkVILVRPS2JvdGR6b2lHSjF5QUtCZWtYblluV1k?oc=5"
   },
   {
-    "id": 202612310243,
+    "id": 202612310242,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3888,7 +3872,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTER1YVJEYlV3dFhObzJMNXhSV3d3b3VzQXhPSTk2ZFJMYmVKRHNPZktYTUZmSFZuQUgycmdjd3JBeGtMT1otNWlBTnlMRXVCUk5HblR1RjBMOGZqcFBKSkVXcUFKdENvYXhxNjlUaHFESXBlVl94MVA3MTFxcko3SVA0ckQ0X1ZSdzNqRmhYUjY3cHVTM3ZYYlZMSGVGUG9zS1ViNV9CbmlWUE90QlhNY1A0QQ?oc=5"
   },
   {
-    "id": 202612310244,
+    "id": 202612310243,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3904,7 +3888,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3NHpEOTZ3Rm8wa3ZQV2lwXzhmeW1rUHhVRy1hWmhVUXNvSkFkdzA3N2NBc25PQXdiVElhMDJJdEVSVWExMjhvUlF4aWs1UzFvYncxUWNvMEwyQQ?oc=5"
   },
   {
-    "id": 202612310245,
+    "id": 202612310244,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3920,7 +3904,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeTdMZlNwZktuMGJlU083MXdIN2tnVkxGRjJ4eGtUcEdnVzVyU25uX2l3WXJQd0d5WVQ4cE1KT3JFR3dVS01TZkozYW1SQlg5N21rNjFWdTY5ZEViU1BPUnJpaFhoNWtRUU51dmlvQXlRZjBaSWlaSmszbFp1MVFyUjBQUEFZTVo4MVpnTWtSY3lxbGpPVFpZ?oc=5"
   },
   {
-    "id": 202612310246,
+    "id": 202612310245,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3936,7 +3920,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQnNCdnEtcE54UTVuYVdUcGJsbjFVVkVUYXE5bjdBY1JoYU5pZGlmdERhVzhuWEpSOHhfMUxaQkpCVXoyLWNKT0FGRzhnT1NiVlUzanltalhZYWNqZWFPemhZYVN2RmNpbzlFS0tUZ2JTRlBVRWpRSU51bTFUQWRoek1KZnZkMDZvN3lQSWxzdWhqNDBsQzh2VkJUTEFfaWNpYllmazJBNy0ycmlETHdKUWVyT2M4dw?oc=5"
   },
   {
-    "id": 202612310247,
+    "id": 202612310246,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3952,7 +3936,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LNHliZ1g2QkJZaVJOVnRkbkdJa3ZETHkyT0IwcV9qNFJFeldKaDR4QlU4Yl9IMTJfWldvUW1vRmxPZnpTc3FOd1V2RnZBN3FBU3AtbkpSbV8ycHJuZ0dLZWFfTDZLVkQ1NVpka25Ldk93a0l4czJLay1YWFhMcVE?oc=5"
   },
   {
-    "id": 202612310248,
+    "id": 202612310247,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3968,7 +3952,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXdLTlB2ZFROek9oSHpkbVRUWXQ2WlplaXZROFV3eEdUVlZhNjhtMHJCNERlVlRNMXFUd2k0MlZUcWl6MEM1QjZqQTdaWk55Z1BzYUU5ZVRnZGs3MHQtNVptbHZMQ0I2V1VTU1dxLWRzcS1SUlFaOWxDNHZ5REdpY0gzNXNTSURpLUJWUGlLcXk3VDNzMlh5UnlaODU2MWlEOTczVGtBSlJnVGxKMU9fNWp0WUdjNFplWmdN?oc=5"
   },
   {
-    "id": 202612310249,
+    "id": 202612310248,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3984,7 +3968,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVdUc4NkpnTnlJRDZzWU1CbFNoUmxnNThWaENDSm1Td0Z2U0tDYldNaXZIM1RXNi1Vdm96aGVZOWs0czVGQW5qTFJ1RW9MdjhXRGQ3X2xvdVZGUQ?oc=5"
   },
   {
-    "id": 202612310250,
+    "id": 202612310249,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3998,6 +3982,22 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "How often are the Asian Games normally held?",
     "examAEn": "Once every 4 years",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ3RIZW81N3Q0ekN4clVDN2hnT2dnQ2t3RU8zVmtTa0RRcHJfTlRSN1lMcEt5WEdFQTVNclUweThpZElkZW5QOHNRODlMck0yVjdVX01DR3lNVXF2YzkyT2p4RF9iVnV1ZUctZUE5SUQxRndhZUtKWjZJVy1EcGFJRjlpcTVHa0dpdXh3Y3NyVDE?oc=5"
+  },
+  {
+    "id": 202612310250,
+    "date": "2026-12-31",
+    "category": "క్రీడలు",
+    "examTag": "RRB / SSC / SI / Constable / Groups",
+    "source": "Lokal Telugu",
+    "title_te": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన",
+    "title_en": "ఆసియా క్రీడలు-2026లో భారత్‌కు మరో రెండు పతకాలు",
+    "summary_te": "• ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన: ఖండాంతర క్రీడా పోటీల్లో భారత్ పతక విజయాన్ని నమోదు చేసింది (మూలం: Lokal Telugu).\n\t• పరీక్షా పాయింట్: ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు.",
+    "summary_en": "• ఆసియా క్రీడలు-2026లో భారత్‌కు మరో రెండు పతకాలు (Source: Lokal Telugu).\n\t• Exam Point: Once every 4 years",
+    "examQ": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన — ",
+    "examA": "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు.",
+    "examQEn": "How often are the Asian Games normally held?",
+    "examAEn": "Once every 4 years",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlV1dWYyZkJSdTdFVXdCcWo2VDFoaTNiTUQ4TkZWVmhmM3RraTFOcEV1T1cwS1FyN3YzUFFaVXZtdGh2dlBfeHduMEhxNEZCVm40OEREM19lTEZSdmsxT2M1eEl1X0xSWWs3SEpSQTlfMzF1Zm9wVk1PUWZvS0d1cEFmdER2M3RDWE5Nbi03NkppUjI3M1UwWTIwek8xWnpXQXfSAacBQVVfeXFMT2ZablNBcHlpWkxHcGxvRkQxblBJa3poSjhFTUlLVFU3WkUzZjlyOHVmZXV6NFFWSUpQcUpUWFJBS3BsSTZtZ3pYLWJYYnYyX0VIb05xc1FRNmlTR2pLNFpkTzFhc0l3NDBuT3FpZHVzbE4wWS1iaklFa2RXR0Rlazd5NUY3c0lQM1VkNVZxZjd0UWZPc2M0NmRYZk40WjA2Y19FNTR1U0E?oc=5"
   },
   {
     "id": 202612310251,
@@ -4262,70 +4262,70 @@ window.LOCAL_DAILY_QUIZ = [
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)",
       "1954"
     ],
-    "source": "HMTV"
+    "source": "Eenadu"
   },
   {
     "id": 202612310012,
     "date": "2026-12-31",
     "category": "తెలంగాణ",
-    "question": "హైదరాబాద్–విజయవాడ జాతీయ రహదారి (NH-65) విస్తరణ — ",
+    "question": "హైకోర్టు ప్యానెల్ ఆదేశాలు — ",
     "options": [
       "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
-      "జాతీయ రహదారుల అభివృద్ధి, టోల్ నిర్వహణను పర్యవేక్షించే చట్టబద్ధ సంస్థ భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం).",
+      "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది.",
       "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) గోదావరి నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం.",
       "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు."
     ],
     "answer": 1,
-    "questionEn": "Which statutory authority oversees national highway development and tolling in India?",
+    "questionEn": "Under which Article of the Constitution do High Courts issue writs?",
     "optionsEn": [
       "Manjeera River (a tributary of the Godavari)",
-      "National Highways Authority of India (NHAI, 1988 Act)",
+      "Article 226",
       "Godavari River",
       "Krishna River"
     ],
-    "source": "Namasthe Telangana, ETV Bharat"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310013,
     "date": "2026-12-31",
     "category": "తెలంగాణ",
-    "question": "హైకోర్టు ప్యానెల్ ఆదేశాలు — ",
+    "question": "ట్రిపుల్ ఆర్ (RRR) మరియు హైదరాబాద్ మెట్రో ఫేజ్–2 — ",
     "options": [
-      "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది.",
+      "పట్టణ మెట్రో రైలు ప్రాజెక్టులు మెట్రో రైల్వేస్ (నిర్మాణ పనులు) చట్టం, 1978 మరియు మెట్రో రైల్వేస్ (కార్యకలాపాలు మరియు నిర్వహణ) చట్టం, 2002 పరిధిలో పనిచేస్తాయి.",
       "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు.",
       "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
       "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు."
     ],
     "answer": 0,
-    "questionEn": "Under which Article of the Constitution do High Courts issue writs?",
+    "questionEn": "Which central Acts govern urban metro rail construction and operations in India?",
     "optionsEn": [
-      "Article 226",
+      "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002",
       "Krishna River",
       "Manjeera River (a tributary of the Godavari)",
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)"
     ],
-    "source": "Andhrajyothy"
+    "source": "V6 Velugu"
   },
   {
     "id": 202612310014,
     "date": "2026-12-31",
     "category": "తెలంగాణ",
-    "question": "ట్రిపుల్ ఆర్ (RRR) మరియు హైదరాబాద్ మెట్రో ఫేజ్–2 — ",
+    "question": "హైకోర్టు ప్యానెల్ ఆదేశాలు — ",
     "options": [
       "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
       "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు.",
       "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
-      "పట్టణ మెట్రో రైలు ప్రాజెక్టులు మెట్రో రైల్వేస్ (నిర్మాణ పనులు) చట్టం, 1978 మరియు మెట్రో రైల్వేస్ (కార్యకలాపాలు మరియు నిర్వహణ) చట్టం, 2002 పరిధిలో పనిచేస్తాయి."
+      "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది."
     ],
     "answer": 3,
-    "questionEn": "Which central Acts govern urban metro rail construction and operations in India?",
+    "questionEn": "Under which Article of the Constitution do High Courts issue writs?",
     "optionsEn": [
       "Manjeera River (a tributary of the Godavari)",
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
       "50 TMC (located in Thoguta mandal, Siddipet district)",
-      "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002"
+      "Article 226"
     ],
-    "source": "V6 Velugu"
+    "source": "Lokal Telugu"
   },
   {
     "id": 202612310015,
@@ -4409,7 +4409,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 280",
       "National Highways Authority of India (NHAI, 1988 Act)"
     ],
-    "source": "Samayam Telugu"
+    "source": "ETV Bharat"
   },
   {
     "id": 202612310019,
@@ -6131,7 +6131,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "The Prime Minister of India"
     ],
-    "source": "orfonline.org"
+    "source": "National Security Agency (NSA) (.gov)"
   },
   {
     "id": 202612310101,
@@ -6152,7 +6152,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 226",
       "Articles 13, 32, and 226"
     ],
-    "source": "National Security Agency (NSA) (.gov)"
+    "source": "orfonline.org"
   },
   {
     "id": 202612310102,
@@ -6425,7 +6425,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "CoinDesk"
+    "source": "TaxGuru"
   },
   {
     "id": 202612310115,
@@ -6446,7 +6446,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Siddipet district"
     ],
-    "source": "TaxGuru"
+    "source": "CoinDesk"
   },
   {
     "id": 202612310116,
@@ -7517,7 +7517,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1996 (Bhuria Committee recommendations)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "TradingView"
+    "source": "Department of Energy (.gov)"
   },
   {
     "id": 202612310167,
@@ -7538,7 +7538,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "Department of Energy (.gov)"
+    "source": "TradingView"
   },
   {
     "id": 202612310168,
@@ -7664,7 +7664,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 226",
       "Articles 13, 32, and 226"
     ],
-    "source": "CNBC"
+    "source": "NewsBytes"
   },
   {
     "id": 202612310174,
@@ -7685,28 +7685,28 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "National Quantum Mission (NQM)"
     ],
-    "source": "NewsBytes"
+    "source": "CNBC"
   },
   {
     "id": 202612310175,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
     "options": [
       "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
       "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
       "భారత రాజ్యాంగంలో శాసనాల న్యాయ సమీక్ష (Judicial Review) అధికారాన్ని ఆర్టికల్ 13, ఆర్టికల్ 32 మరియు ఆర్టికల్ 226 కల్పిస్తాయి."
     ],
     "answer": 2,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
       "Payment and Settlement Systems Act, 2007",
       "SEBI Act, 1992",
-      "National Quantum Mission (NQM)",
+      "Indian Space Research Organisation (ISRO)",
       "Articles 13, 32, and 226"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "ISRO"
   },
   {
     "id": 202612310176,
@@ -7727,28 +7727,28 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "SEBI Act, 1992"
     ],
-    "source": "Quantisnow"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202612310177,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
     "options": [
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
       "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
       "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
       "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు."
     ],
     "answer": 0,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
-      "Indian Space Research Organisation (ISRO)",
+      "National Quantum Mission (NQM)",
       "SEBI Act, 1992",
       "NABARD Act, 1981",
       "Once every 4 years"
     ],
-    "source": "ISRO"
+    "source": "Quantisnow"
   },
   {
     "id": 202612310178,
@@ -7879,44 +7879,44 @@ window.LOCAL_DAILY_QUIZ = [
   {
     "id": 202612310184,
     "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "category": "ఆర్థికం",
+    "question": "SEBI నియామకాలు — ",
     "options": [
-      "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-      "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు.",
-      "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు."
+      "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది.",
+      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
+      "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
+      "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు."
     ],
     "answer": 1,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which Act granted statutory status to SEBI?",
     "optionsEn": [
-      "Chinnakodur mandal, Siddipet district",
-      "National Quantum Mission (NQM)",
-      "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
-      "50 TMC (located in Thoguta mandal, Siddipet district)"
+      "Siddipet district",
+      "SEBI Act, 1992",
+      "50 TMC (located in Thoguta mandal, Siddipet district)",
+      "Chinnakodur mandal, Siddipet district"
     ],
-    "source": "remio"
+    "source": "cfo.economictimes.indiatimes.com, ETHRWorld, Business Standard"
   },
   {
     "id": 202612310185,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "SEBI నియామకాలు — ",
+    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
     "options": [
-      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
+      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
+      "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
       "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
-      "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది.",
-      "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను రాజ్యాంగంలోని ఆర్టికల్ 315 కింద ఏర్పాటు చేస్తారు; సభ్యుల పదవీకాలం 6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది)."
+      "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది."
     ],
     "answer": 0,
-    "questionEn": "Which Act granted statutory status to SEBI?",
+    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
     "optionsEn": [
-      "SEBI Act, 1992",
+      "Article 279A (101st Constitutional Amendment Act, 2016)",
+      "50 TMC (located in Thoguta mandal, Siddipet district)",
       "Chinnakodur mandal, Siddipet district",
-      "Siddipet district",
-      "Article 315; 6 years or 62 years of age (whichever is earlier)"
+      "Siddipet district"
     ],
-    "source": "cfo.economictimes.indiatimes.com, ETHRWorld, Business Standard"
+    "source": "cfo.economictimes.indiatimes.com"
   },
   {
     "id": 202612310186,
@@ -7937,65 +7937,65 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "cfo.economictimes.indiatimes.com"
+    "source": "cfo.economictimes.indiatimes.com, ETLegalWorld"
   },
   {
     "id": 202612310187,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
+    "question": "RBI ద్రవ్య విధాన సమీక్ష — ",
     "options": [
       "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను రాజ్యాంగంలోని ఆర్టికల్ 315 కింద ఏర్పాటు చేస్తారు; సభ్యుల పదవీకాలం 6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది).",
       "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు.",
-      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
+      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
       "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది."
     ],
     "answer": 2,
-    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
+    "questionEn": "How many members serve on the RBI Monetary Policy Committee (MPC)?",
     "optionsEn": [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "Article 280",
-      "Article 279A (101st Constitutional Amendment Act, 2016)",
+      "6 members (3 from RBI and 3 Government nominees)",
       "Siddipet district"
     ],
-    "source": "cfo.economictimes.indiatimes.com, ETLegalWorld"
+    "source": "bfsi.economictimes.indiatimes.com"
   },
   {
     "id": 202612310188,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "RBI ద్రవ్య విధాన సమీక్ష — ",
+    "question": "SEBI నియామకాలు — ",
     "options": [
       "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
-      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
-      "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను రాజ్యాంగంలోని ఆర్టికల్ 315 కింద ఏర్పాటు చేస్తారు; సభ్యుల పదవీకాలం 6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది).",
-      "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు."
+      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
+      "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు.",
+      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి."
     ],
     "answer": 1,
-    "questionEn": "How many members serve on the RBI Monetary Policy Committee (MPC)?",
+    "questionEn": "Which Act granted statutory status to SEBI?",
     "optionsEn": [
       "Article 279A (101st Constitutional Amendment Act, 2016)",
-      "6 members (3 from RBI and 3 Government nominees)",
-      "Article 315; 6 years or 62 years of age (whichever is earlier)",
-      "Article 280"
+      "SEBI Act, 1992",
+      "Article 280",
+      "6 members (3 from RBI and 3 Government nominees)"
     ],
-    "source": "bfsi.economictimes.indiatimes.com"
+    "source": "Livemint"
   },
   {
     "id": 202612310189,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "SEBI నియామకాలు — ",
+    "question": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్ — ",
     "options": [
-      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
+      "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
       "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
       "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
       "షెడ్యూల్డ్ ప్రాంతాలకు పంచాయతీరాజ్ విస్తరణ (PESA) చట్టం 1996లో దిలీప్ సింగ్ భూరియా కమిటీ సిఫార్సులతో చేశారు."
     ],
     "answer": 0,
-    "questionEn": "Which Act granted statutory status to SEBI?",
+    "questionEn": "Under which statute does the RBI regulate payment and settlement systems in India?",
     "optionsEn": [
-      "SEBI Act, 1992",
+      "Payment and Settlement Systems Act, 2007",
       "6 members (3 from RBI and 3 Government nominees)",
       "Article 279A (101st Constitutional Amendment Act, 2016)",
       "1996 (Bhuria Committee recommendations)"
@@ -8006,20 +8006,20 @@ window.LOCAL_DAILY_QUIZ = [
     "id": 202612310190,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్ — ",
+    "question": "SEBI నియామకాలు — ",
     "options": [
       "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
       "షెడ్యూల్డ్ ప్రాంతాలకు పంచాయతీరాజ్ విస్తరణ (PESA) చట్టం 1996లో దిలీప్ సింగ్ భూరియా కమిటీ సిఫార్సులతో చేశారు.",
       "చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం 1971లో ఇరాన్‌లోని రామ్‌సర్ నగరంలో కుదిరింది.",
-      "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది."
+      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది."
     ],
     "answer": 3,
-    "questionEn": "Under which statute does the RBI regulate payment and settlement systems in India?",
+    "questionEn": "Which Act granted statutory status to SEBI?",
     "optionsEn": [
       "Article 279A (101st Constitutional Amendment Act, 2016)",
       "1996 (Bhuria Committee recommendations)",
       "1971 (in Ramsar, Iran)",
-      "Payment and Settlement Systems Act, 2007"
+      "SEBI Act, 1992"
     ],
     "source": "Livemint"
   },
@@ -8042,28 +8042,28 @@ window.LOCAL_DAILY_QUIZ = [
       "SEBI Act, 1992",
       "1996 (Bhuria Committee recommendations)"
     ],
-    "source": "Livemint"
+    "source": "ETLegalWorld"
   },
   {
     "id": 202612310192,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "SEBI నియామకాలు — ",
+    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
     "options": [
       "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
+      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
       "చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం 1971లో ఇరాన్‌లోని రామ్‌సర్ నగరంలో కుదిరింది.",
       "పులుల సంరక్షణ కోసం ప్రాజెక్ట్ టైగర్ 1973లో జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో ప్రారంభమైంది."
     ],
     "answer": 1,
-    "questionEn": "Which Act granted statutory status to SEBI?",
+    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
     "optionsEn": [
       "Indian Space Research Organisation (ISRO)",
-      "SEBI Act, 1992",
+      "Article 279A (101st Constitutional Amendment Act, 2016)",
       "1971 (in Ramsar, Iran)",
       "1973 at Jim Corbett National Park"
     ],
-    "source": "ETLegalWorld"
+    "source": "Livemint"
   },
   {
     "id": 202612310193,
@@ -8084,7 +8084,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "Livemint"
+    "source": "pharma.economictimes.indiatimes.com"
   },
   {
     "id": 202612310194,
@@ -8105,7 +8105,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "pharma.economictimes.indiatimes.com"
+    "source": "Livemint"
   },
   {
     "id": 202612310195,
@@ -8126,7 +8126,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 279A (101st Constitutional Amendment Act, 2016)",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "Livemint"
+    "source": "cfo.economictimes.indiatimes.com, ETLegalWorld, ET Government"
   },
   {
     "id": 202612310196,
@@ -8147,7 +8147,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "The Prime Minister of India"
     ],
-    "source": "cfo.economictimes.indiatimes.com, ETLegalWorld, ET Government"
+    "source": "Livemint"
   },
   {
     "id": 202612310197,
@@ -8195,22 +8195,22 @@ window.LOCAL_DAILY_QUIZ = [
     "id": 202612310199,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
+    "question": "SEBI నియామకాలు — ",
     "options": [
       "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
+      "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
       "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
-      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
       "భారత రాజ్యాంగంలో శాసనాల న్యాయ సమీక్ష (Judicial Review) అధికారాన్ని ఆర్టికల్ 13, ఆర్టికల్ 32 మరియు ఆర్టికల్ 226 కల్పిస్తాయి."
     ],
     "answer": 2,
-    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
+    "questionEn": "Which Act granted statutory status to SEBI?",
     "optionsEn": [
       "Payment and Settlement Systems Act, 2007",
+      "NABARD Act, 1981",
       "SEBI Act, 1992",
-      "Article 279A (101st Constitutional Amendment Act, 2016)",
       "Articles 13, 32, and 226"
     ],
-    "source": "Livemint"
+    "source": "Business Standard"
   },
   {
     "id": 202612310200,
@@ -8231,151 +8231,151 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "NABARD Act, 1981"
     ],
-    "source": "Business Standard"
+    "source": "cfo.economictimes.indiatimes.com"
   },
   {
     "id": 202612310201,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "SEBI నియామకాలు — ",
+    "question": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్ — ",
     "options": [
-      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
+      "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
       "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
       "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు.",
       "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు."
     ],
     "answer": 0,
-    "questionEn": "Which Act granted statutory status to SEBI?",
+    "questionEn": "Under which statute does the RBI regulate payment and settlement systems in India?",
     "optionsEn": [
-      "SEBI Act, 1992",
+      "Payment and Settlement Systems Act, 2007",
       "NABARD Act, 1981",
       "Once every 4 years",
       "1954"
     ],
-    "source": "cfo.economictimes.indiatimes.com"
+    "source": "ET Government"
   },
   {
     "id": 202612310202,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్ — ",
+    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
     "options": [
+      "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
       "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు.",
       "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు.",
-      "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) గోదావరి నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం.",
-      "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది."
+      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు."
     ],
     "answer": 3,
-    "questionEn": "Under which statute does the RBI regulate payment and settlement systems in India?",
+    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
     "optionsEn": [
+      "NABARD Act, 1981",
       "Once every 4 years",
       "1954",
-      "Godavari River",
-      "Payment and Settlement Systems Act, 2007"
+      "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "ET Government"
+    "source": "Livemint"
   },
   {
     "id": 202612310203,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
+    "question": "SEBI నియామకాలు — ",
     "options": [
-      "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు.",
       "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) గోదావరి నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం.",
-      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
-      "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు."
+      "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు.",
+      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
+      "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు."
     ],
     "answer": 2,
-    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
+    "questionEn": "Which Act granted statutory status to SEBI?",
     "optionsEn": [
-      "1954",
       "Godavari River",
-      "Article 279A (101st Constitutional Amendment Act, 2016)",
-      "Once every 4 years"
+      "Krishna River",
+      "SEBI Act, 1992",
+      "1954"
     ],
-    "source": "Livemint"
+    "source": "cfo.economictimes.indiatimes.com"
   },
   {
     "id": 202612310204,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "SEBI నియామకాలు — ",
+    "question": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్ — ",
     "options": [
       "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
-      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
+      "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
       "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) గోదావరి నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం.",
       "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు."
     ],
     "answer": 1,
-    "questionEn": "Which Act granted statutory status to SEBI?",
+    "questionEn": "Under which statute does the RBI regulate payment and settlement systems in India?",
     "optionsEn": [
       "Manjeera River (a tributary of the Godavari)",
-      "SEBI Act, 1992",
+      "Payment and Settlement Systems Act, 2007",
       "Godavari River",
       "Krishna River"
     ],
-    "source": "cfo.economictimes.indiatimes.com"
+    "source": "bfsi.economictimes.indiatimes.com"
   },
   {
     "id": 202612310205,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్ — ",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
     "options": [
-      "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) గోదావరి నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం.",
       "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు.",
-      "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
-      "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు."
+      "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది."
     ],
     "answer": 0,
-    "questionEn": "Under which statute does the RBI regulate payment and settlement systems in India?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
-      "Payment and Settlement Systems Act, 2007",
+      "National Quantum Mission (NQM)",
+      "Godavari River",
       "Krishna River",
-      "Manjeera River (a tributary of the Godavari)",
-      "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)"
+      "Manjeera River (a tributary of the Godavari)"
     ],
-    "source": "bfsi.economictimes.indiatimes.com"
+    "source": "Livemint"
   },
   {
     "id": 202612310206,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "question": "RBI ద్రవ్య విధాన సమీక్ష — ",
     "options": [
       "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు.",
       "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
       "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM)."
+      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి."
     ],
     "answer": 3,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "How many members serve on the RBI Monetary Policy Committee (MPC)?",
     "optionsEn": [
       "Krishna River",
       "Manjeera River (a tributary of the Godavari)",
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
-      "National Quantum Mission (NQM)"
+      "6 members (3 from RBI and 3 Government nominees)"
     ],
-    "source": "Livemint"
+    "source": "Business Standard"
   },
   {
     "id": 202612310207,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "RBI ద్రవ్య విధాన సమీక్ష — ",
+    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
     "options": [
       "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు.",
       "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
-      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
+      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
       "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది."
     ],
     "answer": 2,
-    "questionEn": "How many members serve on the RBI Monetary Policy Committee (MPC)?",
+    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
     "optionsEn": [
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
       "50 TMC (located in Thoguta mandal, Siddipet district)",
-      "6 members (3 from RBI and 3 Government nominees)",
+      "Article 279A (101st Constitutional Amendment Act, 2016)",
       "Manjeera River (a tributary of the Godavari)"
     ],
     "source": "Business Standard"
@@ -8399,7 +8399,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
       "50 TMC (located in Thoguta mandal, Siddipet district)"
     ],
-    "source": "Business Standard"
+    "source": "Livemint"
   },
   {
     "id": 202612310209,
@@ -8420,28 +8420,28 @@ window.LOCAL_DAILY_QUIZ = [
       "Chinnakodur mandal, Siddipet district",
       "Siddipet district"
     ],
-    "source": "Livemint"
+    "source": "Business Standard"
   },
   {
     "id": 202612310210,
     "date": "2026-12-31",
-    "category": "ఆర్థికం",
-    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
+    "category": "క్రీడలు",
+    "question": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన — ",
     "options": [
-      "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
       "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది.",
       "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను రాజ్యాంగంలోని ఆర్టికల్ 315 కింద ఏర్పాటు చేస్తారు; సభ్యుల పదవీకాలం 6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది).",
-      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు."
+      "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు.",
+      "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు."
     ],
     "answer": 3,
-    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
+    "questionEn": "How often are the Asian Games normally held?",
     "optionsEn": [
-      "Chinnakodur mandal, Siddipet district",
       "Siddipet district",
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
-      "Article 279A (101st Constitutional Amendment Act, 2016)"
+      "Article 280",
+      "Once every 4 years"
     ],
-    "source": "Business Standard"
+    "source": "Press Information Bureau"
   },
   {
     "id": 202612310211,
@@ -8462,7 +8462,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "Article 315; 6 years or 62 years of age (whichever is earlier)"
     ],
-    "source": "Press Information Bureau"
+    "source": "Eenadu"
   },
   {
     "id": 202612310212,
@@ -8483,7 +8483,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 280",
       "6 members (3 from RBI and 3 Government nominees)"
     ],
-    "source": "Eenadu"
+    "source": "TV9 Telugu"
   },
   {
     "id": 202612310213,
@@ -8504,7 +8504,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 279A (101st Constitutional Amendment Act, 2016)",
       "1996 (Bhuria Committee recommendations)"
     ],
-    "source": "TV9 Telugu"
+    "source": "Eenadu"
   },
   {
     "id": 202612310214,
@@ -8546,7 +8546,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "1996 (Bhuria Committee recommendations)"
     ],
-    "source": "Eenadu"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310216,
@@ -8567,7 +8567,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1971 (in Ramsar, Iran)",
       "1973 at Jim Corbett National Park"
     ],
-    "source": "Andhrajyothy"
+    "source": "Eenadu"
   },
   {
     "id": 202612310217,
@@ -8588,7 +8588,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "Eenadu"
+    "source": "Namasthe Telangana"
   },
   {
     "id": 202612310218,
@@ -8609,7 +8609,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "Once every 4 years"
     ],
-    "source": "Namasthe Telangana"
+    "source": "Eenadu"
   },
   {
     "id": 202612310219,
@@ -8630,7 +8630,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "Eenadu"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310220,
@@ -8651,7 +8651,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "The Prime Minister of India"
     ],
-    "source": "Andhrajyothy"
+    "source": "Eenadu"
   },
   {
     "id": 202612310221,
@@ -8672,7 +8672,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 226",
       "Articles 13, 32, and 226"
     ],
-    "source": "Eenadu"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310222,
@@ -8693,7 +8693,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "Once every 4 years"
     ],
-    "source": "Andhrajyothy"
+    "source": "Eenadu, 10TV Telugu, News18 Telugu"
   },
   {
     "id": 202612310223,
@@ -8714,7 +8714,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "Articles 13, 32, and 226"
     ],
-    "source": "Eenadu, 10TV Telugu, News18 Telugu"
+    "source": "TV9 Telugu"
   },
   {
     "id": 202612310224,
@@ -8735,7 +8735,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "SEBI Act, 1992"
     ],
-    "source": "TV9 Telugu"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310225,
@@ -8756,7 +8756,7 @@ window.LOCAL_DAILY_QUIZ = [
       "NABARD Act, 1981",
       "1954"
     ],
-    "source": "Andhrajyothy"
+    "source": "Eenadu"
   },
   {
     "id": 202612310226,
@@ -8777,7 +8777,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "Once every 4 years"
     ],
-    "source": "Eenadu"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310227,
@@ -8798,7 +8798,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "1954"
     ],
-    "source": "Andhrajyothy"
+    "source": "Eenadu"
   },
   {
     "id": 202612310228,
@@ -8819,7 +8819,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "Krishna River"
     ],
-    "source": "Eenadu"
+    "source": "AndhraJyothy"
   },
   {
     "id": 202612310229,
@@ -8882,7 +8882,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)"
     ],
-    "source": "AndhraJyothy"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310232,
@@ -8903,7 +8903,7 @@ window.LOCAL_DAILY_QUIZ = [
       "50 TMC (located in Thoguta mandal, Siddipet district)",
       "Chinnakodur mandal, Siddipet district"
     ],
-    "source": "Andhrajyothy"
+    "source": "Eenadu, Andhrajyothy"
   },
   {
     "id": 202612310233,
@@ -8924,7 +8924,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Siddipet district",
       "Article 315; 6 years or 62 years of age (whichever is earlier)"
     ],
-    "source": "Eenadu, Andhrajyothy"
+    "source": "10TV Telugu"
   },
   {
     "id": 202612310234,
@@ -8945,7 +8945,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 280",
       "Once every 4 years"
     ],
-    "source": "10TV Telugu"
+    "source": "Disha daily"
   },
   {
     "id": 202612310235,
@@ -8966,7 +8966,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "Article 315; 6 years or 62 years of age (whichever is earlier)"
     ],
-    "source": "Disha daily"
+    "source": "Eenadu"
   },
   {
     "id": 202612310236,
@@ -9008,7 +9008,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 279A (101st Constitutional Amendment Act, 2016)",
       "1996 (Bhuria Committee recommendations)"
     ],
-    "source": "Eenadu"
+    "source": "NewsMeter Telugu"
   },
   {
     "id": 202612310238,
@@ -9029,7 +9029,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1971 (in Ramsar, Iran)",
       "Once every 4 years"
     ],
-    "source": "NewsMeter Telugu"
+    "source": "10TV Telugu"
   },
   {
     "id": 202612310239,
@@ -9050,7 +9050,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "1996 (Bhuria Committee recommendations)"
     ],
-    "source": "10TV Telugu"
+    "source": "Prajasakti"
   },
   {
     "id": 202612310240,
@@ -9071,7 +9071,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1971 (in Ramsar, Iran)",
       "1973 at Jim Corbett National Park"
     ],
-    "source": "Prajasakti"
+    "source": "Lokal Telugu"
   },
   {
     "id": 202612310241,
@@ -9092,7 +9092,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "Lokal Telugu"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310242,
@@ -9134,7 +9134,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "Andhrajyothy"
+    "source": "Eenadu"
   },
   {
     "id": 202612310244,
@@ -9155,7 +9155,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "The Prime Minister of India"
     ],
-    "source": "Eenadu"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310245,
@@ -9176,7 +9176,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 226",
       "Articles 13, 32, and 226"
     ],
-    "source": "Andhrajyothy"
+    "source": "Sakshi, News18 Telugu"
   },
   {
     "id": 202612310246,
@@ -9197,7 +9197,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "Once every 4 years"
     ],
-    "source": "Sakshi, News18 Telugu"
+    "source": "prabhanews.com"
   },
   {
     "id": 202612310247,
@@ -9218,7 +9218,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "Articles 13, 32, and 226"
     ],
-    "source": "prabhanews.com"
+    "source": "Namasthe Telangana"
   },
   {
     "id": 202612310248,
@@ -9239,7 +9239,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "SEBI Act, 1992"
     ],
-    "source": "Namasthe Telangana"
+    "source": "Eenadu"
   },
   {
     "id": 202612310249,
@@ -9260,7 +9260,7 @@ window.LOCAL_DAILY_QUIZ = [
       "NABARD Act, 1981",
       "1954"
     ],
-    "source": "Eenadu"
+    "source": "Andhraprabha Daily"
   },
   {
     "id": 202612310250,
@@ -9281,7 +9281,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "Once every 4 years"
     ],
-    "source": "Andhraprabha Daily"
+    "source": "Lokal Telugu"
   },
   {
     "id": 202612310251,
