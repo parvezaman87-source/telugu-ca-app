@@ -3841,6 +3841,136 @@ if (window.console && console.info) {
   }
 })();
 
+/* === PART 134: GUARANTEED MOBILE AUDIO UNLOCK & DIRECT PLAY === */
+(function () {
+  var sharedAudio = document.getElementById("ca-mobile-audio-el");
+  if (!sharedAudio) {
+    sharedAudio = document.createElement("audio");
+    sharedAudio.id = "ca-mobile-audio-el";
+    sharedAudio.preload = "auto";
+    sharedAudio.setAttribute("playsinline", "");
+    sharedAudio.setAttribute("webkit-playsinline", "");
+    sharedAudio.style.display = "none";
+    document.body.appendChild(sharedAudio);
+  }
 
+  var currentBtn134 = null;
+
+  function resetAllBtns134() {
+    document.querySelectorAll("button[data-listen-btn='1']").forEach(function (b) {
+      b.textContent = appLang === "en" ? "Listen" : "వినండి";
+    });
+    currentBtn134 = null;
+  }
+
+  function stopEverything134() {
+    try {
+      sharedAudio.pause();
+      sharedAudio.currentTime = 0;
+    } catch (e) {}
+    if (typeof yunAudioEl !== "undefined" && yunAudioEl) {
+      try { yunAudioEl.pause(); } catch (e) {}
+    }
+    if (window.speechSynthesis) {
+      try { window.speechSynthesis.cancel(); } catch (e) {}
+    }
+    activeSpeakKey = null;
+    resetAllBtns134();
+  }
+
+  function speakDirectAndroid134(text, hasTe, btnEl) {
+    if (!window.speechSynthesis) return;
+    try { window.speechSynthesis.cancel(); } catch (e) {}
+    try { window.speechSynthesis.resume(); } catch (e) {}
+
+    var clean = String(text || "").replace(/\s+/g, " ").trim();
+    if (!clean) return;
+    var u = new SpeechSynthesisUtterance(clean);
+    u.lang = hasTe ? "te-IN" : "en-IN";
+    u.volume = 1.0;
+    u.rate = hasTe ? 0.92 : 0.98;
+    u.pitch = 1.0;
+
+    var voices = window.speechSynthesis.getVoices() || [];
+    var pick = voices.find(function (v) {
+      var l = String(v.lang || "").toLowerCase().replace("_", "-");
+      return hasTe ? (l === "te-in" || l.indexOf("te") === 0) : (l === "en-in");
+    });
+    if (pick) u.voice = pick;
+
+    if (btnEl) {
+      btnEl.setAttribute("data-listen-btn", "1");
+      btnEl.textContent = hasTe ? "ఆపు" : "Stop";
+      currentBtn134 = btnEl;
+    }
+    u.onend = stopEverything134;
+    u.onerror = stopEverything134;
+    window.speechSynthesis.speak(u);
+  }
+
+  function findDirectMp3134(cardTitle, hasTe) {
+    var rows = window.LOCAL_DAILY_NEWS || [];
+    var tLow = String(cardTitle || "").trim().toLowerCase();
+    for (var i = 0; i < rows.length; i++) {
+      var it = rows[i];
+      if (!it) continue;
+      var cand = String(hasTe ? (it.title_te || it.title || "") : (it.title_en || it.title || "")).trim().toLowerCase();
+      if (cand && tLow && (cand === tLow || cand.indexOf(tLow.slice(0, 16)) !== -1 || tLow.indexOf(cand.slice(0, 16)) !== -1)) {
+        var rel = hasTe ? it.audioTe : it.audioEn;
+        if (rel) return "./" + String(rel).replace(/^\.?\//, "");
+      }
+    }
+    return "";
+  }
+
+  document.addEventListener("click", function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest("button.bookmark-btn") : null;
+    if (!btn) return;
+    var lbl = String(btn.textContent || "").trim();
+    if (lbl !== "వినండి" && lbl !== "Listen" && lbl !== "ఆపు" && lbl !== "Stop") return;
+
+    ev.preventDefault();
+    ev.stopImmediatePropagation();
+
+    if (lbl === "ఆపు" || lbl === "Stop" || currentBtn134 === btn) {
+      stopEverything134();
+      return;
+    }
+
+    stopEverything134();
+
+    var card = btn.closest("article.card, .card");
+    if (!card) return;
+    var titleEl = card.querySelector("h3");
+    var titleText = titleEl ? String(titleEl.textContent || "").trim() : "";
+    var qaBox = card.querySelector(".card-qa-box");
+    var fullText = titleText + (qaBox ? (". " + String(qaBox.innerText || "").replace(/జవాబు చూపు|జవాబు దాచు|Show Answer|Hide Answer/gi, "")) : "");
+    var hasTe = /[\u0C00-\u0C7F]/.test(fullText);
+
+    btn.setAttribute("data-listen-btn", "1");
+    btn.textContent = hasTe ? "ఆపు" : "Stop";
+    currentBtn134 = btn;
+
+    var mp3Url = findDirectMp3134(titleText, hasTe);
+    if (mp3Url) {
+      sharedAudio.src = mp3Url;
+      sharedAudio.volume = 1.0;
+      sharedAudio.playbackRate = window.audioPlaybackSpeed114 || 1.0;
+      sharedAudio.onended = stopEverything134;
+      sharedAudio.onerror = function () {
+        speakDirectAndroid134(fullText, hasTe, btn);
+      };
+      var p = sharedAudio.play();
+      if (p && typeof p.catch === "function") {
+        p.catch(function () {
+          speakDirectAndroid134(fullText, hasTe, btn);
+        });
+      }
+      return;
+    }
+
+    speakDirectAndroid134(fullText, hasTe, btn);
+  }, true);
+})();
 
 
