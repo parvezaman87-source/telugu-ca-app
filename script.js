@@ -3,7 +3,7 @@ if (Array.isArray(window.LOCAL_DAILY_NEWS)) {
   window.LOCAL_DAILY_NEWS.forEach(function (it) {
     if (!it) return;
     var c = String(it.category || "").trim().toLowerCase();
-    if (c === "international" || c === "world" || c === "global" || c.indexOf("\u0c05\u0c02\u0c24\u0c30\u0c4d\u0c1c\u0c3e\u0c24") !== -1) {
+    if (c === "international" || c === "world" || c === "global" || c.indexOf("అంతర్జాత") !== -1) {
       it.category = "అంతర్జాతీయం";
     }
   });
@@ -125,7 +125,7 @@ function formatEnglishNumbersForSpeech(chunk) {
 }
 
 function splitTeluguAndEnglish(text) {
-  var regex = /([\u0C00-\u0C7F]+(?:\s+[\u0C00-\u0C7F]+)*)/g;
+  var regex = /([ఀ-౿]+(?:\s+[ఀ-౿]+)*)/g;
   var parts = [];
   var lastIndex = 0;
   var match;
@@ -151,7 +151,7 @@ function speakSmart(text, defaultLang) {
   if (!window.speechSynthesis || !text) return;
   var fallbackLang = defaultLang || (appLang === "en" ? "en-IN" : "te-IN");
   window.speechSynthesis.cancel();
-  var hasTelugu = /[\u0C00-\u0C7F]/.test(text);
+  var hasTelugu = /[ఀ-౿]/.test(text);
   var chunks = hasTelugu
     ? splitTeluguAndEnglish(text)
     : [{ lang: fallbackLang, text: String(text).trim() }];
@@ -251,7 +251,7 @@ function cleanBitTitle(raw) {
     .trim();
 }
 
-var HAS_TELUGU_RE = /[\u0C00-\u0C7F]/;
+var HAS_TELUGU_RE = /[ఀ-౿]/;
 
 function getAllNews() {
   var feedRows = Array.isArray(window.LOCAL_DAILY_NEWS) ? window.LOCAL_DAILY_NEWS : [];
@@ -381,8 +381,8 @@ function renderNews() {
 
   var normCat = function (v) {
     return String(v || "")
-      .replace(/[\u200b-\u200d\ufeff]/g, "")
-      .replace(/\u0c05\u0c02\u0c24\u0c30\u0c4d\u0c25\u0c3e\u0c24\u0c40\u0c2f\u0c02/g, "\u0c05\u0c02\u0c24\u0c30\u0c4d\u0c1c\u0c3e\u0c24\u0c40\u0c2f\u0c02")
+      .replace(/[​-‍﻿]/g, "")
+      .replace(/అంతర్థాతీయం/g, "అంతర్జాతీయం")
       .trim();
   };
 
@@ -391,7 +391,7 @@ function renderNews() {
     var okDate = activeDateFilter === "all" ||
       (activeDateFilter === "today" && matchesDateOffset(item.date, 0)) ||
       (activeDateFilter === "yesterday" && matchesDateOffset(item.date, -1));
-    var okCat = (!activeCategory || normCat(activeCategory) === "\u0c05\u0c28\u0c4d\u0c28\u0c40" || activeCategory === "All")
+    var okCat = (!activeCategory || normCat(activeCategory) === "అన్నీ" || activeCategory === "All")
       ? true
       : (normCat(item.category) === normCat(activeCategory));
     var okQ = !q || item.title.toLowerCase().indexOf(q) >= 0 || item.summary.toLowerCase().indexOf(q) >= 0;
@@ -565,11 +565,11 @@ function getRelatedDistractors(qText, correct, isEn) {
       en: ["15% in Level-1 and 10% in Level-2+", "5% in Level-1 and 3% in Level-2+", "20% in Level-1 and 10% in Level-2+"]
     },
     {
-      match: /mpc|monetary policy committee|\u0c26\u0c4d\u0c30\u0c35\u0c4d\u0c2f \u0c35\u0c3f\u0c27\u0c3e\u0c28 \u0c15\u0c2e\u0c3f\u0c1f\u0c40/,
+      match: /mpc|monetary policy committee|ద్రవ్య విధాన కమిటీ/,
       te: [
-        "4 \u0c2e\u0c02\u0c26\u0c3f \u0c38\u0c2d\u0c4d\u0c2f\u0c41\u0c32\u0c41 (2 RBI + 2 \u0c15\u0c47\u0c02\u0c26\u0c4d\u0c30 \u0c2a\u0c4d\u0c30\u0c2d\u0c41\u0c24\u0c4d\u0c35 \u0c28\u0c3e\u0c2e\u0c3f\u0c28\u0c40\u0c32\u0c41)",
-        "8 \u0c2e\u0c02\u0c26\u0c3f \u0c38\u0c2d\u0c4d\u0c2f\u0c41\u0c32\u0c41 (4 RBI + 4 \u0c15\u0c47\u0c02\u0c26\u0c4d\u0c30 \u0c2a\u0c4d\u0c30\u0c2d\u0c41\u0c24\u0c4d\u0c35 \u0c28\u0c3e\u0c2e\u0c3f\u0c28\u0c40\u0c32\u0c41)",
-        "10 \u0c2e\u0c02\u0c26\u0c3f \u0c38\u0c2d\u0c4d\u0c2f\u0c41\u0c32\u0c41 (5 RBI + 5 \u0c15\u0c47\u0c02\u0c26\u0c4d\u0c30 \u0c2a\u0c4d\u0c30\u0c2d\u0c41\u0c24\u0c4d\u0c35 \u0c28\u0c3e\u0c2e\u0c3f\u0c28\u0c40\u0c32\u0c41)"
+        "4 మంది సభ్యులు (2 RBI + 2 కేంద్ర ప్రభుత్వ నామినీలు)",
+        "8 మంది సభ్యులు (4 RBI + 4 కేంద్ర ప్రభుత్వ నామినీలు)",
+        "10 మంది సభ్యులు (5 RBI + 5 కేంద్ర ప్రభుత్వ నామినీలు)"
       ],
       en: [
         "4 members (2 from RBI and 2 Government nominees)",
@@ -578,11 +578,11 @@ function getRelatedDistractors(qText, correct, isEn) {
       ]
     },
     {
-      match: /pesa|\u0c2a\u0c46\u0c38\u0c3e|project tiger|\u0c2a\u0c4d\u0c30\u0c3e\u0c1c\u0c46\u0c15\u0c4d\u0c1f\u0c4d \u0c1f\u0c48\u0c17\u0c30\u0c4d/,
+      match: /pesa|పెసా|project tiger|ప్రాజెక్ట్ టైగర్/,
       te: [
-        "1972 (\u0c35\u0c28\u0c4d\u0c2f\u0c2a\u0c4d\u0c30\u0c3e\u0c23\u0c3f \u0c38\u0c02\u0c30\u0c15\u0c4d\u0c37\u0c23 \u0c1a\u0c1f\u0c4d\u0c1f\u0c02)",
-        "1986 (\u0c2a\u0c30\u0c4d\u0c2f\u0c3e\u0c35\u0c30\u0c23 \u0c38\u0c02\u0c30\u0c15\u0c4d\u0c37\u0c23 \u0c1a\u0c1f\u0c4d\u0c1f\u0c02)",
-        "1992 (73\u0c35 \u0c30\u0c3e\u0c1c\u0c4d\u0c2f\u0c3e\u0c02\u0c17 \u0c38\u0c35\u0c30\u0c23)"
+        "1972 (వన్యప్రాణి సంరక్షణ చట్టం)",
+        "1986 (పర్యావరణ సంరక్షణ చట్టం)",
+        "1992 (73వ రాజ్యాంగ సవరణ)"
       ],
       en: [
         "1972 (Wildlife Protection Act)",
@@ -900,7 +900,7 @@ function wireFormsAndBackup() {
       var dt = document.getElementById("news-date").value.trim();
       var summary = document.getElementById("news-summary").value.trim();
       if (!title) return;
-      var isTe = /[\u0C00-\u0C7F]/.test(title);
+      var isTe = /[ఀ-౿]/.test(title);
       customNews.unshift({
         id: "custom-" + Date.now(),
         category: cat,
@@ -1218,7 +1218,7 @@ function speakSmart(text, defaultLang, btnEl) {
   activeSpeakKey = key;
   if (btnEl) btnEl.textContent = appLang === "en" ? "Stop" : "ఆపు";
 
-  var hasTelugu = /[\u0C00-\u0C7F]/.test(key);
+  var hasTelugu = /[ఀ-౿]/.test(key);
   var chunks = hasTelugu
     ? splitTeluguAndEnglish(key)
     : [{ lang: fallbackLang, text: key }];
@@ -1329,7 +1329,7 @@ speakSmart = function (text, defaultLang, btnEl) {
   activeSpeakKey = key;
   if (btnEl) btnEl.textContent = appLang === "en" ? "Stop" : "ఆపు";
 
-  var hasTelugu = /[\u0C00-\u0C7F]/.test(key);
+  var hasTelugu = /[ఀ-౿]/.test(key);
   var chunks = hasTelugu
     ? splitTeluguAndEnglish(key)
     : [{ lang: fallbackLang, text: key }];
@@ -1502,7 +1502,7 @@ speakSmart = function (text, defaultLang, btnEl) {
   activeSpeakKey = key;
   if (btnEl) btnEl.textContent = appLang === "en" ? "Stop" : "ఆపు";
 
-  var hasTelugu = /[\u0C00-\u0C7F]/.test(key);
+  var hasTelugu = /[ఀ-౿]/.test(key);
   var rawChunks = hasTelugu
     ? splitTeluguAndEnglish(key)
     : [{ lang: fallbackLang, text: key }];
@@ -1850,7 +1850,7 @@ speakSmart = function (text, defaultLang, btnEl) {
   activeSpeakKey = key;
   if (btnEl) btnEl.textContent = appLang === "en" ? "Stop" : "ఆపు";
 
-  var hasTe = /[\u0C00-\u0C7F]/.test(key);
+  var hasTe = /[ఀ-౿]/.test(key);
   var wantLang = hasTe ? "te-IN" : (defaultLang || "en-IN");
   var spoken = formatEnglishNumbersForSpeech(key);
   var chunks = breakLongChunks([{ lang: wantLang, text: spoken }], 180);
@@ -1926,7 +1926,7 @@ speakSmart = function (text, defaultLang, btnEl) {
     return t && key.indexOf(t.slice(0, 22)) !== -1;
   });
 
-  if (hit && hit.audioTe && /[\u0C00-\u0C7F]/.test(key)) {
+  if (hit && hit.audioTe && /[ఀ-౿]/.test(key)) {
     activeSpeakKey = key;
     if (btnEl) btnEl.textContent = "ఆపు";
     yunAudioEl = new Audio(hit.audioTe);
