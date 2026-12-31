@@ -1648,9 +1648,82 @@ splitTeluguAndEnglish = function (text) {
 
 var origSpeakSmartPart17 = speakSmart;
 
+function pickSingleIndianFemaleVoice() {
+  refreshCachedVoices();
+  var voices = cachedVoices.length
+    ? cachedVoices
+    : (window.speechSynthesis ? (window.speechSynthesis.getVoices() || []) : []);
+
+  var score = function (v) {
+    var lang = String(v.lang || "").toLowerCase().replace("_", "-");
+    var name = String(v.name || "").toLowerCase();
+    var s = 0;
+
+    if (lang === "te-in") s += 200;
+    else if (lang.indexOf("te") === 0) s += 140;
+    else if (lang === "en-in") s += 100;
+    else return -1;
+
+    if (/shruti/.test(name)) s += 60;
+    else if (/chitra|padma|kalpana|neerja|heera|veena|kavya|aditi|raveena/.test(name)) s += 45;
+    else if (/female|woman|google/.test(name)) s += 25;
+
+    if (/mohan|prabhat|ravi/.test(name) || (/\bmale\b/.test(name) && !/female/.test(name))) {
+      s -= 120;
+    }
+    if (/natural|neural|online/.test(name)) s += 15;
+    return s;
+  };
+
+  var best = null;
+  var bestScore = -1;
+  voices.forEach(function (v) {
+    var cur = score(v);
+    if (cur > bestScore) {
+      bestScore = cur;
+      best = v;
+    }
+  });
+  return best;
+}
+
+function pickPureIndianWomanVoice() {
+  refreshCachedVoices();
+  var voices = cachedVoices.length
+    ? cachedVoices
+    : (window.speechSynthesis ? (window.speechSynthesis.getVoices() || []) : []);
+
+  var indian = voices.filter(function (v) {
+    var lang = String(v.lang || "").toLowerCase().replace("_", "-");
+    var name = String(v.name || "").toLowerCase();
+    var isIndian = lang === "te-in" || lang === "en-in" || /\bindia\b/.test(name);
+    var isMale =
+      /mohan|prabhat|ravi|madhur|vallabh|arjun|hemant/.test(name) ||
+      (/\bmale\b/.test(name) && !/female/.test(name));
+    return isIndian && !isMale;
+  });
+
+  if (!indian.length) return null;
+
+  var priority = [
+    function (v) { return /shruti/i.test(v.name); },
+    function (v) { return /chitra|padma|kalpana/i.test(v.name); },
+    function (v) { return String(v.lang || "").toLowerCase().replace("_", "-") === "te-in"; },
+    function (v) { return /neerja|heera|veena|kavya|aditi|raveena/i.test(v.name); },
+    function (v) { return String(v.lang || "").toLowerCase().replace("_", "-") === "en-in"; }
+  ];
+
+  for (var i = 0; i < priority.length; i++) {
+    var hit = indian.find(priority[i]);
+    if (hit) return hit;
+  }
+  return indian[0];
+}
+
 speakSmart = function (text, defaultLang, btnEl) {
   if (!window.speechSynthesis || !text) return;
-  var key = String(text).trim();
+  var key = String(text).replace(/\s+/g, " ").trim();
+  if (!key) return;
 
   if (btnEl) btnEl.setAttribute("data-listen-btn", "1");
 
@@ -1659,16 +1732,13 @@ speakSmart = function (text, defaultLang, btnEl) {
     return;
   }
 
-  var fallbackLang = defaultLang || (appLang === "en" ? "en-IN" : "te-IN");
   stopAllSpeech();
   activeSpeakKey = key;
   if (btnEl) btnEl.textContent = appLang === "en" ? "Stop" : "ఆపు";
 
-  var hasTelugu = /[\u0C00-\u0C7F]/.test(key);
-  var rawChunks = hasTelugu
-    ? splitTeluguAndEnglish(key)
-    : [{ lang: fallbackLang, text: key }];
-  var chunks = breakLongChunks(rawChunks, 160);
+  var womanVoice = pickPureIndianWomanVoice();
+  var spoken = formatEnglishNumbersForSpeech(key);
+  var chunks = breakLongChunks([{ lang: "te-IN", text: spoken }], 180);
 
   startSpeechKeepAlive();
   var i = 0;
@@ -1678,22 +1748,118 @@ speakSmart = function (text, defaultLang, btnEl) {
       stopAllSpeech();
       return;
     }
-    var item = chunks[i++];
-    var isEnChunk = item.lang.indexOf("en") === 0;
-    var spoken = isEnChunk
-      ? formatEnglishNumbersForSpeech(item.text)
-      : item.text;
-    var u = new SpeechSynthesisUtterance(spoken);
-    u.lang = item.lang;
-    u.rate = isEnChunk ? SPEECH_RATE_EN : SPEECH_RATE_TE;
-    var v = pickVoice(item.lang);
-    if (v) u.voice = v;
-    u.onend = function () {
-      if (activeSpeakKey !== key) return;
-      setTimeout(speakNext, 80);
-    };
+    var u = new SpeechSynthesisUtterance(chunks[i++].text);
+    if (womanVoice) {
+      u.voice = womanVoice;
+      u.lang = womanVoice.lang;
+    } else {
+      u.lang = "te-IN";
+    }
+    u.rate = 0.94;
+    u.pitch = 1.0;
+    u.onend = speakNext;
     u.onerror = stopAllSpeech;
     window.speechSynthesis.speak(u);
   }
   speakNext();
+};
+
+
+
+/* === PURE_INDIAN_WOMAN_TTS_OVERRIDE === */
+function pickPureIndianWomanVoice(wantLang) {
+  if (typeof refreshCachedVoices === "function") refreshCachedVoices();
+  var voices = (typeof cachedVoices !== "undefined" && cachedVoices.length)
+    ? cachedVoices
+    : (window.speechSynthesis ? (window.speechSynthesis.getVoices() || []) : []);
+  if (!voices.length) return null;
+
+  var isMale = function (v) {
+    var n = String(v.name || "").toLowerCase();
+    return (
+      /mohan|prabhat|ravi|madhur|vallabh|arjun|hemant|david|mark|george|daniel/.test(n) ||
+      (/\bmale\b/.test(n) && !/female/.test(n))
+    );
+  };
+
+  var female = voices.filter(function (v) { return !isMale(v); });
+  var pool = female.length ? female : voices;
+  var isTe = String(wantLang || "").toLowerCase().indexOf("te") === 0;
+
+  var rules = isTe
+    ? [
+        function (v) { return /shruti/i.test(v.name); },
+        function (v) { return /chitra|padma|kalpana/i.test(v.name); },
+        function (v) { return String(v.lang || "").toLowerCase().replace("_", "-") === "te-in"; },
+        function (v) { return /neerja|heera|veena|kavya|aditi|raveena/i.test(v.name); },
+        function (v) { return String(v.lang || "").toLowerCase().replace("_", "-") === "en-in"; }
+      ]
+    : [
+        function (v) { return /neerja/i.test(v.name); },
+        function (v) { return /heera|veena|kavya|aditi|raveena/i.test(v.name); },
+        function (v) { return String(v.lang || "").toLowerCase().replace("_", "-") === "en-in"; },
+        function (v) { return /shruti/i.test(v.name); },
+        function (v) { return String(v.lang || "").toLowerCase().replace("_", "-") === "te-in"; }
+      ];
+
+  for (var i = 0; i < rules.length; i++) {
+    var found = pool.find(rules[i]);
+    if (found) return found;
+  }
+  return pool[0];
+}
+
+speakSmart = function (text, defaultLang, btnEl) {
+  if (!window.speechSynthesis || !text) return;
+  var key = String(text).replace(/\s+/g, " ").trim();
+  if (!key) return;
+
+  if (btnEl) btnEl.setAttribute("data-listen-btn", "1");
+
+  if (activeSpeakKey === key && window.speechSynthesis.speaking) {
+    stopAllSpeech();
+    return;
+  }
+
+  stopAllSpeech();
+  activeSpeakKey = key;
+  if (btnEl) btnEl.textContent = appLang === "en" ? "Stop" : "ఆపు";
+
+  var hasTe = /[\u0C00-\u0C7F]/.test(key);
+  var wantLang = hasTe ? "te-IN" : (defaultLang || "en-IN");
+  var spoken = formatEnglishNumbersForSpeech(key);
+  var chunks = breakLongChunks([{ lang: wantLang, text: spoken }], 180);
+
+  function begin() {
+    if (activeSpeakKey !== key) return;
+    var v = pickPureIndianWomanVoice(wantLang);
+    startSpeechKeepAlive();
+    var i = 0;
+    function next() {
+      if (activeSpeakKey !== key) return;
+      if (i >= chunks.length) {
+        stopAllSpeech();
+        return;
+      }
+      var u = new SpeechSynthesisUtterance(chunks[i++].text);
+      if (v) {
+        u.voice = v;
+        u.lang = v.lang || wantLang;
+      } else {
+        u.lang = wantLang;
+      }
+      u.rate = 0.94;
+      u.pitch = 1.0;
+      u.onend = next;
+      u.onerror = stopAllSpeech;
+      window.speechSynthesis.speak(u);
+    }
+    next();
+  }
+
+  if (window.speechSynthesis.getVoices().length === 0) {
+    setTimeout(begin, 200);
+  } else {
+    begin();
+  }
 };
