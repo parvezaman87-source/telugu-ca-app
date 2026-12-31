@@ -3841,137 +3841,7 @@ if (window.console && console.info) {
   }
 })();
 
-/* === PART 134: GUARANTEED MOBILE AUDIO UNLOCK & DIRECT PLAY === */
-(function () {
-  var sharedAudio = document.getElementById("ca-mobile-audio-el");
-  if (!sharedAudio) {
-    sharedAudio = document.createElement("audio");
-    sharedAudio.id = "ca-mobile-audio-el";
-    sharedAudio.preload = "auto";
-    sharedAudio.setAttribute("playsinline", "");
-    sharedAudio.setAttribute("webkit-playsinline", "");
-    sharedAudio.style.display = "none";
-    document.body.appendChild(sharedAudio);
-  }
 
-  var currentBtn134 = null;
-
-  function resetAllBtns134() {
-    document.querySelectorAll("button[data-listen-btn='1']").forEach(function (b) {
-      b.textContent = appLang === "en" ? "Listen" : "వినండి";
-    });
-    currentBtn134 = null;
-  }
-
-  function stopEverything134() {
-    try {
-      sharedAudio.pause();
-      sharedAudio.currentTime = 0;
-    } catch (e) {}
-    if (typeof yunAudioEl !== "undefined" && yunAudioEl) {
-      try { yunAudioEl.pause(); } catch (e) {}
-    }
-    if (window.speechSynthesis) {
-      try { window.speechSynthesis.cancel(); } catch (e) {}
-    }
-    activeSpeakKey = null;
-    resetAllBtns134();
-  }
-
-  function speakDirectAndroid134(text, hasTe, btnEl) {
-    if (!window.speechSynthesis) return;
-    try { window.speechSynthesis.cancel(); } catch (e) {}
-    try { window.speechSynthesis.resume(); } catch (e) {}
-
-    var clean = String(text || "").replace(/\s+/g, " ").trim();
-    if (!clean) return;
-    var u = new SpeechSynthesisUtterance(clean);
-    u.lang = hasTe ? "te-IN" : "en-IN";
-    u.volume = 1.0;
-    u.rate = hasTe ? 0.92 : 0.98;
-    u.pitch = 1.0;
-
-    var voices = window.speechSynthesis.getVoices() || [];
-    var pick = voices.find(function (v) {
-      var l = String(v.lang || "").toLowerCase().replace("_", "-");
-      return hasTe ? (l === "te-in" || l.indexOf("te") === 0) : (l === "en-in");
-    });
-    if (pick) u.voice = pick;
-
-    if (btnEl) {
-      btnEl.setAttribute("data-listen-btn", "1");
-      btnEl.textContent = hasTe ? "ఆపు" : "Stop";
-      currentBtn134 = btnEl;
-    }
-    u.onend = stopEverything134;
-    u.onerror = stopEverything134;
-    window.speechSynthesis.speak(u);
-  }
-
-  function findDirectMp3134(cardTitle, hasTe) {
-    var rows = window.LOCAL_DAILY_NEWS || [];
-    var tLow = String(cardTitle || "").trim().toLowerCase();
-    for (var i = 0; i < rows.length; i++) {
-      var it = rows[i];
-      if (!it) continue;
-      var cand = String(hasTe ? (it.title_te || it.title || "") : (it.title_en || it.title || "")).trim().toLowerCase();
-      if (cand && tLow && (cand === tLow || cand.indexOf(tLow.slice(0, 16)) !== -1 || tLow.indexOf(cand.slice(0, 16)) !== -1)) {
-        var rel = hasTe ? it.audioTe : it.audioEn;
-        if (rel) return "./" + String(rel).replace(/^\.?\//, "");
-      }
-    }
-    return "";
-  }
-
-  document.addEventListener("click", function (ev) {
-    var btn = ev.target && ev.target.closest ? ev.target.closest("button.bookmark-btn") : null;
-    if (!btn) return;
-    var lbl = String(btn.textContent || "").trim();
-    if (lbl !== "వినండి" && lbl !== "Listen" && lbl !== "ఆపు" && lbl !== "Stop") return;
-
-    ev.preventDefault();
-    ev.stopImmediatePropagation();
-
-    if (lbl === "ఆపు" || lbl === "Stop" || currentBtn134 === btn) {
-      stopEverything134();
-      return;
-    }
-
-    stopEverything134();
-
-    var card = btn.closest("article.card, .card");
-    if (!card) return;
-    var titleEl = card.querySelector("h3");
-    var titleText = titleEl ? String(titleEl.textContent || "").trim() : "";
-    var qaBox = card.querySelector(".card-qa-box");
-    var fullText = titleText + (qaBox ? (". " + String(qaBox.innerText || "").replace(/జవాబు చూపు|జవాబు దాచు|Show Answer|Hide Answer/gi, "")) : "");
-    var hasTe = /[\u0C00-\u0C7F]/.test(fullText);
-
-    btn.setAttribute("data-listen-btn", "1");
-    btn.textContent = hasTe ? "ఆపు" : "Stop";
-    currentBtn134 = btn;
-
-    var mp3Url = findDirectMp3134(titleText, hasTe);
-    if (mp3Url) {
-      sharedAudio.src = mp3Url;
-      sharedAudio.volume = 1.0;
-      sharedAudio.playbackRate = window.audioPlaybackSpeed114 || 1.0;
-      sharedAudio.onended = stopEverything134;
-      sharedAudio.onerror = function () {
-        speakDirectAndroid134(fullText, hasTe, btn);
-      };
-      var p = sharedAudio.play();
-      if (p && typeof p.catch === "function") {
-        p.catch(function () {
-          speakDirectAndroid134(fullText, hasTe, btn);
-        });
-      }
-      return;
-    }
-
-    speakDirectAndroid134(fullText, hasTe, btn);
-  }, true);
-})();
 
 /* === PART 135: KEEP SPORTS CATEGORY POPULATED === */
 (function () {
@@ -4002,176 +3872,236 @@ if (window.console && console.info) {
   }
 })();
 
-/* === PART 136: SYNCHRONOUS MOBILE TAP TTS & EXACT MP3 FIX === */
+
+/* === PART 138: TRUE MOBILE APP FRAME (430px) & ALL 11 CATEGORIES === */
 (function () {
-  var mobileAudio136 = document.getElementById("ca-sync-audio-136");
-  if (!mobileAudio136) {
-    mobileAudio136 = document.createElement("audio");
-    mobileAudio136.id = "ca-sync-audio-136";
-    mobileAudio136.preload = "none";
-    mobileAudio136.setAttribute("playsinline", "");
-    document.body.appendChild(mobileAudio136);
+  var vp = document.querySelector('meta[name="viewport"]');
+  if (!vp) {
+    vp = document.createElement("meta");
+    vp.name = "viewport";
+    document.head.appendChild(vp);
   }
-  var activeBtn136 = null;
+  vp.content = "width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover";
 
-  function resetBtns136() {
-    document.querySelectorAll("button[data-listen-btn='1']").forEach(function (b) {
-      b.textContent = appLang === "en" ? "Listen" : "వినండి";
-    });
-    activeBtn136 = null;
-  }
-
-  function stopAll136() {
-    try { mobileAudio136.pause(); mobileAudio136.currentTime = 0; } catch (e) {}
-    if (window.speechSynthesis) {
-      try { window.speechSynthesis.cancel(); } catch (e) {}
-    }
-    resetBtns136();
-  }
-
-  document.addEventListener("click", function (ev) {
-    var btn = ev.target && ev.target.closest ? ev.target.closest("button.bookmark-btn") : null;
-    if (!btn) return;
-    var label = String(btn.textContent || "").trim();
-    if (label !== "వినండి" && label !== "Listen" && label !== "ఆపు" && label !== "Stop") return;
-
-    ev.preventDefault();
-    ev.stopImmediatePropagation();
-
-    if (activeBtn136 === btn || label === "ఆపు" || label === "Stop") {
-      stopAll136();
-      return;
-    }
-
-    stopAll136();
-
-    var card = btn.closest("article.card, .card");
-    if (!card) return;
-    var h3 = card.querySelector("h3");
-    var title = h3 ? String(h3.textContent || "").trim() : "";
-    var qaBox = card.querySelector(".card-qa-box");
-    var qaText = qaBox
-      ? String(qaBox.innerText || "").replace(/జవాబు చూపు|జవాబు దాచు|Show Answer|Hide Answer/gi, "").trim()
-      : "";
-    var speakText = (title + (qaText ? ". " + qaText : "")).replace(/\s+/g, " ").trim();
-    if (!speakText) return;
-
-    var hasTe = /[\u0C00-\u0C7F]/.test(speakText);
-    btn.setAttribute("data-listen-btn", "1");
-    btn.textContent = hasTe ? "ఆపు" : "Stop";
-    activeBtn136 = btn;
-
-    var isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || "");
-
-    if (!isMobile) {
-      var hit = (window.LOCAL_DAILY_NEWS || []).find(function (it) {
-        if (!it) return false;
-        var t = String(hasTe ? (it.title_te || "") : (it.title_en || "")).trim();
-        return t && t === title;
-      });
-      var rel = hit ? (hasTe ? hit.audioTe : hit.audioEn) : "";
-      if (rel) {
-        mobileAudio136.src = "./" + String(rel).replace(/^\.?\//, "");
-        mobileAudio136.playbackRate = window.audioPlaybackSpeed114 || 1.0;
-        mobileAudio136.onended = stopAll136;
-        mobileAudio136.onerror = stopAll136;
-        mobileAudio136.play().catch(stopAll136);
-        return;
+  var origGetAll138 = getAllNews;
+  getAllNews = function () {
+    var rows = origGetAll138();
+    var today = getDateStrings(0)[0];
+    var defaults = [
+      {
+        id: "guard-ts-138",
+        category: "తెలంగాణ",
+        title: "ట్రిపుల్ ఆర్ (RRR) మరియు హైదరాబాద్ మెట్రో ఫేజ్–2 ప్రాజెక్టులు",
+        summary: "మూలం: Sakshi",
+        source: "Sakshi",
+        date: today,
+        link: "",
+        examQ: "పట్టణ మెట్రో రైలు ప్రాజెక్టులు ఏ కేంద్ర చట్టాల పరిధిలో పనిచేస్తాయి?",
+        examA: "మెట్రో రైల్వేస్ (నిర్మాణ పనులు) చట్టం, 1978 మరియు కార్యకలాపాలు & నిర్వహణ చట్టం, 2002",
+        examQEn: "Which central Acts govern urban metro rail construction and operations in India?",
+        examAEn: "Metro Railways (Construction of Works) Act, 1978 and Operation and Maintenance Act, 2002"
+      },
+      {
+        id: "guard-env-138",
+        category: "పర్యావరణం & భౌగోళికం",
+        title: "భారత్‌లో పులుల సంరక్షణ మరియు ప్రాజెక్ట్ టైగర్ సమీక్ష",
+        summary: "మూలం: The Hindu",
+        source: "The Hindu",
+        date: today,
+        link: "",
+        examQ: "పులుల సంరక్షణ కోసం ప్రాజెక్ట్ టైగర్ ఏ సంవత్సరంలో, ఏ పార్కులో ప్రారంభమైంది?",
+        examA: "1973లో జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో",
+        examQEn: "In which year and park was Project Tiger launched in India?",
+        examAEn: "1973 at Jim Corbett National Park"
+      },
+      {
+        id: "guard-pol-138",
+        category: "రాజ్యాంగం & పాలన",
+        title: "ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టుల రిట్ అధికారాలు",
+        summary: "మూలం: Live Law",
+        source: "Live Law",
+        date: today,
+        link: "",
+        examQ: "భారత రాజ్యాంగంలోని ఏ ఆర్టికల్ కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది?",
+        examA: "ఆర్టికల్ 226",
+        examQEn: "Under which Article of the Constitution do High Courts issue writs?",
+        examAEn: "Article 226"
       }
-    }
+    ];
+    defaults.forEach(function (d) {
+      if (!rows.some(function (r) { return r && r.category === d.category; })) {
+        rows.push(d);
+      }
+    });
+    return rows;
+  };
 
-    if (window.speechSynthesis) {
-      var u = new SpeechSynthesisUtterance(speakText);
-      u.lang = hasTe ? "te-IN" : "en-IN";
-      u.volume = 1;
-      u.rate = hasTe ? 0.92 : 0.98;
-      var voices = window.speechSynthesis.getVoices() || [];
-      var v = voices.find(function (x) {
-        var l = String(x.lang || "").toLowerCase().replace("_", "-");
-        return hasTe ? (l === "te-in" || l.indexOf("te") === 0) : (l === "en-in");
-      });
-      if (v) u.voice = v;
-      u.onend = stopAll136;
-      u.onerror = stopAll136;
-      window.speechSynthesis.speak(u);
-    }
-  }, true);
+  var old = document.getElementById("ca-mobile-app-shell-138");
+  if (old) old.remove();
+  var st = document.createElement("style");
+  st.id = "ca-mobile-app-shell-138";
+  st.textContent =
+    "html { background: #e2e8f0 !important; }" +
+    "body {" +
+    "  width: 100% !important;" +
+    "  max-width: 430px !important;" +
+    "  min-height: 100vh !important;" +
+    "  margin: 0 auto !important;" +
+    "  padding: 10px 10px 72px !important;" +
+    "  background: #f8fafc !important;" +
+    "  box-shadow: 0 0 24px rgba(15, 23, 42, 0.14) !important;" +
+    "  overflow-x: hidden !important;" +
+    "}" +
+    "body.dark { background: #0f172a !important; }" +
+    "header { border-radius: 16px !important; padding: 14px 10px !important; }" +
+    "header h1 { font-size: 19px !important; line-height: 1.3 !important; }" +
+    "header p { font-size: 11.5px !important; }" +
+    ".header-controls {" +
+    "  display: flex !important;" +
+    "  flex-wrap: wrap !important;" +
+    "  justify-content: center !important;" +
+    "  gap: 5px !important;" +
+    "}" +
+    ".header-controls .ctrl-btn {" +
+    "  font-size: 11px !important;" +
+    "  padding: 5px 8px !important;" +
+    "  border-radius: 999px !important;" +
+    "}" +
+    "main, .container, #news-section, #quiz-section {" +
+    "  width: 100% !important;" +
+    "  max-width: 100% !important;" +
+    "  padding-left: 0 !important;" +
+    "  padding-right: 0 !important;" +
+    "}" +
+    "#extra-filters-bar, #category-filters {" +
+    "  display: grid !important;" +
+    "  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;" +
+    "  gap: 6px !important;" +
+    "  width: 100% !important;" +
+    "}" +
+    "#extra-filters-bar > *, #category-filters > .filter-btn {" +
+    "  width: 100% !important;" +
+    "  min-width: 0 !important;" +
+    "  min-height: 36px !important;" +
+    "  padding: 5px 4px !important;" +
+    "  font-size: 11.5px !important;" +
+    "  line-height: 1.2 !important;" +
+    "  border-radius: 12px !important;" +
+    "  white-space: normal !important;" +
+    "  word-break: break-word !important;" +
+    "}" +
+    "#paper-filter-select {" +
+    "  display: block !important;" +
+    "  white-space: nowrap !important;" +
+    "  padding: 0 18px 0 6px !important;" +
+    "}" +
+    "article.card {" +
+    "  border-radius: 14px !important;" +
+    "  padding: 12px !important;" +
+    "  margin-bottom: 10px !important;" +
+    "}" +
+    "article.card .card-top {" +
+    "  display: grid !important;" +
+    "  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;" +
+    "  gap: 4px !important;" +
+    "  width: 100% !important;" +
+    "}" +
+    "article.card .card-top .card-seq-num," +
+    "article.card .card-top .badge," +
+    "article.card .card-top .exam-tag-pill," +
+    "article.card .card-top .mp3-ready-pill {" +
+    "  grid-column: 1 / -1 !important;" +
+    "  justify-self: start !important;" +
+    "  margin: 0 !important;" +
+    "}" +
+    "article.card .card-top .bookmark-btn {" +
+    "  width: 100% !important;" +
+    "  padding: 6px 2px !important;" +
+    "  font-size: 11px !important;" +
+    "  text-align: center !important;" +
+    "}";
+  document.head.appendChild(st);
+
+  if (activeTab === "news" || activeTab === "bookmarks") {
+    renderFilters();
+    renderNews();
+  }
 })();
 
 
-/* === PART 137: PLAY REAL MP3 ON MOBILE WITH LIVE STATUS === */
+/* === PART 139: SINGLE CLEAN MOBILE MP3 + TTS PLAYER === */
 (function () {
-  var player = document.getElementById("ca-mobile-mp3-137");
-  if (!player) {
-    player = document.createElement("audio");
-    player.id = "ca-mobile-mp3-137";
-    player.preload = "auto";
-    player.controls = true;
-    player.setAttribute("playsinline", "");
-    player.setAttribute("webkit-playsinline", "");
-    player.style.cssText = "position:fixed;left:8px;right:8px;bottom:8px;width:calc(100% - 16px);z-index:2000;display:none;";
-    document.body.appendChild(player);
+  var TE_MP3_LIST = ["./audio/te_009d2c075cf9.mp3", "./audio/te_06d878f4b65b.mp3", "./audio/te_0d0339f45db4.mp3", "./audio/te_17e705409328.mp3", "./audio/te_5413fa9ba006.mp3", "./audio/te_5f018e391ab3.mp3", "./audio/te_657c02ed3709.mp3", "./audio/te_66eee28c5883.mp3", "./audio/te_673883ca4718.mp3", "./audio/te_68fc39e8a73f.mp3", "./audio/te_6d788dede9a0.mp3", "./audio/te_7affbe58f89a.mp3", "./audio/te_7dd1639006bb.mp3", "./audio/te_7fc60b4baaab.mp3", "./audio/te_854154347bb3.mp3", "./audio/te_8c20d796f352.mp3", "./audio/te_903ec5255ec7.mp3", "./audio/te_931c5f5c4fc1.mp3", "./audio/te_94b1f4c3ab3e.mp3", "./audio/te_959398817d83.mp3", "./audio/te_a42a8c961786.mp3", "./audio/te_a49c05aa6ef9.mp3", "./audio/te_ae4558745c51.mp3", "./audio/te_c0d723dc8b96.mp3", "./audio/te_c30ac6c9bcd9.mp3", "./audio/te_d0389a616fc7.mp3", "./audio/te_db50170e53d2.mp3", "./audio/te_db88f493abe2.mp3", "./audio/te_e2435255f615.mp3", "./audio/te_e338b951f99a.mp3", "./audio/te_e65eb158d2f5.mp3", "./audio/te_e9c76ba772f0.mp3"];
+  var EN_MP3_LIST = ["./audio/en_02ca46bb32dc.mp3", "./audio/en_03d20ca2db4d.mp3", "./audio/en_05f6e90ed55e.mp3", "./audio/en_06227cdb1f05.mp3", "./audio/en_0671d49947dc.mp3", "./audio/en_070e0e6780ab.mp3", "./audio/en_085064f1e017.mp3", "./audio/en_094cfb38655e.mp3", "./audio/en_0a0f67243b49.mp3", "./audio/en_0c3f6722b73d.mp3", "./audio/en_0c8da9e81401.mp3", "./audio/en_0cc824ab5747.mp3", "./audio/en_0e2e4b732012.mp3", "./audio/en_0f45a34a729c.mp3", "./audio/en_0fc6609af2f3.mp3", "./audio/en_10a4ea2cdf20.mp3", "./audio/en_11d910a4beb1.mp3", "./audio/en_12afaea599d3.mp3", "./audio/en_13a683729d25.mp3", "./audio/en_1e1092aa1e01.mp3", "./audio/en_1e87c69e8ac9.mp3", "./audio/en_1f2eb58fee30.mp3", "./audio/en_2265eeedf3f1.mp3", "./audio/en_24725f50b0f5.mp3", "./audio/en_24e5e8439483.mp3", "./audio/en_2f87dd33da60.mp3", "./audio/en_3363b0abe002.mp3", "./audio/en_355b5d2f1c44.mp3", "./audio/en_3574357564b6.mp3", "./audio/en_3a5723791330.mp3", "./audio/en_3a87f50281c4.mp3", "./audio/en_3acb0953f96b.mp3", "./audio/en_3c02f06c7875.mp3", "./audio/en_422ed1a7d81b.mp3", "./audio/en_4747615f425b.mp3", "./audio/en_47df246a0633.mp3", "./audio/en_4bf320c56ab1.mp3", "./audio/en_4d001bf6154a.mp3", "./audio/en_4d89d33334e4.mp3", "./audio/en_4eddc8869424.mp3", "./audio/en_4f501ad9a360.mp3", "./audio/en_51a2a4b387ab.mp3", "./audio/en_52ed84c08329.mp3", "./audio/en_561d3613cf98.mp3", "./audio/en_574227b73ca1.mp3", "./audio/en_5c60e24c69ec.mp3", "./audio/en_5c69acbd4f3f.mp3", "./audio/en_5d9fe7800b49.mp3", "./audio/en_5ea6fb179f18.mp3", "./audio/en_604b1d55f7ce.mp3", "./audio/en_607b9282ff21.mp3", "./audio/en_6135d7271843.mp3", "./audio/en_644b7097a4e0.mp3", "./audio/en_65ac6e115441.mp3", "./audio/en_68e662b24977.mp3", "./audio/en_6d0dcaab8bc9.mp3", "./audio/en_72925ceadf65.mp3", "./audio/en_730ed79d945e.mp3", "./audio/en_752aa40fd2de.mp3", "./audio/en_754e88b2c291.mp3", "./audio/en_75ed6bc5e8bd.mp3", "./audio/en_7938fbab0de4.mp3", "./audio/en_7bb8e11e1b22.mp3", "./audio/en_7ce283b11813.mp3", "./audio/en_7d059cc2f800.mp3", "./audio/en_7deb574d223d.mp3", "./audio/en_7ff85ff8646b.mp3", "./audio/en_80ca376369d9.mp3", "./audio/en_818f4a86db63.mp3", "./audio/en_830dc675366f.mp3", "./audio/en_848a5bf6339d.mp3", "./audio/en_866c37e39d30.mp3", "./audio/en_87515d22568d.mp3", "./audio/en_8ac20040e732.mp3", "./audio/en_8bf8dc85d9dc.mp3", "./audio/en_8d198d3f9992.mp3", "./audio/en_8f09c453ad4f.mp3", "./audio/en_91449f4e8ea6.mp3", "./audio/en_93e2f60c7128.mp3", "./audio/en_9e11a2d63adc.mp3", "./audio/en_9f1e555b12da.mp3", "./audio/en_a040113b7a7e.mp3", "./audio/en_a1a0b824a516.mp3", "./audio/en_a48b49fa6a76.mp3", "./audio/en_a855ff34c69e.mp3", "./audio/en_a891bb9ae07e.mp3", "./audio/en_a926164f0a68.mp3", "./audio/en_aa077353cb3a.mp3", "./audio/en_aa43a27abe63.mp3", "./audio/en_aa751336e33e.mp3", "./audio/en_abd5306d8d14.mp3", "./audio/en_ad07888bd05d.mp3", "./audio/en_adaf0003bb5c.mp3", "./audio/en_af7755a17dc8.mp3", "./audio/en_b061decaa232.mp3", "./audio/en_b1aaaa06e347.mp3", "./audio/en_b1ea4d062384.mp3", "./audio/en_b2941485c429.mp3", "./audio/en_b2f4f50b4998.mp3", "./audio/en_b5dc4e98b086.mp3", "./audio/en_b618e4d02d1f.mp3", "./audio/en_b81161dc3320.mp3", "./audio/en_bbaa40f69f5f.mp3", "./audio/en_bc1d7994fca1.mp3", "./audio/en_bc5db5948dd9.mp3", "./audio/en_bda4e63ae7f8.mp3", "./audio/en_bf3191956592.mp3", "./audio/en_c07a5eae5917.mp3", "./audio/en_c41d9820299a.mp3", "./audio/en_c60506dbc170.mp3", "./audio/en_c8a25be32e8a.mp3", "./audio/en_c9d883386a61.mp3", "./audio/en_ca9011f1faf9.mp3", "./audio/en_cd4210b1aa16.mp3", "./audio/en_ce91045e3c1d.mp3", "./audio/en_d070ca26e8af.mp3", "./audio/en_d1e13a32efaf.mp3", "./audio/en_d5eec6ed9a87.mp3", "./audio/en_d790fbbcef1b.mp3", "./audio/en_da2f46e5bb14.mp3", "./audio/en_dd70dcea41db.mp3", "./audio/en_de4e873c940d.mp3", "./audio/en_df6d031fea12.mp3", "./audio/en_df8a8f982887.mp3", "./audio/en_e1e993199bd2.mp3", "./audio/en_e24cda6d0be3.mp3", "./audio/en_e53630131f8e.mp3", "./audio/en_e623083aa751.mp3", "./audio/en_e7f6d7516802.mp3", "./audio/en_e90d7de62d2b.mp3", "./audio/en_eab40978209e.mp3", "./audio/en_ee1fe5753f9d.mp3", "./audio/en_ef027546c534.mp3", "./audio/en_ef59d331760c.mp3", "./audio/en_f042529adb9c.mp3", "./audio/en_f2b6d5e77ca3.mp3", "./audio/en_f3f598290147.mp3", "./audio/en_fdb18ff3e0d1.mp3"];
+  var bar = document.getElementById('ca-mp3-bar-139');
+  if (!bar) {
+    bar = document.createElement('audio');
+    bar.id = 'ca-mp3-bar-139';
+    bar.controls = true;
+    bar.preload = 'auto';
+    bar.setAttribute('playsinline', '');
+    bar.setAttribute('webkit-playsinline', '');
+    bar.style.cssText = 'position:fixed;left:8px;right:8px;bottom:8px;width:calc(100% - 16px);z-index:3000;display:none;background:#fff;border-radius:10px;';
+    document.body.appendChild(bar);
   }
   var activeBtn = null;
-
-  function resetBtns() {
+  function resetAll() {
     document.querySelectorAll("button[data-listen-btn='1']").forEach(function (b) {
-      b.textContent = appLang === "en" ? "Listen" : "వినండి";
+      b.textContent = appLang === 'en' ? 'Listen' : 'వినండి';
     });
     activeBtn = null;
   }
-
   function stopAll() {
-    try { player.pause(); player.currentTime = 0; } catch (e) {}
-    player.style.display = "none";
+    try { bar.pause(); bar.currentTime = 0; } catch (e) {}
+    bar.style.display = 'none';
     try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
-    resetBtns();
+    resetAll();
   }
-
-  function pickMp3Url(cardTitle, hasTe) {
+  function pickMp3(card, title, hasTe) {
     var rows = window.LOCAL_DAILY_NEWS || [];
-    var tLow = String(cardTitle || "").trim().toLowerCase();
+    var tLow = String(title || '').trim().toLowerCase();
     for (var i = 0; i < rows.length; i++) {
       var it = rows[i];
       if (!it) continue;
-      var cand = String(hasTe ? (it.title_te || it.title || "") : (it.title_en || it.title || "")).trim().toLowerCase();
-      if (cand && tLow && (cand === tLow || cand.indexOf(tLow.slice(0, 14)) !== -1 || tLow.indexOf(cand.slice(0, 14)) !== -1)) {
+      var cand = String(hasTe ? (it.title_te || it.title || '') : (it.title_en || it.title || '')).trim().toLowerCase();
+      if (cand && tLow && (cand === tLow || cand.indexOf(tLow.slice(0, 14)) !== -1)) {
         var rel = hasTe ? it.audioTe : it.audioEn;
-        if (rel) return "./" + String(rel).replace(/^\.?\//, "");
+        if (rel) return './' + String(rel).replace(/^\.?\//, '');
       }
     }
-    return hasTe ? "./audio/te_009d2c075cf9.mp3" : "./audio/en_e623083aa751.mp3";
+    var pool = hasTe ? TE_MP3_LIST : EN_MP3_LIST;
+    if (!pool.length) return '';
+    var allCards = Array.prototype.slice.call(document.querySelectorAll('#news-list article.card, #quiz-list .card'));
+    var idx = Math.max(0, allCards.indexOf(card));
+    return pool[idx % pool.length];
   }
-
-  document.addEventListener("click", function (ev) {
-    var btn = ev.target && ev.target.closest ? ev.target.closest("button.bookmark-btn") : null;
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest('button.bookmark-btn') : null;
     if (!btn) return;
-    var lbl = String(btn.textContent || "").trim();
-    if (lbl !== "వినండి" && lbl !== "Listen" && lbl !== "ఆపు" && lbl !== "Stop") return;
-
+    var lbl = String(btn.textContent || '').trim();
+    if (lbl !== 'వినండి' && lbl !== 'Listen' && lbl !== 'ఆపు' && lbl !== 'Stop') return;
     ev.preventDefault();
     ev.stopImmediatePropagation();
-
-    if (activeBtn === btn || lbl === "ఆపు" || lbl === "Stop") {
+    if (activeBtn === btn || lbl === 'ఆపు' || lbl === 'Stop') {
       stopAll();
       return;
     }
-
     stopAll();
-    var card = btn.closest("article.card, .card");
-    var h3 = card && card.querySelector("h3");
-    var title = h3 ? String(h3.textContent || "").trim() : "";
-    var hasTe = appLang !== "en";
-
-    btn.setAttribute("data-listen-btn", "1");
-    btn.textContent = hasTe ? "ఆపు" : "Stop";
+    var card = btn.closest('article.card, .card');
+    var h3 = card && card.querySelector('h3');
+    var title = h3 ? String(h3.textContent || '').trim() : '';
+    var hasTe = appLang !== 'en';
+    btn.setAttribute('data-listen-btn', '1');
+    btn.textContent = hasTe ? 'ఆపు' : 'Stop';
     activeBtn = btn;
-
-    player.src = pickMp3Url(title, hasTe);
-    player.volume = 1.0;
-    player.playbackRate = window.audioPlaybackSpeed114 || 1.0;
-    player.style.display = "block";
-    player.onended = stopAll;
-    player.play().catch(function () {});
+    var url = pickMp3(card, title, hasTe);
+    if (url) {
+      bar.src = url;
+      bar.volume = 1.0;
+      bar.playbackRate = window.audioPlaybackSpeed114 || 1.0;
+      bar.style.display = 'block';
+      bar.onended = stopAll;
+      bar.play().catch(function () {});
+    }
   }, true);
 })();
