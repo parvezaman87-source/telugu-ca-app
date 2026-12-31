@@ -3210,6 +3210,56 @@ if (window.console && console.info) {
 
 
 
+/* === PART 121: MOBILE SHRUTI MP3 & ANDROID TE-IN VOICE FIX === */
+(function () {
+  var origSpeak121 = speakSmart;
+  speakSmart = function (text, defaultLang, btnEl) {
+    var key = String(text || "").replace(/\s+/g, " ").trim();
+    if (!key) return;
+    var hasTe = /[\u0C00-\u0C7F]/.test(key);
+    var news = window.LOCAL_DAILY_NEWS || [];
+
+    var hit = news.find(function (it) {
+      if (!it) return false;
+      var t = String(hasTe ? (it.title_te || it.title || "") : (it.title_en || "")).trim();
+      return t && key.toLowerCase().indexOf(t.slice(0, 18).toLowerCase()) !== -1;
+    });
+
+    var mp3Rel = hit ? (hasTe ? hit.audioTe : hit.audioEn) : "";
+    if (mp3Rel) {
+      var cleanUrl = "./" + String(mp3Rel).replace(/^\.?\//, "");
+      if (activeSpeakKey === key && yunAudioEl && !yunAudioEl.paused) {
+        stopYunMp3();
+        stopAllSpeech();
+        return;
+      }
+      stopYunMp3();
+      stopAllSpeech();
+      activeSpeakKey = key;
+      if (btnEl) {
+        btnEl.setAttribute("data-listen-btn", "1");
+        btnEl.textContent = hasTe ? "ఆపు" : "Stop";
+      }
+      yunAudioEl = new Audio(cleanUrl);
+      yunAudioEl.playbackRate = window.audioPlaybackSpeed114 || 1.0;
+      yunAudioEl.onended = function () {
+        stopYunMp3();
+        stopAllSpeech();
+      };
+      yunAudioEl.onerror = function () {
+        stopYunMp3();
+        origSpeak121(text, hasTe ? "te-IN" : "en-IN", btnEl);
+      };
+      yunAudioEl.play().catch(function () {
+        stopYunMp3();
+        origSpeak121(text, hasTe ? "te-IN" : "en-IN", btnEl);
+      });
+      return;
+    }
+
+    origSpeak121(text, hasTe ? "te-IN" : (defaultLang || "en-IN"), btnEl);
+  };
+})();
 
 
 
