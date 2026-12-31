@@ -3803,6 +3803,43 @@ if (window.console && console.info) {
   };
 })();
 
+/* === PART 133: FIX PAPER SELECT TEXT CLIP & TRAILING DASH ON RENDER === */
+(function () {
+  var old = document.getElementById("ca-fix-select-133");
+  if (old) old.remove();
+  var st = document.createElement("style");
+  st.id = "ca-fix-select-133";
+  st.textContent =
+    "#paper-filter-select {" +
+    "  display: block !important;" +
+    "  white-space: nowrap !important;" +
+    "  line-height: 1.4 !important;" +
+    "  height: 38px !important;" +
+    "  padding: 0 22px 0 8px !important;" +
+    "  overflow: hidden !important;" +
+    "  text-overflow: ellipsis !important;" +
+    "}";
+  document.head.appendChild(st);
+
+  var origRender133 = renderNews;
+  renderNews = function () {
+    origRender133();
+    document.querySelectorAll("#news-list .card-qa-box > div:first-child").forEach(function (el) {
+      var raw = String(el.textContent || "").replace(/[\u200B-\u200D\uFEFF\s]+$/g, "");
+      if (/[—–\-:]$/.test(raw)) {
+        var clean = raw.replace(/[\s—–\-:]+$/g, "");
+        el.textContent = clean + (appLang === "en"
+          ? ": What is the key exam point?"
+          : ": పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?");
+      }
+    });
+  };
+
+  if (activeTab === "news" || activeTab === "bookmarks") {
+    renderFilters();
+    renderNews();
+  }
+})();
 
 
 
