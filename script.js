@@ -3639,6 +3639,76 @@ if (window.console && console.info) {
 })();
 
 
+/* === PART 129: KEEP 7-COL ON DESKTOP, FIT CLEANLY ON PHONE SCREEN === */
+(function () {
+  var vp = document.querySelector('meta[name="viewport"]');
+  if (!vp) {
+    vp = document.createElement("meta");
+    vp.name = "viewport";
+    document.head.appendChild(vp);
+  }
+  vp.content = "width=device-width, initial-scale=1.0, viewport-fit=cover";
+
+  var prev = document.getElementById("ca-responsive-fit-129");
+  if (prev) prev.remove();
+
+  var st = document.createElement("style");
+  st.id = "ca-responsive-fit-129";
+  st.textContent =
+    "@media (max-width: 640px) {" +
+    "  html, body { width: 100% !important; max-width: 100% !important; margin: 0 !important; padding: 6px !important; overflow-x: hidden !important; }" +
+    "  header { padding: 10px 8px !important; }" +
+    "  header h1 { font-size: 17px !important; line-height: 1.3 !important; }" +
+    "  .header-controls {" +
+    "    display: flex !important;" +
+    "    flex-wrap: wrap !important;" +
+    "    justify-content: center !important;" +
+    "    gap: 5px !important;" +
+    "  }" +
+    "  .header-controls .ctrl-btn {" +
+    "    font-size: 11px !important;" +
+    "    padding: 5px 8px !important;" +
+    "    min-height: 30px !important;" +
+    "  }" +
+    "  #extra-filters-bar, #category-filters {" +
+    "    display: grid !important;" +
+    "    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;" +
+    "    gap: 5px !important;" +
+    "    width: 100% !important;" +
+    "  }" +
+    "  #extra-filters-bar > *, #category-filters > .filter-btn {" +
+    "    width: 100% !important;" +
+    "    min-width: 0 !important;" +
+    "    min-height: 36px !important;" +
+    "    padding: 4px 4px !important;" +
+    "    font-size: 11px !important;" +
+    "    line-height: 1.2 !important;" +
+    "    white-space: normal !important;" +
+    "    word-break: break-word !important;" +
+    "  }" +
+    "  article.card .card-top {" +
+    "    display: grid !important;" +
+    "    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;" +
+    "    gap: 4px !important;" +
+    "    width: 100% !important;" +
+    "  }" +
+    "  article.card .card-top .card-seq-num," +
+    "  article.card .card-top .badge," +
+    "  article.card .card-top .exam-tag-pill," +
+    "  article.card .card-top .mp3-ready-pill {" +
+    "    grid-column: 1 / -1 !important;" +
+    "    justify-self: start !important;" +
+    "    margin: 0 !important;" +
+    "  }" +
+    "  article.card .card-top .bookmark-btn {" +
+    "    width: 100% !important;" +
+    "    padding: 6px 2px !important;" +
+    "    font-size: 11px !important;" +
+    "    text-align: center !important;" +
+    "  }" +
+    "}";
+  document.head.appendChild(st);
+})();
 
 
 
