@@ -3262,6 +3262,81 @@ if (window.console && console.info) {
 })();
 
 
+/* === PART 123: CLEAN MOBILE BUTTON ALIGNMENT === */
+(function () {
+  if (document.getElementById("ca-mobile-btn-align-style")) return;
+  var st = document.createElement("style");
+  st.id = "ca-mobile-btn-align-style";
+  st.textContent =
+    ".header-controls, #extra-filters-bar, #category-filters, .card-top {" +
+    "  display: flex;" +
+    "  align-items: center;" +
+    "  gap: 6px;" +
+    "}" +
+    ".header-controls {" +
+    "  flex-wrap: wrap;" +
+    "  justify-content: center;" +
+    "}" +
+    ".card-top {" +
+    "  flex-wrap: wrap;" +
+    "  row-gap: 6px;" +
+    "}" +
+    ".card-top .bookmark-btn {" +
+    "  margin: 0 !important;" +
+    "  padding: 5px 9px;" +
+    "  font-size: 12px;" +
+    "  line-height: 1.2;" +
+    "  white-space: nowrap;" +
+    "}" +
+    ".card-top .badge {" +
+    "  margin-right: auto;" +
+    "  white-space: nowrap;" +
+    "}" +
+    "@media (max-width: 640px) {" +
+    "  #extra-filters-bar, #category-filters {" +
+    "    flex-wrap: nowrap !important;" +
+    "    overflow-x: auto;" +
+    "    -webkit-overflow-scrolling: touch;" +
+    "    scrollbar-width: none;" +
+    "    padding-bottom: 4px;" +
+    "  }" +
+    "  #extra-filters-bar::-webkit-scrollbar, #category-filters::-webkit-scrollbar {" +
+    "    display: none;" +
+    "  }" +
+    "  #extra-filters-bar > *, #category-filters > .filter-btn {" +
+    "    flex: 0 0 auto;" +
+    "    white-space: nowrap;" +
+    "    margin-left: 0 !important;" +
+    "    font-size: 12px;" +
+    "    padding: 6px 10px;" +
+    "  }" +
+    "  .header-controls .ctrl-btn {" +
+    "    font-size: 12px;" +
+    "    padding: 5px 8px;" +
+    "    white-space: nowrap;" +
+    "  }" +
+    "  .card-top {" +
+    "    display: grid;" +
+    "    grid-template-columns: repeat(5, minmax(0, 1fr));" +
+    "    gap: 4px;" +
+    "    width: 100%;" +
+    "  }" +
+    "  .card-top .card-seq-num, .card-top .badge, .card-top .exam-tag-pill, .card-top .mp3-ready-pill {" +
+    "    grid-column: span 5;" +
+    "    justify-self: start;" +
+    "    margin: 0;" +
+    "  }" +
+    "  .card-top .bookmark-btn {" +
+    "    width: 100%;" +
+    "    text-align: center;" +
+    "    padding: 6px 2px;" +
+    "    font-size: 11px;" +
+    "  }" +
+    "}";
+  document.head.appendChild(st);
+})();
+
+
 
 
 
