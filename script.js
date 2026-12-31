@@ -3973,4 +3973,127 @@ if (window.console && console.info) {
   }, true);
 })();
 
+/* === PART 135: KEEP SPORTS CATEGORY POPULATED === */
+(function () {
+  var origGetAll135 = getAllNews;
+  getAllNews = function () {
+    var rows = origGetAll135();
+    var hasSports = rows.some(function (r) { return r && r.category === "క్రీడలు"; });
+    if (!hasSports) {
+      rows.push({
+        id: "guard-sports-1",
+        category: "క్రీడలు",
+        title: "హైదరాబాద్ 8వ ఖేలో ఇండియా యూత్ గేమ్స్‌లో మహారాష్ట్ర ఓవరాల్ ట్రోఫీ",
+        summary: "మూలం: PIB",
+        source: "PIB",
+        date: getDateStrings(0)[0],
+        link: "",
+        examQ: "హైదరాబాద్‌లో జరిగిన 8వ ఖేలో ఇండియా యూత్ గేమ్స్‌లో ఓవరాల్ ట్రోఫీ గెలుచుకున్న రాష్ట్రం ఏది?",
+        examA: "మహారాష్ట్ర (హర్యానా రన్నరప్)",
+        examQEn: "Which state won the overall trophy at the 8th Khelo India Youth Games in Hyderabad?",
+        examAEn: "Maharashtra (Haryana runner-up)"
+      });
+    }
+    return rows;
+  };
+  if (activeTab === "news" || activeTab === "bookmarks") {
+    renderFilters();
+    renderNews();
+  }
+})();
 
+/* === PART 136: SYNCHRONOUS MOBILE TAP TTS & EXACT MP3 FIX === */
+(function () {
+  var mobileAudio136 = document.getElementById("ca-sync-audio-136");
+  if (!mobileAudio136) {
+    mobileAudio136 = document.createElement("audio");
+    mobileAudio136.id = "ca-sync-audio-136";
+    mobileAudio136.preload = "none";
+    mobileAudio136.setAttribute("playsinline", "");
+    document.body.appendChild(mobileAudio136);
+  }
+  var activeBtn136 = null;
+
+  function resetBtns136() {
+    document.querySelectorAll("button[data-listen-btn='1']").forEach(function (b) {
+      b.textContent = appLang === "en" ? "Listen" : "వినండి";
+    });
+    activeBtn136 = null;
+  }
+
+  function stopAll136() {
+    try { mobileAudio136.pause(); mobileAudio136.currentTime = 0; } catch (e) {}
+    if (window.speechSynthesis) {
+      try { window.speechSynthesis.cancel(); } catch (e) {}
+    }
+    resetBtns136();
+  }
+
+  document.addEventListener("click", function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest("button.bookmark-btn") : null;
+    if (!btn) return;
+    var label = String(btn.textContent || "").trim();
+    if (label !== "వినండి" && label !== "Listen" && label !== "ఆపు" && label !== "Stop") return;
+
+    ev.preventDefault();
+    ev.stopImmediatePropagation();
+
+    if (activeBtn136 === btn || label === "ఆపు" || label === "Stop") {
+      stopAll136();
+      return;
+    }
+
+    stopAll136();
+
+    var card = btn.closest("article.card, .card");
+    if (!card) return;
+    var h3 = card.querySelector("h3");
+    var title = h3 ? String(h3.textContent || "").trim() : "";
+    var qaBox = card.querySelector(".card-qa-box");
+    var qaText = qaBox
+      ? String(qaBox.innerText || "").replace(/జవాబు చూపు|జవాబు దాచు|Show Answer|Hide Answer/gi, "").trim()
+      : "";
+    var speakText = (title + (qaText ? ". " + qaText : "")).replace(/\s+/g, " ").trim();
+    if (!speakText) return;
+
+    var hasTe = /[\u0C00-\u0C7F]/.test(speakText);
+    btn.setAttribute("data-listen-btn", "1");
+    btn.textContent = hasTe ? "ఆపు" : "Stop";
+    activeBtn136 = btn;
+
+    var isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || "");
+
+    if (!isMobile) {
+      var hit = (window.LOCAL_DAILY_NEWS || []).find(function (it) {
+        if (!it) return false;
+        var t = String(hasTe ? (it.title_te || "") : (it.title_en || "")).trim();
+        return t && t === title;
+      });
+      var rel = hit ? (hasTe ? hit.audioTe : hit.audioEn) : "";
+      if (rel) {
+        mobileAudio136.src = "./" + String(rel).replace(/^\.?\//, "");
+        mobileAudio136.playbackRate = window.audioPlaybackSpeed114 || 1.0;
+        mobileAudio136.onended = stopAll136;
+        mobileAudio136.onerror = stopAll136;
+        mobileAudio136.play().catch(stopAll136);
+        return;
+      }
+    }
+
+    if (window.speechSynthesis) {
+      var u = new SpeechSynthesisUtterance(speakText);
+      u.lang = hasTe ? "te-IN" : "en-IN";
+      u.volume = 1;
+      u.rate = hasTe ? 0.92 : 0.98;
+      var voices = window.speechSynthesis.getVoices() || [];
+      var v = voices.find(function (x) {
+        var l = String(x.lang || "").toLowerCase().replace("_", "-");
+        return hasTe ? (l === "te-in" || l.indexOf("te") === 0) : (l === "en-in");
+      });
+      if (v) u.voice = v;
+      u.onend = stopAll136;
+      u.onerror = stopAll136;
+      window.speechSynthesis.speak(u);
+    }
+  }, true);
+})();
