@@ -3381,6 +3381,49 @@ if (window.console && console.info) {
 })();
 
 
+/* === PART 125: DEDUPLICATE REPEATED QUESTIONS & FIT SHARE BUTTON === */
+(function () {
+  var origGetAll125 = getAllNews;
+  getAllNews = function () {
+    var rows = origGetAll125();
+    var seenTitle = {};
+    var seenQ = {};
+    return rows.filter(function (it) {
+      if (!it) return false;
+      var tKey = String(it.title || "")
+        .replace(/[\u200B-\u200D\uFEFF\s]+/g, " ")
+        .trim()
+        .toLowerCase();
+      var qRaw = appLang === "en" ? (it.examQEn || it.examQ) : (it.examQ || it.examQEn);
+      var qKey = String(qRaw || "")
+        .replace(/[\u200B-\u200D\uFEFF\s—–\-:]+/g, " ")
+        .trim()
+        .toLowerCase();
+
+      if (tKey && seenTitle[tKey]) return false;
+      if (qKey && seenQ[qKey]) return false;
+      if (tKey) seenTitle[tKey] = true;
+      if (qKey) seenQ[qKey] = true;
+      return true;
+    });
+  };
+
+  var oldSt = document.getElementById("ca-fit-share-style");
+  if (oldSt) oldSt.remove();
+  var st = document.createElement("style");
+  st.id = "ca-fit-share-style";
+  st.textContent =
+    "article.card { overflow: hidden; box-sizing: border-box; }" +
+    "article.card .card-top { max-width: 100%; box-sizing: border-box; flex-wrap: wrap !important; }";
+  document.head.appendChild(st);
+
+  if (activeTab === "news" || activeTab === "bookmarks") {
+    renderFilters();
+    renderNews();
+  } else if (activeTab === "quiz") {
+    renderQuiz();
+  }
+})();
 
 
 
