@@ -667,23 +667,6 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2026-12-31",
     "category": "ఆంధ్రప్రదేశ్",
     "examTag": "APPSC / DSC / SI / Groups",
-    "source": "Samayam Telugu",
-    "title_te": "పోలవరం జిల్లాలో భద్రతా చర్య",
-    "title_en": "పోలవరం టన్నెల్ కూలిందా..? లేదా..?.. ఏపీ సర్కార్ ఇచ్చిన క్లారిటీ ఇదే",
-    "summary_te": "• పోలవరం జిల్లాలో భద్రతా చర్య: మావోయిస్టులకు ఎదురుదెబ్బ తగిలి భారీగా ఆయుధాల స్వాధీనం జరిగింది (మూలం: Samayam Telugu).\n\t• పరీక్షా పాయింట్: ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
-    "summary_en": "• పోలవరం టన్నెల్ కూలిందా..? లేదా..?.. ఏపీ సర్కార్ ఇచ్చిన క్లారిటీ ఇదే (Source: Samayam Telugu).\n\t• Exam Point: Godavari River",
-    "examQ": "పోలవరం జిల్లాలో భద్రతా చర్య కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
-    "examQEn": "On which river is the Polavaram Project (declared a National Project under the AP Reorganisation Act, 2014) located?",
-    "examAEn": "Godavari River",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRjdpZm5hNEthWDVvX3Z4ekVvOE9MRlBEbXhmTG4wTndxakJSRzl3aFd0TnM5a1pwZ0p2a0o5aWxPZFdQTVFONFF3Zi1tejQxbGpfdG55a1pxWUtld2xESE1uRE9Uenp6aXdUdUYxdUR4WHVuVTdUaG9uT1dpNHZVMjhfSUtGeGhJdEl0UGtPVFl6LURHY0JEUzREUERQNjJDc0t3V1FjZUFIWlRHUHBWam9DZkM2cXJwbFNqM2NfbGVQcEQ2d19CVG9CcnprZFFLc1Rob2hKSS1ZbDk2QWfSAeMBQVVfeXFMTVowXzcwU2tIQUlFZlpfTGprSmtFeEd1YTJKai1tN0RNQ09KSWdqeWdxN25QcWIwRGhkSk9rMTNMeTluTnFIMFRiLVNXd2pIR1V0Q19yaUg1OVBkaFpaWXZhcnFBOW5YcDBHTW9OUnlkTXgxa3lFX1dJa0pucEx5UXg1UUpTNEZYYWlwWlFEaEtPUWg5VVh1VTRoUUd3UVJWVUEyeDN6MlVxQkN2dERNc3p1RlRfeFR3enMtN1JhcF84c1FqeV8xOFlOQXZpM1M0SDFMTTQzUHlqbXdFSldUVFR2c0U?oc=5",
-    "title": "పోలవరం జిల్లాలో భద్రతా చర్య"
-  },
-  {
-    "id": 202612310044,
-    "date": "2026-12-31",
-    "category": "ఆంధ్రప్రదేశ్",
-    "examTag": "APPSC / DSC / SI / Groups",
     "source": "News18 Telugu",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "Quantum Valley: సిలికాన్ వ్యాలీని అధిగమించేలా అమరావతి.. అమెరికా, బ్రిటన్‌కు క్వాంటమ్ ఉత్పత్తులు..",
@@ -695,6 +678,23 @@ window.LOCAL_DAILY_NEWS = [
     "examAEn": "National Quantum Mission (NQM)",
     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTzl6MlAzZzhFS2NpOXd1NmJLRm5jWGRCRG01S2MySGk3ZmY2ZGx6dWZNb3EwaTlnQkVfQUdDUkItV3g5dVZ1bE9kQnRaWXE1RXpVZUllem5UcHBjN1hkMXYyNDBSZnYwc1g2dWJfZ3REZmhYeTgtZm5SZFJWN1Vla0pRQmtKb0R5dVpKejNxME5aUi1sNWxNRUlZM2F0WlJVM25uaFYtZm1EcUZ1RzlVMTdBdUJGZHo0M0x4bWpkXzNrNEgwV2w0US03S1FPVGFoUFQzT2RsRUtMZUpnUkFMQURBaGFwTTlmVFNIbXl0Zy1HbjVQRzVYTQ?oc=5",
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310044,
+    "date": "2026-12-31",
+    "category": "ఆంధ్రప్రదేశ్",
+    "examTag": "APPSC / DSC / SI / Groups",
+    "source": "Samayam Telugu",
+    "title_te": "పోలవరం జిల్లాలో భద్రతా చర్య",
+    "title_en": "పోలవరం టన్నెల్ కూలిందా..? లేదా..?.. ఏపీ సర్కార్ ఇచ్చిన క్లారిటీ ఇదే",
+    "summary_te": "• పోలవరం జిల్లాలో భద్రతా చర్య: మావోయిస్టులకు ఎదురుదెబ్బ తగిలి భారీగా ఆయుధాల స్వాధీనం జరిగింది (మూలం: Samayam Telugu).\n\t• పరీక్షా పాయింట్: ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
+    "summary_en": "• పోలవరం టన్నెల్ కూలిందా..? లేదా..?.. ఏపీ సర్కార్ ఇచ్చిన క్లారిటీ ఇదే (Source: Samayam Telugu).\n\t• Exam Point: Godavari River",
+    "examQ": "పోలవరం జిల్లాలో భద్రతా చర్య కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
+    "examQEn": "On which river is the Polavaram Project (declared a National Project under the AP Reorganisation Act, 2014) located?",
+    "examAEn": "Godavari River",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRjdpZm5hNEthWDVvX3Z4ekVvOE9MRlBEbXhmTG4wTndxakJSRzl3aFd0TnM5a1pwZ0p2a0o5aWxPZFdQTVFONFF3Zi1tejQxbGpfdG55a1pxWUtld2xESE1uRE9Uenp6aXdUdUYxdUR4WHVuVTdUaG9uT1dpNHZVMjhfSUtGeGhJdEl0UGtPVFl6LURHY0JEUzREUERQNjJDc0t3V1FjZUFIWlRHUHBWam9DZkM2cXJwbFNqM2NfbGVQcEQ2d19CVG9CcnprZFFLc1Rob2hKSS1ZbDk2QWfSAeMBQVVfeXFMTVowXzcwU2tIQUlFZlpfTGprSmtFeEd1YTJKai1tN0RNQ09KSWdqeWdxN25QcWIwRGhkSk9rMTNMeTluTnFIMFRiLVNXd2pIR1V0Q19yaUg1OVBkaFpaWXZhcnFBOW5YcDBHTW9OUnlkTXgxa3lFX1dJa0pucEx5UXg1UUpTNEZYYWlwWlFEaEtPUWg5VVh1VTRoUUd3UVJWVUEyeDN6MlVxQkN2dERNc3p1RlRfeFR3enMtN1JhcF84c1FqeV8xOFlOQXZpM1M0SDFMTTQzUHlqbXdFSldUVFR2c0U?oc=5",
+    "title": "పోలవరం జిల్లాలో భద్రతా చర్య"
   },
   {
     "id": 202612310045,
@@ -1195,6 +1195,23 @@ window.LOCAL_DAILY_NEWS = [
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
     "source": "Live Law",
+    "title_te": "టైగర్ రిజర్వ్ సంరక్షణ చర్యలు",
+    "title_en": "Read all Latest Updates on and about Periyar Tiger Reserve",
+    "summary_te": "• టైగర్ రిజర్వ్ సంరక్షణ చర్యలు: పులుల ఆవాసాల పరిరక్షణ మరియు పర్యవేక్షణపై అటవీ శాఖ తాజా వివరాలు వెల్లడించింది (మూలం: Live Law).\n\t• పరీక్షా పాయింట్: పులుల సంరక్షణ కోసం ప్రాజెక్ట్ టైగర్ 1973లో జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో ప్రారంభమైంది.",
+    "summary_en": "• Read all Latest Updates on and about Periyar Tiger Reserve (Source: Live Law).\n\t• Exam Point: 1973 at Jim Corbett National Park",
+    "examQ": "టైగర్ రిజర్వ్ సంరక్షణ చర్యలు కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "పులుల సంరక్షణ కోసం ప్రాజెక్ట్ టైగర్ 1973లో జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో ప్రారంభమైంది.",
+    "examQEn": "In which year and park was Project Tiger launched in India?",
+    "examAEn": "1973 at Jim Corbett National Park",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GM0E0RHF4WXA0RUpLd3VMZGM3b01ndlduNU9oQ1E4a0NiNW9VSm9jTHdWX3pQcG5SNmVWVUtZdGNxTmtxeVY1cG1PSzVfYkJwQlptekFmMk1iZk54b1E?oc=5",
+    "title": "టైగర్ రిజర్వ్ సంరక్షణ చర్యలు"
+  },
+  {
+    "id": 202612310075,
+    "date": "2026-12-31",
+    "category": "జాతీయం",
+    "examTag": "UPSC / SSC / RRB / Groups",
+    "source": "Live Law",
     "title_te": "హైకోర్టు ప్యానెల్ ఆదేశాలు",
     "title_en": "Delhi High Court Refuses To Stay 'The White Tiger' Release In Netflix",
     "summary_te": "• హైకోర్టు ప్యానెల్ ఆదేశాలు: జవాబుదారీతనం నిర్ణయించకపోతే అక్రమ బొగ్గు తవ్వకాలు కొనసాగుతాయని స్పష్టం చేసింది (మూలం: Live Law).\n\t• పరీక్షా పాయింట్: రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది.",
@@ -1207,7 +1224,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310075,
+    "id": 202612310076,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1224,7 +1241,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310076,
+    "id": 202612310077,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1241,7 +1258,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310077,
+    "id": 202612310078,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1258,7 +1275,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310078,
+    "id": 202612310079,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1275,7 +1292,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310079,
+    "id": 202612310080,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1292,7 +1309,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310080,
+    "id": 202612310081,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1309,7 +1326,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310081,
+    "id": 202612310082,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1326,7 +1343,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310082,
+    "id": 202612310083,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1343,7 +1360,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310083,
+    "id": 202612310084,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1360,7 +1377,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310084,
+    "id": 202612310085,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1377,7 +1394,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "టైగర్ రిజర్వ్ సంరక్షణ చర్యలు"
   },
   {
-    "id": 202612310085,
+    "id": 202612310086,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1394,7 +1411,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310086,
+    "id": 202612310087,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1411,7 +1428,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310087,
+    "id": 202612310088,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1428,7 +1445,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310088,
+    "id": 202612310089,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1445,7 +1462,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310089,
+    "id": 202612310090,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1462,7 +1479,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310090,
+    "id": 202612310091,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1479,7 +1496,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "టైగర్ రిజర్వ్ సంరక్షణ చర్యలు"
   },
   {
-    "id": 202612310091,
+    "id": 202612310092,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1496,7 +1513,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "టైగర్ రిజర్వ్ సంరక్షణ చర్యలు"
   },
   {
-    "id": 202612310092,
+    "id": 202612310093,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1513,7 +1530,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310093,
+    "id": 202612310094,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1530,7 +1547,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310094,
+    "id": 202612310095,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1547,7 +1564,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310095,
+    "id": 202612310096,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1564,7 +1581,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310096,
+    "id": 202612310097,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1581,7 +1598,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310097,
+    "id": 202612310098,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1598,7 +1615,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310098,
+    "id": 202612310099,
     "date": "2026-12-31",
     "category": "జాతీయం",
     "examTag": "UPSC / SSC / RRB / Groups",
@@ -1615,7 +1632,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "హైకోర్టు ప్యానెల్ ఆదేశాలు"
   },
   {
-    "id": 202612310099,
+    "id": 202612310100,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1632,7 +1649,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ISRO అంతరిక్ష ప్రయోగాలు"
   },
   {
-    "id": 202612310100,
+    "id": 202612310101,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1649,7 +1666,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310101,
+    "id": 202612310102,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1666,7 +1683,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310102,
+    "id": 202612310103,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1683,7 +1700,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ISRO అంతరిక్ష ప్రయోగాలు"
   },
   {
-    "id": 202612310104,
+    "id": 202612310105,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1700,7 +1717,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310105,
+    "id": 202612310106,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1717,7 +1734,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310106,
+    "id": 202612310107,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1734,7 +1751,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ISRO అంతరిక్ష ప్రయోగాలు"
   },
   {
-    "id": 202612310107,
+    "id": 202612310108,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1751,7 +1768,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310108,
+    "id": 202612310109,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1768,7 +1785,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310109,
+    "id": 202612310110,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1785,7 +1802,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310110,
+    "id": 202612310111,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1802,7 +1819,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310111,
+    "id": 202612310112,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1819,7 +1836,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310112,
+    "id": 202612310113,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1836,7 +1853,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ISRO అంతరిక్ష ప్రయోగాలు"
   },
   {
-    "id": 202612310113,
+    "id": 202612310114,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1853,7 +1870,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310114,
+    "id": 202612310115,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1870,7 +1887,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310115,
+    "id": 202612310116,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1887,7 +1904,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310116,
+    "id": 202612310117,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1904,7 +1921,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ISRO అంతరిక్ష ప్రయోగాలు"
   },
   {
-    "id": 202612310117,
+    "id": 202612310118,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1921,7 +1938,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310118,
+    "id": 202612310119,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1938,7 +1955,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310119,
+    "id": 202612310120,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1955,7 +1972,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310120,
+    "id": 202612310121,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1969,23 +1986,6 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMTVNWlJ2RG1HcFRtVXV3djZ1ZC1HZXdxOUdmMENfUnRaWHFJaFMwa2I3c1VWQ281aTA2ZWdLbFEzMndMNVZuaGJPMzJsckV3OGFWbHZlZm9EelM0bXUxLVplQWgwbW9MazRfSTJCQ2NKTzZpWE1ESG5NTFdYMnF3bHJrWjMxUWFKUEd3aHRiSExPUjd2TkNfS3l3d2I1MnY5Mm8yR3NaTU9EODcxV2hBbU1MUEt1SEMtMmw5WjBicFNIQkxBQUlOQlVMdUJha2Jzd2xGMk96b3ZIcDg?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310121,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "EurekAlert!",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "New template-conversion strategy creates bright, color-pure red quantum dots for next-generation displays",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: EurekAlert!).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• New template-conversion strategy creates bright, color-pure red quantum dots for next-generation displays (Source: EurekAlert!).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14dGVtNWg5QXlGbW5waF9DTDdCNWxBdkhXWlB5X1lvSGxPLU1Dd2dKc05Lak1UMHpPeUZJQXVvVjBjLUlvSHdiWUNVbFc0LVZSTG1NUmxJY2h4eUVJ?oc=5",
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
@@ -2010,207 +2010,20 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Nikkei Asia",
+    "source": "EurekAlert!",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Fujitsu plans $1.8bn quantum computing build-up in Japan",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Nikkei Asia).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Fujitsu plans $1.8bn quantum computing build-up in Japan (Source: Nikkei Asia).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "title_en": "New template-conversion strategy creates bright, color-pure red quantum dots for next-generation displays",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: EurekAlert!).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• New template-conversion strategy creates bright, color-pure red quantum dots for next-generation displays (Source: EurekAlert!).\n\t• Exam Point: National Quantum Mission (NQM)",
     "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
     "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV25qZklieEhKSWpaOU4yZW9aQ2ZZREUwX0xwVmpNbnFmQjNkSU9BLVZsY2dNeFd4bk5JOHJmVUJKalhDOHdqazM2U0RQS3I5QjRuaG41Q0M1eGFjMUROS1pBc3VYeTNkODQ1NFBLcWpHT2ZfendVaGQ3bXR5d2g2ekJEdzVOU3h6WkJoaTdqN3AtbHdZR3hRNGpFdS1IUWlL?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14dGVtNWg5QXlGbW5waF9DTDdCNWxBdkhXWlB5X1lvSGxPLU1Dd2dKc05Lak1UMHpPeUZJQXVvVjBjLUlvSHdiWUNVbFc0LVZSTG1NUmxJY2h4eUVJ?oc=5",
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
     "id": 202612310124,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Autocar Professional",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Shigan Quantum Secures Exclusive Licence for BS-VII CNG, Hydrogen Technologies",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Autocar Professional).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Shigan Quantum Secures Exclusive Licence for BS-VII CNG, Hydrogen Technologies (Source: Autocar Professional).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlp3Ykc3N1AzaGFrS0taRk5yQVhiaThBOFNSeDJoUWM3d2dLOEVYR2p5Z2ZSMEJWMG1iYnk5a2lfcmxwNVJ4b29LVS1Idm5Wckl3ekttMGhGYjdhMk5uSW9sbVJjWnpyMXh2MS1GM0JyRTZ3d2VWemxBQndCZ2ppNURKTnNJWVNidVdzX2ZMSG9xSC1uYWNzajVOdVZGOWhvcG1ENTcydS16dWtYZGE4UWlXeW9Vd9IBvgFBVV95cUxNY3QxeUVGd2dFOXRnRjBZbTh4cnR1YjZWVXlTeF92WldpSk0tNm8xN25MckhjZDQ0UE5fRkhZTThCSm5pQnpiTkVQQ0tlNk5yamhiQlhWTmxMaFByRV9FZVRGQnFqU1JKWmpLbUZaLVFhbzlDYWhhWkQwQ2ZoOWRwNXRyOXg4aDZCcG8xQUVfVGRnTDNSNnNIMTMzMWctSHc1dDA5V1dWZzUzbm9pdXdSVXNERlA1a0FDckRCaXp3?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310125,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Magzter",
-    "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
-    "title_en": "THAROOR FLAGS GAP BETWEEN ISRO LAUNCHES, ANNOUNCEMENTS; GOVERNMENT COUNTERS",
-    "summary_te": "• ISRO అంతరిక్ష ప్రయోగాలు: స్వదేశీ రాకెట్లు మరియు NavIC నావిగేషన్ ఉపగ్రహ కార్యక్రమాలపై తాజా అప్‌డేట్ వచ్చింది (మూలం: Magzter).\n\t• పరీక్షా పాయింట్: భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-    "summary_en": "• THAROOR FLAGS GAP BETWEEN ISRO LAUNCHES, ANNOUNCEMENTS; GOVERNMENT COUNTERS (Source: Magzter).\n\t• Exam Point: Indian Space Research Organisation (ISRO)",
-    "examQ": "ISRO అంతరిక్ష ప్రయోగాలు కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-    "examQEn": "Which agency operates India's regional navigation satellite system NavIC?",
-    "examAEn": "Indian Space Research Organisation (ISRO)",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPODNLaDhZNjJoLTR3bzctWEVCVDRKekw3U04yVGJ6ZmhXNTdLV09pRzNya0dWZHFGZ3ZXX2NmTzg2RGpZRjNkVEtZRXJPRWxkMnJXVEFWXzAzSGZWZkJ1UTROZ3V2QzJmMmdRVkFNdWhVOHZCalM1RE9KU0RqOUFyV0dfalh3SWhtUWpYcTZJTnpvUjQ2cHZOcVp3c1ppRjQzYmtnUkJUWmh1eElIN1VOdzBudERnTVYzd0VaWGJsTnkxNURrMUtPaUlwRlIzejA?oc=5",
-    "title": "ISRO అంతరిక్ష ప్రయోగాలు"
-  },
-  {
-    "id": 202612310126,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "The Block",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: The Block).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market (Source: The Block).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUpWMk9YTWFNbkdTV0tUbENqREFUdTV2YTgzRHd3YWgzZGIxZ1hKd1N4dzI0RnpMWGNuU1VPUVBzOXJaaVNSaFlJZFFtWk51c2FibHl2czRKLWJJaGVfSmxxMl9qU2t3YmtrZWdHZnBZckM5a3pwNmlLYXlVVmRabzdQZE1pUHQ1ZnVtVjd6bHBVdkJTZ2NDYTdRTmxOZEp4cDZtSEc0VVZVYkRWeVJFRzR4NXNraG5qTjJqUlN5Wlp2b1Q3MTRoNFYzRk1YcGs1RV83RnJn?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310127,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "JD Supra",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Quantum Update: Faster Hardware, AI-Accelerated Science And Reaffirmed Guidance",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: JD Supra).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Quantum Update: Faster Hardware, AI-Accelerated Science And Reaffirmed Guidance (Source: JD Supra).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX1plSzJpMWx2dW5fS29zeTM0NGZFeHlaU2lPNUNqOE5hcjhzOFNaYkhNT0FFUUNOV3dVa0dPLUl6aWpEYklYR2l5cndTY1hrMWtQT2p5d1owWlNTSElTc3Z6YUR1eDloaTlZcEllT2dNNElnUmFvdF83aFBmQ2NXUzZ3?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310128,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Quantum Zeitgeist",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "NCSC Says High-value Data Needs Quantum Protection Now",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• NCSC Says High-value Data Needs Quantum Protection Now (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1meVlKU3BSVjdzdTdFSEhtSWhKNWJ2OXRwcmFBSHRaUTF0MFBwVUhHd0F3elBuamFybjBPV2VqWEcySVRwTVVHLUFNV01fV2FxZ2ZRRk15REJ6M0dmdXRRanI2YkN4b3lQUll0UVFLeUpUYlMyWTEtaVcwUFloUQ?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310129,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "TradingView",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Quantum Genesis AI 1Q 2027: Revenue $0, EPS ($0.00) — 10-Q Summary",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: TradingView).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Quantum Genesis AI 1Q 2027: Revenue $0, EPS ($0.00) — 10-Q Summary (Source: TradingView).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYnM3NUNPVGRBQ2RkaEl3YTZpdXcyZWJnQjFLVThKVlpRYVA2MHc3Ui1sLXotUWpxRmRRVGxReno3bVlJMnFDSXkzSkZSRTZKdG43UEdqbHBtNUIxZWhLbnNLaG9OdnRyVWpSR1dtNkJoUlFhRVFfS0N1WUpXTlJJdGhDRnMySlIyek1qS2ZPQXVYTjFkbG9BNzlrY0lFeURxWmlMbTE3dEdubktKNkNqSkFpM0d1QVoydHBabg?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310130,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Quantum Zeitgeist",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Quantum Simulation Reveals New Way To Measure Five-dimensional Curvature Fields",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Quantum Simulation Reveals New Way To Measure Five-dimensional Curvature Fields (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdi1ybVFSTkxOek93ODVKSkFBTnY4V3paQjQ3ZW4xc1g1YnJjeHNQZ1k3aFNHQ0NrWGExRWM4aUphcUYwRXVrMGxtR28tUkFILUgtcW5PTXVpSEJEdktVNmRBbEpHX0M2UXBDaEtxYXhyT2ExWFA0V2JMVXZLV3Y0V05BeUY1OUJlWmR6cjdhM01tM3Q4U3NoRQ?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310131,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "digitimes",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Fujitsu plans JPY300 billion quantum computing investment, seeks government help to build demand",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: digitimes).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Fujitsu plans JPY300 billion quantum computing investment, seeks government help to build demand (Source: digitimes).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaGtfVWM1RGE2cC1PbkNmNGlZZlFnd1c3WDA4VllXU3dzN3d0cFJhM1ltRzd4azhmNHgyV09TaVNOYzR2YlVaY0l1Z2VWSm1tSnFJa2VpYmwtRS0yTUZtc19VR1BpNmVQNXpOendSZnlPR0MyZWxwMUdscmJhWjlZZ3NTWWtKTnktMEF4WWEtSVlfQ3ZVWmhYZFNheWl3LUpkc19HTGNEbmc?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310132,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "CoinDesk",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: CoinDesk).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Bitcoin's quantum upgrade needs wallet rules, and now it has a draft (Source: CoinDesk).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWhzN1RvTTl2ZlRScnpEMjdkeUhraHg1aWJEOXpaYUZ2blJlXzE1YzJFVDFTaGpVTXJhcVlnOFJVd054Tm8tT21GMk9Fa3RWQlBybkE5a0JEZXMzQW9EYWdrdGJuZ2d3blU3RjZiOGMyNEpRUmgxdVRyS0xraXo2RnZacEpUTWZxN1NMZTRMdHRBM2wyeDNVNjdjTU1GMElCUkNYdThHYkhRMlpj?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310133,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Indian Masterminds",
-    "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
-    "title_en": "India Strengthens Private Space Sector with ISRO Technology Transfers, Satellite Data Access and Government Support",
-    "summary_te": "• ISRO అంతరిక్ష ప్రయోగాలు: స్వదేశీ రాకెట్లు మరియు NavIC నావిగేషన్ ఉపగ్రహ కార్యక్రమాలపై తాజా అప్‌డేట్ వచ్చింది (మూలం: Indian Masterminds).\n\t• పరీక్షా పాయింట్: భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-    "summary_en": "• India Strengthens Private Space Sector with ISRO Technology Transfers, Satellite Data Access and Government Support (Source: Indian Masterminds).\n\t• Exam Point: Indian Space Research Organisation (ISRO)",
-    "examQ": "ISRO అంతరిక్ష ప్రయోగాలు కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-    "examQEn": "Which agency operates India's regional navigation satellite system NavIC?",
-    "examAEn": "Indian Space Research Organisation (ISRO)",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFQ1LTJHTVdMUjVsWFRVenJ5UkpZV2JfMTZkWG95WXlRdWhIQzZDVTEwMnh5SmNtdkJ3clg2MnpTM3c3SmtOOWxxckN5ZmFTZ254NFFYZVRnYWt2SFV5dk5xVWpIN3RqbVJ6ZHJEXzVUdE0zQVdJVEdLYW5mbkFMMk9VdS1obHdvRzZ2elZJWmpVbVhHUGJQbjFaX1ZVLXc1eGVmN0hOcXFCQ1FfYVFOdFF4V3liX0k?oc=5",
-    "title": "ISRO అంతరిక్ష ప్రయోగాలు"
-  },
-  {
-    "id": 202612310134,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "TradingView",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "QTREX Quantum Ltd. (QTEX) Selected to Build Vertical QPU Interface",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: TradingView).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• QTREX Quantum Ltd. (QTEX) Selected to Build Vertical QPU Interface (Source: TradingView).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSnBQbVJsQTFVaWFrMnpzZXdNV3RZOGxnZ05QaWp5V0hsRFVGV080ME1zQmh6Qk96azViblZudDZyNUNKLUlyUTlQaExia1dwVEUwMFRBLUNwREQxSEE2WHZVNjl6Qy0tYVhaTUlZYTJKbk02cVRNR09XQUI2ODNheHZaRTF1MzdyQld0V2MybFBZMy1QVUg3R0Q4Y01ETHlQdGFoLUs5V1RCa2JQRkpmNjJaLUpjVGUtdlZHTWFJeFIwX3c?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310135,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2227,7 +2040,211 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
+    "id": 202612310125,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "The Block",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: The Block).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Crypto's 2027 outlook: Bitcoin's recovery, quantum security and a $600 billion stablecoin market (Source: The Block).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSUpWMk9YTWFNbkdTV0tUbENqREFUdTV2YTgzRHd3YWgzZGIxZ1hKd1N4dzI0RnpMWGNuU1VPUVBzOXJaaVNSaFlJZFFtWk51c2FibHl2czRKLWJJaGVfSmxxMl9qU2t3YmtrZWdHZnBZckM5a3pwNmlLYXlVVmRabzdQZE1pUHQ1ZnVtVjd6bHBVdkJTZ2NDYTdRTmxOZEp4cDZtSEc0VVZVYkRWeVJFRzR4NXNraG5qTjJqUlN5Wlp2b1Q3MTRoNFYzRk1YcGs1RV83RnJn?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310126,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Nikkei Asia",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Fujitsu plans $1.8bn quantum computing build-up in Japan",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Nikkei Asia).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Fujitsu plans $1.8bn quantum computing build-up in Japan (Source: Nikkei Asia).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV25qZklieEhKSWpaOU4yZW9aQ2ZZREUwX0xwVmpNbnFmQjNkSU9BLVZsY2dNeFd4bk5JOHJmVUJKalhDOHdqazM2U0RQS3I5QjRuaG41Q0M1eGFjMUROS1pBc3VYeTNkODQ1NFBLcWpHT2ZfendVaGQ3bXR5d2g2ekJEdzVOU3h6WkJoaTdqN3AtbHdZR3hRNGpFdS1IUWlL?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310127,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Autocar Professional",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Shigan Quantum Secures Exclusive Licence for BS-VII CNG, Hydrogen Technologies",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Autocar Professional).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Shigan Quantum Secures Exclusive Licence for BS-VII CNG, Hydrogen Technologies (Source: Autocar Professional).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlp3Ykc3N1AzaGFrS0taRk5yQVhiaThBOFNSeDJoUWM3d2dLOEVYR2p5Z2ZSMEJWMG1iYnk5a2lfcmxwNVJ4b29LVS1Idm5Wckl3ekttMGhGYjdhMk5uSW9sbVJjWnpyMXh2MS1GM0JyRTZ3d2VWemxBQndCZ2ppNURKTnNJWVNidVdzX2ZMSG9xSC1uYWNzajVOdVZGOWhvcG1ENTcydS16dWtYZGE4UWlXeW9Vd9IBvgFBVV95cUxNY3QxeUVGd2dFOXRnRjBZbTh4cnR1YjZWVXlTeF92WldpSk0tNm8xN25MckhjZDQ0UE5fRkhZTThCSm5pQnpiTkVQQ0tlNk5yamhiQlhWTmxMaFByRV9FZVRGQnFqU1JKWmpLbUZaLVFhbzlDYWhhWkQwQ2ZoOWRwNXRyOXg4aDZCcG8xQUVfVGRnTDNSNnNIMTMzMWctSHc1dDA5V1dWZzUzbm9pdXdSVXNERlA1a0FDckRCaXp3?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310128,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Magzter",
+    "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
+    "title_en": "THAROOR FLAGS GAP BETWEEN ISRO LAUNCHES, ANNOUNCEMENTS; GOVERNMENT COUNTERS",
+    "summary_te": "• ISRO అంతరిక్ష ప్రయోగాలు: స్వదేశీ రాకెట్లు మరియు NavIC నావిగేషన్ ఉపగ్రహ కార్యక్రమాలపై తాజా అప్‌డేట్ వచ్చింది (మూలం: Magzter).\n\t• పరీక్షా పాయింట్: భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+    "summary_en": "• THAROOR FLAGS GAP BETWEEN ISRO LAUNCHES, ANNOUNCEMENTS; GOVERNMENT COUNTERS (Source: Magzter).\n\t• Exam Point: Indian Space Research Organisation (ISRO)",
+    "examQ": "ISRO అంతరిక్ష ప్రయోగాలు కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+    "examQEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "examAEn": "Indian Space Research Organisation (ISRO)",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPODNLaDhZNjJoLTR3bzctWEVCVDRKekw3U04yVGJ6ZmhXNTdLV09pRzNya0dWZHFGZ3ZXX2NmTzg2RGpZRjNkVEtZRXJPRWxkMnJXVEFWXzAzSGZWZkJ1UTROZ3V2QzJmMmdRVkFNdWhVOHZCalM1RE9KU0RqOUFyV0dfalh3SWhtUWpYcTZJTnpvUjQ2cHZOcVp3c1ppRjQzYmtnUkJUWmh1eElIN1VOdzBudERnTVYzd0VaWGJsTnkxNURrMUtPaUlwRlIzejA?oc=5",
+    "title": "ISRO అంతరిక్ష ప్రయోగాలు"
+  },
+  {
+    "id": 202612310129,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "JD Supra",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Quantum Update: Faster Hardware, AI-Accelerated Science And Reaffirmed Guidance",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: JD Supra).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Quantum Update: Faster Hardware, AI-Accelerated Science And Reaffirmed Guidance (Source: JD Supra).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX1plSzJpMWx2dW5fS29zeTM0NGZFeHlaU2lPNUNqOE5hcjhzOFNaYkhNT0FFUUNOV3dVa0dPLUl6aWpEYklYR2l5cndTY1hrMWtQT2p5d1owWlNTSElTc3Z6YUR1eDloaTlZcEllT2dNNElnUmFvdF83aFBmQ2NXUzZ3?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310130,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Quantum Zeitgeist",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "NCSC Says High-value Data Needs Quantum Protection Now",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• NCSC Says High-value Data Needs Quantum Protection Now (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1meVlKU3BSVjdzdTdFSEhtSWhKNWJ2OXRwcmFBSHRaUTF0MFBwVUhHd0F3elBuamFybjBPV2VqWEcySVRwTVVHLUFNV01fV2FxZ2ZRRk15REJ6M0dmdXRRanI2YkN4b3lQUll0UVFLeUpUYlMyWTEtaVcwUFloUQ?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310131,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "TradingView",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Quantum Genesis AI 1Q 2027: Revenue $0, EPS ($0.00) — 10-Q Summary",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: TradingView).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Quantum Genesis AI 1Q 2027: Revenue $0, EPS ($0.00) — 10-Q Summary (Source: TradingView).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYnM3NUNPVGRBQ2RkaEl3YTZpdXcyZWJnQjFLVThKVlpRYVA2MHc3Ui1sLXotUWpxRmRRVGxReno3bVlJMnFDSXkzSkZSRTZKdG43UEdqbHBtNUIxZWhLbnNLaG9OdnRyVWpSR1dtNkJoUlFhRVFfS0N1WUpXTlJJdGhDRnMySlIyek1qS2ZPQXVYTjFkbG9BNzlrY0lFeURxWmlMbTE3dEdubktKNkNqSkFpM0d1QVoydHBabg?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310132,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Quantum Zeitgeist",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Quantum Simulation Reveals New Way To Measure Five-dimensional Curvature Fields",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Quantum Simulation Reveals New Way To Measure Five-dimensional Curvature Fields (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdi1ybVFSTkxOek93ODVKSkFBTnY4V3paQjQ3ZW4xc1g1YnJjeHNQZ1k3aFNHQ0NrWGExRWM4aUphcUYwRXVrMGxtR28tUkFILUgtcW5PTXVpSEJEdktVNmRBbEpHX0M2UXBDaEtxYXhyT2ExWFA0V2JMVXZLV3Y0V05BeUY1OUJlWmR6cjdhM01tM3Q4U3NoRQ?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310133,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "CoinDesk",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: CoinDesk).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Bitcoin's quantum upgrade needs wallet rules, and now it has a draft (Source: CoinDesk).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWhzN1RvTTl2ZlRScnpEMjdkeUhraHg1aWJEOXpaYUZ2blJlXzE1YzJFVDFTaGpVTXJhcVlnOFJVd054Tm8tT21GMk9Fa3RWQlBybkE5a0JEZXMzQW9EYWdrdGJuZ2d3blU3RjZiOGMyNEpRUmgxdVRyS0xraXo2RnZacEpUTWZxN1NMZTRMdHRBM2wyeDNVNjdjTU1GMElCUkNYdThHYkhRMlpj?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310134,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "digitimes",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Fujitsu plans JPY300 billion quantum computing investment, seeks government help to build demand",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: digitimes).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Fujitsu plans JPY300 billion quantum computing investment, seeks government help to build demand (Source: digitimes).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaGtfVWM1RGE2cC1PbkNmNGlZZlFnd1c3WDA4VllXU3dzN3d0cFJhM1ltRzd4azhmNHgyV09TaVNOYzR2YlVaY0l1Z2VWSm1tSnFJa2VpYmwtRS0yTUZtc19VR1BpNmVQNXpOendSZnlPR0MyZWxwMUdscmJhWjlZZ3NTWWtKTnktMEF4WWEtSVlfQ3ZVWmhYZFNheWl3LUpkc19HTGNEbmc?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310135,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Indian Masterminds",
+    "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
+    "title_en": "India Strengthens Private Space Sector with ISRO Technology Transfers, Satellite Data Access and Government Support",
+    "summary_te": "• ISRO అంతరిక్ష ప్రయోగాలు: స్వదేశీ రాకెట్లు మరియు NavIC నావిగేషన్ ఉపగ్రహ కార్యక్రమాలపై తాజా అప్‌డేట్ వచ్చింది (మూలం: Indian Masterminds).\n\t• పరీక్షా పాయింట్: భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+    "summary_en": "• India Strengthens Private Space Sector with ISRO Technology Transfers, Satellite Data Access and Government Support (Source: Indian Masterminds).\n\t• Exam Point: Indian Space Research Organisation (ISRO)",
+    "examQ": "ISRO అంతరిక్ష ప్రయోగాలు కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+    "examQEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "examAEn": "Indian Space Research Organisation (ISRO)",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFQ1LTJHTVdMUjVsWFRVenJ5UkpZV2JfMTZkWG95WXlRdWhIQzZDVTEwMnh5SmNtdkJ3clg2MnpTM3c3SmtOOWxxckN5ZmFTZ254NFFYZVRnYWt2SFV5dk5xVWpIN3RqbVJ6ZHJEXzVUdE0zQVdJVEdLYW5mbkFMMk9VdS1obHdvRzZ2elZJWmpVbVhHUGJQbjFaX1ZVLXc1eGVmN0hOcXFCQ1FfYVFOdFF4V3liX0k?oc=5",
+    "title": "ISRO అంతరిక్ష ప్రయోగాలు"
+  },
+  {
     "id": 202612310136,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "TradingView",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "QTREX Quantum Ltd. (QTEX) Selected to Build Vertical QPU Interface",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: TradingView).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• QTREX Quantum Ltd. (QTEX) Selected to Build Vertical QPU Interface (Source: TradingView).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSnBQbVJsQTFVaWFrMnpzZXdNV3RZOGxnZ05QaWp5V0hsRFVGV080ME1zQmh6Qk96azViblZudDZyNUNKLUlyUTlQaExia1dwVEUwMFRBLUNwREQxSEE2WHZVNjl6Qy0tYVhaTUlZYTJKbk02cVRNR09XQUI2ODNheHZaRTF1MzdyQld0V2MybFBZMy1QVUg3R0Q4Y01ETHlQdGFoLUs5V1RCa2JQRkpmNjJaLUpjVGUtdlZHTWFJeFIwX3c?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310137,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2244,7 +2261,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310137,
+    "id": 202612310138,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2258,23 +2275,6 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVVFvWFJ5RU5IS191REdBVFE2WHBZbEplMUlJY1RobmowQ2oyazZiLUtuS1lEeWJScjNCTlB4VS05V094SGdjVW4yUURrQVN5V0xIMjdCMVpNa2ctV3ZOeXZIS0ZEUUdJWF94Y3g2Y0RpaWp4QTVITTA2WWpuRE9TSTZHY0FRRXhwdlJOMGFB?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310138,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "EJIL: Talk!",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Quantum Queries and Techniques for the Compensation Phase in Gambia v. Myanmar: Lessons from the ICJ’s Armed Activities Reparations Case",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: EJIL: Talk!).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Quantum Queries and Techniques for the Compensation Phase in Gambia v. Myanmar: Lessons from the ICJ’s Armed Activities Reparations Case (Source: EJIL: Talk!).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sb0JDSHpFV19BTTFJZ1BVZTYyZHZfelMxbE9JekdUNFVsRjU2TU5CV0tzM1FnMDg1bHVqOVVPSEg3ZjhCZk44ZQ?oc=5",
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
@@ -2299,23 +2299,6 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Nasdaq",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Better Quantum Computing Stock: Nvidia vs. Alphabet",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Nasdaq).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Better Quantum Computing Stock: Nvidia vs. Alphabet (Source: Nasdaq).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZlZsdGQtVkpvZ2lEeU1qU0w2UXdwamg4eTBGNEFIWkFrUkVvNHF6eklOYzV4VlAyTDhLZXNwQzItQ3h0SDQ0NGhhQ1F2ZS1GU190NWd1U1llV3ZwN0dHZjZJWTFacjBTd3pVMmFKQkZrRUdSZTBaMVV2empWRkVSZUIzNEIzenpO?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310141,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "The Quantum Insider",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "Israel Launches Regulatory Sandbox for Quantum Technologies in Finance",
@@ -2329,7 +2312,41 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
+    "id": 202612310141,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Nasdaq",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Better Quantum Computing Stock: Nvidia vs. Alphabet",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Nasdaq).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Better Quantum Computing Stock: Nvidia vs. Alphabet (Source: Nasdaq).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZlZsdGQtVkpvZ2lEeU1qU0w2UXdwamg4eTBGNEFIWkFrUkVvNHF6eklOYzV4VlAyTDhLZXNwQzItQ3h0SDQ0NGhhQ1F2ZS1GU190NWd1U1llV3ZwN0dHZjZJWTFacjBTd3pVMmFKQkZrRUdSZTBaMVV2empWRkVSZUIzNEIzenpO?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
     "id": 202612310142,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "EJIL: Talk!",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Quantum Queries and Techniques for the Compensation Phase in Gambia v. Myanmar: Lessons from the ICJ’s Armed Activities Reparations Case",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: EJIL: Talk!).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Quantum Queries and Techniques for the Compensation Phase in Gambia v. Myanmar: Lessons from the ICJ’s Armed Activities Reparations Case (Source: EJIL: Talk!).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sb0JDSHpFV19BTTFJZ1BVZTYyZHZfelMxbE9JekdUNFVsRjU2TU5CV0tzM1FnMDg1bHVqOVVPSEg3ZjhCZk44ZQ?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310143,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2346,7 +2363,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310143,
+    "id": 202612310144,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2360,23 +2377,6 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFh0Z1d0T3dIUkJXYjBobDlCQlRFbjNySmxHYlpBTzFmUkF0VGJjTURhSkZyMWFERkFiWDZXaC1MQ05PTHRrQ3BHa0FTMWV1eGpqZWVacGRUX0M2RjA5N0lSc0JKc0ZXdGU5cEY0akN4ZWxmNjNGOFU1eDgzX1AtdW5LSmFpQVczekE?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310144,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "TradingView",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Aqarios Quantum Technologies AG (R0D) Allocates €207.5K in Convertible Bonds to Executive",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: TradingView).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Aqarios Quantum Technologies AG (R0D) Allocates €207.5K in Convertible Bonds to Executive (Source: TradingView).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSGtjaEI2ZE5MN2lTYU5qanM2RXFjMzIxZGh4cU1ES1JMazVEOHFrVGExdE5Ub1hLWWx1MlJiWFE5bVhXajFTbnZ6NU1jYXVfeXR2SGZYaXc2bnBKNzlLMWlvQ1Q2dUliRHRqV3Y4MkdMTnpnZXF4N2s0RXlhNlVGc0NLdmRVWlpYV3B2V1JMeXp2dUdfS0dMNVdRa0dlWGxBWnNWb25VTUFYV0lVV19JcFYwb0ttM1FJamplcWk1MlNYMGt6T3JTUk9qOTJTbHA5QTFoS0UwejlGZHBlUFRDX2h3?oc=5",
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
@@ -2401,6 +2401,23 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "TradingView",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Aqarios Quantum Technologies AG (R0D) Allocates €207.5K in Convertible Bonds to Executive",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: TradingView).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Aqarios Quantum Technologies AG (R0D) Allocates €207.5K in Convertible Bonds to Executive (Source: TradingView).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSGtjaEI2ZE5MN2lTYU5qanM2RXFjMzIxZGh4cU1ES1JMazVEOHFrVGExdE5Ub1hLWWx1MlJiWFE5bVhXajFTbnZ6NU1jYXVfeXR2SGZYaXc2bnBKNzlLMWlvQ1Q2dUliRHRqV3Y4MkdMTnpnZXF4N2s0RXlhNlVGc0NLdmRVWlpYV3B2V1JMeXp2dUdfS0dMNVdRa0dlWGxBWnNWb25VTUFYV0lVV19JcFYwb0ttM1FJamplcWk1MlNYMGt6T3JTUk9qOTJTbHA5QTFoS0UwejlGZHBlUFRDX2h3?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310147,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "Quantum Zeitgeist",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "Entanglement In Quantum Dots Shifts With Laser Phase, Shows Study",
@@ -2414,7 +2431,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310147,
+    "id": 202612310148,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2431,7 +2448,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310148,
+    "id": 202612310149,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2448,7 +2465,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310149,
+    "id": 202612310150,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2465,7 +2482,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310150,
+    "id": 202612310151,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2482,7 +2499,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310151,
+    "id": 202612310152,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2499,7 +2516,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310152,
+    "id": 202612310153,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2516,7 +2533,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310153,
+    "id": 202612310154,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2533,7 +2550,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310154,
+    "id": 202612310155,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2550,7 +2567,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310155,
+    "id": 202612310156,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2567,7 +2584,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310156,
+    "id": 202612310157,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2584,7 +2601,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310157,
+    "id": 202612310158,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2601,7 +2618,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310158,
+    "id": 202612310159,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2618,7 +2635,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310159,
+    "id": 202612310160,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2635,7 +2652,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310160,
+    "id": 202612310161,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2652,7 +2669,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310161,
+    "id": 202612310162,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2669,7 +2686,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310162,
+    "id": 202612310163,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2686,7 +2703,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310163,
+    "id": 202612310164,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2703,7 +2720,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310164,
+    "id": 202612310165,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2717,23 +2734,6 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRmJkM3ZyaEd1cjBOM2I5UFVzbXNLQ3poLUdRQzR1TTRWU0hVSWRHZ0xlSWdPcjhGQ2tMczcyNnpGSm41UjAtS0tOUjh4bFZid2s2d0QxWGthbEtMREFMenowYXJJT09XZ0Iwd0VrZ2d4UXJBS0lhMVRCN1hDcS1yaFU2azQtcktBeWtqZnp3VDdNcXRPU2xSc3Vhdi0tbVdzSFBHRlY2QlN3cUttQV90Qw?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310165,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Quantisnow",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "QSPC: SEC Form 424B3 filed by Quantum Space Inc.",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantisnow).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• QSPC: SEC Form 424B3 filed by Quantum Space Inc. (Source: Quantisnow).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMV9VNTl5M0UtVWprTWJicG5vZGhlLVMxbW80dVJDNnU4d3ZIMUxpQnAxSGZQR1ZseUJib2NNYjVOdUViMlUzeERJMWZ6c2JtZ3U5SUkyX2tEZkNfcjZTTjVXMFBIdXl5aWM1NUZ3ZGNKN0hUbTltakZuZWFJalowLXZ1LWktelN0bXkzZQ?oc=5",
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
@@ -2758,6 +2758,23 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Quantisnow",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "QSPC: SEC Form 424B3 filed by Quantum Space Inc.",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantisnow).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• QSPC: SEC Form 424B3 filed by Quantum Space Inc. (Source: Quantisnow).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMV9VNTl5M0UtVWprTWJicG5vZGhlLVMxbW80dVJDNnU4d3ZIMUxpQnAxSGZQR1ZseUJib2NNYjVOdUViMlUzeERJMWZ6c2JtZ3U5SUkyX2tEZkNfcjZTTjVXMFBIdXl5aWM1NUZ3ZGNKN0hUbTltakZuZWFJalowLXZ1LWktelN0bXkzZQ?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310168,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "Quantum Zeitgeist",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "New Algorithm Finds Better Penalty Weights For Quantum Annealers",
@@ -2771,7 +2788,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310168,
+    "id": 202612310169,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2788,7 +2805,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310169,
+    "id": 202612310170,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2805,7 +2822,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310170,
+    "id": 202612310171,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2822,7 +2839,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310171,
+    "id": 202612310172,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2836,23 +2853,6 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT0ZEbGRCTUYzNzBYajFCdnlLYmhYWGh5Z2RhVFY1aWJBTmdDVmhUanE0X2pNc3VFb19FUmpDdFEtZjVEWE83VHh5eFhUR1pPV193NlNCTnBTRWY2VzNZTHdFMzJvdjdTLXpGOUNTVTEtRDZqN2tiQnljdWxaZWZQSkZ3NXI3TDNvMU9tck5qd3FMb21JUmJWbWZGbw?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310173,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "TOKENPOST",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Ethereum Adds Unaudited Quantum Armor Feature to Mainnet",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: TOKENPOST).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Ethereum Adds Unaudited Quantum Armor Feature to Mainnet (Source: TOKENPOST).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HTFl3WF96YmZ4NUJmeXhITWExY21ncjBONzRPcmdXaW1BeDB1ZjRMVXBYTk4wRTlqT3h1MDFWdTB4TnNoSjBJN3dNekc2ZldHYU1HZ1JPRms3em8?oc=5",
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
@@ -2877,6 +2877,23 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "TOKENPOST",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Ethereum Adds Unaudited Quantum Armor Feature to Mainnet",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: TOKENPOST).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Ethereum Adds Unaudited Quantum Armor Feature to Mainnet (Source: TOKENPOST).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HTFl3WF96YmZ4NUJmeXhITWExY21ncjBONzRPcmdXaW1BeDB1ZjRMVXBYTk4wRTlqT3h1MDFWdTB4TnNoSjBJN3dNekc2ZldHYU1HZ1JPRms3em8?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310177,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "Nasdaq",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&P MidCap 400",
@@ -2890,7 +2907,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310176,
+    "id": 202612310178,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2907,7 +2924,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310177,
+    "id": 202612310179,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2922,40 +2939,6 @@ window.LOCAL_DAILY_NEWS = [
     "examAEn": "Indian Space Research Organisation (ISRO)",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpN0Z4YTBNQ0R3UHZGWnJrandjZkE4RkhIQ0NzZFR5UWt5OVZwVUdYb1VpdWl1X2lubUZ3NlRkNVQwTUVfZEE2TXkybzZlZlVNeWtTYWNQRDFSM2c?oc=5",
     "title": "ISRO అంతరిక్ష ప్రయోగాలు"
-  },
-  {
-    "id": 202612310178,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "NASA (.gov)",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "NASA Takes Quantum Communications to Skies",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: NASA (.gov)).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• NASA Takes Quantum Communications to Skies (Source: NASA (.gov)).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Zdkd2TU9XTm91WTVhbDBGM1FkaEItSDJadG1ybXlCYnpuRzZOcEdMLUJwX3hDTkFVUEhmZzFzckM2RTRTbkJUUzFjdzh2VUh5NXdNQmVFVXhyaWprUUZESERpNlh0QmxENThlR2QzWQ?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
-  },
-  {
-    "id": 202612310179,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "The Times of India",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Andhra Pradesh first state in India to open digital governance infrastructure to quantum cybersecurity st",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: The Times of India).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Andhra Pradesh first state in India to open digital governance infrastructure to quantum cybersecurity st (Source: The Times of India).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOeDlydlpfRkV3QVllQW9PQ2dtdzVvdHNSVU9Td1l4UE5uMS1Pdk9PWjdxazNia0I2eTE0WEF2MVB1S0tqandDV1BUT1hna0ItRUdOamVLZEJYbVJQOHpYWnNqRzZrOG9rY2N5alFmUWxuSG41bUI4eWNMNW9MU0xFbEpvSnVmVk5YWTNmSU5XWGNXRG9KWXdRZzIwYU5kRC1VLVlEbDNmMmFkNy03bEdzaGRfai11anhNV3FxN01nb2M4X3ExTDdhVXdrMnA0aEw4YUdpeFAzNmI3X3FLUmFkOXItRGs5bWVnNzB4U0ZQeFA3WndVN3ZyUVphRmRwYi1SMEJRaHNGeGlKYXAwQk9yYlJtckdlcUY10gGeAkFVX3lxTE43YTR2SzY2RENScTdmbWx1amxCN3B0SEMwbFFGZjNPMzZJcHhjWW5GbndBTFhyNWRNUnQwZ0hSQ3hjQXN4YTBGZXJJVFpRcUkyWXNTNUhlMFJSWnFOVzAwMW05NzZDTk5OeHlHVDg5eDdUbjRGY1QxOWVVeWNvZ2FFRndLYVZMS1JHRGhTMmlqRTBLYUEyd3NtSjRtV01XUEFJY0RFVGUyVWZEMl9lTnZtLTVaMTZUaUdJTlNRNE9PWjhoa1Z0dTJHMUNWenYtUXBVS25FXzZIOXRtZkk0Z01VVVhndHczMjh3WFBLT3lKQ0c3dFJySHJBWHFfMjVmN25KdUFsQmViLUlZckRCbnFPOXB3N01MMjcxUTU2Vmc?oc=5",
-    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
     "id": 202612310180,
@@ -2979,6 +2962,40 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "NASA (.gov)",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "NASA Takes Quantum Communications to Skies",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: NASA (.gov)).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• NASA Takes Quantum Communications to Skies (Source: NASA (.gov)).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Zdkd2TU9XTm91WTVhbDBGM1FkaEItSDJadG1ybXlCYnpuRzZOcEdMLUJwX3hDTkFVUEhmZzFzckM2RTRTbkJUUzFjdzh2VUh5NXdNQmVFVXhyaWprUUZESERpNlh0QmxENThlR2QzWQ?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310182,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "The Times of India",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Andhra Pradesh first state in India to open digital governance infrastructure to quantum cybersecurity st",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: The Times of India).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Andhra Pradesh first state in India to open digital governance infrastructure to quantum cybersecurity st (Source: The Times of India).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOeDlydlpfRkV3QVllQW9PQ2dtdzVvdHNSVU9Td1l4UE5uMS1Pdk9PWjdxazNia0I2eTE0WEF2MVB1S0tqandDV1BUT1hna0ItRUdOamVLZEJYbVJQOHpYWnNqRzZrOG9rY2N5alFmUWxuSG41bUI4eWNMNW9MU0xFbEpvSnVmVk5YWTNmSU5XWGNXRG9KWXdRZzIwYU5kRC1VLVlEbDNmMmFkNy03bEdzaGRfai11anhNV3FxN01nb2M4X3ExTDdhVXdrMnA0aEw4YUdpeFAzNmI3X3FLUmFkOXItRGs5bWVnNzB4U0ZQeFA3WndVN3ZyUVphRmRwYi1SMEJRaHNGeGlKYXAwQk9yYlJtckdlcUY10gGeAkFVX3lxTE43YTR2SzY2RENScTdmbWx1amxCN3B0SEMwbFFGZjNPMzZJcHhjWW5GbndBTFhyNWRNUnQwZ0hSQ3hjQXN4YTBGZXJJVFpRcUkyWXNTNUhlMFJSWnFOVzAwMW05NzZDTk5OeHlHVDg5eDdUbjRGY1QxOWVVeWNvZ2FFRndLYVZMS1JHRGhTMmlqRTBLYUEyd3NtSjRtV01XUEFJY0RFVGUyVWZEMl9lTnZtLTVaMTZUaUdJTlNRNE9PWjhoa1Z0dTJHMUNWenYtUXBVS25FXzZIOXRtZkk0Z01VVVhndHczMjh3WFBLT3lKQ0c3dFJySHJBWHFfMjVmN25KdUFsQmViLUlZckRCbnFPOXB3N01MMjcxUTU2Vmc?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310183,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "TradingView",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "Bitcoin Breaks $49,000 as Privacy and Quantum-Resistant Coins Rise",
@@ -2992,7 +3009,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310182,
+    "id": 202612310184,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -3009,7 +3026,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310183,
+    "id": 202612310185,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -3026,7 +3043,24 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310184,
+    "id": 202612310186,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "BigGo Finance",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Bitcoin Reclaims $50,000 Level as Revised Quantum-Resistance Proposal \"Waystone\" Set to End Developer Dispute",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: BigGo Finance).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Bitcoin Reclaims $50,000 Level as Revised Quantum-Resistance Proposal \"Waystone\" Set to End Developer Dispute (Source: BigGo Finance).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44YzBjWXd3NGZBQ2Y4cmZsQ0tENHh0OVRxZmpJTU9na2xNZW11MW9IU015SHoyLTVaTlRnVGJ3aUNkQS01dkpSVk1vS3prUUNpSU9zYVBHWm5nZElHTnR3akI4bGtBWWw4UnhFMjUweUVfdDJpVUE?oc=5",
+    "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
+  },
+  {
+    "id": 202612310187,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -3043,41 +3077,24 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310186,
+    "id": 202612310188,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Yahoo Finance Singapore",
+    "source": "BigGo Finance",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "IonQ valuation and catalysts: quantum growth priced at 29x forward sales",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Yahoo Finance Singapore).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• IonQ valuation and catalysts: quantum growth priced at 29x forward sales (Source: Yahoo Finance Singapore).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "title_en": "US Government Identifies Targets for Post-Quantum Cryptography Migration, Including Bitcoin Signature Scheme; NIST to Ban by Default at End of 2027",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: BigGo Finance).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• US Government Identifies Targets for Post-Quantum Cryptography Migration, Including Bitcoin Signature Scheme; NIST to Ban by Default at End of 2027 (Source: BigGo Finance).\n\t• Exam Point: National Quantum Mission (NQM)",
     "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
     "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ2NoN3ZhVWNVU2syZWhXaEtfTW1TX1VQcTF2VHlyYXp2ckNJNVJ4bzVFMGdiYmowRDFMRHNjQmcya3I5dUxyZm1nOVV6ajh6Y0RNeDZxRkNZZTRuLVlGVVJxZkFKUnJ0cW1tNkozQXJjMHUyR0tPRFpYcTRnSzNDUWo5NGZFZ3hqTWdYdWNaWjA2UQ?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4bjNaV1BFUHJ3RDZlUGNQTXJsNXRwU2d6aWYxOFhKMXhlWExSM3dqTlJmcjNoVkNHcHpXM0tfcldEQ1JJa0FQZmFiaTkwcTZOSWlORHYtNWJOMlVTVlpSTDRZVEozeG0yaHA4TkYzVGtVRktOdEE?oc=5",
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310187,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "ISRO",
-    "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
-    "title_en": "ISRO conducts flight acceptance test of Cryogenic engine for next GSLV mission",
-    "summary_te": "• ISRO అంతరిక్ష ప్రయోగాలు: స్వదేశీ రాకెట్లు మరియు NavIC నావిగేషన్ ఉపగ్రహ కార్యక్రమాలపై తాజా అప్‌డేట్ వచ్చింది (మూలం: ISRO).\n\t• పరీక్షా పాయింట్: భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-    "summary_en": "• ISRO conducts flight acceptance test of Cryogenic engine for next GSLV mission (Source: ISRO).\n\t• Exam Point: Indian Space Research Organisation (ISRO)",
-    "examQ": "ISRO అంతరిక్ష ప్రయోగాలు కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
-    "examA": "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-    "examQEn": "Which agency operates India's regional navigation satellite system NavIC?",
-    "examAEn": "Indian Space Research Organisation (ISRO)",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtNVhUQXdDbWNwLUZ1c2tQbWhzMEZwbXlBTUN6dERkdENub2pYUjZmcjEwZThQaWEtSTh0QUZSNkNQdm1WRUJNWlZZR0xCTWRjeWRhQVNYUXA0VWpDVXhQeENuRE13dw?oc=5",
-    "title": "ISRO అంతరిక్ష ప్రయోగాలు"
-  },
-  {
-    "id": 202612310188,
+    "id": 202612310189,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3094,7 +3111,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "SEBI నియామకాలు"
   },
   {
-    "id": 202612310189,
+    "id": 202612310190,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3111,7 +3128,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "GST కౌన్సిల్ నిర్ణయాలు"
   },
   {
-    "id": 202612310190,
+    "id": 202612310191,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3128,7 +3145,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "GST కౌన్సిల్ నిర్ణయాలు"
   },
   {
-    "id": 202612310191,
+    "id": 202612310192,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3145,7 +3162,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RBI ద్రవ్య విధాన సమీక్ష"
   },
   {
-    "id": 202612310192,
+    "id": 202612310193,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3162,7 +3179,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "SEBI నియామకాలు"
   },
   {
-    "id": 202612310193,
+    "id": 202612310194,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3179,7 +3196,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్"
   },
   {
-    "id": 202612310194,
+    "id": 202612310195,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3196,7 +3213,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "SEBI నియామకాలు"
   },
   {
-    "id": 202612310195,
+    "id": 202612310196,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3213,7 +3230,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "SEBI నియామకాలు"
   },
   {
-    "id": 202612310196,
+    "id": 202612310197,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3230,7 +3247,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "GST కౌన్సిల్ నిర్ణయాలు"
   },
   {
-    "id": 202612310197,
+    "id": 202612310198,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3247,7 +3264,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "GST కౌన్సిల్ నిర్ణయాలు"
   },
   {
-    "id": 202612310198,
+    "id": 202612310199,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3264,7 +3281,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "GST కౌన్సిల్ నిర్ణయాలు"
   },
   {
-    "id": 202612310199,
+    "id": 202612310200,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3281,7 +3298,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "GST కౌన్సిల్ నిర్ణయాలు"
   },
   {
-    "id": 202612310200,
+    "id": 202612310201,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3298,7 +3315,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "SEBI నియామకాలు"
   },
   {
-    "id": 202612310201,
+    "id": 202612310202,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3315,7 +3332,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "GST కౌన్సిల్ నిర్ణయాలు"
   },
   {
-    "id": 202612310202,
+    "id": 202612310203,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3332,7 +3349,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "GST కౌన్సిల్ నిర్ణయాలు"
   },
   {
-    "id": 202612310203,
+    "id": 202612310204,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3349,7 +3366,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "SEBI నియామకాలు"
   },
   {
-    "id": 202612310204,
+    "id": 202612310205,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3366,7 +3383,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్"
   },
   {
-    "id": 202612310205,
+    "id": 202612310206,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3383,7 +3400,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "GST కౌన్సిల్ నిర్ణయాలు"
   },
   {
-    "id": 202612310206,
+    "id": 202612310207,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3400,7 +3417,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "SEBI నియామకాలు"
   },
   {
-    "id": 202612310207,
+    "id": 202612310208,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3417,7 +3434,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్"
   },
   {
-    "id": 202612310208,
+    "id": 202612310209,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3434,7 +3451,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "క్వాంటం సాంకేతికత అభివృద్ధి"
   },
   {
-    "id": 202612310209,
+    "id": 202612310210,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3451,7 +3468,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "RBI ద్రవ్య విధాన సమీక్ష"
   },
   {
-    "id": 202612310210,
+    "id": 202612310211,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3468,7 +3485,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "GST కౌన్సిల్ నిర్ణయాలు"
   },
   {
-    "id": 202612310211,
+    "id": 202612310212,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3485,7 +3502,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "GST కౌన్సిల్ నిర్ణయాలు"
   },
   {
-    "id": 202612310212,
+    "id": 202612310213,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
@@ -3502,7 +3519,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "GST కౌన్సిల్ నిర్ణయాలు"
   },
   {
-    "id": 202612310213,
+    "id": 202612310214,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3519,7 +3536,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310214,
+    "id": 202612310215,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3536,7 +3553,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310215,
+    "id": 202612310216,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3553,7 +3570,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310216,
+    "id": 202612310217,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3570,7 +3587,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310217,
+    "id": 202612310218,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3587,7 +3604,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310218,
+    "id": 202612310219,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3604,7 +3621,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310219,
+    "id": 202612310220,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3621,7 +3638,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310220,
+    "id": 202612310221,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3638,7 +3655,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310221,
+    "id": 202612310222,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3655,7 +3672,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310222,
+    "id": 202612310223,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3672,7 +3689,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310223,
+    "id": 202612310224,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3689,7 +3706,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310224,
+    "id": 202612310225,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3706,7 +3723,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310225,
+    "id": 202612310226,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3723,7 +3740,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310226,
+    "id": 202612310227,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3740,7 +3757,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310227,
+    "id": 202612310228,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3757,7 +3774,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310228,
+    "id": 202612310229,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3774,7 +3791,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310229,
+    "id": 202612310230,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3791,7 +3808,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310230,
+    "id": 202612310231,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3808,7 +3825,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310231,
+    "id": 202612310232,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3825,7 +3842,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310232,
+    "id": 202612310233,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3842,7 +3859,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310233,
+    "id": 202612310234,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3859,7 +3876,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310234,
+    "id": 202612310235,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3876,7 +3893,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310235,
+    "id": 202612310236,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3893,7 +3910,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310236,
+    "id": 202612310237,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3910,7 +3927,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310237,
+    "id": 202612310238,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3927,7 +3944,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310238,
+    "id": 202612310239,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3944,7 +3961,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310239,
+    "id": 202612310240,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3961,7 +3978,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310240,
+    "id": 202612310241,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3978,7 +3995,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310241,
+    "id": 202612310242,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -3995,7 +4012,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310242,
+    "id": 202612310243,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -4012,7 +4029,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310243,
+    "id": 202612310244,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -4029,7 +4046,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310244,
+    "id": 202612310245,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -4046,7 +4063,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310245,
+    "id": 202612310246,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -4063,7 +4080,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310246,
+    "id": 202612310247,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -4080,7 +4097,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310247,
+    "id": 202612310248,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -4097,7 +4114,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310248,
+    "id": 202612310249,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -4114,7 +4131,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310249,
+    "id": 202612310250,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -4131,7 +4148,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310250,
+    "id": 202612310251,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -4148,7 +4165,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310251,
+    "id": 202612310252,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -4165,7 +4182,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310252,
+    "id": 202612310253,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -4182,7 +4199,7 @@ window.LOCAL_DAILY_NEWS = [
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
   },
   {
-    "id": 202612310253,
+    "id": 202612310254,
     "date": "2026-12-31",
     "category": "క్రీడలు",
     "examTag": "RRB / SSC / SI / Constable / Groups",
@@ -4197,6 +4214,23 @@ window.LOCAL_DAILY_NEWS = [
     "examAEn": "Once every 4 years",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlV1dWYyZkJSdTdFVXdCcWo2VDFoaTNiTUQ4TkZWVmhmM3RraTFOcEV1T1cwS1FyN3YzUFFaVXZtdGh2dlBfeHduMEhxNEZCVm40OEREM19lTEZSdmsxT2M1eEl1X0xSWWs3SEpSQTlfMzF1Zm9wVk1PUWZvS0d1cEFmdER2M3RDWE5Nbi03NkppUjI3M1UwWTIwek8xWnpXQXfSAacBQVVfeXFMT2ZablNBcHlpWkxHcGxvRkQxblBJa3poSjhFTUlLVFU3WkUzZjlyOHVmZXV6NFFWSUpQcUpUWFJBS3BsSTZtZ3pYLWJYYnYyX0VIb05xc1FRNmlTR2pLNFpkTzFhc0l3NDBuT3FpZHVzbE4wWS1iaklFa2RXR0Rlazd5NUY3c0lQM1VkNVZxZjd0UWZPc2M0NmRYZk40WjA2Y19FNTR1U0E?oc=5",
     "title": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన"
+  },
+  {
+    "id": 202612310255,
+    "date": "2026-12-31",
+    "category": "అవార్డులు",
+    "examTag": "UPSC / SSC / RRB / Groups",
+    "source": "Sakshi",
+    "title_te": "పద్మశ్రీ పురస్కార వార్త",
+    "title_en": "‘పద్మశ్రీ’ ప్రొఫెసర్‌ జగదీష్‌కుమార్‌",
+    "summary_te": "• పద్మశ్రీ పురస్కార వార్త: వివిధ రంగాల్లో విశిష్ట సేవలు అందించిన ప్రముఖులకు పద్మ పురస్కార గౌరవం లభించింది (మూలం: Sakshi).\n\t• పరీక్షా పాయింట్: భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు.",
+    "summary_en": "• ‘పద్మశ్రీ’ ప్రొఫెసర్‌ జగదీష్‌కుమార్‌ (Source: Sakshi).\n\t• Exam Point: 1954",
+    "examQ": "పద్మశ్రీ పురస్కార వార్త కు సంబంధించి సరైన పరీక్షా అంశం ఏది?",
+    "examA": "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు.",
+    "examQEn": "In which year were the Padma Shri awards instituted?",
+    "examAEn": "1954",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MX1VkMXRpUE1iNUdDajdaYTlFMEJuRzJPcDRqM0lDVEVuWnVtNC1KbUNfZ1ZNQlBPaExJckJiRVBmdGhjXzZtU280YTFFeDRqeDI4bzJVdlp4ekZCZ2dN?oc=5",
+    "title": "పద్మశ్రీ పురస్కార వార్త"
   }
 ];
 window.LOCAL_DAILY_QUIZ = [
@@ -5023,43 +5057,43 @@ window.LOCAL_DAILY_QUIZ = [
     "id": 202612310043,
     "date": "2026-12-31",
     "category": "ఆంధ్రప్రదేశ్",
-    "question": "పోలవరం జిల్లాలో భద్రతా చర్య — ",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
     "options": [
+      "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను రాజ్యాంగంలోని ఆర్టికల్ 315 కింద ఏర్పాటు చేస్తారు; సభ్యుల పదవీకాలం 6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది).",
       "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు.",
-      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
-      "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
-      "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను రాజ్యాంగంలోని ఆర్టికల్ 315 కింద ఏర్పాటు చేస్తారు; సభ్యుల పదవీకాలం 6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది)."
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది."
     ],
     "answer": 2,
-    "questionEn": "On which river is the Polavaram Project (declared a National Project under the AP Reorganisation Act, 2014) located?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
-      "6 members (3 from RBI and 3 Government nominees)",
-      "Article 279A (101st Constitutional Amendment Act, 2016)",
-      "Godavari River",
-      "Article 280"
+      "Article 315; 6 years or 62 years of age (whichever is earlier)",
+      "Article 280",
+      "National Quantum Mission (NQM)",
+      "Siddipet district"
     ],
-    "source": "Samayam Telugu"
+    "source": "News18 Telugu"
   },
   {
     "id": 202612310044,
     "date": "2026-12-31",
     "category": "ఆంధ్రప్రదేశ్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "question": "పోలవరం జిల్లాలో భద్రతా చర్య — ",
     "options": [
-      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-      "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను రాజ్యాంగంలోని ఆర్టికల్ 315 కింద ఏర్పాటు చేస్తారు; సభ్యుల పదవీకాలం 6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది).",
-      "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు."
+      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
+      "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
+      "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు.",
+      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి."
     ],
     "answer": 1,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "On which river is the Polavaram Project (declared a National Project under the AP Reorganisation Act, 2014) located?",
     "optionsEn": [
+      "1996 (Bhuria Committee recommendations)",
+      "Godavari River",
       "6 members (3 from RBI and 3 Government nominees)",
-      "National Quantum Mission (NQM)",
-      "Article 315; 6 years or 62 years of age (whichever is earlier)",
-      "Article 280"
+      "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "News18 Telugu"
+    "source": "Samayam Telugu"
   },
   {
     "id": 202612310045,
@@ -5674,20 +5708,20 @@ window.LOCAL_DAILY_QUIZ = [
     "id": 202612310074,
     "date": "2026-12-31",
     "category": "జాతీయం",
-    "question": "హైకోర్టు ప్యానెల్ ఆదేశాలు — ",
+    "question": "టైగర్ రిజర్వ్ సంరక్షణ చర్యలు — ",
     "options": [
       "పట్టణ మెట్రో రైలు ప్రాజెక్టులు మెట్రో రైల్వేస్ (నిర్మాణ పనులు) చట్టం, 1978 మరియు మెట్రో రైల్వేస్ (కార్యకలాపాలు మరియు నిర్వహణ) చట్టం, 2002 పరిధిలో పనిచేస్తాయి.",
       "జాతీయ మహిళా కమిషన్ (NCW) ను నేషనల్ కమిషన్ ఫర్ ఉమెన్ చట్టం, 1990 కింద ఏర్పాటు చేశారు; సంతానోత్పత్తి క్లినిక్‌లు మరియు అండాల సేకరణను అసిస్టెడ్ రిప్రొడక్టివ్ టెక్నాలజీ (రెగ్యులేషన్) చట్టం, 2021 నియంత్రిస్తుంది.",
       "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
-      "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది."
+      "పులుల సంరక్షణ కోసం ప్రాజెక్ట్ టైగర్ 1973లో జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో ప్రారంభమైంది."
     ],
     "answer": 3,
-    "questionEn": "Under which Article of the Constitution do High Courts issue writs?",
+    "questionEn": "In which year and park was Project Tiger launched in India?",
     "optionsEn": [
       "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)",
       "Godavari River",
-      "Article 226"
+      "1973 at Jim Corbett National Park"
     ],
     "source": "Live Law"
   },
@@ -5710,7 +5744,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 226",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "The Hindu"
+    "source": "Live Law"
   },
   {
     "id": 202612310076,
@@ -5731,7 +5765,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "The Prime Minister of India"
     ],
-    "source": "Live Law"
+    "source": "The Hindu"
   },
   {
     "id": 202612310077,
@@ -5752,7 +5786,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Articles 13, 32, and 226",
       "Payment and Settlement Systems Act, 2007"
     ],
-    "source": "The Hindu"
+    "source": "Live Law"
   },
   {
     "id": 202612310078,
@@ -5773,7 +5807,7 @@ window.LOCAL_DAILY_QUIZ = [
       "SEBI Act, 1992",
       "Article 226"
     ],
-    "source": "Live Law"
+    "source": "The Hindu"
   },
   {
     "id": 202612310079,
@@ -5794,7 +5828,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 226",
       "Payment and Settlement Systems Act, 2007"
     ],
-    "source": "The Hindu"
+    "source": "Live Law"
   },
   {
     "id": 202612310080,
@@ -5815,7 +5849,7 @@ window.LOCAL_DAILY_QUIZ = [
       "SEBI Act, 1992",
       "NABARD Act, 1981"
     ],
-    "source": "Live Law"
+    "source": "The Hindu"
   },
   {
     "id": 202612310081,
@@ -5836,7 +5870,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "1954"
     ],
-    "source": "The Hindu"
+    "source": "Live Law"
   },
   {
     "id": 202612310082,
@@ -5884,41 +5918,41 @@ window.LOCAL_DAILY_QUIZ = [
     "id": 202612310084,
     "date": "2026-12-31",
     "category": "జాతీయం",
-    "question": "టైగర్ రిజర్వ్ సంరక్షణ చర్యలు — ",
+    "question": "హైకోర్టు ప్యానెల్ ఆదేశాలు — ",
     "options": [
-      "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు.",
-      "పులుల సంరక్షణ కోసం ప్రాజెక్ట్ టైగర్ 1973లో జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో ప్రారంభమైంది.",
-      "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు.",
-      "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) గోదావరి నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం."
+      "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
+      "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది.",
+      "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) గోదావరి నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం.",
+      "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు."
     ],
     "answer": 1,
-    "questionEn": "In which year and park was Project Tiger launched in India?",
+    "questionEn": "Under which Article of the Constitution do High Courts issue writs?",
     "optionsEn": [
-      "Krishna River",
-      "1973 at Jim Corbett National Park",
-      "1954",
-      "Godavari River"
+      "Manjeera River (a tributary of the Godavari)",
+      "Article 226",
+      "Godavari River",
+      "Krishna River"
     ],
-    "source": "Live Law"
+    "source": "The Hindu"
   },
   {
     "id": 202612310085,
     "date": "2026-12-31",
     "category": "జాతీయం",
-    "question": "హైకోర్టు ప్యానెల్ ఆదేశాలు — ",
+    "question": "టైగర్ రిజర్వ్ సంరక్షణ చర్యలు — ",
     "options": [
-      "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది.",
+      "పులుల సంరక్షణ కోసం ప్రాజెక్ట్ టైగర్ 1973లో జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో ప్రారంభమైంది.",
+      "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) గోదావరి నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం.",
       "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు.",
-      "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
-      "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు."
+      "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది."
     ],
     "answer": 0,
-    "questionEn": "Under which Article of the Constitution do High Courts issue writs?",
+    "questionEn": "In which year and park was Project Tiger launched in India?",
     "optionsEn": [
-      "Article 226",
+      "1973 at Jim Corbett National Park",
+      "Godavari River",
       "Krishna River",
-      "Manjeera River (a tributary of the Godavari)",
-      "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)"
+      "Manjeera River (a tributary of the Godavari)"
     ],
     "source": "Live Law"
   },
@@ -5941,7 +5975,7 @@ window.LOCAL_DAILY_QUIZ = [
       "50 TMC (located in Thoguta mandal, Siddipet district)",
       "Article 226"
     ],
-    "source": "The Hindu"
+    "source": "Live Law"
   },
   {
     "id": 202612310087,
@@ -5962,7 +5996,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 226",
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)"
     ],
-    "source": "Live Law"
+    "source": "The Hindu"
   },
   {
     "id": 202612310088,
@@ -6004,26 +6038,26 @@ window.LOCAL_DAILY_QUIZ = [
       "Siddipet district",
       "Article 315; 6 years or 62 years of age (whichever is earlier)"
     ],
-    "source": "The Hindu"
+    "source": "Live Law"
   },
   {
     "id": 202612310090,
     "date": "2026-12-31",
     "category": "జాతీయం",
-    "question": "టైగర్ రిజర్వ్ సంరక్షణ చర్యలు — ",
+    "question": "హైకోర్టు ప్యానెల్ ఆదేశాలు — ",
     "options": [
-      "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
       "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది.",
       "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను రాజ్యాంగంలోని ఆర్టికల్ 315 కింద ఏర్పాటు చేస్తారు; సభ్యుల పదవీకాలం 6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది).",
-      "పులుల సంరక్షణ కోసం ప్రాజెక్ట్ టైగర్ 1973లో జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో ప్రారంభమైంది."
+      "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు.",
+      "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది."
     ],
     "answer": 3,
-    "questionEn": "In which year and park was Project Tiger launched in India?",
+    "questionEn": "Under which Article of the Constitution do High Courts issue writs?",
     "optionsEn": [
-      "Chinnakodur mandal, Siddipet district",
       "Siddipet district",
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
-      "1973 at Jim Corbett National Park"
+      "Article 280",
+      "Article 226"
     ],
     "source": "The Hindu"
   },
@@ -6046,26 +6080,26 @@ window.LOCAL_DAILY_QUIZ = [
       "1973 at Jim Corbett National Park",
       "Siddipet district"
     ],
-    "source": "Live Law"
+    "source": "The Hindu"
   },
   {
     "id": 202612310092,
     "date": "2026-12-31",
     "category": "జాతీయం",
-    "question": "హైకోర్టు ప్యానెల్ ఆదేశాలు — ",
+    "question": "టైగర్ రిజర్వ్ సంరక్షణ చర్యలు — ",
     "options": [
-      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
-      "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది.",
-      "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు.",
-      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి."
+      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
+      "పులుల సంరక్షణ కోసం ప్రాజెక్ట్ టైగర్ 1973లో జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో ప్రారంభమైంది.",
+      "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను రాజ్యాంగంలోని ఆర్టికల్ 315 కింద ఏర్పాటు చేస్తారు; సభ్యుల పదవీకాలం 6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది).",
+      "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు."
     ],
     "answer": 1,
-    "questionEn": "Under which Article of the Constitution do High Courts issue writs?",
+    "questionEn": "In which year and park was Project Tiger launched in India?",
     "optionsEn": [
-      "Article 279A (101st Constitutional Amendment Act, 2016)",
-      "Article 226",
-      "Article 280",
-      "6 members (3 from RBI and 3 Government nominees)"
+      "6 members (3 from RBI and 3 Government nominees)",
+      "1973 at Jim Corbett National Park",
+      "Article 315; 6 years or 62 years of age (whichever is earlier)",
+      "Article 280"
     ],
     "source": "Live Law"
   },
@@ -6172,7 +6206,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "The Hindu"
+    "source": "Live Law"
   },
   {
     "id": 202612310098,
@@ -6193,49 +6227,49 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "Article 226"
     ],
-    "source": "Live Law"
+    "source": "The Hindu"
   },
   {
     "id": 202612310099,
     "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
+    "category": "జాతీయం",
+    "question": "హైకోర్టు ప్యానెల్ ఆదేశాలు — ",
     "options": [
       "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
       "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్‌గా భారత ప్రధానమంత్రి వ్యవహరిస్తారు.",
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+      "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది.",
       "జాతీయ మహిళా కమిషన్ (NCW) ను నేషనల్ కమిషన్ ఫర్ ఉమెన్ చట్టం, 1990 కింద ఏర్పాటు చేశారు; సంతానోత్పత్తి క్లినిక్‌లు మరియు అండాల సేకరణను అసిస్టెడ్ రిప్రొడక్టివ్ టెక్నాలజీ (రెగ్యులేషన్) చట్టం, 2021 నియంత్రిస్తుంది."
     ],
     "answer": 2,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Under which Article of the Constitution do High Courts issue writs?",
     "optionsEn": [
       "Godavari River",
       "The Prime Minister of India",
-      "Indian Space Research Organisation (ISRO)",
+      "Article 226",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "Press Information Bureau, ISRO"
+    "source": "Live Law"
   },
   {
     "id": 202612310100,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
     "options": [
       "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
       "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
       "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్‌గా భారత ప్రధానమంత్రి వ్యవహరిస్తారు."
     ],
     "answer": 1,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
       "Article 226",
-      "National Quantum Mission (NQM)",
+      "Indian Space Research Organisation (ISRO)",
       "Godavari River",
       "The Prime Minister of India"
     ],
-    "source": "National Security Agency (NSA) (.gov)"
+    "source": "Press Information Bureau, ISRO"
   },
   {
     "id": 202612310101,
@@ -6256,49 +6290,49 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 226",
       "Articles 13, 32, and 226"
     ],
-    "source": "Indian Institute of Technology Madras"
+    "source": "National Security Agency (NSA) (.gov)"
   },
   {
     "id": 202612310102,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
     "options": [
       "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది.",
       "భారత రాజ్యాంగంలో శాసనాల న్యాయ సమీక్ష (Judicial Review) అధికారాన్ని ఆర్టికల్ 13, ఆర్టికల్ 32 మరియు ఆర్టికల్ 226 కల్పిస్తాయి.",
       "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది."
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM)."
     ],
     "answer": 3,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
       "Article 226",
       "Articles 13, 32, and 226",
       "Payment and Settlement Systems Act, 2007",
-      "Indian Space Research Organisation (ISRO)"
+      "National Quantum Mission (NQM)"
     ],
-    "source": "News On AIR, The Hindu, The Pioneer"
+    "source": "Indian Institute of Technology Madras"
   },
   {
-    "id": 202612310104,
+    "id": 202612310103,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
     "options": [
-      "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
       "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
-      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది."
+      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+      "భారత రాజ్యాంగంలో శాసనాల న్యాయ సమీక్ష (Judicial Review) అధికారాన్ని ఆర్టికల్ 13, ఆర్టికల్ 32 మరియు ఆర్టికల్ 226 కల్పిస్తాయి."
     ],
-    "answer": 1,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "answer": 2,
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
-      "NABARD Act, 1981",
-      "National Quantum Mission (NQM)",
       "Payment and Settlement Systems Act, 2007",
-      "SEBI Act, 1992"
+      "SEBI Act, 1992",
+      "Indian Space Research Organisation (ISRO)",
+      "Articles 13, 32, and 226"
     ],
-    "source": "Science Daily"
+    "source": "News On AIR, The Hindu, The Pioneer"
   },
   {
     "id": 202612310105,
@@ -6319,49 +6353,49 @@ window.LOCAL_DAILY_QUIZ = [
       "NABARD Act, 1981",
       "Once every 4 years"
     ],
-    "source": "The Quantum Insider"
+    "source": "Science Daily"
   },
   {
     "id": 202612310106,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
     "options": [
       "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
       "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు.",
       "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు.",
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది."
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM)."
     ],
     "answer": 3,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
       "NABARD Act, 1981",
       "Once every 4 years",
       "1954",
-      "Indian Space Research Organisation (ISRO)"
+      "National Quantum Mission (NQM)"
     ],
-    "source": "The Indian Express"
+    "source": "The Quantum Insider"
   },
   {
     "id": 202612310107,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
     "options": [
       "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు.",
       "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) గోదావరి నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
       "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు."
     ],
     "answer": 2,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
       "1954",
       "Godavari River",
-      "National Quantum Mission (NQM)",
+      "Indian Space Research Organisation (ISRO)",
       "Once every 4 years"
     ],
-    "source": "Consultancy-me.com"
+    "source": "The Indian Express"
   },
   {
     "id": 202612310108,
@@ -6382,7 +6416,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1954",
       "Godavari River"
     ],
-    "source": "Phys.org"
+    "source": "Consultancy-me.com"
   },
   {
     "id": 202612310109,
@@ -6403,7 +6437,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Krishna River",
       "Manjeera River (a tributary of the Godavari)"
     ],
-    "source": "BusinessLine"
+    "source": "Phys.org"
   },
   {
     "id": 202612310110,
@@ -6424,7 +6458,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "Press Information Bureau"
+    "source": "BusinessLine"
   },
   {
     "id": 202612310111,
@@ -6445,49 +6479,49 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Manjeera River (a tributary of the Godavari)"
     ],
-    "source": "CoinDesk"
+    "source": "Press Information Bureau"
   },
   {
     "id": 202612310112,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
     "options": [
       "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
       "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు.",
       "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు."
     ],
     "answer": 1,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
       "Chinnakodur mandal, Siddipet district",
-      "Indian Space Research Organisation (ISRO)",
+      "National Quantum Mission (NQM)",
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
       "50 TMC (located in Thoguta mandal, Siddipet district)"
     ],
-    "source": "The Times of India"
+    "source": "CoinDesk"
   },
   {
     "id": 202612310113,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
     "options": [
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
       "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
       "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
       "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది."
     ],
     "answer": 0,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
-      "National Quantum Mission (NQM)",
+      "Indian Space Research Organisation (ISRO)",
       "50 TMC (located in Thoguta mandal, Siddipet district)",
       "Chinnakodur mandal, Siddipet district",
       "Siddipet district"
     ],
-    "source": "The New Indian Express"
+    "source": "The Times of India"
   },
   {
     "id": 202612310114,
@@ -6508,7 +6542,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "The Quantum Insider"
+    "source": "The New Indian Express"
   },
   {
     "id": 202612310115,
@@ -6529,49 +6563,49 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Siddipet district"
     ],
-    "source": "BusinessLine"
+    "source": "The Quantum Insider"
   },
   {
     "id": 202612310116,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
     "options": [
       "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
       "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను రాజ్యాంగంలోని ఆర్టికల్ 315 కింద ఏర్పాటు చేస్తారు; సభ్యుల పదవీకాలం 6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది).",
       "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు."
     ],
     "answer": 1,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
       "6 members (3 from RBI and 3 Government nominees)",
-      "Indian Space Research Organisation (ISRO)",
+      "National Quantum Mission (NQM)",
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "Article 280"
     ],
-    "source": "ISRO"
+    "source": "BusinessLine"
   },
   {
     "id": 202612310117,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
     "options": [
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
       "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు.",
       "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
       "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు."
     ],
     "answer": 0,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
-      "National Quantum Mission (NQM)",
+      "Indian Space Research Organisation (ISRO)",
       "Article 280",
       "6 members (3 from RBI and 3 Government nominees)",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "Constellation Research"
+    "source": "ISRO"
   },
   {
     "id": 202612310118,
@@ -6592,7 +6626,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1996 (Bhuria Committee recommendations)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "Network World"
+    "source": "Constellation Research"
   },
   {
     "id": 202612310119,
@@ -6613,7 +6647,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "TradingView"
+    "source": "Network World"
   },
   {
     "id": 202612310120,
@@ -6655,7 +6689,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "EurekAlert!"
+    "source": "TradingView"
   },
   {
     "id": 202612310122,
@@ -6697,7 +6731,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "Nikkei Asia"
+    "source": "EurekAlert!"
   },
   {
     "id": 202612310124,
@@ -6718,28 +6752,28 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "The Prime Minister of India"
     ],
-    "source": "Autocar Professional"
+    "source": "Network World"
   },
   {
     "id": 202612310125,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
     "options": [
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
       "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్‌గా భారత ప్రధానమంత్రి వ్యవహరిస్తారు.",
       "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది.",
       "భారత రాజ్యాంగంలో శాసనాల న్యాయ సమీక్ష (Judicial Review) అధికారాన్ని ఆర్టికల్ 13, ఆర్టికల్ 32 మరియు ఆర్టికల్ 226 కల్పిస్తాయి."
     ],
     "answer": 0,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
-      "Indian Space Research Organisation (ISRO)",
+      "National Quantum Mission (NQM)",
       "The Prime Minister of India",
       "Article 226",
       "Articles 13, 32, and 226"
     ],
-    "source": "Magzter"
+    "source": "The Block"
   },
   {
     "id": 202612310126,
@@ -6760,7 +6794,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "National Quantum Mission (NQM)"
     ],
-    "source": "The Block"
+    "source": "Nikkei Asia"
   },
   {
     "id": 202612310127,
@@ -6781,28 +6815,28 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Articles 13, 32, and 226"
     ],
-    "source": "JD Supra"
+    "source": "Autocar Professional"
   },
   {
     "id": 202612310128,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
     "options": [
       "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
       "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
       "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది."
     ],
     "answer": 1,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
       "NABARD Act, 1981",
-      "National Quantum Mission (NQM)",
+      "Indian Space Research Organisation (ISRO)",
       "Payment and Settlement Systems Act, 2007",
       "SEBI Act, 1992"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "Magzter"
   },
   {
     "id": 202612310129,
@@ -6823,7 +6857,7 @@ window.LOCAL_DAILY_QUIZ = [
       "NABARD Act, 1981",
       "Once every 4 years"
     ],
-    "source": "TradingView"
+    "source": "JD Supra"
   },
   {
     "id": 202612310130,
@@ -6865,7 +6899,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Once every 4 years"
     ],
-    "source": "digitimes"
+    "source": "TradingView"
   },
   {
     "id": 202612310132,
@@ -6886,28 +6920,28 @@ window.LOCAL_DAILY_QUIZ = [
       "1954",
       "Godavari River"
     ],
-    "source": "CoinDesk"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202612310133,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
     "options": [
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
       "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) గోదావరి నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం.",
       "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు.",
       "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది."
     ],
     "answer": 0,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
-      "Indian Space Research Organisation (ISRO)",
+      "National Quantum Mission (NQM)",
       "Godavari River",
       "Krishna River",
       "Manjeera River (a tributary of the Godavari)"
     ],
-    "source": "Indian Masterminds"
+    "source": "CoinDesk"
   },
   {
     "id": 202612310134,
@@ -6928,28 +6962,28 @@ window.LOCAL_DAILY_QUIZ = [
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "TradingView"
+    "source": "digitimes"
   },
   {
     "id": 202612310135,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
     "options": [
       "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు.",
       "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
       "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది."
     ],
     "answer": 2,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
       "50 TMC (located in Thoguta mandal, Siddipet district)",
-      "National Quantum Mission (NQM)",
+      "Indian Space Research Organisation (ISRO)",
       "Manjeera River (a tributary of the Godavari)"
     ],
-    "source": "Network World"
+    "source": "Indian Masterminds"
   },
   {
     "id": 202612310136,
@@ -6991,7 +7025,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Chinnakodur mandal, Siddipet district",
       "Siddipet district"
     ],
-    "source": "Android Authority"
+    "source": "TradingView"
   },
   {
     "id": 202612310138,
@@ -7012,7 +7046,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "EJIL: Talk!"
+    "source": "Android Authority"
   },
   {
     "id": 202612310139,
@@ -7054,7 +7088,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "Article 280"
     ],
-    "source": "Nasdaq"
+    "source": "The Quantum Insider"
   },
   {
     "id": 202612310141,
@@ -7075,7 +7109,7 @@ window.LOCAL_DAILY_QUIZ = [
       "6 members (3 from RBI and 3 Government nominees)",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "The Quantum Insider"
+    "source": "Nasdaq"
   },
   {
     "id": 202612310142,
@@ -7096,7 +7130,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1996 (Bhuria Committee recommendations)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "FXStreet"
+    "source": "EJIL: Talk!"
   },
   {
     "id": 202612310143,
@@ -7117,7 +7151,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "FXStreet"
   },
   {
     "id": 202612310144,
@@ -7138,7 +7172,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1996 (Bhuria Committee recommendations)",
       "1971 (in Ramsar, Iran)"
     ],
-    "source": "TradingView"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202612310145,
@@ -7180,7 +7214,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "National Quantum Mission (NQM)"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "TradingView"
   },
   {
     "id": 202612310147,
@@ -7201,7 +7235,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "FF News"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202612310148,
@@ -7222,7 +7256,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "The Prime Minister of India"
     ],
-    "source": "The Times of India"
+    "source": "FF News"
   },
   {
     "id": 202612310149,
@@ -7243,7 +7277,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 226",
       "Articles 13, 32, and 226"
     ],
-    "source": "SpaceNews"
+    "source": "The Times of India"
   },
   {
     "id": 202612310150,
@@ -7264,7 +7298,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "National Quantum Mission (NQM)"
     ],
-    "source": "Engineering at Meta"
+    "source": "SpaceNews"
   },
   {
     "id": 202612310151,
@@ -7285,7 +7319,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Articles 13, 32, and 226"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "Engineering at Meta"
   },
   {
     "id": 202612310152,
@@ -7306,7 +7340,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "SEBI Act, 1992"
     ],
-    "source": "Analytics India Magazine"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202612310153,
@@ -7327,7 +7361,7 @@ window.LOCAL_DAILY_QUIZ = [
       "NABARD Act, 1981",
       "Once every 4 years"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "Analytics India Magazine"
   },
   {
     "id": 202612310154,
@@ -7348,7 +7382,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1954",
       "National Quantum Mission (NQM)"
     ],
-    "source": "The Times of India"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202612310155,
@@ -7369,7 +7403,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Once every 4 years"
     ],
-    "source": "IBG News"
+    "source": "The Times of India"
   },
   {
     "id": 202612310156,
@@ -7390,7 +7424,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1954",
       "Godavari River"
     ],
-    "source": "Oracle Blogs"
+    "source": "IBG News"
   },
   {
     "id": 202612310157,
@@ -7411,7 +7445,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Krishna River",
       "Manjeera River (a tributary of the Godavari)"
     ],
-    "source": "Tech Xplore"
+    "source": "Oracle Blogs"
   },
   {
     "id": 202612310158,
@@ -7432,7 +7466,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "National Cyber Security Centre"
+    "source": "Tech Xplore"
   },
   {
     "id": 202612310159,
@@ -7453,7 +7487,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Manjeera River (a tributary of the Godavari)"
     ],
-    "source": "ForkLog"
+    "source": "National Cyber Security Centre"
   },
   {
     "id": 202612310160,
@@ -7474,7 +7508,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
       "50 TMC (located in Thoguta mandal, Siddipet district)"
     ],
-    "source": "TradingView"
+    "source": "ForkLog"
   },
   {
     "id": 202612310161,
@@ -7516,7 +7550,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "TradingView"
   },
   {
     "id": 202612310163,
@@ -7558,7 +7592,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "Article 280"
     ],
-    "source": "Nasdaq"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202612310165,
@@ -7579,7 +7613,7 @@ window.LOCAL_DAILY_QUIZ = [
       "6 members (3 from RBI and 3 Government nominees)",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "Quantisnow"
+    "source": "Nasdaq"
   },
   {
     "id": 202612310166,
@@ -7621,7 +7655,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "Quantisnow"
   },
   {
     "id": 202612310168,
@@ -7642,7 +7676,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1996 (Bhuria Committee recommendations)",
       "1971 (in Ramsar, Iran)"
     ],
-    "source": "Investing.com"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202612310169,
@@ -7663,7 +7697,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "Binance"
+    "source": "Investing.com"
   },
   {
     "id": 202612310170,
@@ -7684,7 +7718,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "National Quantum Mission (NQM)"
     ],
-    "source": "Businesskorea"
+    "source": "Binance"
   },
   {
     "id": 202612310171,
@@ -7705,28 +7739,28 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "Department of Energy (.gov)"
+    "source": "Businesskorea"
   },
   {
-    "id": 202612310173,
+    "id": 202612310172,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
     "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
     "options": [
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-      "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్‌గా భారత ప్రధానమంత్రి వ్యవహరిస్తారు.",
       "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది.",
-      "భారత రాజ్యాంగంలో శాసనాల న్యాయ సమీక్ష (Judicial Review) అధికారాన్ని ఆర్టికల్ 13, ఆర్టికల్ 32 మరియు ఆర్టికల్ 226 కల్పిస్తాయి."
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
+      "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్‌గా భారత ప్రధానమంత్రి వ్యవహరిస్తారు."
     ],
-    "answer": 0,
+    "answer": 1,
     "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
-      "National Quantum Mission (NQM)",
-      "The Prime Minister of India",
       "Article 226",
-      "Articles 13, 32, and 226"
+      "National Quantum Mission (NQM)",
+      "Godavari River",
+      "The Prime Minister of India"
     ],
-    "source": "TOKENPOST"
+    "source": "Department of Energy (.gov)"
   },
   {
     "id": 202612310174,
@@ -7768,49 +7802,28 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Articles 13, 32, and 226"
     ],
-    "source": "Nasdaq"
-  },
-  {
-    "id": 202612310176,
-    "date": "2026-12-31",
-    "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
-    "options": [
-      "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-      "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
-      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది."
-    ],
-    "answer": 1,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "optionsEn": [
-      "NABARD Act, 1981",
-      "National Quantum Mission (NQM)",
-      "Payment and Settlement Systems Act, 2007",
-      "SEBI Act, 1992"
-    ],
-    "source": "remio"
+    "source": "TOKENPOST"
   },
   {
     "id": 202612310177,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
     "options": [
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
       "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
       "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
       "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు."
     ],
     "answer": 0,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
-      "Indian Space Research Organisation (ISRO)",
+      "National Quantum Mission (NQM)",
       "SEBI Act, 1992",
       "NABARD Act, 1981",
       "Once every 4 years"
     ],
-    "source": "ISRO"
+    "source": "Nasdaq"
   },
   {
     "id": 202612310178,
@@ -7831,28 +7844,28 @@ window.LOCAL_DAILY_QUIZ = [
       "1954",
       "National Quantum Mission (NQM)"
     ],
-    "source": "NASA (.gov)"
+    "source": "remio"
   },
   {
     "id": 202612310179,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
     "options": [
       "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు.",
       "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) గోదావరి నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
       "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు."
     ],
     "answer": 2,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
       "1954",
       "Godavari River",
-      "National Quantum Mission (NQM)",
+      "Indian Space Research Organisation (ISRO)",
       "Once every 4 years"
     ],
-    "source": "The Times of India"
+    "source": "ISRO"
   },
   {
     "id": 202612310180,
@@ -7894,7 +7907,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Krishna River",
       "Manjeera River (a tributary of the Godavari)"
     ],
-    "source": "TradingView"
+    "source": "NASA (.gov)"
   },
   {
     "id": 202612310182,
@@ -7915,7 +7928,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "Forbes"
+    "source": "The Times of India"
   },
   {
     "id": 202612310183,
@@ -7936,7 +7949,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Manjeera River (a tributary of the Godavari)"
     ],
-    "source": "BigGo Finance"
+    "source": "TradingView"
   },
   {
     "id": 202612310184,
@@ -7957,7 +7970,28 @@ window.LOCAL_DAILY_QUIZ = [
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
       "50 TMC (located in Thoguta mandal, Siddipet district)"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "Forbes"
+  },
+  {
+    "id": 202612310185,
+    "date": "2026-12-31",
+    "category": "సైన్స్ & టెక్",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "options": [
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
+      "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
+      "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది."
+    ],
+    "answer": 0,
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "optionsEn": [
+      "National Quantum Mission (NQM)",
+      "50 TMC (located in Thoguta mandal, Siddipet district)",
+      "Chinnakodur mandal, Siddipet district",
+      "Siddipet district"
+    ],
+    "source": "BigGo Finance"
   },
   {
     "id": 202612310186,
@@ -7978,70 +8012,70 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "Yahoo Finance Singapore"
+    "source": "BigGo Finance"
   },
   {
     "id": 202612310187,
     "date": "2026-12-31",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు — ",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
     "options": [
       "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను రాజ్యాంగంలోని ఆర్టికల్ 315 కింద ఏర్పాటు చేస్తారు; సభ్యుల పదవీకాలం 6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది).",
       "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు.",
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
       "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది."
     ],
     "answer": 2,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "Article 280",
-      "Indian Space Research Organisation (ISRO)",
+      "National Quantum Mission (NQM)",
       "Siddipet district"
     ],
-    "source": "ISRO"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202612310188,
     "date": "2026-12-31",
-    "category": "ఆర్థికం",
-    "question": "SEBI నియామకాలు — ",
+    "category": "సైన్స్ & టెక్",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
     "options": [
-      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
-      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
-      "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు.",
-      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి."
+      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను రాజ్యాంగంలోని ఆర్టికల్ 315 కింద ఏర్పాటు చేస్తారు; సభ్యుల పదవీకాలం 6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది).",
+      "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు."
     ],
     "answer": 1,
-    "questionEn": "Which Act granted statutory status to SEBI?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
-      "Article 279A (101st Constitutional Amendment Act, 2016)",
-      "SEBI Act, 1992",
-      "Article 280",
-      "6 members (3 from RBI and 3 Government nominees)"
+      "6 members (3 from RBI and 3 Government nominees)",
+      "National Quantum Mission (NQM)",
+      "Article 315; 6 years or 62 years of age (whichever is earlier)",
+      "Article 280"
     ],
-    "source": "ETHRWorld, cfo.economictimes.indiatimes.com, Business Standard"
+    "source": "BigGo Finance"
   },
   {
     "id": 202612310189,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
+    "question": "SEBI నియామకాలు — ",
     "options": [
-      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
-      "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు.",
+      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
       "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
+      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
       "షెడ్యూల్డ్ ప్రాంతాలకు పంచాయతీరాజ్ విస్తరణ (PESA) చట్టం 1996లో దిలీప్ సింగ్ భూరియా కమిటీ సిఫార్సులతో చేశారు."
     ],
     "answer": 0,
-    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
+    "questionEn": "Which Act granted statutory status to SEBI?",
     "optionsEn": [
-      "Article 279A (101st Constitutional Amendment Act, 2016)",
-      "Article 280",
+      "SEBI Act, 1992",
       "6 members (3 from RBI and 3 Government nominees)",
+      "Article 279A (101st Constitutional Amendment Act, 2016)",
       "1996 (Bhuria Committee recommendations)"
     ],
-    "source": "cfo.economictimes.indiatimes.com"
+    "source": "ETHRWorld, cfo.economictimes.indiatimes.com, Business Standard"
   },
   {
     "id": 202612310190,
@@ -8062,65 +8096,65 @@ window.LOCAL_DAILY_QUIZ = [
       "1971 (in Ramsar, Iran)",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "cfo.economictimes.indiatimes.com, ETLegalWorld"
+    "source": "cfo.economictimes.indiatimes.com"
   },
   {
     "id": 202612310191,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "RBI ద్రవ్య విధాన సమీక్ష — ",
+    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
     "options": [
       "చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం 1971లో ఇరాన్‌లోని రామ్‌సర్ నగరంలో కుదిరింది.",
       "పులుల సంరక్షణ కోసం ప్రాజెక్ట్ టైగర్ 1973లో జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో ప్రారంభమైంది.",
-      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
+      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
       "షెడ్యూల్డ్ ప్రాంతాలకు పంచాయతీరాజ్ విస్తరణ (PESA) చట్టం 1996లో దిలీప్ సింగ్ భూరియా కమిటీ సిఫార్సులతో చేశారు."
     ],
     "answer": 2,
-    "questionEn": "How many members serve on the RBI Monetary Policy Committee (MPC)?",
+    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
     "optionsEn": [
       "1971 (in Ramsar, Iran)",
       "1973 at Jim Corbett National Park",
-      "6 members (3 from RBI and 3 Government nominees)",
+      "Article 279A (101st Constitutional Amendment Act, 2016)",
       "1996 (Bhuria Committee recommendations)"
     ],
-    "source": "bfsi.economictimes.indiatimes.com"
+    "source": "cfo.economictimes.indiatimes.com, ETLegalWorld"
   },
   {
     "id": 202612310192,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "SEBI నియామకాలు — ",
+    "question": "RBI ద్రవ్య విధాన సమీక్ష — ",
     "options": [
       "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
+      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
       "చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం 1971లో ఇరాన్‌లోని రామ్‌సర్ నగరంలో కుదిరింది.",
       "పులుల సంరక్షణ కోసం ప్రాజెక్ట్ టైగర్ 1973లో జిమ్ కార్బెట్ జాతీయ ఉద్యానవనంలో ప్రారంభమైంది."
     ],
     "answer": 1,
-    "questionEn": "Which Act granted statutory status to SEBI?",
+    "questionEn": "How many members serve on the RBI Monetary Policy Committee (MPC)?",
     "optionsEn": [
       "Indian Space Research Organisation (ISRO)",
-      "SEBI Act, 1992",
+      "6 members (3 from RBI and 3 Government nominees)",
       "1971 (in Ramsar, Iran)",
       "1973 at Jim Corbett National Park"
     ],
-    "source": "Livemint"
+    "source": "bfsi.economictimes.indiatimes.com"
   },
   {
     "id": 202612310193,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్ — ",
+    "question": "SEBI నియామకాలు — ",
     "options": [
-      "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
+      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
       "జాతీయ రహదారుల అభివృద్ధి, టోల్ నిర్వహణను పర్యవేక్షించే చట్టబద్ధ సంస్థ భారత జాతీయ రహదారుల ప్రాధికార సంస్థ (NHAI — 1988 చట్టం).",
       "పట్టణ మెట్రో రైలు ప్రాజెక్టులు మెట్రో రైల్వేస్ (నిర్మాణ పనులు) చట్టం, 1978 మరియు మెట్రో రైల్వేస్ (కార్యకలాపాలు మరియు నిర్వహణ) చట్టం, 2002 పరిధిలో పనిచేస్తాయి.",
       "జాతీయ మహిళా కమిషన్ (NCW) ను నేషనల్ కమిషన్ ఫర్ ఉమెన్ చట్టం, 1990 కింద ఏర్పాటు చేశారు; సంతానోత్పత్తి క్లినిక్‌లు మరియు అండాల సేకరణను అసిస్టెడ్ రిప్రొడక్టివ్ టెక్నాలజీ (రెగ్యులేషన్) చట్టం, 2021 నియంత్రిస్తుంది."
     ],
     "answer": 0,
-    "questionEn": "Under which statute does the RBI regulate payment and settlement systems in India?",
+    "questionEn": "Which Act granted statutory status to SEBI?",
     "optionsEn": [
-      "Payment and Settlement Systems Act, 2007",
+      "SEBI Act, 1992",
       "National Highways Authority of India (NHAI, 1988 Act)",
       "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
@@ -8131,22 +8165,22 @@ window.LOCAL_DAILY_QUIZ = [
     "id": 202612310194,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "SEBI నియామకాలు — ",
+    "question": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్ — ",
     "options": [
       "పట్టణ మెట్రో రైలు ప్రాజెక్టులు మెట్రో రైల్వేస్ (నిర్మాణ పనులు) చట్టం, 1978 మరియు మెట్రో రైల్వేస్ (కార్యకలాపాలు మరియు నిర్వహణ) చట్టం, 2002 పరిధిలో పనిచేస్తాయి.",
       "జాతీయ మహిళా కమిషన్ (NCW) ను నేషనల్ కమిషన్ ఫర్ ఉమెన్ చట్టం, 1990 కింద ఏర్పాటు చేశారు; సంతానోత్పత్తి క్లినిక్‌లు మరియు అండాల సేకరణను అసిస్టెడ్ రిప్రొడక్టివ్ టెక్నాలజీ (రెగ్యులేషన్) చట్టం, 2021 నియంత్రిస్తుంది.",
       "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
-      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది."
+      "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది."
     ],
     "answer": 3,
-    "questionEn": "Which Act granted statutory status to SEBI?",
+    "questionEn": "Under which statute does the RBI regulate payment and settlement systems in India?",
     "optionsEn": [
       "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)",
       "Godavari River",
-      "SEBI Act, 1992"
+      "Payment and Settlement Systems Act, 2007"
     ],
-    "source": "ETLegalWorld"
+    "source": "Livemint"
   },
   {
     "id": 202612310195,
@@ -8167,28 +8201,28 @@ window.LOCAL_DAILY_QUIZ = [
       "SEBI Act, 1992",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "Livemint"
+    "source": "ETLegalWorld"
   },
   {
     "id": 202612310196,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
+    "question": "SEBI నియామకాలు — ",
     "options": [
       "రాజ్యాంగంలోని ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టులకు రిట్‌లు జారీ చేసే అధికారం ఉంటుంది.",
-      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
+      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
       "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
       "భారత ప్రభుత్వ విధాన రూపకల్పన సంస్థ అయిన నీతి ఆయోగ్‌కు ఎక్స్-అఫీషియో చైర్‌పర్సన్‌గా భారత ప్రధానమంత్రి వ్యవహరిస్తారు."
     ],
     "answer": 1,
-    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
+    "questionEn": "Which Act granted statutory status to SEBI?",
     "optionsEn": [
       "Article 226",
-      "Article 279A (101st Constitutional Amendment Act, 2016)",
+      "SEBI Act, 1992",
       "Godavari River",
       "The Prime Minister of India"
     ],
-    "source": "pharma.economictimes.indiatimes.com"
+    "source": "Livemint"
   },
   {
     "id": 202612310197,
@@ -8209,7 +8243,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 226",
       "Articles 13, 32, and 226"
     ],
-    "source": "cfo.economictimes.indiatimes.com, ETLegalWorld, ET Government"
+    "source": "pharma.economictimes.indiatimes.com"
   },
   {
     "id": 202612310198,
@@ -8230,7 +8264,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "Livemint"
+    "source": "cfo.economictimes.indiatimes.com, ETLegalWorld, ET Government"
   },
   {
     "id": 202612310199,
@@ -8257,43 +8291,43 @@ window.LOCAL_DAILY_QUIZ = [
     "id": 202612310200,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "SEBI నియామకాలు — ",
+    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
     "options": [
-      "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు.",
-      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
+      "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
+      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
       "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
-      "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు."
+      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది."
     ],
     "answer": 1,
-    "questionEn": "Which Act granted statutory status to SEBI?",
+    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
     "optionsEn": [
-      "Once every 4 years",
-      "SEBI Act, 1992",
+      "NABARD Act, 1981",
+      "Article 279A (101st Constitutional Amendment Act, 2016)",
       "Payment and Settlement Systems Act, 2007",
-      "NABARD Act, 1981"
+      "SEBI Act, 1992"
     ],
-    "source": "Business Standard"
+    "source": "Livemint"
   },
   {
     "id": 202612310201,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
+    "question": "SEBI నియామకాలు — ",
     "options": [
-      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
       "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
       "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
-      "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు."
+      "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు.",
+      "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు."
     ],
     "answer": 0,
-    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
+    "questionEn": "Which Act granted statutory status to SEBI?",
     "optionsEn": [
-      "Article 279A (101st Constitutional Amendment Act, 2016)",
       "SEBI Act, 1992",
       "NABARD Act, 1981",
-      "Once every 4 years"
+      "Once every 4 years",
+      "1954"
     ],
-    "source": "Livemint"
+    "source": "Business Standard"
   },
   {
     "id": 202612310202,
@@ -8320,167 +8354,167 @@ window.LOCAL_DAILY_QUIZ = [
     "id": 202612310203,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "SEBI నియామకాలు — ",
+    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
     "options": [
+      "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు.",
       "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) గోదావరి నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం.",
-      "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు.",
-      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
-      "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు."
+      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
+      "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు."
     ],
     "answer": 2,
-    "questionEn": "Which Act granted statutory status to SEBI?",
+    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
     "optionsEn": [
+      "1954",
       "Godavari River",
-      "Krishna River",
-      "SEBI Act, 1992",
-      "1954"
+      "Article 279A (101st Constitutional Amendment Act, 2016)",
+      "Once every 4 years"
     ],
-    "source": "cfo.economictimes.indiatimes.com"
+    "source": "Livemint"
   },
   {
     "id": 202612310204,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్ — ",
+    "question": "SEBI నియామకాలు — ",
     "options": [
       "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
-      "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
+      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
       "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) గోదావరి నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం.",
       "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు."
     ],
     "answer": 1,
-    "questionEn": "Under which statute does the RBI regulate payment and settlement systems in India?",
+    "questionEn": "Which Act granted statutory status to SEBI?",
     "optionsEn": [
       "Manjeera River (a tributary of the Godavari)",
-      "Payment and Settlement Systems Act, 2007",
+      "SEBI Act, 1992",
       "Godavari River",
       "Krishna River"
     ],
-    "source": "ET Government"
+    "source": "cfo.economictimes.indiatimes.com"
   },
   {
     "id": 202612310205,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
+    "question": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్ — ",
     "options": [
-      "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
-      "కాళేశ్వరం ఎత్తిపోతల ప్రాజెక్టు (KLIP) గోదావరి నదిపై నిర్మించిన బహుళ-దశల ఎత్తిపోతల పథకం.",
+      "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
       "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు.",
-      "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది."
+      "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
+      "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు."
     ],
     "answer": 0,
-    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
+    "questionEn": "Under which statute does the RBI regulate payment and settlement systems in India?",
     "optionsEn": [
-      "Article 279A (101st Constitutional Amendment Act, 2016)",
-      "Godavari River",
+      "Payment and Settlement Systems Act, 2007",
       "Krishna River",
-      "Manjeera River (a tributary of the Godavari)"
+      "Manjeera River (a tributary of the Godavari)",
+      "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)"
     ],
-    "source": "Livemint"
+    "source": "ET Government"
   },
   {
     "id": 202612310206,
     "date": "2026-12-31",
     "category": "ఆర్థికం",
-    "question": "SEBI నియామకాలు — ",
-    "options": [
-      "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
-      "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు.",
-      "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
-      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది."
-    ],
-    "answer": 3,
-    "questionEn": "Which Act granted statutory status to SEBI?",
-    "optionsEn": [
-      "Manjeera River (a tributary of the Godavari)",
-      "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
-      "50 TMC (located in Thoguta mandal, Siddipet district)",
-      "SEBI Act, 1992"
-    ],
-    "source": "cfo.economictimes.indiatimes.com"
-  },
-  {
-    "id": 202612310207,
-    "date": "2026-12-31",
-    "category": "ఆర్థికం",
-    "question": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్ — ",
-    "options": [
-      "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
-      "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
-      "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
-      "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు."
-    ],
-    "answer": 2,
-    "questionEn": "Under which statute does the RBI regulate payment and settlement systems in India?",
-    "optionsEn": [
-      "50 TMC (located in Thoguta mandal, Siddipet district)",
-      "Chinnakodur mandal, Siddipet district",
-      "Payment and Settlement Systems Act, 2007",
-      "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)"
-    ],
-    "source": "bfsi.economictimes.indiatimes.com"
-  },
-  {
-    "id": 202612310208,
-    "date": "2026-12-31",
-    "category": "ఆర్థికం",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
-    "options": [
-      "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-      "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు.",
-      "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు."
-    ],
-    "answer": 1,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "optionsEn": [
-      "Chinnakodur mandal, Siddipet district",
-      "National Quantum Mission (NQM)",
-      "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
-      "50 TMC (located in Thoguta mandal, Siddipet district)"
-    ],
-    "source": "Livemint"
-  },
-  {
-    "id": 202612310209,
-    "date": "2026-12-31",
-    "category": "ఆర్థికం",
-    "question": "RBI ద్రవ్య విధాన సమీక్ష — ",
-    "options": [
-      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
-      "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
-      "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
-      "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది."
-    ],
-    "answer": 0,
-    "questionEn": "How many members serve on the RBI Monetary Policy Committee (MPC)?",
-    "optionsEn": [
-      "6 members (3 from RBI and 3 Government nominees)",
-      "50 TMC (located in Thoguta mandal, Siddipet district)",
-      "Chinnakodur mandal, Siddipet district",
-      "Siddipet district"
-    ],
-    "source": "Business Standard"
-  },
-  {
-    "id": 202612310210,
-    "date": "2026-12-31",
-    "category": "ఆర్థికం",
     "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
     "options": [
-      "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
-      "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది.",
-      "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను రాజ్యాంగంలోని ఆర్టికల్ 315 కింద ఏర్పాటు చేస్తారు; సభ్యుల పదవీకాలం 6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది).",
+      "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు.",
+      "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
+      "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు.",
       "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు."
     ],
     "answer": 3,
     "questionEn": "Under which Constitutional Article is the GST Council constituted?",
     "optionsEn": [
+      "Krishna River",
+      "Manjeera River (a tributary of the Godavari)",
+      "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
+      "Article 279A (101st Constitutional Amendment Act, 2016)"
+    ],
+    "source": "Livemint"
+  },
+  {
+    "id": 202612310207,
+    "date": "2026-12-31",
+    "category": "ఆర్థికం",
+    "question": "SEBI నియామకాలు — ",
+    "options": [
+      "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
+      "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
+      "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
+      "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు."
+    ],
+    "answer": 2,
+    "questionEn": "Which Act granted statutory status to SEBI?",
+    "optionsEn": [
+      "50 TMC (located in Thoguta mandal, Siddipet district)",
+      "Chinnakodur mandal, Siddipet district",
+      "SEBI Act, 1992",
+      "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)"
+    ],
+    "source": "cfo.economictimes.indiatimes.com"
+  },
+  {
+    "id": 202612310208,
+    "date": "2026-12-31",
+    "category": "ఆర్థికం",
+    "question": "డిజిటల్ చెల్లింపులపై RBI ఏకీకృత ఫ్రేమ్‌వర్క్ — ",
+    "options": [
+      "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది.",
+      "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
+      "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
+      "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు."
+    ],
+    "answer": 1,
+    "questionEn": "Under which statute does the RBI regulate payment and settlement systems in India?",
+    "optionsEn": [
+      "Siddipet district",
+      "Payment and Settlement Systems Act, 2007",
+      "50 TMC (located in Thoguta mandal, Siddipet district)",
+      "Chinnakodur mandal, Siddipet district"
+    ],
+    "source": "bfsi.economictimes.indiatimes.com"
+  },
+  {
+    "id": 202612310209,
+    "date": "2026-12-31",
+    "category": "ఆర్థికం",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి — ",
+    "options": [
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
+      "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
+      "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది."
+    ],
+    "answer": 0,
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "optionsEn": [
+      "National Quantum Mission (NQM)",
+      "50 TMC (located in Thoguta mandal, Siddipet district)",
+      "Chinnakodur mandal, Siddipet district",
+      "Siddipet district"
+    ],
+    "source": "Livemint"
+  },
+  {
+    "id": 202612310210,
+    "date": "2026-12-31",
+    "category": "ఆర్థికం",
+    "question": "RBI ద్రవ్య విధాన సమీక్ష — ",
+    "options": [
+      "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
+      "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది.",
+      "రాష్ట్ర పబ్లిక్ సర్వీస్ కమిషన్లను రాజ్యాంగంలోని ఆర్టికల్ 315 కింద ఏర్పాటు చేస్తారు; సభ్యుల పదవీకాలం 6 సంవత్సరాలు లేదా 62 ఏళ్ల వయస్సు (ఏది ముందైతే అది).",
+      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి."
+    ],
+    "answer": 3,
+    "questionEn": "How many members serve on the RBI Monetary Policy Committee (MPC)?",
+    "optionsEn": [
       "Chinnakodur mandal, Siddipet district",
       "Siddipet district",
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
-      "Article 279A (101st Constitutional Amendment Act, 2016)"
+      "6 members (3 from RBI and 3 Government nominees)"
     ],
     "source": "Business Standard"
   },
@@ -8503,7 +8537,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 279A (101st Constitutional Amendment Act, 2016)",
       "Siddipet district"
     ],
-    "source": "Livemint"
+    "source": "Business Standard"
   },
   {
     "id": 202612310212,
@@ -8524,28 +8558,28 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "Article 280"
     ],
-    "source": "Business Standard"
+    "source": "Livemint"
   },
   {
     "id": 202612310213,
     "date": "2026-12-31",
-    "category": "క్రీడలు",
-    "question": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన — ",
+    "category": "ఆర్థికం",
+    "question": "GST కౌన్సిల్ నిర్ణయాలు — ",
     "options": [
-      "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు.",
-      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
       "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
+      "భారత రాజ్యాంగంలోని ఆర్టికల్ 280 కింద రాష్ట్రపతి ఆర్థిక సంఘాన్ని ఏర్పాటు చేస్తారు.",
+      "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
       "షెడ్యూల్డ్ ప్రాంతాలకు పంచాయతీరాజ్ విస్తరణ (PESA) చట్టం 1996లో దిలీప్ సింగ్ భూరియా కమిటీ సిఫార్సులతో చేశారు."
     ],
     "answer": 0,
-    "questionEn": "How often are the Asian Games normally held?",
+    "questionEn": "Under which Constitutional Article is the GST Council constituted?",
     "optionsEn": [
-      "Once every 4 years",
-      "6 members (3 from RBI and 3 Government nominees)",
       "Article 279A (101st Constitutional Amendment Act, 2016)",
+      "Article 280",
+      "6 members (3 from RBI and 3 Government nominees)",
       "1996 (Bhuria Committee recommendations)"
     ],
-    "source": "Press Information Bureau"
+    "source": "Business Standard"
   },
   {
     "id": 202612310214,
@@ -8566,7 +8600,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1971 (in Ramsar, Iran)",
       "Once every 4 years"
     ],
-    "source": "Eenadu"
+    "source": "Press Information Bureau"
   },
   {
     "id": 202612310215,
@@ -8587,7 +8621,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "1996 (Bhuria Committee recommendations)"
     ],
-    "source": "TV9 Telugu"
+    "source": "Eenadu"
   },
   {
     "id": 202612310216,
@@ -8608,7 +8642,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1971 (in Ramsar, Iran)",
       "1973 at Jim Corbett National Park"
     ],
-    "source": "Eenadu"
+    "source": "TV9 Telugu"
   },
   {
     "id": 202612310217,
@@ -8650,7 +8684,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "Once every 4 years"
     ],
-    "source": "Andhrajyothy"
+    "source": "Eenadu"
   },
   {
     "id": 202612310219,
@@ -8671,7 +8705,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "Eenadu"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310220,
@@ -8692,7 +8726,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "The Prime Minister of India"
     ],
-    "source": "Namasthe Telangana"
+    "source": "Eenadu"
   },
   {
     "id": 202612310221,
@@ -8713,7 +8747,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 226",
       "Articles 13, 32, and 226"
     ],
-    "source": "Eenadu"
+    "source": "Namasthe Telangana"
   },
   {
     "id": 202612310222,
@@ -8734,7 +8768,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "Once every 4 years"
     ],
-    "source": "Andhrajyothy"
+    "source": "Eenadu"
   },
   {
     "id": 202612310223,
@@ -8755,7 +8789,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "Articles 13, 32, and 226"
     ],
-    "source": "Eenadu"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310224,
@@ -8776,7 +8810,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "SEBI Act, 1992"
     ],
-    "source": "Andhrajyothy"
+    "source": "Eenadu"
   },
   {
     "id": 202612310225,
@@ -8797,7 +8831,7 @@ window.LOCAL_DAILY_QUIZ = [
       "NABARD Act, 1981",
       "1954"
     ],
-    "source": "Eenadu, 10TV Telugu, News18 Telugu"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310226,
@@ -8818,7 +8852,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "Once every 4 years"
     ],
-    "source": "TV9 Telugu"
+    "source": "Eenadu, 10TV Telugu, News18 Telugu"
   },
   {
     "id": 202612310227,
@@ -8839,7 +8873,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "1954"
     ],
-    "source": "Andhrajyothy"
+    "source": "TV9 Telugu"
   },
   {
     "id": 202612310228,
@@ -8860,7 +8894,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "Krishna River"
     ],
-    "source": "Eenadu"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310229,
@@ -8881,7 +8915,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Manjeera River (a tributary of the Godavari)",
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)"
     ],
-    "source": "Andhrajyothy"
+    "source": "Eenadu"
   },
   {
     "id": 202612310230,
@@ -8902,7 +8936,7 @@ window.LOCAL_DAILY_QUIZ = [
       "50 TMC (located in Thoguta mandal, Siddipet district)",
       "Once every 4 years"
     ],
-    "source": "Eenadu"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310231,
@@ -8923,7 +8957,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)"
     ],
-    "source": "AndhraJyothy"
+    "source": "Eenadu"
   },
   {
     "id": 202612310232,
@@ -8986,7 +9020,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 280",
       "Once every 4 years"
     ],
-    "source": "Andhrajyothy"
+    "source": "AndhraJyothy"
   },
   {
     "id": 202612310235,
@@ -9007,7 +9041,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "Article 315; 6 years or 62 years of age (whichever is earlier)"
     ],
-    "source": "Eenadu, Andhrajyothy"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310236,
@@ -9028,7 +9062,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 280",
       "6 members (3 from RBI and 3 Government nominees)"
     ],
-    "source": "10TV Telugu"
+    "source": "Eenadu, Andhrajyothy"
   },
   {
     "id": 202612310237,
@@ -9049,7 +9083,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 279A (101st Constitutional Amendment Act, 2016)",
       "1996 (Bhuria Committee recommendations)"
     ],
-    "source": "Disha daily"
+    "source": "10TV Telugu"
   },
   {
     "id": 202612310238,
@@ -9070,7 +9104,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1971 (in Ramsar, Iran)",
       "Once every 4 years"
     ],
-    "source": "Eenadu"
+    "source": "Disha daily"
   },
   {
     "id": 202612310239,
@@ -9112,7 +9146,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1971 (in Ramsar, Iran)",
       "1973 at Jim Corbett National Park"
     ],
-    "source": "NewsMeter Telugu"
+    "source": "Eenadu"
   },
   {
     "id": 202612310241,
@@ -9133,7 +9167,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "10TV Telugu"
+    "source": "NewsMeter Telugu"
   },
   {
     "id": 202612310242,
@@ -9154,7 +9188,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "Once every 4 years"
     ],
-    "source": "Prajasakti"
+    "source": "10TV Telugu"
   },
   {
     "id": 202612310243,
@@ -9175,7 +9209,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "Lokal Telugu"
+    "source": "Prajasakti"
   },
   {
     "id": 202612310244,
@@ -9196,7 +9230,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "The Prime Minister of India"
     ],
-    "source": "Andhrajyothy"
+    "source": "Lokal Telugu"
   },
   {
     "id": 202612310245,
@@ -9238,7 +9272,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "Once every 4 years"
     ],
-    "source": "Eenadu"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310247,
@@ -9259,7 +9293,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "Articles 13, 32, and 226"
     ],
-    "source": "Andhrajyothy"
+    "source": "Eenadu"
   },
   {
     "id": 202612310248,
@@ -9280,7 +9314,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "SEBI Act, 1992"
     ],
-    "source": "Sakshi, News18 Telugu"
+    "source": "Andhrajyothy"
   },
   {
     "id": 202612310249,
@@ -9301,7 +9335,7 @@ window.LOCAL_DAILY_QUIZ = [
       "NABARD Act, 1981",
       "1954"
     ],
-    "source": "prabhanews.com"
+    "source": "Sakshi, News18 Telugu"
   },
   {
     "id": 202612310250,
@@ -9322,7 +9356,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "Once every 4 years"
     ],
-    "source": "Namasthe Telangana"
+    "source": "prabhanews.com"
   },
   {
     "id": 202612310251,
@@ -9343,7 +9377,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Once every 4 years",
       "1954"
     ],
-    "source": "Eenadu"
+    "source": "Namasthe Telangana"
   },
   {
     "id": 202612310252,
@@ -9364,7 +9398,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "Krishna River"
     ],
-    "source": "Andhraprabha Daily"
+    "source": "Eenadu"
   },
   {
     "id": 202612310253,
@@ -9385,6 +9419,48 @@ window.LOCAL_DAILY_QUIZ = [
       "Manjeera River (a tributary of the Godavari)",
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)"
     ],
+    "source": "Andhraprabha Daily"
+  },
+  {
+    "id": 202612310254,
+    "date": "2026-12-31",
+    "category": "క్రీడలు",
+    "question": "ఆసియా క్రీడల్లో భారత పతక ప్రదర్శన — ",
+    "options": [
+      "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
+      "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు.",
+      "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
+      "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు."
+    ],
+    "answer": 3,
+    "questionEn": "How often are the Asian Games normally held?",
+    "optionsEn": [
+      "Manjeera River (a tributary of the Godavari)",
+      "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
+      "50 TMC (located in Thoguta mandal, Siddipet district)",
+      "Once every 4 years"
+    ],
     "source": "Lokal Telugu"
+  },
+  {
+    "id": 202612310255,
+    "date": "2026-12-31",
+    "category": "అవార్డులు",
+    "question": "పద్మశ్రీ పురస్కార వార్త — ",
+    "options": [
+      "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
+      "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
+      "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు.",
+      "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు."
+    ],
+    "answer": 2,
+    "questionEn": "In which year were the Padma Shri awards instituted?",
+    "optionsEn": [
+      "50 TMC (located in Thoguta mandal, Siddipet district)",
+      "Chinnakodur mandal, Siddipet district",
+      "1954",
+      "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)"
+    ],
+    "source": "Sakshi"
   }
 ];
