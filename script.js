@@ -3517,6 +3517,71 @@ if (window.console && console.info) {
 
 
 
+/* === PART 127: EXACT SCREENSHOT 7-COLUMN LAYOUT ON MOBILE === */
+(function () {
+  var vp = document.querySelector('meta[name="viewport"]');
+  if (!vp) {
+    vp = document.createElement("meta");
+    vp.name = "viewport";
+    document.head.appendChild(vp);
+  }
+  vp.content = "width=1024, initial-scale=0.38, minimum-scale=0.25, maximum-scale=3.0, user-scalable=yes";
+
+  var oldSt = document.getElementById("ca-exact-screenshot-127");
+  if (oldSt) oldSt.remove();
+  var st = document.createElement("style");
+  st.id = "ca-exact-screenshot-127";
+  st.textContent =
+    "html, body { min-width: 980px !important; width: 100% !important; overflow-x: hidden !important; box-sizing: border-box !important; }" +
+    ".header-controls {" +
+    "  display: flex !important;" +
+    "  flex-wrap: nowrap !important;" +
+    "  justify-content: center !important;" +
+    "  align-items: center !important;" +
+    "  gap: 6px !important;" +
+    "}" +
+    "#extra-filters-bar, #category-filters {" +
+    "  display: grid !important;" +
+    "  grid-template-columns: repeat(7, minmax(0, 1fr)) !important;" +
+    "  gap: 8px !important;" +
+    "  overflow-x: visible !important;" +
+    "  width: 100% !important;" +
+    "}" +
+    "#extra-filters-bar > *, #category-filters > .filter-btn {" +
+    "  width: 100% !important;" +
+    "  min-width: 0 !important;" +
+    "  min-height: 36px !important;" +
+    "  margin: 0 !important;" +
+    "  padding: 5px 6px !important;" +
+    "  font-size: 12px !important;" +
+    "  line-height: 1.2 !important;" +
+    "  border-radius: 999px !important;" +
+    "  white-space: normal !important;" +
+    "  display: inline-flex !important;" +
+    "  align-items: center !important;" +
+    "  justify-content: center !important;" +
+    "  text-align: center !important;" +
+    "}" +
+    "article.card .card-top {" +
+    "  display: flex !important;" +
+    "  flex-wrap: nowrap !important;" +
+    "  align-items: center !important;" +
+    "  gap: 6px !important;" +
+    "}" +
+    "article.card .card-top .exam-tag-pill {" +
+    "  margin-left: auto !important;" +
+    "  margin-right: 4px !important;" +
+    "  white-space: nowrap !important;" +
+    "}" +
+    "article.card .card-top .bookmark-btn {" +
+    "  width: auto !important;" +
+    "  margin: 0 !important;" +
+    "  padding: 5px 10px !important;" +
+    "  font-size: 12px !important;" +
+    "  white-space: nowrap !important;" +
+    "}";
+  document.head.appendChild(st);
+})();
 
 
 
