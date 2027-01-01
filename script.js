@@ -1,4 +1,4 @@
-/* === AUTO_ROUTE_ALL_CATEGORIES === */
+﻿/* === AUTO_ROUTE_ALL_CATEGORIES === */
 function normalizeFeedCategories() {
   if (!Array.isArray(window.LOCAL_DAILY_NEWS)) return;
   window.LOCAL_DAILY_NEWS.forEach(function (it) {
@@ -92,7 +92,7 @@ var ALL_PAPERS = [
 ];
 var ADMIN_PIN = "202699";
 var isAdminUnlocked = false;
-var appLang = "te";
+var appLang = "en";
 var customNews = [];
 var customQuiz = [];
 var bookmarks = [];
@@ -105,7 +105,7 @@ var activeQuizCategory = "అన్నీ";
 var activePaper = "all";
 
 try {
-  if (localStorage.getItem("te_ca_lang") === "en") appLang = "en";
+  if ("en" === "en") appLang = "en";
   customNews = JSON.parse(localStorage.getItem("te_ca_custom_news") || "[]");
   customQuiz = JSON.parse(localStorage.getItem("te_ca_custom_quiz") || "[]");
   bookmarks = JSON.parse(localStorage.getItem("te_ca_bookmarks") || "[]");
@@ -1098,7 +1098,7 @@ function mountLanguageButtons() {
     teBtn.textContent = "తెలుగు";
     teBtn.onclick = function () {
       appLang = "te";
-      try { localStorage.setItem("te_ca_lang", "te"); } catch (e) {}
+      try { localStorage.setItem("te_ca_lang", "en"); } catch (e) {}
       updateLangUI();
       switchTab(activeTab);
     };
