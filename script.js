@@ -1,4 +1,4 @@
-﻿try { localStorage.setItem("te_ca_lang", "en"); } catch (e) {}
+try { localStorage.setItem("te_ca_lang", "en"); } catch (e) {}
 /* === AUTO_ROUTE_ALL_CATEGORIES === */
 function normalizeFeedCategories() {
   if (!Array.isArray(window.LOCAL_DAILY_NEWS)) return;
@@ -281,7 +281,7 @@ function getAllNews() {
     if (BLOCKED_GENERAL_RE.test(checkText)) return;
 
     var src = extractRealSource(it);
-    var summary = appLang === "en" ? ("Source: " + src) : ("మూలం: " + src);
+    var summary = appLang === "en" ? ("Source: " + src) : ("Source: " + src);
     if (!matchesPaper(src + " " + summary + " " + (it.link || ""), activePaper)) return;
 
     var cat = normalizeCategory(it.category);
@@ -3450,8 +3450,8 @@ if (window.console && console.info) {
       rows.push({
         id: "guard-nat-1",
         category: "జాతీయం",
-        title: "16వ ఆర్థిక సంఘం సిఫార్సులు మరియు కేంద్ర-రాష్ట్ర పన్నుల పంపిణీ",
-        summary: "మూలం: PIB",
+        title: "16th Finance Commission Recommendations and Centre-State Tax Devolution",
+        summary: "Source: PIB",
         source: "PIB",
         date: todayIso,
         link: "",
@@ -3465,8 +3465,8 @@ if (window.console && console.info) {
       rows.push({
         id: "guard-intl-1",
         category: "అంతర్జాతీయం",
-        title: "42 రోజుల తర్వాత కెన్యాలో ఎబోలా బుండిబుగ్యో వ్యాప్తి ముగింపు ప్రకటన",
-        summary: "మూలం: The Hindu",
+        title: "Kenya Declares End of Ebola Bundibugyo Outbreak After 42 Days",
+        summary: "Source: The Hindu",
         source: "The Hindu",
         date: todayIso,
         link: "",
@@ -3856,8 +3856,8 @@ if (window.console && console.info) {
       rows.push({
         id: "guard-sports-1",
         category: "క్రీడలు",
-        title: "హైదరాబాద్ 8వ ఖేలో ఇండియా యూత్ గేమ్స్‌లో మహారాష్ట్ర ఓవరాల్ ట్రోఫీ",
-        summary: "మూలం: PIB",
+        title: "Maharashtra Wins Overall Trophy at 8th Khelo India Youth Games in Hyderabad",
+        summary: "Source: PIB",
         source: "PIB",
         date: getDateStrings(0)[0],
         link: "",
@@ -3895,7 +3895,7 @@ if (window.console && console.info) {
         id: "guard-ts-138",
         category: "తెలంగాణ",
         title: "ట్రిపుల్ ఆర్ (RRR) మరియు హైదరాబాద్ మెట్రో ఫేజ్–2 ప్రాజెక్టులు",
-        summary: "మూలం: Sakshi",
+        summary: "Source: Sakshi",
         source: "Sakshi",
         date: today,
         link: "",
@@ -3907,8 +3907,8 @@ if (window.console && console.info) {
       {
         id: "guard-env-138",
         category: "పర్యావరణం & భౌగోళికం",
-        title: "భారత్‌లో పులుల సంరక్షణ మరియు ప్రాజెక్ట్ టైగర్ సమీక్ష",
-        summary: "మూలం: The Hindu",
+        title: "Tiger Conservation and Project Tiger Review in India",
+        summary: "Source: The Hindu",
         source: "The Hindu",
         date: today,
         link: "",
@@ -3920,8 +3920,8 @@ if (window.console && console.info) {
       {
         id: "guard-pol-138",
         category: "రాజ్యాంగం & పాలన",
-        title: "ఆర్టికల్ 226 కింద రాష్ట్ర హైకోర్టుల రిట్ అధికారాలు",
-        summary: "మూలం: Live Law",
+        title: "Writ Jurisdiction of State High Courts Under Article 226",
+        summary: "Source: Live Law",
         source: "Live Law",
         date: today,
         link: "",
