@@ -287,7 +287,7 @@ function getAllNews() {
     var matchesLang = appLang === "te"
       ? HAS_TELUGU_RE.test(rawTe)
       : (!!rawEn && !HAS_TELUGU_RE.test(rawEn));
-    var chosenTitle = appLang === "te" ? (rawTe || rawEn) : (rawEn || rawTe);
+    var chosenTitle = appLang === "te" ? (rawTe || rawEn) : (rawEn && !HAS_TELUGU_RE.test(rawEn) ? rawEn : "");
     if (!chosenTitle) return;
 
     var key = (cat + "|" + chosenTitle).replace(/\s+/g, " ").toLowerCase();
@@ -311,6 +311,8 @@ function getAllNews() {
     if (matchesLang) strictOut.push(row);
     else fallbackOut.push(row);
   });
+
+  if (appLang === "en") return strictOut;
 
   var catHasStrict = {};
   strictOut.forEach(function (r) { catHasStrict[r.category] = true; });
