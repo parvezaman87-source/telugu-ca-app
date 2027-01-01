@@ -1,11 +1,11 @@
-const CACHE_NAME = "telugu-ca-v202701011003";
+const CACHE_NAME = "telugu-ca-v1798792474";
 
 const APP_FILES = [
   "./",
   "./index.html",
   "./style.css",
-  "./script.js?v=202612301814",
-  "./daily-feed.js?v=202612301814",
+  "./script.js?v=1798792474",
+  "./daily-feed.js?v=1798792474",
   "./manifest.json",
   "./icon.png?v=14"
 ];

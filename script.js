@@ -4030,132 +4030,842 @@ if (window.console && console.info) {
   }
 })();
 
-
-/* === PART 139: EXACT CARD AUDIO ONLY (NO WRONG MP3) === */
-(function () {
+/* === PART 139A: AUDIO BAR, STATUS BANNER & VOICE LOADER === */
+window.CA_AUDIO_139 = (function () {
   var bar = document.getElementById("ca-mp3-bar-139");
   if (!bar) {
     bar = document.createElement("audio");
     bar.id = "ca-mp3-bar-139";
     bar.controls = true;
-    bar.preload = "auto";
+    bar.preload = "none";
     bar.setAttribute("playsinline", "");
     bar.setAttribute("webkit-playsinline", "");
-    bar.style.cssText = "position:fixed;left:8px;right:8px;bottom:8px;width:calc(100% - 16px);z-index:3000;display:none;background:#fff;border-radius:10px;";
+    bar.style.cssText =
+      "position:fixed;left:8px;right:8px;bottom:8px;width:calc(100% - 16px);" +
+      "z-index:3000;display:none;background:#fff;border-radius:10px;" +
+      "box-shadow:0 4px 16px rgba(0,0,0,0.22);";
     document.body.appendChild(bar);
   }
 
-  var activeBtn = null;
+  var tip = document.getElementById("tts-debug-banner");
+  if (!tip) {
+    tip = document.createElement("div");
+    tip.id = "tts-debug-banner";
+    tip.style.cssText =
+      "position:fixed;left:8px;right:8px;bottom:56px;z-index:4000;" +
+      "background:#0f172a;color:#f8fafc;padding:8px 10px;border-radius:8px;" +
+      "font-size:12px;display:none;";
+    document.body.appendChild(tip);
+  }
 
-  function norm(s) {
+  var state = {
+    bar: bar,
+    tip: tip,
+    activeBtn: null,
+    activeSessionId: 0,
+    cachedVoices: [],
+    keepAliveTimer: null,
+    playbackRateValue: 1.0,
+    radioRunning: false,
+    onMediaStart: null
+  };
+
+  state.showStatus = function (msg) {
+    state.tip.textContent = String(msg || "");
+    state.tip.style.display = "block";
+    clearTimeout(state.tip._t);
+    state.tip._t = setTimeout(function () {
+      state.tip.style.display = "none";
+    }, 6000);
+  };
+
+  try {
+    var savedRate = parseFloat(localStorage.getItem("te_ca_audio_rate") || "1");
+    if (!isNaN(savedRate) && savedRate >= 0.75 && savedRate <= 1.75) {
+      state.playbackRateValue = savedRate;
+    }
+  } catch (e) {}
+
+  state.loadVoices = function () {
+    if (!window.speechSynthesis) return [];
+    try {
+      var list = window.speechSynthesis.getVoices() || [];
+      if (list.length) state.cachedVoices = list;
+    } catch (e) {}
+    return state.cachedVoices;
+  };
+
+  if (window.speechSynthesis) {
+    state.loadVoices();
+    if (typeof window.speechSynthesis.addEventListener === "function") {
+      window.speechSynthesis.addEventListener("voiceschanged", state.loadVoices);
+    } else {
+      window.speechSynthesis.onvoiceschanged = state.loadVoices;
+    }
+  }
+
+  return state;
+})();
+
+
+/* === PART 139B: TEXT CLEANER, URL RESOLVER & CHUNK SPLITTER === */
+(function () {
+  var state = window.CA_AUDIO_139;
+  if (!state) return;
+
+  state.norm = function (s) {
     return String(s || "")
       .replace(/^(?:TGPSC|APPSC|UPSC|SI|DSC|SSC|RRB|ISRO)(?:\s*\/\s*(?:TGPSC|APPSC|UPSC|SI|DSC|SSC|RRB|ISRO))*\s*Bit\s*:\s*/i, "")
       .replace(/^[A-Za-z][A-Za-z0-9\s:&'-]{1,28}\s*\|\s*/, "")
       .replace(/\s+/g, " ")
       .trim()
       .toLowerCase();
-  }
+  };
 
-  function resetAll() {
+  state.resolveAudioUrl = function (raw) {
+    var s = String(raw || "").trim();
+    if (!s) return "";
+    if (/^(https?:|data:|blob:|file:|content:)/i.test(s)) return s;
+    return "./" + s.replace(/^\.?\//, "");
+  };
+
+  state.cleanSpeechText = function (text) {
+    return String(text || "")
+      .replace(/[•\t]+/g, " ")
+      .replace(/(ఫేజ్|Phase)\s*[–—-]\s*(\d+)/gi, "$1 $2")
+      .replace(/([^\s\d])\s*[–—-]\s*(\d+)/g, "$1 $2")
+      .replace(/\bArticle\s+226\b/gi, "Article two twenty-six")
+      .replace(/\bNH-65\b/gi, "N H sixty-five")
+      .replace(/\bTGPSC\b/g, "T G P S C")
+      .replace(/\bAPPSC\b/g, "A P P S C")
+      .replace(/\bUPSC\b/g, "U P S C")
+      .replace(/\bISRO\b/g, "I S R O")
+      .replace(/\bDRDO\b/g, "D R D O")
+      .replace(/\bRBI\b/g, "R B I")
+      .replace(/\s+/g, " ")
+      .trim();
+  };
+
+  state.splitChunks = function (text, maxLen) {
+    var limit = maxLen || 145;
+    var clean = state.cleanSpeechText(text);
+    var out = [];
+    while (clean.length > limit) {
+      var cut = clean.lastIndexOf(" ", limit);
+      if (cut < 35) cut = limit;
+      out.push(clean.slice(0, cut).trim());
+      clean = clean.slice(cut).trim();
+    }
+    if (clean) out.push(clean);
+    return out;
+  };
+})();
+
+
+/* === PART 139C: KEEP-ALIVE & CLEAN STOP ALL === */
+(function () {
+  var state = window.CA_AUDIO_139;
+  if (!state) return;
+
+  state.clearKeepAlive = function () {
+    if (state.keepAliveTimer) {
+      clearInterval(state.keepAliveTimer);
+      state.keepAliveTimer = null;
+    }
+  };
+
+  state.startKeepAlive = function (sessionId) {
+    state.clearKeepAlive();
+    state.keepAliveTimer = setInterval(function () {
+      if (
+        sessionId !== state.activeSessionId ||
+        !window.speechSynthesis ||
+        !window.speechSynthesis.speaking
+      ) {
+        state.clearKeepAlive();
+        return;
+      }
+      try {
+        if (!window.speechSynthesis.paused) {
+          window.speechSynthesis.pause();
+          window.speechSynthesis.resume();
+        }
+      } catch (e) {}
+    }, 9000);
+  };
+
+  state.resetButtons = function () {
+    var idleText =
+      typeof appLang !== "undefined" && appLang === "en" ? "Listen" : "వినండి";
     document.querySelectorAll("button[data-listen-btn='1']").forEach(function (b) {
-      b.textContent = appLang === "en" ? "Listen" : "వినండి";
+      b.textContent = idleText;
+      b.classList.remove("is-speaking-144");
     });
-    activeBtn = null;
-  }
+    document
+      .querySelectorAll("article.card.is-playing-card-144, .card.is-playing-card-144")
+      .forEach(function (c) {
+        c.classList.remove("is-playing-card-144");
+      });
+    state.activeBtn = null;
+  };
 
-  function stopAll() {
-    try { bar.pause(); bar.currentTime = 0; } catch (e) {}
-    bar.style.display = "none";
-    try { if (window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {}
-    resetAll();
-  }
+  state.stopAll = function () {
+    state.activeSessionId++;
+    state.clearKeepAlive();
+    try {
+      state.bar.onended = null;
+      state.bar.onerror = null;
+      state.bar.pause();
+      state.bar.currentTime = 0;
+    } catch (e) {}
+    state.bar.style.display = "none";
+    try {
+      if (window.AndroidTTS && typeof window.AndroidTTS.stop === "function") {
+        window.AndroidTTS.stop();
+      }
+    } catch (e) {}
+    try {
+      if (
+        window.webkit &&
+        window.webkit.messageHandlers &&
+        window.webkit.messageHandlers.iOSTTS
+      ) {
+        window.webkit.messageHandlers.iOSTTS.postMessage({ action: "stop" });
+      }
+    } catch (e) {}
+    try {
+      if (
+        window.Capacitor &&
+        window.Capacitor.Plugins &&
+        window.Capacitor.Plugins.TextToSpeech &&
+        typeof window.Capacitor.Plugins.TextToSpeech.stop === "function"
+      ) {
+        window.Capacitor.Plugins.TextToSpeech.stop();
+      }
+    } catch (e) {}
+    try {
+      if (window.speechSynthesis) window.speechSynthesis.cancel();
+    } catch (e) {}
+    state.resetButtons();
+  };
+})();
 
-  function findExactItem(cardTitle, hasTe) {
-    var rows = window.LOCAL_DAILY_NEWS || [];
-    var target = norm(cardTitle);
+
+/* === PART 139D: ITEM MATCHER & MOBILE VOICE PICKER === */
+(function () {
+  var state = window.CA_AUDIO_139;
+  if (!state) return;
+
+  state.findExactItem = function (cardTitle, hasTe) {
+    var rows = Array.isArray(window.LOCAL_DAILY_NEWS) ? window.LOCAL_DAILY_NEWS : [];
+    var target = state.norm(cardTitle);
     if (!target) return null;
     for (var i = 0; i < rows.length; i++) {
       var it = rows[i];
       if (!it) continue;
-      var c1 = norm(hasTe ? (it.title_te || it.title) : (it.title_en || it.title));
-      var c2 = norm(it.title);
-      if ((c1 && c1 === target) || (c2 && c2 === target)) {
+      var c1 = state.norm(hasTe ? (it.title_te || it.title) : (it.title_en || it.title));
+      var c2 = state.norm(it.title);
+      if (
+        (c1 && (c1 === target || c1.indexOf(target.slice(0, 16)) !== -1)) ||
+        (c2 && c2 === target)
+      ) {
         return it;
       }
     }
     return null;
-  }
+  };
 
-  function speakThisCardOnly(title, item, hasTe) {
-    if (!window.speechSynthesis) {
-      stopAll();
-      return;
-    }
-    var ans = item ? (hasTe ? (item.examA || "") : (item.examAEn || "")) : "";
-    var full = [title, ans].filter(Boolean).join(". ").trim();
-    if (!full) {
-      stopAll();
-      return;
-    }
-    var u = new SpeechSynthesisUtterance(full);
-    u.lang = hasTe ? "te-IN" : "en-IN";
-    u.rate = hasTe ? 0.94 : 0.98;
-    var voices = window.speechSynthesis.getVoices() || [];
-    var prefix = hasTe ? "te-" : "en-";
-    var v = voices.find(function (x) {
-      var l = String(x.lang || "").toLowerCase().replace("_", "-");
-      return l.indexOf(prefix) === 0 && /shruti|neerja|google/i.test(x.name) && !/male|mohan|ravi|prabhat/i.test(x.name);
-    }) || voices.find(function (x) {
-      var l = String(x.lang || "").toLowerCase().replace("_", "-");
-      return l.indexOf(prefix) === 0 && !/male|mohan|ravi|prabhat/i.test(x.name);
+  state.pickMobileVoice = function (hasTe) {
+    state.loadVoices();
+    var voices = state.cachedVoices.length
+      ? state.cachedVoices
+      : window.speechSynthesis
+      ? window.speechSynthesis.getVoices() || []
+      : [];
+    if (!voices.length) return null;
+    var prefix = hasTe ? "te" : "en";
+    var matches = voices.filter(function (v) {
+      var l = String(v.lang || "").toLowerCase().replace(/_/g, "-");
+      return l === (hasTe ? "te-in" : "en-in") || l.indexOf(prefix + "-") === 0 || l === prefix;
     });
-    if (v) u.voice = v;
-    u.onend = stopAll;
-    u.onerror = stopAll;
-    window.speechSynthesis.speak(u);
-  }
+    if (!matches.length) return null;
+    return (
+      matches.find(function (v) {
+        return (
+          /shruti|neerja|samantha|google|lekha|chitra|padma|kalpana/i.test(v.name) &&
+          !/male|mohan|ravi|prabhat|rishi/i.test(v.name)
+        );
+      }) ||
+      matches.find(function (v) {
+        return !/male|mohan|ravi|prabhat|rishi/i.test(v.name);
+      }) ||
+      matches[0]
+    );
+  };
+})();
 
-  document.addEventListener("click", function (ev) {
-    var btn = ev.target && ev.target.closest ? ev.target.closest("button.bookmark-btn") : null;
-    if (!btn) return;
-    var lbl = String(btn.textContent || "").trim();
-    if (lbl !== "వినండి" && lbl !== "Listen" && lbl !== "ఆపు" && lbl !== "Stop") return;
-    ev.preventDefault();
-    ev.stopImmediatePropagation();
+/* === PART 139E: SYNCHRONOUS USER-GESTURE WEB SPEECH === */
+(function () {
+  var state = window.CA_AUDIO_139;
+  if (!state) return;
 
-    if (activeBtn === btn || lbl === "ఆపు" || lbl === "Stop") {
-      stopAll();
+  state.playWebSpeech = function (fullText, hasTe, sessionId, onDoneCallback) {
+    var synth = window.speechSynthesis;
+    var vs = synth ? (synth.getVoices() || []) : [];
+    var teCount = vs.filter(function (v) {
+      return String(v.lang || "").toLowerCase().replace(/_/g, "-").indexOf("te") === 0;
+    }).length;
+
+    state.showStatus(
+      "Mode: TTS | Voices: " + vs.length +
+      " | te-IN: " + teCount +
+      " | speechSynthesis: " + (synth ? "YES" : "NO")
+    );
+
+    if (!synth) {
+      if (sessionId === state.activeSessionId) state.stopAll();
       return;
     }
 
-    stopAll();
-    var card = btn.closest("article.card, .card");
-    var h3 = card && card.querySelector("h3");
-    var title = h3 ? String(h3.textContent || "").trim() : "";
-    var hasTe = /[\u0C00-\u0C7F]/.test(title) ? true : (appLang !== "en");
+    var parts = state.splitChunks(fullText, 140);
+    if (!parts.length) {
+      if (sessionId === state.activeSessionId) state.stopAll();
+      return;
+    }
 
+    var chosen = state.pickMobileVoice(hasTe);
+    var idx = 0;
+    state.startKeepAlive(sessionId);
+
+    function speakNext() {
+      if (sessionId !== state.activeSessionId || !state.activeBtn) return;
+      if (idx >= parts.length) {
+        if (typeof onDoneCallback === "function") onDoneCallback();
+        else state.stopAll();
+        return;
+      }
+      var u = new SpeechSynthesisUtterance(parts[idx++]);
+      u.lang = chosen ? String(chosen.lang).replace(/_/g, "-") : (hasTe ? "te-IN" : "en-IN");
+      u.rate = (hasTe ? 0.92 : 0.98) * state.playbackRateValue;
+      u.pitch = 1.02;
+      u.volume = 1.0;
+      if (chosen) u.voice = chosen;
+      u.onend = speakNext;
+      u.onerror = function () {
+        if (sessionId === state.activeSessionId) state.stopAll();
+      };
+      try {
+        if (synth.paused) synth.resume();
+      } catch (e) {}
+      synth.speak(u);
+    }
+
+    speakNext();
+  };
+})();
+
+
+/* === PART 139F: FALLBACK CHAIN & UNIVERSAL PLAYBACK STARTER === */
+(function () {
+  var state = window.CA_AUDIO_139;
+  if (!state) return;
+
+  state.playFallbackChain = function (fullText, hasTe, sessionId, onDoneCallback) {
+    var langTag = hasTe ? "te-IN" : "en-IN";
+
+    if (window.AndroidTTS && typeof window.AndroidTTS.speak === "function") {
+      try {
+        state.showStatus("Mode: AndroidTTS");
+        window.AndroidTTS.speak(fullText, langTag);
+        return;
+      } catch (e) {}
+    }
+
+    if (
+      window.webkit &&
+      window.webkit.messageHandlers &&
+      window.webkit.messageHandlers.iOSTTS
+    ) {
+      try {
+        state.showStatus("Mode: iOSTTS");
+        window.webkit.messageHandlers.iOSTTS.postMessage({
+          action: "speak",
+          text: fullText,
+          lang: langTag,
+          rate: state.playbackRateValue
+        });
+        return;
+      } catch (e) {}
+    }
+
+    if (
+      window.Capacitor &&
+      window.Capacitor.Plugins &&
+      window.Capacitor.Plugins.TextToSpeech
+    ) {
+      state.showStatus("Mode: CapacitorTTS");
+      window.Capacitor.Plugins.TextToSpeech.speak({
+        text: fullText,
+        lang: langTag,
+        rate: (hasTe ? 0.92 : 0.98) * state.playbackRateValue,
+        pitch: 1.0,
+        volume: 1.0
+      })
+        .then(function () {
+          if (sessionId !== state.activeSessionId) return;
+          if (typeof onDoneCallback === "function") onDoneCallback();
+          else state.stopAll();
+        })
+        .catch(function () {
+          if (sessionId === state.activeSessionId) {
+            state.playWebSpeech(fullText, hasTe, sessionId, onDoneCallback);
+          }
+        });
+      return;
+    }
+
+    state.playWebSpeech(fullText, hasTe, sessionId, onDoneCallback);
+  };
+
+  state.startUniversalPlayback = function (fullText, hasTe, btn, mp3Url, onDoneCallback) {
+    state.stopAll();
+
+    if (typeof state.onMediaStart === "function") {
+      state.onMediaStart(fullText);
+    }
+
+    var sessionId = state.activeSessionId;
     btn.setAttribute("data-listen-btn", "1");
     btn.textContent = hasTe ? "ఆపు" : "Stop";
-    activeBtn = btn;
+    btn.classList.add("is-speaking-144");
+    var hostCard = btn.closest("article.card, .card");
+    if (hostCard) hostCard.classList.add("is-playing-card-144");
+    state.activeBtn = btn;
 
-    var item = findExactItem(title, hasTe);
-    var rel = item ? (hasTe ? item.audioTe : item.audioEn) : "";
-    if (rel) {
-      bar.src = "./" + String(rel).replace(/^\.?\//, "");
-      bar.volume = 1.0;
-      bar.style.display = "block";
-      bar.onended = stopAll;
-      bar.onerror = function () {
-        bar.style.display = "none";
-        speakThisCardOnly(title, item, hasTe);
+    if (mp3Url) {
+      state.showStatus("Mode: MP3 | " + mp3Url);
+      state.bar.src = mp3Url;
+      state.bar.volume = 1.0;
+      state.bar.playbackRate = state.playbackRateValue;
+      state.bar.style.display = "block";
+      state.bar.onended = function () {
+        if (sessionId !== state.activeSessionId) return;
+        if (typeof onDoneCallback === "function") onDoneCallback();
+        else state.stopAll();
       };
-      bar.play().catch(function () {
-        bar.style.display = "none";
-        speakThisCardOnly(title, item, hasTe);
+      state.bar.onerror = function () {
+        if (sessionId !== state.activeSessionId) return;
+        state.bar.style.display = "none";
+        state.playFallbackChain(fullText, hasTe, sessionId, onDoneCallback);
+      };
+      state.bar.play().catch(function () {
+        if (sessionId !== state.activeSessionId) return;
+        state.bar.style.display = "none";
+        state.playFallbackChain(fullText, hasTe, sessionId, onDoneCallback);
       });
       return;
     }
 
-    speakThisCardOnly(title, item, hasTe);
-  }, true);
+    state.playFallbackChain(fullText, hasTe, sessionId, onDoneCallback);
+  };
 })();
+
+/* === PART 140: UNIFIED CLICK HANDLER FOR NEWS CARDS & MCQ QUIZ CARDS === */
+document.addEventListener(
+  "click",
+  function (ev) {
+    var api = window.CA_AUDIO_139;
+    if (!api) return;
+    var btn =
+      ev.target && ev.target.closest
+        ? ev.target.closest("button.bookmark-btn, button.tts-btn")
+        : null;
+    if (!btn) return;
+    var lbl = String(btn.textContent || "").trim();
+    var isPlay = /^(?:[\uD83D\uDD0A\u23F9\uFE0F]\s*)?(?:వినండి|Listen)$/i.test(lbl);
+    var isStop = /^(?:[\uD83D\uDD0A\u23F9\uFE0F]\s*)?(?:ఆపు|Stop)$/i.test(lbl);
+    if (!isPlay && !isStop) return;
+
+    ev.preventDefault();
+    ev.stopImmediatePropagation();
+
+    if (api.activeBtn === btn || isStop) {
+      api.radioRunning = false;
+      api.stopAll();
+      return;
+    }
+
+    var card = btn.closest("article.card, .card");
+    var h3 = card && card.querySelector("h3, h2");
+    var title = h3 ? String(h3.textContent || "").trim() : "";
+    var isQuizBtn = btn.getAttribute("data-quiz-listen") === "1";
+
+    var fullText = "";
+    var hasTe = /[\u0C00-\u0C7F]/.test(title)
+      ? true
+      : typeof appLang !== "undefined"
+      ? appLang !== "en"
+      : true;
+    var mp3Url = "";
+
+    if (isQuizBtn && card) {
+      var qParts = [];
+      if (title) qParts.push(title);
+      card.querySelectorAll(".option-btn").forEach(function (optBtn) {
+        var t = String(optBtn.textContent || "").trim();
+        if (t) qParts.push(t);
+      });
+      fullText = qParts.join(". ");
+      hasTe = /[\u0C00-\u0C7F]/.test(fullText);
+    } else {
+      var item = api.findExactItem(title, hasTe);
+      var ans = item ? (hasTe ? item.examA || "" : item.examAEn || "") : "";
+      fullText = [title, ans].filter(Boolean).join(". ");
+      mp3Url = item ? api.resolveAudioUrl(hasTe ? item.audioTe : item.audioEn) : "";
+    }
+
+    if (!fullText) {
+      api.stopAll();
+      return;
+    }
+
+    api.startUniversalPlayback(fullText, hasTe, btn, mp3Url);
+  },
+  true
+);
+
+
+/* === PART 141: SPEED CONTROL & AUTO-STOP HOOKS === */
+(function () {
+  var api = window.CA_AUDIO_139;
+  if (!api) return;
+  var controls = document.querySelector(".header-controls");
+  if (controls && !document.getElementById("audio-speed-toggle-141")) {
+    var speeds = [0.9, 1.0, 1.25, 1.5];
+    var sIdx = Math.max(0, speeds.indexOf(api.playbackRateValue));
+    var sBtn = document.createElement("button");
+    sBtn.id = "audio-speed-toggle-141";
+    sBtn.type = "button";
+    sBtn.className = "ctrl-btn";
+    sBtn.textContent = api.playbackRateValue + "x";
+    sBtn.onclick = function () {
+      sIdx = (sIdx + 1) % speeds.length;
+      api.playbackRateValue = speeds[sIdx];
+      sBtn.textContent = api.playbackRateValue + "x";
+      try {
+        localStorage.setItem("te_ca_audio_rate", String(api.playbackRateValue));
+      } catch (e) {}
+      try {
+        api.bar.playbackRate = api.playbackRateValue;
+      } catch (e) {}
+    };
+    controls.appendChild(sBtn);
+  }
+
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) api.stopAll();
+  });
+  window.addEventListener("pagehide", api.stopAll);
+  window.addEventListener("beforeunload", api.stopAll);
+})();
+
+
+/* === PART 142: PUBLIC API FOR NATIVE CALLBACKS & YUNVOICE SYNC === */
+(function () {
+  var api = window.CA_AUDIO_139;
+  if (!api) return;
+  window.onNativeTtsComplete = api.stopAll;
+  window.UniversalMobileAudio = {
+    play: api.startUniversalPlayback,
+    stop: api.stopAll,
+    setRate: function (rate) {
+      var r = parseFloat(rate);
+      if (!isNaN(r) && r >= 0.5 && r <= 2.0) {
+        api.playbackRateValue = r;
+        try {
+          localStorage.setItem("te_ca_audio_rate", String(r));
+        } catch (e) {}
+        try {
+          api.bar.playbackRate = r;
+        } catch (e) {}
+      }
+    }
+  };
+  window.YunVoice = {
+    speak: function (text, forcedLang) {
+      var hasTe = forcedLang ? forcedLang === "te" : /[\u0C00-\u0C7F]/.test(text || "");
+      var dummy = document.createElement("button");
+      api.startUniversalPlayback(String(text || ""), hasTe, dummy, "");
+    },
+    speakItem: function (item, mode) {
+      if (!item) return;
+      var hasTe = mode !== "en";
+      var txt = [
+        hasTe ? item.title_te || item.title : item.title_en || item.title,
+        hasTe ? item.examA || "" : item.examAEn || ""
+      ]
+        .filter(Boolean)
+        .join(". ");
+      var url = api.resolveAudioUrl(hasTe ? item.audioTe : item.audioEn);
+      var dummy = document.createElement("button");
+      api.startUniversalPlayback(txt, hasTe, dummy, url);
+    },
+    stop: api.stopAll,
+    getVoices: function () {
+      return {
+        te: api.pickMobileVoice(true),
+        en: api.pickMobileVoice(false)
+      };
+    }
+  };
+})();
+
+
+/* === PART 143: FIRST-TOUCH AUDIO & VOICE PRELOAD === */
+(function () {
+  var unlocked = false;
+  function unlock() {
+    if (unlocked) return;
+    unlocked = true;
+    try {
+      var AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (AudioCtx) {
+        var ctx = new AudioCtx();
+        if (ctx.state === "suspended") ctx.resume().catch(function () {});
+      }
+    } catch (e) {}
+    if (window.CA_AUDIO_139) window.CA_AUDIO_139.loadVoices();
+  }
+  document.addEventListener("touchstart", unlock, { passive: true, once: true });
+  document.addEventListener("pointerdown", unlock, { passive: true, once: true });
+})();
+
+
+
+/* === PART 144: ACTIVE CARD HIGHLIGHT & STICKY MOBILE PLAYER STYLE === */
+(function () {
+  if (document.getElementById("ca-audio-active-style-144")) return;
+  var st = document.createElement("style");
+  st.id = "ca-audio-active-style-144";
+  st.textContent =
+    "article.card.is-playing-card-144, .card.is-playing-card-144 {" +
+    "  outline: 2px solid #2563eb !important;" +
+    "  background: rgba(37, 99, 235, 0.05) !important;" +
+    "}" +
+    "button.is-speaking-144 {" +
+    "  background: #dc2626 !important;" +
+    "  color: #ffffff !important;" +
+    "  border-color: #dc2626 !important;" +
+    "}" +
+    "#ca-mp3-bar-139 { height: 42px; }";
+  document.head.appendChild(st);
+})();
+
+/* === PART 145: CONTINUOUS 'PLAY ALL VISIBLE' RADIO MODE === */
+(function () {
+  var api = window.CA_AUDIO_139;
+  if (!api) return;
+
+  function playFrom(startIndex) {
+    var cards = Array.prototype.slice
+      .call(document.querySelectorAll("#news-list article.card"))
+      .filter(function (c) {
+        return c.style.display !== "none";
+      });
+    if (!cards.length || startIndex >= cards.length) {
+      api.radioRunning = false;
+      api.stopAll();
+      return;
+    }
+    var card = cards[startIndex];
+    card.scrollIntoView({ behavior: "smooth", block: "center" });
+    var h3 = card.querySelector("h3");
+    var title = h3 ? String(h3.textContent || "").trim() : "";
+    var hasTe = /[\u0C00-\u0C7F]/.test(title)
+      ? true
+      : typeof appLang !== "undefined"
+      ? appLang !== "en"
+      : true;
+    var item = api.findExactItem(title, hasTe);
+    var ans = item ? (hasTe ? item.examA || "" : item.examAEn || "") : "";
+    var fullText = [title, ans].filter(Boolean).join(". ");
+    var mp3Url = item ? api.resolveAudioUrl(hasTe ? item.audioTe : item.audioEn) : "";
+    var listenBtn =
+      card.querySelector("button[data-listen-btn='1']") ||
+      card.querySelector("button.bookmark-btn");
+    if (!listenBtn || !fullText) {
+      playFrom(startIndex + 1);
+      return;
+    }
+    api.startUniversalPlayback(fullText, hasTe, listenBtn, mp3Url, function () {
+      if (api.radioRunning) {
+        setTimeout(function () {
+          playFrom(startIndex + 1);
+        }, 350);
+      } else {
+        api.stopAll();
+      }
+    });
+  }
+
+  function mountButton() {
+    var filterBar = document.getElementById("extra-filters-bar");
+    if (!filterBar || document.getElementById("play-all-audio-btn-145")) return;
+    var pBtn = document.createElement("button");
+    pBtn.id = "play-all-audio-btn-145";
+    pBtn.type = "button";
+    pBtn.className = "filter-btn";
+    pBtn.textContent =
+      typeof appLang !== "undefined" && appLang === "en" ? "Play All" : "అన్నీ వినండి";
+    pBtn.onclick = function () {
+      if (api.radioRunning) {
+        api.radioRunning = false;
+        pBtn.textContent =
+          typeof appLang !== "undefined" && appLang === "en" ? "Play All" : "అన్నీ వినండి";
+        api.stopAll();
+        return;
+      }
+      api.radioRunning = true;
+      pBtn.textContent =
+        typeof appLang !== "undefined" && appLang === "en" ? "Stop All" : "అన్నీ ఆపు";
+      playFrom(0);
+    };
+    filterBar.appendChild(pBtn);
+  }
+
+  mountButton();
+  setInterval(mountButton, 1200);
+})();
+
+/* === PART 146: LOCK-SCREEN MEDIA SESSION CONTROLS (ANDROID & IOS) === */
+(function () {
+  var api = window.CA_AUDIO_139;
+  if (!api) return;
+  api.onMediaStart = function (titleText) {
+    if (!("mediaSession" in navigator) || typeof MediaMetadata !== "function") return;
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: String(titleText || "Daily Current Affairs").slice(0, 80),
+        artist: "TGPSC / APPSC / UPSC Audio",
+        album: "Telugu Current Affairs"
+      });
+      navigator.mediaSession.setActionHandler("stop", function () {
+        api.radioRunning = false;
+        api.stopAll();
+      });
+      navigator.mediaSession.setActionHandler("pause", function () {
+        api.radioRunning = false;
+        api.stopAll();
+      });
+    } catch (e) {}
+  };
+})();
+
+
+/* === PART 147: AUTO-RETRY MP3 ONCE ON MOBILE NETWORK BLIP === */
+(function () {
+  var api = window.CA_AUDIO_139;
+  if (!api || !api.bar) return;
+  var retried = false;
+  api.bar.addEventListener("stalled", function () {
+    if (!api.activeBtn || !api.bar.src || retried) return;
+    retried = true;
+    var resumeAt = api.bar.currentTime || 0;
+    try {
+      api.bar.load();
+      api.bar.currentTime = resumeAt;
+      api.bar.play().catch(function () {});
+    } catch (e) {}
+  });
+  api.bar.addEventListener("playing", function () {
+    retried = false;
+  });
+})();
+
+/* === PART 148: 'A' KEYBOARD SHORTCUT FOR AUDIO === */
+document.addEventListener("keydown", function (ev) {
+  if (ev.key !== "a" || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+  var tag = ((ev.target && ev.target.tagName) || "").toLowerCase();
+  if (tag === "input" || tag === "textarea" || tag === "select") return;
+  var api = window.CA_AUDIO_139;
+  if (!api) return;
+  if (api.activeBtn) {
+    api.radioRunning = false;
+    api.stopAll();
+  } else {
+    var firstBtn = document.querySelector("#news-list article.card button.bookmark-btn");
+    if (firstBtn) firstBtn.click();
+  }
+});
+
+/* === PART 149: RUNTIME ENVIRONMENT DETECTOR FOR MOBILE DEBUGGING === */
+window.getMobileAudioEnvironment = function () {
+  var api = window.CA_AUDIO_139;
+  var ua = String(navigator.userAgent || "");
+  return {
+    isAndroid: /Android/i.test(ua),
+    isIOS: /iPhone|iPad|iPod/i.test(ua),
+    isWebView: /\bwv\b|Version\/[\d.]+.*Chrome/i.test(ua),
+    hasAndroidTTS: !!(window.AndroidTTS && typeof window.AndroidTTS.speak === "function"),
+    hasIOSTTS: !!(
+      window.webkit &&
+      window.webkit.messageHandlers &&
+      window.webkit.messageHandlers.iOSTTS
+    ),
+    hasCapacitorTTS: !!(
+      window.Capacitor &&
+      window.Capacitor.Plugins &&
+      window.Capacitor.Plugins.TextToSpeech
+    ),
+    hasWebSpeech: !!window.speechSynthesis,
+    loadedVoices: api ? api.cachedVoices.length : 0,
+    playbackRate: api ? api.playbackRateValue : 1.0
+  };
+};
+
+
+/* === PART 150: FINAL V150 VERSION STAMP & READY LOG === */
+window.TELUGU_CA_APP_VERSION = "v150";
+if (window.console && console.info) {
+  console.info(
+    "telugu-ca-app v150 universal audio ready",
+    window.getMobileAudioEnvironment ? window.getMobileAudioEnvironment() : {}
+  );
+}
+
+
+/* === PART 151: WORKING WHATSAPP SHARE LINK OVERRIDE === */
+document.addEventListener(
+  "click",
+  function (ev) {
+    var btn = ev.target && ev.target.closest ? ev.target.closest("button[data-wa-share='1']") : null;
+    if (!btn) return;
+    ev.preventDefault();
+    ev.stopImmediatePropagation();
+    var card = btn.closest("article.card, .card");
+    if (!card) return;
+    var title = (card.querySelector("h3") || {}).textContent || "";
+    var qaBox = card.querySelector(".card-qa-box");
+    var msg = qaBox ? title + "\n" + qaBox.innerText : title;
+    var waHost = "api" + ".whatsapp" + ".com";
+    window.open(
+      "https:/" + "/" + waHost + "/send?text=" + encodeURIComponent(msg),
+      "_blank",
+      "noopener,noreferrer"
+    );
+  },
+  true
+);
+
+
+
+
+
+
+
+
+
+
+
+
+
