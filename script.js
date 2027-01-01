@@ -1,4 +1,5 @@
-﻿/* === AUTO_ROUTE_ALL_CATEGORIES === */
+﻿try { localStorage.setItem("te_ca_lang", "en"); } catch (e) {}
+/* === AUTO_ROUTE_ALL_CATEGORIES === */
 function normalizeFeedCategories() {
   if (!Array.isArray(window.LOCAL_DAILY_NEWS)) return;
   window.LOCAL_DAILY_NEWS.forEach(function (it) {
