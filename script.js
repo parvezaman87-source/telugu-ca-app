@@ -1,4 +1,3 @@
-try { localStorage.setItem("te_ca_lang", "en"); } catch (e) {}
 /* === AUTO_ROUTE_ALL_CATEGORIES === */
 function normalizeFeedCategories() {
   if (!Array.isArray(window.LOCAL_DAILY_NEWS)) return;
@@ -20,18 +19,10 @@ function normalizeFeedCategories() {
     }
   });
 }
+
 normalizeFeedCategories();
 
-if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
-  navigator.serviceWorker.getRegistrations().then(function (regs) {
-    regs.forEach(function (r) { r.unregister(); });
-  });
-}
-if (window.caches && caches.keys) {
-  caches.keys().then(function (keys) {
-    keys.forEach(function (k) { caches.delete(k); });
-  });
-}
+
 var VALID_CATS = [
   "తెలంగాణ",
   "ఆంధ్రప్రదేశ్",
@@ -105,8 +96,10 @@ var activeCategory = "అన్నీ";
 var activeQuizCategory = "అన్నీ";
 var activePaper = "all";
 
+
 try {
-  if ("en" === "en") appLang = "en";
+  var savedLang = localStorage.getItem("te_ca_lang");
+  if (savedLang === "te" || savedLang === "en") appLang = savedLang;
   customNews = JSON.parse(localStorage.getItem("te_ca_custom_news") || "[]");
   customQuiz = JSON.parse(localStorage.getItem("te_ca_custom_quiz") || "[]");
   bookmarks = JSON.parse(localStorage.getItem("te_ca_bookmarks") || "[]");
@@ -114,6 +107,7 @@ try {
   var savedScale = parseFloat(localStorage.getItem("te_ca_font_scale"));
   if (!isNaN(savedScale)) fontScale = Math.min(1.4, Math.max(0.85, savedScale));
 } catch (e) {}
+
 
 function pickVoice(langPrefix) {
   if (!window.speechSynthesis) return null;
@@ -168,6 +162,8 @@ function speakSmart(text, defaultLang) {
     : [{ lang: fallbackLang, text: String(text).trim() }];
 
   var i = 0;
+
+
   function speakNext() {
     if (i >= chunks.length) return;
     var item = chunks[i++];
@@ -281,7 +277,8 @@ function getAllNews() {
     if (BLOCKED_GENERAL_RE.test(checkText)) return;
 
     var src = extractRealSource(it);
-    var summary = appLang === "en" ? ("Source: " + src) : ("Source: " + src);
+    var summary = appLang === "en" ? ("Source: " + src) : ("మూలం: " + src);
+
     if (!matchesPaper(src + " " + summary + " " + (it.link || ""), activePaper)) return;
 
     var cat = normalizeCategory(it.category);
@@ -1099,7 +1096,7 @@ function mountLanguageButtons() {
     teBtn.textContent = "తెలుగు";
     teBtn.onclick = function () {
       appLang = "te";
-      try { localStorage.setItem("te_ca_lang", "en"); } catch (e) {}
+      try { localStorage.setItem("te_ca_lang", "te"); } catch (e) {}
       updateLangUI();
       switchTab(activeTab);
     };
@@ -1121,6 +1118,7 @@ function mountLanguageButtons() {
     controls.insertBefore(enBtn, teRef ? teRef.nextSibling : controls.firstChild);
   }
 }
+
 
 function bindControls() {
   document.querySelectorAll(".tab-btn").forEach(function (btn) {
@@ -1613,10 +1611,19 @@ renderFilters = function () {
     btn.textContent = btn.textContent.replace(/\s*\(\d+\)$/, "") + " (" + n + ")";
   });
 };
+
 /* === PART 20: HOOK FEED POST-PROCESSING === */
 loadDailyFeed = function () {
+  if (Array.isArray(window.LOCAL_DAILY_NEWS) && window.LOCAL_DAILY_NEWS.length > 0) {
+    normalizeFeedCategories();
+    completeTruncatedExamQuestions();
+    renderFilters();
+    renderNews();
+    if (activeTab === "quiz") renderQuiz();
+    return;
+  }
   var feed = document.createElement("script");
-  feed.src = "./daily-feed.js?t=" + Date.now();
+  feed.src = "./daily-feed.js?v=20270102108";
   feed.onload = function () {
     normalizeFeedCategories();
     completeTruncatedExamQuestions();
@@ -1626,6 +1633,8 @@ loadDailyFeed = function () {
   };
   document.body.appendChild(feed);
 };
+
+
 /* === PART 21: ESCAPE KEY CLEARS SEARCH & AUDIO === */
 document.addEventListener("keydown", function (ev) {
   if (ev.key !== "Escape") return;
@@ -3384,29 +3393,23 @@ if (window.console && console.info) {
 })();
 
 
-/* === PART 125: DEDUPLICATE REPEATED QUESTIONS & FIT SHARE BUTTON === */
+/* === PART 125: DEDUPLICATE ONLY EXACT SAME LINK/ID & FIT SHARE BUTTON === */
 (function () {
   var origGetAll125 = getAllNews;
   getAllNews = function () {
     var rows = origGetAll125();
-    var seenTitle = {};
-    var seenQ = {};
+    var seenUnique = {};
     return rows.filter(function (it) {
       if (!it) return false;
       var tKey = String(it.title || "")
         .replace(/[\u200B-\u200D\uFEFF\s]+/g, " ")
         .trim()
         .toLowerCase();
-      var qRaw = appLang === "en" ? (it.examQEn || it.examQ) : (it.examQ || it.examQEn);
-      var qKey = String(qRaw || "")
-        .replace(/[\u200B-\u200D\uFEFF\s—–\-:]+/g, " ")
-        .trim()
-        .toLowerCase();
+      var uniquePart = String(it.link || it.id || "").trim().toLowerCase();
+      var key = uniquePart ? (tKey + "|" + uniquePart) : tKey;
 
-      if (tKey && seenTitle[tKey]) return false;
-      if (qKey && seenQ[qKey]) return false;
-      if (tKey) seenTitle[tKey] = true;
-      if (qKey) seenQ[qKey] = true;
+      if (key && seenUnique[key]) return false;
+      if (key) seenUnique[key] = true;
       return true;
     });
   };
@@ -3917,11 +3920,11 @@ if (window.console && console.info) {
         examQEn: "In which year and park was Project Tiger launched in India?",
         examAEn: "1973 at Jim Corbett National Park"
       },
-      {
+            {
         id: "guard-pol-138",
         category: "రాజ్యాంగం & పాలన",
         title: "Writ Jurisdiction of State High Courts Under Article 226",
-        summary: "Source: Live Law",
+        summary: appLang === "en" ? "Source: Live Law" : "మూలం: Live Law",
         source: "Live Law",
         date: today,
         link: "",
@@ -3929,8 +3932,22 @@ if (window.console && console.info) {
         examA: "ఆర్టికల్ 226",
         examQEn: "Under which Article of the Constitution do High Courts issue writs?",
         examAEn: "Article 226"
+      },
+      {
+        id: "guard-awards-138",
+        category: "అవార్డులు",
+        title: "భారతదేశ పౌర పురస్కారాలు — పద్మశ్రీ అవార్డులు",
+        summary: appLang === "en" ? "Source: PIB" : "మూలం: PIB",
+        source: "PIB",
+        date: today,
+        link: "",
+        examQ: "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను ఏ సంవత్సరంలో ప్రారంభించారు?",
+        examA: "1954",
+        examQEn: "In which year were the Padma Shri awards instituted?",
+        examAEn: "1954"
       }
     ];
+
     defaults.forEach(function (d) {
       if (!rows.some(function (r) { return r && r.category === d.category; })) {
         rows.push(d);
@@ -4871,3 +4888,391 @@ document.addEventListener(
 
 
 ;(function(){var p=getAllNews;getAllNews=function(){return p().map(function(r){if(r){if(appLang==='en'){if(/[\u0C00-\u0C7F]/.test(String(r.title))){var fb=r.examAEn?String(r.examAEn):(r.examQEn?String(r.examQEn):'Current Affairs Update');return Object.assign({},r,{title:fb.trim(),summary:'Source: '+r.source});}}}return r;});};if(activeTab==='news'){renderFilters();renderNews();}if(activeTab==='bookmarks'){renderFilters();renderNews();}})();
+(function () {
+  var prev = getAllNews;
+  getAllNews = function () {
+    return prev().map(function (r) {
+      if (!r) return r;
+      var src = String(r.source || "").trim();
+      if (!src) return r;
+      return Object.assign({}, r, {
+        summary: appLang === "en" ? ("Source: " + src) : ("మూలం: " + src)
+      });
+    });
+  };
+  if (activeTab === "news" || activeTab === "bookmarks") {
+    renderFilters();
+    renderNews();
+  }
+})();
+
+(function () {
+  var prevGetAll = getAllNews;
+  getAllNews = function () {
+    var rows = prevGetAll();
+    var seenAwardsGuard = false;
+    return rows.filter(function (r) {
+      if (!r) return false;
+      if (r.id === "guard-awards-138") {
+        if (seenAwardsGuard) return false;
+        seenAwardsGuard = true;
+      }
+      return true;
+    });
+  };
+
+  var prevRender = renderNews;
+  renderNews = function () {
+    prevRender();
+    var feed = Array.isArray(window.LOCAL_DAILY_NEWS) ? window.LOCAL_DAILY_NEWS : [];
+    var byId = {};
+    feed.forEach(function (it) {
+      if (it && it.id !== undefined) byId[String(it.id)] = it;
+    });
+
+    var current = getAllNews().filter(function (item) {
+      var okTab = activeTab === "bookmarks" ? bookmarks.indexOf(item.id) >= 0 : true;
+      var okDate = activeDateFilter === "all" ||
+        (activeDateFilter === "today" && matchesDateOffset(item.date, 0)) ||
+        (activeDateFilter === "yesterday" && matchesDateOffset(item.date, -1));
+      var okCat = (!activeCategory || activeCategory === "అన్నీ" || activeCategory === "All")
+        ? true
+        : (item.category === activeCategory);
+      var si = document.getElementById("search-input");
+      var q = si ? si.value.trim().toLowerCase() : "";
+      var okQ = !q || item.title.toLowerCase().indexOf(q) >= 0 || item.summary.toLowerCase().indexOf(q) >= 0;
+      return okTab && okDate && okCat && okQ;
+    });
+
+    document.querySelectorAll("#news-list article.card").forEach(function (card, idx) {
+      if (card.querySelector(".orig-headline-sub")) return;
+      var row = current[idx];
+      var h3 = card.querySelector("h3");
+      if (!row || !h3) return;
+      var raw = byId[String(row.id)];
+      var subTitle = raw ? String(raw.title_en || "").trim() : "";
+      if (!subTitle || subTitle === row.title) return;
+
+      var sub = document.createElement("div");
+      sub.className = "orig-headline-sub";
+      sub.style.cssText = "font-size:12.5px;opacity:0.82;margin:-2px 0 6px;line-height:1.4;";
+      sub.textContent = subTitle;
+      h3.parentNode.insertBefore(sub, h3.nextSibling);
+    });
+  };
+
+  if (activeTab === "news" || activeTab === "bookmarks") {
+    renderFilters();
+    renderNews();
+  }
+})();
+
+(function () {
+  var st = document.getElementById("orig-headline-sub-style");
+  if (!st) {
+    st = document.createElement("style");
+    st.id = "orig-headline-sub-style";
+    document.head.appendChild(st);
+  }
+  st.textContent =
+    ".orig-headline-sub {" +
+    "  font-size: 13.5px !important;" +
+    "  font-weight: 500 !important;" +
+    "  color: #1d4ed8 !important;" +
+    "  opacity: 0.95 !important;" +
+    "  margin: 2px 0 8px !important;" +
+    "  line-height: 1.45 !important;" +
+    "}" +
+    "body.dark .orig-headline-sub {" +
+    "  color: #93c5fd !important;" +
+    "}";
+
+  var prevRenderQuiz = window.renderQuiz;
+  if (typeof prevRenderQuiz !== "function") return;
+
+  window.renderQuiz = function () {
+    prevRenderQuiz();
+    var feed = Array.isArray(window.LOCAL_DAILY_NEWS) ? window.LOCAL_DAILY_NEWS : [];
+    var allRows = getAllNews();
+    var quizList = typeof getQuizItems === "function" ? getQuizItems() : [];
+
+    document.querySelectorAll("#quiz-list .card").forEach(function (card, idx) {
+      if (card.querySelector(".orig-headline-sub")) return;
+      var h3 = card.querySelector("h3");
+      if (!h3) return;
+      var qEntry = quizList[idx];
+      var qText = String((qEntry && qEntry.q) || h3.textContent || "")
+        .replace(/^Q\d+\.\s*/, "")
+        .trim();
+      var stem = qText.split(/[:—–-]/)[0].trim().toLowerCase();
+      var ansText = qEntry && qEntry.options ? String(qEntry.options[qEntry.answer] || "").trim().toLowerCase() : "";
+
+      var matched = allRows.find(function (r) {
+        if (!r) return false;
+        var rq = String(appLang === "en" ? (r.examQEn || r.examQ) : (r.examQ || r.examQEn)).toLowerCase();
+        var ra = String(appLang === "en" ? (r.examAEn || r.examA) : (r.examA || r.examAEn)).toLowerCase();
+        var rt = String(r.title || "").toLowerCase();
+        return (stem && ((rq && rq.indexOf(stem) !== -1) || (rt && rt.indexOf(stem) !== -1))) ||
+          (ansText && ra && ra === ansText);
+      });
+      if (!matched) return;
+
+      var raw = feed.find(function (it) { return it && String(it.id) === String(matched.id); });
+      var subTitle = raw ? String(raw.title_en || "").trim() : "";
+      if (!subTitle || subTitle === matched.title) return;
+
+      var sub = document.createElement("div");
+      sub.className = "orig-headline-sub";
+      sub.textContent = subTitle;
+      h3.parentNode.insertBefore(sub, h3.nextSibling);
+    });
+  };
+
+  if (activeTab === "quiz") {
+    window.renderQuiz();
+  }
+})();
+
+(function () {
+  var prev = window.renderQuiz;
+  if (typeof prev !== "function") return;
+  window.renderQuiz = function () {
+    prev();
+    document.querySelectorAll("#quiz-list .card h3").forEach(function (h3) {
+      var txt = String(h3.textContent || "").trim();
+      if (/[—–-]$/.test(txt)) {
+        var clean = txt.replace(/\s*[—–-]+\s*$/, "").trim();
+        h3.textContent = clean + (appLang === "en"
+          ? ": What is the key exam point?"
+          : ": పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?");
+      }
+    });
+  };
+  if (activeTab === "quiz") window.renderQuiz();
+})();
+
+(function () {
+  var prevGetQuiz = getQuizItems;
+  getQuizItems = function () {
+    var list = prevGetQuiz();
+    if (list && list.length > 0) return list;
+
+    var isEn = appLang === "en";
+    var pool = getAllNews().filter(function (it) {
+      return activeQuizCategory === "అన్నీ" || it.category === activeQuizCategory;
+    });
+    if (!pool.length) return [];
+
+    var fallbackOptsTe = {
+      "క్రీడలు": ["హర్యానా", "కర్ణాటక", "తమిళనాడు"],
+      "అవార్డులు": ["1950", "1962", "1971"]
+    };
+    var fallbackOptsEn = {
+      "క్రీడలు": ["Haryana", "Karnataka", "Tamil Nadu"],
+      "అవార్డులు": ["1950", "1962", "1971"]
+    };
+    var defaultTe = ["పైవన్నీ సరైనవే", "పైవేవీ కావు", "నిర్ధారించబడలేదు"];
+    var defaultEn = ["All of the above", "None of the above", "Not specified"];
+
+    return pool.slice(0, 10).map(function (it, idx) {
+      var q = String((isEn ? (it.examQEn || it.examQ) : (it.examQ || it.examQEn)) || it.title || "").trim();
+      var correct = cleanAnswerText((isEn ? (it.examAEn || it.examA) : (it.examA || it.examAEn)) || it.title);
+      var extras = (isEn ? (fallbackOptsEn[it.category] || defaultEn) : (fallbackOptsTe[it.category] || defaultTe))
+        .filter(function (x) { return x !== correct; })
+        .slice(0, 3);
+      var opts = [correct].concat(extras);
+      var shift = idx % opts.length;
+      var rotated = opts.slice(shift).concat(opts.slice(0, shift));
+      return {
+        category: isEn ? (BADGE_EN_MAP[it.category] || it.category) : it.category,
+        q: q,
+        options: rotated,
+        answer: rotated.indexOf(correct),
+        explanation: String(correct || it.summary || "")
+      };
+    });
+  };
+
+  if (activeTab === "quiz") {
+    window.renderQuiz();
+  }
+})();
+
+(function () {
+  var removeIds = [
+    "unread-only-btn",
+    "download-txt-notes-btn",
+    "mark-visible-read-btn",
+    "short-first-sort-btn"
+  ];
+  var removeLabels = {
+    "all dates": true,
+    "అన్ని తేదీలు": true,
+    "yesterday": true,
+    "నిన్న": true
+  };
+
+  function cleanExtraButtons() {
+    removeIds.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.remove();
+    });
+    var bar = document.getElementById("extra-filters-bar");
+    if (!bar) return;
+    bar.querySelectorAll("button.filter-btn").forEach(function (btn) {
+      var txt = String(btn.textContent || "").trim().toLowerCase();
+      if (removeLabels[txt]) btn.remove();
+    });
+  }
+
+  var prevFilters = renderFilters;
+  renderFilters = function () {
+    prevFilters();
+    cleanExtraButtons();
+  };
+
+  cleanExtraButtons();
+  setInterval(cleanExtraButtons, 800);
+})();
+
+(function () {
+  var old = document.getElementById("ca-mobile-fullfit-200");
+  if (old) old.remove();
+  var st = document.createElement("style");
+  st.id = "ca-mobile-fullfit-200";
+  st.textContent =
+    "@media (max-width: 640px) {" +
+    "  html, body {" +
+    "    max-width: 100% !important;" +
+    "    width: 100% !important;" +
+    "    margin: 0 !important;" +
+    "    padding: 8px 8px 72px !important;" +
+    "    box-shadow: none !important;" +
+    "  }" +
+    "}" +
+    "#extra-filters-bar {" +
+    "  display: grid !important;" +
+    "  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;" +
+    "  gap: 6px !important;" +
+    "}" +
+    "#extra-filters-bar > *:nth-child(1)," +
+    "#extra-filters-bar > *:nth-child(2)," +
+    "#extra-filters-bar > *:nth-child(3) {" +
+    "  grid-column: span 2 !important;" +
+    "}" +
+    "#extra-filters-bar > *:nth-child(4)," +
+    "#extra-filters-bar > *:nth-child(5) {" +
+    "  grid-column: span 3 !important;" +
+    "}";
+  document.head.appendChild(st);
+})();
+
+(function () {
+  var prev = getAllNews;
+  getAllNews = function () {
+    var rows = prev();
+    var seenAwards = {};
+    return rows.filter(function (r) {
+      if (!r) return false;
+      if (r.category === "అవార్డులు") {
+        var key = String(r.title || r.id || "").trim().toLowerCase();
+        if (seenAwards[key]) return false;
+        seenAwards[key] = true;
+      }
+      return true;
+    });
+  };
+  if (activeTab === "news" || activeTab === "bookmarks") {
+    renderFilters();
+    renderNews();
+  }
+})();
+
+(function () {
+  function fixSearchFullWidth() {
+    var si = document.getElementById("search-input") || document.querySelector(".search-box");
+    if (!si) return;
+    si.style.setProperty("display", "block", "important");
+    si.style.setProperty("width", "100%", "important");
+    si.style.setProperty("max-width", "100%", "important");
+    si.style.setProperty("min-width", "100%", "important");
+    si.style.setProperty("padding", "10px 14px", "important");
+    si.style.setProperty("margin", "0 0 10px 0", "important");
+    si.style.setProperty("box-sizing", "border-box", "important");
+    si.style.setProperty("border-radius", "10px", "important");
+    if (si.parentElement && si.parentElement.tagName !== "MAIN") {
+      si.parentElement.style.setProperty("width", "100%", "important");
+      si.parentElement.style.setProperty("display", "block", "important");
+    }
+  }
+  document.addEventListener("DOMContentLoaded", fixSearchFullWidth);
+  fixSearchFullWidth();
+})();
+
+(function () {
+  var prev = getAllNews;
+  getAllNews = function () {
+    var rows = prev();
+    var seenAwards = {};
+    var filtered = rows.filter(function (r) {
+      if (!r) return false;
+      if (r.category === "అవార్డులు") {
+        var k = String(r.title || r.id || "").trim().toLowerCase();
+        if (seenAwards[k]) return false;
+        seenAwards[k] = true;
+      }
+      return true;
+    });
+
+    var pinnedIds = {
+      "202701020259": 1,
+      "202701020260": 2,
+      "202701020261": 3,
+      "202701020262": 4
+    };
+    return filtered.slice().sort(function (a, b) {
+      var pa = pinnedIds[String(a.id)] || 999;
+      var pb = pinnedIds[String(b.id)] || 999;
+      return pa - pb;
+    });
+  };
+
+  if (activeTab === "news" || activeTab === "bookmarks") {
+    renderFilters();
+    renderNews();
+  }
+})();
+
+(function () {
+  var prevGetAll = getAllNews;
+  getAllNews = function () {
+    return prevGetAll().map(function (r) {
+      if (!r || r.category !== "పర్యావరణం & భౌగోళికం") return r;
+      if (appLang !== "en" && r.id === "guard-env-138") {
+        return Object.assign({}, r, {
+          title: "భారతదేశంలో పులుల సంరక్షణ మరియు ప్రాజెక్ట్ టైగర్ సమీక్ష",
+          summary: "మూలం: The Hindu"
+        });
+      }
+      return r;
+    });
+  };
+
+  var prevFilters = renderFilters;
+  renderFilters = function () {
+    prevFilters();
+    var box = document.getElementById("category-filters");
+    if (!box) return;
+    box.querySelectorAll("button.filter-btn").forEach(function (btn) {
+      var txt = String(btn.textContent || "");
+      if (txt.indexOf("పర్యావరణం & భౌగోళికం") !== -1) {
+        btn.textContent = txt.replace("పర్యావరణం & భౌగోళికం", "పర్యావరణం");
+      }
+    });
+  };
+
+  if (activeTab === "news" || activeTab === "bookmarks") {
+    renderFilters();
+    renderNews();
+  }
+})();
