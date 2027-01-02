@@ -1,14 +1,15 @@
-﻿const CACHE_NAME = "telugu-ca-v1798793999";
+﻿const CACHE_NAME = "telugu-ca-v20270102108";
 
 const APP_FILES = [
   "./",
   "./index.html",
-  "./style.css",
-  "./script.js?v=1798793999",
-  "./daily-feed.js?v=1798793999",
+  "./style.css?v=20270102108",
+  "./script.js?v=20270102108",
+  "./daily-feed.js?v=20270102108",
   "./manifest.json",
   "./icon.png?v=14"
 ];
+
 
 self.addEventListener("install", event => {
   event.waitUntil(
