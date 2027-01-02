@@ -1907,29 +1907,7 @@ window.renderQuiz = function () {
   };
 };
 
-/* === PART 34: WHATSAPP SHARE BIT BUTTON === */
-var origRenderNews34 = renderNews;
-renderNews = function () {
-  origRenderNews34();
-  var cards = document.querySelectorAll("#news-list .card");
-  cards.forEach(function (card) {
-    var top = card.querySelector(".card-top");
-    if (!top || top.querySelector("button[data-wa-share='1']")) return;
-    var waBtn = document.createElement("button");
-    waBtn.type = "button";
-    waBtn.className = "bookmark-btn";
-    waBtn.setAttribute("data-wa-share", "1");
-    waBtn.style.marginRight = "6px";
-    waBtn.textContent = appLang === "en" ? "Share" : "షేర్";
-    waBtn.onclick = function () {
-      var title = (card.querySelector("h3") || {}).textContent || "";
-      var qaBox = card.querySelector(".card-qa-box");
-      var msg = qaBox ? (title + "\n" + qaBox.innerText) : title;
-      window.open("https://wa.me" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
-    };
-    top.appendChild(waBtn);
-  });
-};
+
 
 /* === PART 35: EXPAND / COLLAPSE ALL ANSWERS === */
 var allAnswersOpen = false;
@@ -2018,41 +1996,10 @@ if (window.console && console.info) {
 
 
 
-/* === PART 41: FIX WHATSAPP SHARE URL === */
-document.addEventListener("click", function (ev) {
-  var btn = ev.target && ev.target.closest ? ev.target.closest("button[data-wa-share='1']") : null;
-  if (!btn) return;
-  ev.preventDefault();
-  ev.stopImmediatePropagation();
-  var card = btn.closest("article.card");
-  if (!card) return;
-  var title = (card.querySelector("h3") || {}).textContent || "";
-  var qaBox = card.querySelector(".card-qa-box");
-  var msg = qaBox ? (title + "\n" + qaBox.innerText) : title;
-  window.open("https://wa.me" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
-}, true);
 
-/* === PART 42: UNREAD ONLY FILTER TOGGLE === */
-var onlyUnreadMode = false;
-var origRenderFilters42 = renderFilters;
-renderFilters = function () {
-  origRenderFilters42();
-  var bar = document.getElementById("extra-filters-bar");
-  if (!bar || document.getElementById("unread-only-btn")) return;
-  var uBtn = document.createElement("button");
-  uBtn.id = "unread-only-btn";
-  uBtn.type = "button";
-  uBtn.className = "filter-btn" + (onlyUnreadMode ? " active" : "");
-  uBtn.textContent = appLang === "en" ? "Unread Only" : "చదవనివి మాత్రమే";
-  uBtn.onclick = function () {
-    onlyUnreadMode = !onlyUnreadMode;
-    renderFilters();
-    renderNews();
-  };
-  bar.appendChild(uBtn);
-};
 
 /* === PART 43: APPLY UNREAD ONLY FILTER === */
+var onlyUnreadMode = false;
 var origRenderNews43 = renderNews;
 renderNews = function () {
   origRenderNews43();
@@ -2064,6 +2011,7 @@ renderNews = function () {
     }
   });
 };
+
 
 /* === PART 44: DAILY STUDY STREAK TRACKER === */
 function updateStudyStreak() {
@@ -2178,19 +2126,6 @@ if (window.console && console.info) {
   console.info("telugu-ca-app v50 ready", window.getCategorySummary());
 }
 
-/* === PART 51: EXACT WHATSAPP QUERY PARAM === */
-document.addEventListener("click", function (ev) {
-  var btn = ev.target && ev.target.closest ? ev.target.closest("button[data-wa-share='1']") : null;
-  if (!btn) return;
-  ev.preventDefault();
-  ev.stopImmediatePropagation();
-  var card = btn.closest("article.card");
-  if (!card) return;
-  var title = (card.querySelector("h3") || {}).textContent || "";
-  var qaBox = card.querySelector(".card-qa-box");
-  var msg = qaBox ? (title + "\n" + qaBox.innerText) : title;
-  window.open("https://whatsapp.com" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
-}, true);
 
 /* === PART 52: SHOW BEST QUIZ SCORE BADGE === */
 var origRenderQuiz52 = window.renderQuiz;
@@ -2368,19 +2303,7 @@ if (window.console && console.info) {
   console.info("telugu-ca-app v60 ready", window.getCategorySummary());
 }
 
-/* === PART 61: FIX WHATSAPP SEND TEXT URL === */
-document.addEventListener("click", function (ev) {
-  var btn = ev.target && ev.target.closest ? ev.target.closest("button[data-wa-share='1']") : null;
-  if (!btn) return;
-  ev.preventDefault();
-  ev.stopImmediatePropagation();
-  var card = btn.closest("article.card");
-  if (!card) return;
-  var title = (card.querySelector("h3") || {}).textContent || "";
-  var qaBox = card.querySelector(".card-qa-box");
-  var msg = qaBox ? (title + "\n" + qaBox.innerText) : title;
-  window.open("https://whatsapp.com" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
-}, true);
+
 
 
 /* === PART 62: QUIZ ELAPSED TIMER === */
@@ -2543,19 +2466,7 @@ if (window.console && console.info) {
 }
 
 
-/* === PART 71: EXACT WHATSAPP API SEND URL === */
-document.addEventListener("click", function (ev) {
-  var btn = ev.target && ev.target.closest ? ev.target.closest("button[data-wa-share='1']") : null;
-  if (!btn) return;
-  ev.preventDefault();
-  ev.stopImmediatePropagation();
-  var card = btn.closest("article.card");
-  if (!card) return;
-  var title = (card.querySelector("h3") || {}).textContent || "";
-  var qaBox = card.querySelector(".card-qa-box");
-  var msg = qaBox ? (title + "\n" + qaBox.innerText) : title;
-  window.open("https://whatsapp.com" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
-}, true);
+
 
 
 /* === PART 72: RANDOM EXAM BIT POPUP ON 'R' KEY === */
@@ -2687,19 +2598,7 @@ if (window.console && console.info) {
   console.info("telugu-ca-app v80 ready", window.getAppDiagnostics());
 }
 
-/* === PART 81: EXACT WHATSAPP SHARE URL === */
-document.addEventListener("click", function (ev) {
-  var btn = ev.target && ev.target.closest ? ev.target.closest("button[data-wa-share='1']") : null;
-  if (!btn) return;
-  ev.preventDefault();
-  ev.stopImmediatePropagation();
-  var card = btn.closest("article.card");
-  if (!card) return;
-  var title = (card.querySelector("h3") || {}).textContent || "";
-  var qaBox = card.querySelector(".card-qa-box");
-  var msg = qaBox ? (title + "\n" + qaBox.innerText) : title;
-  window.open("https://whatsapp.com" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
-}, true);
+
 
 /* === PART 82: HIGHLIGHT READ CARDS BORDER === */
 var origRenderNews82 = renderNews;
@@ -2938,19 +2837,6 @@ if (window.console && console.info) {
 
 
 
-/* === PART 101: WHATSAPP SEND QUERY FIX === */
-document.addEventListener("click", function (ev) {
-  var btn = ev.target && ev.target.closest ? ev.target.closest("button[data-wa-share='1']") : null;
-  if (!btn) return;
-  ev.preventDefault();
-  ev.stopImmediatePropagation();
-  var card = btn.closest("article.card");
-  if (!card) return;
-  var title = (card.querySelector("h3") || {}).textContent || "";
-  var qaBox = card.querySelector(".card-qa-box");
-  var msg = qaBox ? (title + "\n" + qaBox.innerText) : title;
-  window.open("https://whatsapp.com" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
-}, true);
 
 /* === PART 102: EXAM TAG DISTRIBUTION HELPER === */
 window.getExamTagSummary = function () {
@@ -3074,19 +2960,6 @@ if (window.console && console.info) {
   });
 }
 
-/* === PART 111: EXACT WHATSAPP API SEND URL === */
-document.addEventListener("click", function (ev) {
-  var btn = ev.target && ev.target.closest ? ev.target.closest("button[data-wa-share='1']") : null;
-  if (!btn) return;
-  ev.preventDefault();
-  ev.stopImmediatePropagation();
-  var card = btn.closest("article.card");
-  if (!card) return;
-  var title = (card.querySelector("h3") || {}).textContent || "";
-  var qaBox = card.querySelector(".card-qa-box");
-  var msg = qaBox ? (title + "\n" + qaBox.innerText) : title;
-  window.open("https://whatsapp.com" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
-}, true);
 
 
 
@@ -3717,29 +3590,29 @@ if (window.console && console.info) {
 })();
 
 
-/* === PART 132: AUTO-DETECT AUDIO-MAP & FORCE ANDROID GOOGLE TE-IN === */
+/* === PART 132: DIRECT YUN_AUDIO_MAP LOOKUP & ANDROID TE-IN VOICE === */
 (function () {
-  function scanAnyAudioMap(textKey, hasTe) {
-    var wantPrefix = hasTe ? "te_" : "en_";
-    var needle = textKey.replace(/[^\u0C00-\u0C7Fa-zA-Z0-9]/g, "").toLowerCase().slice(0, 16);
-    var names = Object.keys(window);
-    for (var n = 0; n < names.length; n++) {
-      var obj;
-      try { obj = window[names[n]]; } catch (e) { continue; }
-      if (!obj || typeof obj !== "object" || Array.isArray(obj)) continue;
-      if (names[n] === "LOCAL_DAILY_NEWS" || names[n] === "LOCAL_DAILY_QUIZ") continue;
-      var ks = Object.keys(obj);
-      if (!ks.length || ks.length > 5000) continue;
-      for (var i = 0; i < ks.length; i++) {
-        var v = obj[ks[i]];
-        if (typeof v !== "string" || v.indexOf(".mp3") === -1) continue;
-        var normK = String(ks[i]).replace(/[^\u0C00-\u0C7Fa-zA-Z0-9]/g, "").toLowerCase();
-        if (needle && normK.indexOf(needle) !== -1 && v.toLowerCase().indexOf(wantPrefix) !== -1) {
-          return "./" + v.replace(/^\.?\//, "");
-        }
-      }
-    }
-    return "";
+  function getMappedAudio(hashKey, hasTe) {
+    var map = window.YUN_AUDIO_MAP || {};
+    var rel = map[String(hashKey || "").trim()];
+    if (!rel) return "";
+    var cleanRel = String(rel).replace(/^\.?\//, "");
+    var want = hasTe ? "audio/te_" : "audio/en_";
+    return cleanRel.indexOf(want) === 0 ? "./" + cleanRel : "";
+  }
+
+  function findNewsAudioMp3(textKey, hasTe) {
+    var news = Array.isArray(window.LOCAL_DAILY_NEWS) ? window.LOCAL_DAILY_NEWS : [];
+    var needle = String(textKey || "").toLowerCase();
+    var hit = news.find(function (it) {
+      if (!it) return false;
+      var t = String(hasTe ? (it.title_te || it.title || "") : (it.title_en || it.title || "")).trim();
+      return t && needle.indexOf(t.slice(0, 18).toLowerCase()) !== -1;
+    });
+    if (!hit) return "";
+    var direct = hasTe ? (hit.audioTe || "") : (hit.audioEn || "");
+    if (direct) return "./" + String(direct).replace(/^\.?\//, "");
+    return getMappedAudio(hit.audioHash || hit.id, hasTe);
   }
 
   function pickAndroidVoice(hasTe) {
@@ -3773,7 +3646,7 @@ if (window.console && console.info) {
     stopYunMp3();
     stopAllSpeech();
 
-    var mp3 = scanAnyAudioMap(key, hasTe);
+    var mp3 = findNewsAudioMp3(key, hasTe);
     function fallbackSpeech() {
       if (!window.speechSynthesis) return;
       activeSpeakKey = key;
@@ -3808,6 +3681,7 @@ if (window.console && console.info) {
     fallbackSpeech();
   };
 })();
+
 
 /* === PART 133: FIX PAPER SELECT TEXT CLIP & TRAILING DASH ON RENDER === */
 (function () {
