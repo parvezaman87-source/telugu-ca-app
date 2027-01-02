@@ -310,22 +310,6 @@ window.LOCAL_DAILY_NEWS = [
     "examTag": "APPSC / DSC / SI / Groups",
     "source": "Andhrajyothy",
     "title_te": "పోలవరం జిల్లాలో భద్రతా చర్య",
-    "title_en": "ఏ అంటే అమరావతి.. పీ అంటే పోలవరం: మంత్రి సవిత",
-    "summary_te": "• పోలవరం జిల్లాలో భద్రతా చర్య: మావోయిస్టులకు ఎదురుదెబ్బ తగిలి భారీగా ఆయుధాల స్వాధీనం జరిగింది (మూలం: Andhrajyothy).\n\t• పరీక్షా పాయింట్: ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
-    "summary_en": "• ఏ అంటే అమరావతి.. పీ అంటే పోలవరం: మంత్రి సవిత (Source: Andhrajyothy).\n\t• Exam Point: Godavari River",
-    "examQ": "పోలవరం జిల్లాలో భద్రతా చర్య: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
-    "examA": "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
-    "examQEn": "On which river is the Polavaram Project (declared a National Project under the AP Reorganisation Act, 2014) located?",
-    "examAEn": "Godavari River",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSy0wUTFYWU1xVFVqTVNtalVHYVFjRnBmaUp3S3JaeDdFbS1DLWRGWnd5ZElGak1rRVZsU1lsN0NGQm41LWdtNDk2eXByMzJBMTJVTWxNVy1MOFg1a29rMU10Z0lsYjRWdWt6QVJVcWZjS2VnaWFFQ3VtdF9hZXFEQWhwVzlnRkM3emtkWUxDVnlSWFJmdlVkMmhBRG9sYS0wQk1WTmNRZw?oc=5"
-  },
-  {
-    "id": 202701020024,
-    "date": "2027-01-02",
-    "category": "ఆంధ్రప్రదేశ్",
-    "examTag": "APPSC / DSC / SI / Groups",
-    "source": "Andhrajyothy",
-    "title_te": "పోలవరం జిల్లాలో భద్రతా చర్య",
     "title_en": "పోలవరం చూసొద్దాం",
     "summary_te": "• పోలవరం జిల్లాలో భద్రతా చర్య: మావోయిస్టులకు ఎదురుదెబ్బ తగిలి భారీగా ఆయుధాల స్వాధీనం జరిగింది (మూలం: Andhrajyothy).\n\t• పరీక్షా పాయింట్: ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
     "summary_en": "• పోలవరం చూసొద్దాం (Source: Andhrajyothy).\n\t• Exam Point: Godavari River",
@@ -334,6 +318,22 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "On which river is the Polavaram Project (declared a National Project under the AP Reorganisation Act, 2014) located?",
     "examAEn": "Godavari River",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQzRtc3VBRUk4eHVlVUpmZmdWNkpwV254eEsyRUozeEY5b2F1UVlYQ0hOT0YxSTdfdlVsNzR0VWlabkVaeWVlWXdRcWluYVBsM0RYVVZGcF8ySEE2a1dobm5PRGtHTTh6LXk3SzVYM1NiQmlpN01nMkpjQmkxYW8zbUdIYXBZUGtyNHh4Z2tnMkp2LWlNRHBUUXFtdjZPbjR3Y3ZXRHpxVC1JcHI1TkpFRE03dFJyZWFMNlE?oc=5"
+  },
+  {
+    "id": 202701020024,
+    "date": "2027-01-02",
+    "category": "ఆంధ్రప్రదేశ్",
+    "examTag": "APPSC / DSC / SI / Groups",
+    "source": "Andhrajyothy",
+    "title_te": "పోలవరం జిల్లాలో భద్రతా చర్య",
+    "title_en": "ఏ అంటే అమరావతి.. పీ అంటే పోలవరం: మంత్రి సవిత",
+    "summary_te": "• పోలవరం జిల్లాలో భద్రతా చర్య: మావోయిస్టులకు ఎదురుదెబ్బ తగిలి భారీగా ఆయుధాల స్వాధీనం జరిగింది (మూలం: Andhrajyothy).\n\t• పరీక్షా పాయింట్: ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
+    "summary_en": "• ఏ అంటే అమరావతి.. పీ అంటే పోలవరం: మంత్రి సవిత (Source: Andhrajyothy).\n\t• Exam Point: Godavari River",
+    "examQ": "పోలవరం జిల్లాలో భద్రతా చర్య: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "examA": "ఆంధ్రప్రదేశ్ పునర్వ్యవస్థీకరణ చట్టం, 2014 కింద జాతీయ ప్రాజెక్టుగా ప్రకటించిన పోలవరం ప్రాజెక్టు గోదావరి నదిపై ఉంది.",
+    "examQEn": "On which river is the Polavaram Project (declared a National Project under the AP Reorganisation Act, 2014) located?",
+    "examAEn": "Godavari River",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSy0wUTFYWU1xVFVqTVNtalVHYVFjRnBmaUp3S3JaeDdFbS1DLWRGWnd5ZElGak1rRVZsU1lsN0NGQm41LWdtNDk2eXByMzJBMTJVTWxNVy1MOFg1a29rMU10Z0lsYjRWdWt6QVJVcWZjS2VnaWFFQ3VtdF9hZXFEQWhwVzlnRkM3emtkWUxDVnlSWFJmdlVkMmhBRG9sYS0wQk1WTmNRZw?oc=5"
   },
   {
     "id": 202701020025,
@@ -1508,11 +1508,11 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Press Information Bureau, www.pib.gov.in, ISRO",
+    "source": "pib.gov.in, www.pib.gov.in, ISRO",
     "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
     "title_en": "GSLV-F18/NVS-03 Mission",
-    "summary_te": "• ISRO అంతరిక్ష ప్రయోగాలు: స్వదేశీ రాకెట్లు మరియు NavIC నావిగేషన్ ఉపగ్రహ కార్యక్రమాలపై తాజా అప్‌డేట్ వచ్చింది (మూలం: Press Information Bureau, www.pib.gov.in, ISRO).\n\t• పరీక్షా పాయింట్: భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-    "summary_en": "• GSLV-F18/NVS-03 Mission (Source: Press Information Bureau, www.pib.gov.in, ISRO).\n\t• Exam Point: Indian Space Research Organisation (ISRO)",
+    "summary_te": "• ISRO అంతరిక్ష ప్రయోగాలు: స్వదేశీ రాకెట్లు మరియు NavIC నావిగేషన్ ఉపగ్రహ కార్యక్రమాలపై తాజా అప్‌డేట్ వచ్చింది (మూలం: pib.gov.in, www.pib.gov.in, ISRO).\n\t• పరీక్షా పాయింట్: భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+    "summary_en": "• GSLV-F18/NVS-03 Mission (Source: pib.gov.in, www.pib.gov.in, ISRO).\n\t• Exam Point: Indian Space Research Organisation (ISRO)",
     "examQ": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "examA": "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
     "examQEn": "Which agency operates India's regional navigation satellite system NavIC?",
@@ -1588,6 +1588,22 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Madhyamam",
+    "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
+    "title_en": "ISRO will not be privatised, says chairman V Narayanan",
+    "summary_te": "• ISRO అంతరిక్ష ప్రయోగాలు: స్వదేశీ రాకెట్లు మరియు NavIC నావిగేషన్ ఉపగ్రహ కార్యక్రమాలపై తాజా అప్‌డేట్ వచ్చింది (మూలం: Madhyamam).\n\t• పరీక్షా పాయింట్: భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+    "summary_en": "• ISRO will not be privatised, says chairman V Narayanan (Source: Madhyamam).\n\t• Exam Point: Indian Space Research Organisation (ISRO)",
+    "examQ": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "examA": "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+    "examQEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "examAEn": "Indian Space Research Organisation (ISRO)",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRUs1bnJUUllBYnNVanREdTFPVUo0SmRweGprLXBaUWpnbF9nanJPaGx2cWNoZnVpdXh0dnczX01FM01WWmxOaW1VTXpiVWZqaE9aTHNKYWVhN3YxeGU4WDZDZzhGVi1FUnFZSzRnNzduQVliN1dUT2V1elZ4eEFUR2JoVGpqU2JYb3VJY2VBbV9PUmJBZUJZQk9Yc9IBoAFBVV95cUxOZUhwYVlfX3lpVmFNWm1SUEZlalM2aXBmMUVHUWNpamRJQ3VUSTB1TTlWLU1NUWQ2QkhwZE9uV0FVNGp5SUJadW5fTE5WNWctdDlCZU5vRmI1UE84eTFOTmpGY0xEanY2RkJ4YnJFamFiY29UbGdJV1BYREJvYUlqLVd3LVJHeXUyUGF6ZXhRallKUE5pVFV2Q3RyV1JNUFFG?oc=5"
+  },
+  {
+    "id": 202701020104,
+    "date": "2027-01-02",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "orfonline.org",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "AI-enabled Cyberthreats and Post-Quantum Cryptography Migration",
@@ -1600,7 +1616,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2FWcnlrZVVkc04xbDZsdzlRTV8wRF9JVDUtd3RwVzhkM3E5Rm1yTjJIY1REWk9WNnVIbVdvMVgzdzRaazhIVDA3RThWZEF1V3dVMFEyd3hQR0xnNUxmVnVqM2JDZVoxaEtNaEQ4OV9kYkp3NjUwVmctanhnTVd6b3dlSUExa204cENHUW9KbU9JQnlfcEQ3d0xZWU1VdXJqaDhCVw?oc=5"
   },
   {
-    "id": 202701020104,
+    "id": 202701020105,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1616,7 +1632,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LU2c3dW5QX3BYa0ZCdV8tNTdnY3dzcGl6Q3phOG5tSHYxS2YwQUdMU1FIaHRzZElzVHl1MGhCVEZ6eHY4MHFybmJCMDRWR1Nub3JCZkZ5T0ppWGZibFJKOEJIWXhLYjAwaEhkalFCX0ZTbHdi?oc=5"
   },
   {
-    "id": 202701020105,
+    "id": 202701020106,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1632,7 +1648,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ1g0YnNpZnJNdTRobjFwSWN2UVg4Qm45UTB6cE5oN1kyY0pCQTF3NDBKLXFqbllrcGgtamhOX2NDYmpPSDk1T3N5WTFObFhYVXBUQnNrMkRFanItMU93RWUyUFFwTFg3ZXY1dHdFWVFBMzdjVmtWd2RiU09tdHhvby04anBDdEZBWXV6aVgzeHMyTEU?oc=5"
   },
   {
-    "id": 202701020106,
+    "id": 202701020107,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1648,7 +1664,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOXzFDRGFXQ1cyRnkwRVlwcVZneE5iUzJ3ZXlEcjZQUTB3eTBOZHJOSmczSUlsQ05oWVZlRGtaZDZVaFFyNjFMVmdVNjZrSG1WRVRPX2xhVElQR3o1Ti03X01UMEE5SjBRUXdSU2JnOFpZdkZScXUwRU9XRDJpMXdmdlJJdU1ob2dwYkVYd2NzSmVMaFR3S0J1X0RweFdLZ0pvTHJVN3A2TThvclhUUFBQWHlDMFc3LXdaNkcweWJZQVh2dGN1U2NNR09acHpuQ09jY3dnSElpYzQ2MTFaOTVvUTRBcGRJZw?oc=5"
   },
   {
-    "id": 202701020107,
+    "id": 202701020108,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1664,7 +1680,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORFZqYlJmcThZTlRoMElJRGlkZDB5ZDAzamttZllSQXk1ZzVSM3dvZU1aREw2SjFiTUFMMk5rYnFQSl9aeHJkZW9GWFFCVFhXamFLdXlPem43OTJxSEZpU3lRX1NHNG5BRXJ4NENXX0lYSHlzS3hlT2hnRkt6X3VFQ2J6aXpPTzB4SkFiMlBENFlOVnB2RFJ4UDlKS1RFMHNrSnpGQnlJcGk0MUV2SHhoRkhKZkZOQ1hIY0dfbUE0MlM?oc=5"
   },
   {
-    "id": 202701020108,
+    "id": 202701020109,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1680,7 +1696,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdmxFTlVHUkVBU0NwV0NYQ2VpREw5Q0xNZ09VS01CRHBMaGxseTc2MEhSckI2ajFrTnJYdkhDTWZwQzhfWjNCdXhPejRMaTg3QWhjTmFZTHJLSVNRV2ExczlLWkZOdExKTW5vWExpQ2hGa1VQbkNlV2dqOU1oVWM5LTVBdHZ1RnJmcndwUDBlTURySW9JTXYtaHozdVEzUlQ4Y2ZyS29jUGJUYmcyYnpGWTUzNUtNRDQ?oc=5"
   },
   {
-    "id": 202701020109,
+    "id": 202701020110,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1694,22 +1710,6 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQc3JaUWNzcGp4QkJER2VEODNvcXd1M0lXaWU5aWZ2Q1hIZ1NIeHF2UDFlR3U1VHlWTU5VUEtDVVZaaDVSelc2THZ2ODBJbngtaEZYdVV6aTR2eHRJRW1vdEFYNTcxRjg0bFJqQUw5Z3BabmlSX1Y1ckxRMHJIY0R6RU9MekpsdnY3dlFWMDljVEtQX1lQa21qdmR6QWZFdURieFJEWURLR2NHWEswNGVyeExJNDdOaWpIbmpjSVl3Tnk0cVRMT2hWa0lyMGlPbEMyNmw5LUMxRzFlaENTMGpRUXNkQkducFh0YXZOS1NUQjU2b3RTR1BIcUtDeUc5Yk9WMDdob3ktQ2dtMmV3RE9GcFVGUQ?oc=5"
-  },
-  {
-    "id": 202701020110,
-    "date": "2027-01-02",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Madhyamam",
-    "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
-    "title_en": "ISRO will not be privatised, says chairman V Narayanan",
-    "summary_te": "• ISRO అంతరిక్ష ప్రయోగాలు: స్వదేశీ రాకెట్లు మరియు NavIC నావిగేషన్ ఉపగ్రహ కార్యక్రమాలపై తాజా అప్‌డేట్ వచ్చింది (మూలం: Madhyamam).\n\t• పరీక్షా పాయింట్: భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-    "summary_en": "• ISRO will not be privatised, says chairman V Narayanan (Source: Madhyamam).\n\t• Exam Point: Indian Space Research Organisation (ISRO)",
-    "examQ": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
-    "examA": "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-    "examQEn": "Which agency operates India's regional navigation satellite system NavIC?",
-    "examAEn": "Indian Space Research Organisation (ISRO)",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRUs1bnJUUllBYnNVanREdTFPVUo0SmRweGprLXBaUWpnbF9nanJPaGx2cWNoZnVpdXh0dnczX01FM01WWmxOaW1VTXpiVWZqaE9aTHNKYWVhN3YxeGU4WDZDZzhGVi1FUnFZSzRnNzduQVliN1dUT2V1elZ4eEFUR2JoVGpqU2JYb3VJY2VBbV9PUmJBZUJZQk9Yc9IBoAFBVV95cUxOZUhwYVlfX3lpVmFNWm1SUEZlalM2aXBmMUVHUWNpamRJQ3VUSTB1TTlWLU1NUWQ2QkhwZE9uV0FVNGp5SUJadW5fTE5WNWctdDlCZU5vRmI1UE84eTFOTmpGY0xEanY2RkJ4YnJFamFiY29UbGdJV1BYREJvYUlqLVd3LVJHeXUyUGF6ZXhRallKUE5pVFV2Q3RyV1JNUFFG?oc=5"
   },
   {
     "id": 202701020111,
@@ -1732,22 +1732,6 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "DT Next",
-    "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
-    "title_en": "ISRO invites scientists to explore cosmic mysteries via XpoSat",
-    "summary_te": "• ISRO అంతరిక్ష ప్రయోగాలు: స్వదేశీ రాకెట్లు మరియు NavIC నావిగేషన్ ఉపగ్రహ కార్యక్రమాలపై తాజా అప్‌డేట్ వచ్చింది (మూలం: DT Next).\n\t• పరీక్షా పాయింట్: భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-    "summary_en": "• ISRO invites scientists to explore cosmic mysteries via XpoSat (Source: DT Next).\n\t• Exam Point: Indian Space Research Organisation (ISRO)",
-    "examQ": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
-    "examA": "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
-    "examQEn": "Which agency operates India's regional navigation satellite system NavIC?",
-    "examAEn": "Indian Space Research Organisation (ISRO)",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUXRvTWVfN0ttQXNkbkROZjg2MzRTNmlnSlpHN3ZNR0tNWjJmWU5GcnNYN1B4b25GTkIwODFMS2s0RzlSb2Yyb0tnTTcxM2w3QkZVMmFuY28taDdoY2hEc3hDQ2tnTTdWY2NPRktlN2JGd2dkSjNsbkdjRkw4TkJfekRWc19hWEdzSjZHYWRuLTlORkZtb2pyQkZtdjE0MzDSAawBQVVfeXFMTW1rR1FsamZma2lrbmItYVdvWExZdWVDaTZ6UzRWaVBzZkxDbEZEZEh0Q19VRm9vaWVvaVE2ay1NUlJRYXZKWmt5TTJGMmM3QzNUU2FUczI5dlIzTE9BanNBVEdyTmlFcnpZdUp1ZkowLXpnc09QVEtpVFU2cE03R1U3c3IzcWRTUEd4R3dvbEktNFhjajhLOFJVZl9hSFA0aWxOeUVJcG9VVHNxdQ?oc=5"
-  },
-  {
-    "id": 202701020113,
-    "date": "2027-01-02",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "The Hacker News",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
@@ -1758,6 +1742,22 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpbVRkekVDRUZxeVltLTlTOVVOSlJOdXhkNDFGQkZnZzZqVzhoTnhyRTg4SElwY0hzcjhXaWVEbjdzRUVCLUhqNTBTajZMZ21RSW51Qy1NV0N5c1puVldHSS1BUEg0aEhzNGZ3YWNPbzNIcjRLUjhXSXlZeWk?oc=5"
+  },
+  {
+    "id": 202701020113,
+    "date": "2027-01-02",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "DT Next",
+    "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
+    "title_en": "ISRO invites scientists to explore cosmic mysteries via XpoSat",
+    "summary_te": "• ISRO అంతరిక్ష ప్రయోగాలు: స్వదేశీ రాకెట్లు మరియు NavIC నావిగేషన్ ఉపగ్రహ కార్యక్రమాలపై తాజా అప్‌డేట్ వచ్చింది (మూలం: DT Next).\n\t• పరీక్షా పాయింట్: భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+    "summary_en": "• ISRO invites scientists to explore cosmic mysteries via XpoSat (Source: DT Next).\n\t• Exam Point: Indian Space Research Organisation (ISRO)",
+    "examQ": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "examA": "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+    "examQEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "examAEn": "Indian Space Research Organisation (ISRO)",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUXRvTWVfN0ttQXNkbkROZjg2MzRTNmlnSlpHN3ZNR0tNWjJmWU5GcnNYN1B4b25GTkIwODFMS2s0RzlSb2Yyb0tnTTcxM2w3QkZVMmFuY28taDdoY2hEc3hDQ2tnTTdWY2NPRktlN2JGd2dkSjNsbkdjRkw4TkJfekRWc19hWEdzSjZHYWRuLTlORkZtb2pyQkZtdjE0MzDSAawBQVVfeXFMTW1rR1FsamZma2lrbmItYVdvWExZdWVDaTZ6UzRWaVBzZkxDbEZEZEh0Q19VRm9vaWVvaVE2ay1NUlJRYXZKWmt5TTJGMmM3QzNUU2FUczI5dlIzTE9BanNBVEdyTmlFcnpZdUp1ZkowLXpnc09QVEtpVFU2cE03R1U3c3IzcWRTUEd4R3dvbEktNFhjajhLOFJVZl9hSFA0aWxOeUVJcG9VVHNxdQ?oc=5"
   },
   {
     "id": 202701020114,
@@ -1796,22 +1796,6 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Yahoo Finance",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "3 Quantum Computing Stocks That Could Help Make You a Fortune",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Yahoo Finance).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• 3 Quantum Computing Stocks That Could Help Make You a Fortune (Source: Yahoo Finance).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZkVLcXU2c2Q1b1pRLWhiWWFjeDF2MXU4X3YzaFg5Y2NJTmVSSk1uN2dhb0lvbjc5a3ZCc0pLRmxER3AzY0NjMUktTF9EdHhPR2ZwMWd1Nk9Vd1Jjdm44azBUTVE1UjlMZDNpWkhsUm5ocHR1c0VFVHlNeEZMNHpTVHBIdmQyTE1VbWpsSWtZV3VhZGczQkFsSmdxaGtodw?oc=5"
-  },
-  {
-    "id": 202701020117,
-    "date": "2027-01-02",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "The Quantum Insider",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
@@ -1824,23 +1808,23 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPM2JKMzlfVmtDdWxtM3MzbkpfaFlaRWxfLTRwbDVwWThFZ1FnUlk0bUxYb3VSeUMzZHc1ekZ4OHZKZ2k0SUxacDJYTUIydkRzcnVBb25YVnZKRjlkY1U1Zm9nR2xUVnh2bnFLY1pMM2xHaDBEZEFoQ1owcjctcXlfQ3M2ZXRMX1cyYmZBTXR4cmRZdlRvR0xYRW1CVl80OWEzdHpWTXVqWnVEOFJuV0Q5MUlPTS1rNHpaQ0VVXzNmS2wwQWNFU1BqVWNJbw?oc=5"
   },
   {
-    "id": 202701020118,
+    "id": 202701020117,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Ars Technica",
+    "source": "Yahoo Finance",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Exotic quantum vortexes can be modeled with soap bubbles",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Ars Technica).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Exotic quantum vortexes can be modeled with soap bubbles (Source: Ars Technica).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "title_en": "3 Quantum Computing Stocks That Could Help Make You a Fortune",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Yahoo Finance).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• 3 Quantum Computing Stocks That Could Help Make You a Fortune (Source: Yahoo Finance).\n\t• Exam Point: National Quantum Mission (NQM)",
     "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa2I1a0pzeTlRYndBUEFJZ3FHV2g0a0g2OENzZzdteU41bzIxVzRVczVzdHFhbi15QUlRTENCNG5MdndBZjJnSkx5LUlpbm42OTJLUW5fbzBCbVNMQktESGRvWXJoQlRwZ2FLQ2ZXZWNUUll6dFBOUktMYnZvREgyQjBiejBaLUlHR19oMXdCQ2wwdkxNZnU0RkZIWVpFZw?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZkVLcXU2c2Q1b1pRLWhiWWFjeDF2MXU4X3YzaFg5Y2NJTmVSSk1uN2dhb0lvbjc5a3ZCc0pLRmxER3AzY0NjMUktTF9EdHhPR2ZwMWd1Nk9Vd1Jjdm44azBUTVE1UjlMZDNpWkhsUm5ocHR1c0VFVHlNeEZMNHpTVHBIdmQyTE1VbWpsSWtZV3VhZGczQkFsSmdxaGtodw?oc=5"
   },
   {
-    "id": 202701020119,
+    "id": 202701020118,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -1854,6 +1838,22 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "examAEn": "Indian Space Research Organisation (ISRO)",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZC0yOG9USE5PWV9yNlF4NWp4UFdsQl85c0wxVllUU1p6QXNDMktwU2ZNYUpaTEkyajJYYnlNX0daOWRlWHJ3TWhmTHZQbGk2djRmZm1POE9NbFo1c0thc2JJNEFwZlZ0WF9NQ1lwTnpTbmtYMVhsSklqOVZsakpOSlJSZ0VGSkdnaEd2X1k2Y05ndk9jNFl1TzRGT2FRSk0yenNCaDdDdnhpUExnSFNWaUNmLTNvdEdHQUHSAcABQVVfeXFMT3lEQXBKMWxQRG5YdEhNLWZsRHduTVpXUHVEMENVU2dHR1hGT2s1N0VOYk1iNlVxaGkwS3lpUzI3QXhjSC1DdEUyMmpjQW1Edm5lRTV3WnhwQkpEbEFaT2F2RTRJcGZ2dUNzZ3ktYWU4YVpIN29yLVhDRFhnMHdFUVJzMXpMbS1EM1hoTmRTcU9zazktV3g0TGJzSXRLMDBwYUttVkJjQl9kVHFmZjlYaEFHYWxrc0lMSkRLWV9zNV9R?oc=5"
+  },
+  {
+    "id": 202701020119,
+    "date": "2027-01-02",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Ars Technica",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Exotic quantum vortexes can be modeled with soap bubbles",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Ars Technica).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Exotic quantum vortexes can be modeled with soap bubbles (Source: Ars Technica).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa2I1a0pzeTlRYndBUEFJZ3FHV2g0a0g2OENzZzdteU41bzIxVzRVczVzdHFhbi15QUlRTENCNG5MdndBZjJnSkx5LUlpbm42OTJLUW5fbzBCbVNMQktESGRvWXJoQlRwZ2FLQ2ZXZWNUUll6dFBOUktMYnZvREgyQjBiejBaLUlHR19oMXdCQ2wwdkxNZnU0RkZIWVpFZw?oc=5"
   },
   {
     "id": 202701020120,
@@ -2052,22 +2052,6 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Quantum Zeitgeist",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Defects Can Make The Whole Quantum Spectrum Cluster Around A Single Point",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Defects Can Make The Whole Quantum Spectrum Cluster Around A Single Point (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONmduanJnVHZaV2QwTWcxNzUyMkZPbm5yNVBmZmJlNURKU3ZULVpTcE9YTzdkd0tONURwWmtmV24yaWVRMnU3SGJiRXVTNUZPWlh0VjFjSVFiY3l0LXMxQTFDN2ZlS0U3bTdWTEl6dzM1Mm56dE00cG0ydzdna3JEOW5uUXFQR1dBaFhiMkpHeHQ?oc=5"
-  },
-  {
-    "id": 202701020133,
-    "date": "2027-01-02",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "WSJ",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "Bitcoin Pares Gains From Year-End Quantum Rally",
@@ -2078,6 +2062,22 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeUtERE1yV3ZvWE42Q2tHeml6NWNfbVFxSjJOWXBQb1RkU21QVTdKcnMycE9UeThTMm9SVHBPeG9ULVNDVkNuVWVWbThoMDV1Nk53S2V5cGk3OG9NbjZvNGR0eEE1WmMyeGZ2amxwTnAzTUR2MWJmbEtvU3dGY04yVjhwUDhFQlFDeGdhWHNrcktBRkdBY3dVbXNJVkZOLTJYM0xSRW16bw?oc=5"
+  },
+  {
+    "id": 202701020133,
+    "date": "2027-01-02",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Quantum Zeitgeist",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Defects Can Make The Whole Quantum Spectrum Cluster Around A Single Point",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Defects Can Make The Whole Quantum Spectrum Cluster Around A Single Point (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONmduanJnVHZaV2QwTWcxNzUyMkZPbm5yNVBmZmJlNURKU3ZULVpTcE9YTzdkd0tONURwWmtmV24yaWVRMnU3SGJiRXVTNUZPWlh0VjFjSVFiY3l0LXMxQTFDN2ZlS0U3bTdWTEl6dzM1Mm56dE00cG0ydzdna3JEOW5uUXFQR1dBaFhiMkpHeHQ?oc=5"
   },
   {
     "id": 202701020134,
@@ -2164,16 +2164,16 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Yahoo Finance",
+    "source": "BigGo Finance",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actually the Solution'",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Yahoo Finance).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actually the Solution' (Source: Yahoo Finance).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "title_en": "Gram Foundation Tightens Telegram Integration as TON Preps Quantum-Resistant Mainnet for March 31",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: BigGo Finance).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Gram Foundation Tightens Telegram Integration as TON Preps Quantum-Resistant Mainnet for March 31 (Source: BigGo Finance).\n\t• Exam Point: National Quantum Mission (NQM)",
     "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMEtsbU8wZzdnTmU1cFdkQUhsOUczalM2VlQ4ek9fY3FJaG9oWEpCWExtSDZMX2M0UHlHWDlONFdmUi1oMXlLUmUwdHROcGhhdmpZS0dkNU1tNjJJSGZHaE5BVE0zelY5a0dCSS1UZ3FIdEExWHlXY0ZjZ2tlSmpnWi1kVU92ekJ5TW5NQUtQMXF4QnhwSjMxMkl3?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfeHlfd3U5Q1JjTXlfcjl2Vk9TOTVYQ0trdHI4RWZVWVV5YTFsSTBwYnJSVW1KRXluRWYtamp2RmV2ckF5d0RNZlFOQWduS0tveG1UX2ZMQ0hGZm5TZzhZU1g4NkRGSUJEbk4wcTJTaFpUUHRuS3c?oc=5"
   },
   {
     "id": 202701020140,
@@ -2196,16 +2196,16 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Quantum Zeitgeist",
+    "source": "Yahoo Finance",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Finite Heat Baths Limit Quantum State Transfer, Poland's University Of Gdańsk Shows",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Finite Heat Baths Limit Quantum State Transfer, Poland's University Of Gdańsk Shows (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "title_en": "Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actually the Solution'",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Yahoo Finance).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Is Quantum Computing the 'Big Bad Wolf' Threatening Bitcoin and Cybersecurity? D-Wave CEO Says It's 'Actually the Solution' (Source: Yahoo Finance).\n\t• Exam Point: National Quantum Mission (NQM)",
     "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMTN1MHZodnVUUWFkMkUyT2FyMncyWHJjZV9IdzF1c0JYN0ppdzZNWjhRdC15ZjZ2bDAzdTExMV85UkZ5M2J4OXdMY0RTQXNsVGhqUmR3TTFTNkI5SThYZS04UkpOU2F5SjZNNS1NV0dXVHNBNkRWU25peXE1SmdjblZB?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMEtsbU8wZzdnTmU1cFdkQUhsOUczalM2VlQ4ek9fY3FJaG9oWEpCWExtSDZMX2M0UHlHWDlONFdmUi1oMXlLUmUwdHROcGhhdmpZS0dkNU1tNjJJSGZHaE5BVE0zelY5a0dCSS1UZ3FIdEExWHlXY0ZjZ2tlSmpnWi1kVU92ekJ5TW5NQUtQMXF4QnhwSjMxMkl3?oc=5"
   },
   {
     "id": 202701020142,
@@ -2228,6 +2228,22 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Quantum Zeitgeist",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Finite Heat Baths Limit Quantum State Transfer, Poland's University Of Gdańsk Shows",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Finite Heat Baths Limit Quantum State Transfer, Poland's University Of Gdańsk Shows (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMTN1MHZodnVUUWFkMkUyT2FyMncyWHJjZV9IdzF1c0JYN0ppdzZNWjhRdC15ZjZ2bDAzdTExMV85UkZ5M2J4OXdMY0RTQXNsVGhqUmR3TTFTNkI5SThYZS04UkpOU2F5SjZNNS1NV0dXVHNBNkRWU25peXE1SmdjblZB?oc=5"
+  },
+  {
+    "id": 202701020144,
+    "date": "2027-01-02",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "TradingView",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "Gram Foundation and Telegram Expand Cooperation, Plan March Launch of TON Quantum-Resistant Mainnet",
@@ -2240,7 +2256,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNN2N2S0NmWGhMYzJSWVEwYThJeklmUVJXNk1vOTJobGpOYXBhMm1YRHkzSkJpekRXbnVsNG43V2VhWTdpWS1NcDk2WG4xVkI2dS1vZUZlZU42MndWWnN2OTFVdHRRcDh1Wkh5Zkx6ZE1HX2pBSk9tYk1MOVlBb3BvdHpnRkxmdnhNbkp5cm1vNWpkYkpJdG8xQjc4d3BrOGtjdXVZYWpvMXB1RWhYaU9lVHNZNzY4ODFyd2FWaFZmWWY2dmg4NlNTZnYtc0xRbVY4Q3ZreXhiaG1CcURVTjkydDdpS21WUXVMdFdUQTFXS2d4TVE?oc=5"
   },
   {
-    "id": 202701020144,
+    "id": 202701020145,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2256,7 +2272,23 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV01lUXh2QXlpNGtzYnJDWHNvaFQzTUJzRWFvbjdqbVRzRXBvMDJHT1M0VEc5NlhsaVVRUy1NM0VOUFdWRmpzZ0MwbnRRLThzZ2JjRmR5RnRIcVNpeENJbmpIYS1fR1hjWGxoMnl2cVMxSl9MaGgtTjJQdlV0UkhidGhiWjB2bktnZS1CZVFB?oc=5"
   },
   {
-    "id": 202701020145,
+    "id": 202701020146,
+    "date": "2027-01-02",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Quantum Zeitgeist",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "FinQbit’s Quantum Pipeline Matches Classical Option Prices",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• FinQbit’s Quantum Pipeline Matches Classical Option Prices (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMEQzZWxiR1VINHJZZW15UkVvbDJuamJIZVZDZmxiVVpNLXhxOU84QjRMWGpsOXF6WkNud3NZMXFsUmFXakRCczVWU0NQcHJlTC01QUVaSU1zTG1Wcm1kaGN5N1dmenFyY24tZlNMREpYS29uQ1B4RkJEU1l5QUptcGxwN3M5TVpSdEotMklQVQ?oc=5"
+  },
+  {
+    "id": 202701020147,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2272,7 +2304,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByTWM1Q2YyQjZDMHlMeXNxbXQ1S3NPN0szS3ZLc2Y0VDVwR19nVjFaTUh4ZGZETEYxOTJTa1Jfc1VJM1AtWHM1Tk1kQjJFVE5NeVJKWVloaXBPcnYyNzRrQlNHZ01QRDBjZUJrbU5NUkVGaEtlSmc?oc=5"
   },
   {
-    "id": 202701020146,
+    "id": 202701020148,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2288,7 +2320,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94bVIyaXJyLTBkVWpmeVVUSFZhbk5fcV91T3JNYzV3TEplOUFWanhiemZZOXVLbnRHc1VZY2NXQlNXOHowdFBVUjE1SEFxMVNUX2xPcVZOdURYbnJESU05ajhSaFctUzdfbTZmUmktck5rYlNpbjZrSndPNXdZeE0?oc=5"
   },
   {
-    "id": 202701020147,
+    "id": 202701020149,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2304,7 +2336,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HTkduN3RxcjdTOWRqcnhpWVVaelBDcWhQel9idHV5RUI2TndhU1lGUTIyZktXUHlUMV9fMHJXeG1WU0FtWncyZ2xtNTBEc3NvUGdwb1c3M1B1MFM2RkdlbExLWmJCdm5nMHJiY1dUZlBsTEh6TlloYzJXZWY?oc=5"
   },
   {
-    "id": 202701020148,
+    "id": 202701020150,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2320,7 +2352,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnlaZnljQ2ZISDJPbzZEUkx3eHY2MjE3dGVsYnRWblYySkg1TER1Z0FxbnI1RVY3akgtQmhtYXQ5a1hTZUxLVGpFZU5jY0tvSFY4a05Pb0JQbWlKc2ktV29QNXFQS0tRWDFVUzIxOVZqVWYzNnVBZy1HNFdmWW9aOVJoNHdiTHJ3YUxfV3lWWDVQY0pKRFpQRDZkMjltdVJNbEE4X200bDZwMG4xU2o0?oc=5"
   },
   {
-    "id": 202701020149,
+    "id": 202701020151,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2336,7 +2368,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRm5hNkNTb05DeC1ndE80X2J5N0J1NTg0ZmRrUld3d3FWOXVGeUVBUTlXX2s2TEUwdHVnRHVGZmk1LXlWUHpKZndJaVg5X2JsQWY3VF9FWEc2dnphUTgwVldScndGekFUQjhuN3NvUDg5Nzc2aV9MRjlqUUxWZWtKOFNpcG5RUFVHUVpTd3ZVcWxQOTNaWjJMckN2elk1OUE?oc=5"
   },
   {
-    "id": 202701020150,
+    "id": 202701020152,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2352,7 +2384,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeUNxaDF2Zl9NRmVWU3A0NmoxZ3hqUmJnX1B5NGgzUGlKZUMtdmxpM1FFUzlwUWlCRU9GakthQkRvbm5ORUNSaXI1bm1iU2tDWU14R3JqX0oyaGl5MWJYWnhneXN5NlhlQUlEc1N5OFRxWTRBVVRiYnh5bUl6eUlOQ2ZMejlfVFBFdTBINmc0VDRFYlladEUtRHM3VHk1S2FxdVE?oc=5"
   },
   {
-    "id": 202701020151,
+    "id": 202701020153,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2368,23 +2400,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUmVPel93NWozTEJkLTZzVldFMTdRc09GWFZGTkNMTHg2X1pEMURNWXZXNlJTMHJFcHB1M1R2YjcyTmhjOU1ObFM1QkxLZ1RDaXRjWG1rakJVSERPRGdSVVFyVWNkaTRveGgxeDF6Sldjc2Q4YS1IY2lNejA5ejdhTHFMR1IyY2RJNDVRNWFadkhxS0hqNE5VSzhoYmkyWUM2aTBic3puVUxxMkg0V2xoQ1FWYl9oWl9saHgxWjQ1a1hHQzY2MFpNSFRPU3ctUTdWaG1QZkNST01uUVBY0gHjAUFVX3lxTE1USVVzRHBnc2NIZmZJS05aM1YzQS1RNnNxcnBuSHJQNFNMT3ZiVTZmZVgwcDZrWjBVNW5lV05HeFNBNjdTd1c3RWU3WjZraTNCTHR6a2FCTHF2YV96dkpBeXJnSEtid2ZYOG9tdjkzTkxSYnVRSlBZLVBmRTNHdXZ3a0tINHlOY3BvYnhrQkdlcTFIRWo5X21HX3UwSzQyOGNIaVQxZWxLaHdaQzBfekllWWtlRi1uY0cxOWlhWVdLUjE2dXRxblgxbURSUEdSSTUtOFJmRlo4NElsV3lmbWVOTm5R?oc=5"
   },
   {
-    "id": 202701020152,
-    "date": "2027-01-02",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Decrypt",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Decrypt).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check (Source: Decrypt).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk5pYnBCb1VwRU5BNDlOT1NVeUdNM1JiZlEwdjM0TWpfdkRWVlN1blFNdGhobl96QlRzUHZ1X3Z4MC0xbUcyUVlWdlR4bFBySi0ycTl0TjBYSElIQ0FQZ0M5VzJGUWV0VWNXZHMxb1NsMmFFQ2JBY0V3ZDdjT2NvVWlvcFVVT2c?oc=5"
-  },
-  {
-    "id": 202701020153,
+    "id": 202701020154,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2400,7 +2416,23 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSUVzVnQtY0pxdUFTRm5STmw3S21FLVR2UUpFWHRWbGtib3dHa2h4bF9OLXdCUXhMdW1CQmhLcThJc3V1R3NoSFlmaU1yTmRjRGZaYVBITTBYelJvajM1ZmQ1VGUwdkRNUUxzVFNoS0hxQlExcVNZVmJFellrQ1IwYzhiUS03bDAtQmQ3ZjUzTmtsbmNvWTBOQ01GU1Q2QWlyR3hpRVN1cG42aFdTMnY3QTFucnRucUVaRFU2WXlMQVZWTU1wWkQ1Zndod3NoZnRRUWNTZNIB2gFBVV95cUxPX195VjU5bFoxdjFnWEoyQWVjZkhCX0pobmFjNmM4SlhlZjJPU0tjUV9sVjJORExIWl9OMFdwNlh0bTlxMXJtNllYVVFSZDRUZEJJcHRrMjBpVUpiM0VhQnAxTTJPZHJRaUc2OUZ3d1A0RzlHb0xxeXZpSHZ2dFB4ZllxU3VPWW5RN191b0Q2U2NQbmlsQl9TaWMzYUs0cm1FeUtjRzdnZUZVTFVWNV9kM0RleXNhSXJoXzQxSWtIRmJBbVRjS0FYWGxZcDlVbkJBT1RRTVozWkk3QQ?oc=5"
   },
   {
-    "id": 202701020154,
+    "id": 202701020155,
+    "date": "2027-01-02",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Decrypt",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Decrypt).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check (Source: Decrypt).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk5pYnBCb1VwRU5BNDlOT1NVeUdNM1JiZlEwdjM0TWpfdkRWVlN1blFNdGhobl96QlRzUHZ1X3Z4MC0xbUcyUVlWdlR4bFBySi0ycTl0TjBYSElIQ0FQZ0M5VzJGUWV0VWNXZHMxb1NsMmFFQ2JBY0V3ZDdjT2NvVWlvcFVVT2c?oc=5"
+  },
+  {
+    "id": 202701020156,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2416,7 +2448,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeVp0b1dzNnpxVFQ1eE92RW1YUXZDSndTdEVMRGtmMDdPQUR3VVN2dUJQUzJuQ1RMRm16VV9CLWp0OXhQZ01WVHliQWRFZ2FDV05DMHFjalBYejBqQmtwTVY0bHFiOVFwZVQwMmZPcm1hODVaa1l3N0QzQkxreHQxUzdVX19KN3FmNlRXY0pKWWpfYmZ3aS1mUkhjbmt2S0RiUk5XRmoxdFdVYmNNdzZDRlYwci1ucGVVX3JqZmFsYUZ6dFdHNV9PeXozVFIwWTF0b05DR1hEdnBxX3I4R2M4?oc=5"
   },
   {
-    "id": 202701020155,
+    "id": 202701020157,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2432,7 +2464,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM0tBRmRwcXFOQ29Zd21YVE12VXM0M3gtc3dyWTBaeTNoNmxoNW55SVFhUmFXWUdLWFNFNDdjTHd5U1dOMlhsRUI3OXplcGpjX0xBdDNEbnBISVNyMTJ6Rzg5M3hRZ3NDTjZkVlpMclFncTRXenQxamd0czBEWDJ2YjEzS0p4WUpQbzlzblF3TDh2dThPaGpuVFE3RlVBam9Db3ZLeTFPd9IBrAFBVV95cUxORmlkek84UXJINVllMGtWLWU2REFpaEZPNXZWTUlQSEZkQmluQ0RMZXFPS0VlRkROTGxubkFJaWRFc25fdklHSnN1aGtjaG5DWS0yRWZscExJb05PZS1vU2NpN3lWQ2p1dkJXbnJaSVlfMmgtTEd2V0xVWVNid04tNzFjZElub0dqOTNtd2toUmszRnhPaThGSTRRZzVObUpSbzl5czREN3ZsOVRQ?oc=5"
   },
   {
-    "id": 202701020156,
+    "id": 202701020158,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2448,7 +2480,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tQVd5Rk9HTDlaaTVLZndreG42RzhVTzN0d2Jhd1Q1ckpZa2l2NHJQRUpZTkxTdVVtTzE3NC04RS1qTlRienYzOG9HcENmQ0ttQ1RGdGNMWGNnYW8?oc=5"
   },
   {
-    "id": 202701020157,
+    "id": 202701020159,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2464,7 +2496,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT3IxVkd6NlBPYktsYk5CbkEzckFNU3RyMDZBeW5ISHpheE9WUHdqbnlrV2NuV21YTFBZa3FZQnBHSjhrdjc0Tl9ZYkF0MjJ0d2RDVDUyUWU0WUM5R0R5Wm1pUERkNUg1cHQ3VDQ0WTk5UmQ2VktVZXJNdEU0YkczM0xqUkJjQmZWVDlGZ01GT0NnRHA4NkpfSTVISWJOM2k0Z2dUNExyNA?oc=5"
   },
   {
-    "id": 202701020158,
+    "id": 202701020160,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2480,7 +2512,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZkJkZFB4QzZQNTlBTmxqT0FFU1doRTFZa2xlZWFJNEVfbVFFdFZ3NGdvWG5iUEp5LUljZy1jWlpoRHZ0OVExSVhadmg1MTBaVXVxLXlMT29OVEpuaGFwM0QxZDdJNFA2VE5HdmxaclZJLWFRV3RBU082NDRaQUNLSTRXUQ?oc=5"
   },
   {
-    "id": 202701020159,
+    "id": 202701020161,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2496,7 +2528,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3R3eEJMbFVIMjg0aFpkN2g2M2VQaTBHUjVpZnZ0eVozUDlzVzZ0ekg0YzRZLUFzNlNON0ZzcFN4dGpnNDdzQWh2TlkxUldYYk05YkRLbmk1WklHYmVpN0JTY2tYT183cHlSWE1nRGdnTV9IQ0dGVjZ5c3hjWGtoZ3dQaEY3MWdWM3NDcA?oc=5"
   },
   {
-    "id": 202701020160,
+    "id": 202701020162,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2510,38 +2542,6 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQlZERm5aVXFxS2trZHliNXdjdmhya1BsTEVOWlREUUhXbzZsc2ItZDVLek51X0tSNk1UYW5GRndXNDlUd0ZzejEtVjNHQU1yOGx0R2lIa2ZnY0NDeHlxV1pyVEZzQTNTZUtRWkZRQ1d5cWYyT25KbEY3ZXU3RkJpX0ppQWlaRnc?oc=5"
-  },
-  {
-    "id": 202701020161,
-    "date": "2027-01-02",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Photonics Spectra",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Photonic Building Blocks for Scalable Quantum Technologies | EPIC Insights | Jan 2027",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Photonics Spectra).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Photonic Building Blocks for Scalable Quantum Technologies | EPIC Insights | Jan 2027 (Source: Photonics Spectra).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOckpGejZsMGNQYUFORS1MbmlKQV85NkdjWXpxTmh0NkRidVBSMlN6ejZ3cmppSi1EWTZBT1hYX2dERGNzRVFiWkJHRkItb0RXU1gxOW5zR2JoSlpCbE96X2ZrX1RLQmdfNmN4NnhSdUNXdkg2cU10ekdFczlVUURCXzN0X1lRa3FtRTFmVGxsS3BEVUdz?oc=5"
-  },
-  {
-    "id": 202701020162,
-    "date": "2027-01-02",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Quantum Zeitgeist",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Quantum Krylov Method Aids Finite-temperature Correlations",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Quantum Krylov Method Aids Finite-temperature Correlations (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYlFLaFZYZ2k2MXNiTkhZcUpscHV0SkVfTUVvX0tsN3JqT2ZkeFFMNkxlNjEwNW95d243UkhHWnRNQkVJcW1sN1NfSDJuSGFVWFI3X2xKNDhDS3VvQTl2amgzYVBGUTA3ZU1pMDJ0SDlET3FnSFJBTmVybnQzTDZXVHZ3?oc=5"
   },
   {
     "id": 202701020163,
@@ -2564,6 +2564,22 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Quantum Zeitgeist",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Quantum Krylov Method Aids Finite-temperature Correlations",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Quantum Krylov Method Aids Finite-temperature Correlations (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYlFLaFZYZ2k2MXNiTkhZcUpscHV0SkVfTUVvX0tsN3JqT2ZkeFFMNkxlNjEwNW95d243UkhHWnRNQkVJcW1sN1NfSDJuSGFVWFI3X2xKNDhDS3VvQTl2amgzYVBGUTA3ZU1pMDJ0SDlET3FnSFJBTmVybnQzTDZXVHZ3?oc=5"
+  },
+  {
+    "id": 202701020165,
+    "date": "2027-01-02",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "NASA (.gov)",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "NASA Takes Quantum Communications to Skies",
@@ -2576,7 +2592,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Zdkd2TU9XTm91WTVhbDBGM1FkaEItSDJadG1ybXlCYnpuRzZOcEdMLUJwX3hDTkFVUEhmZzFzckM2RTRTbkJUUzFjdzh2VUh5NXdNQmVFVXhyaWprUUZESERpNlh0QmxENThlR2QzWQ?oc=5"
   },
   {
-    "id": 202701020165,
+    "id": 202701020166,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2590,22 +2606,6 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNWpwMHRNblRhSjlsQ09JMUlyRFpTMlptNkVOTGNDU1dWM2RTN0NLTDBLUTdZN3Z2TjBFLXNDVzExRzJuZjNnQkl5b0F2T2ZtLTNWVGZXeWlhRndtVEVLaUVWMG9wc0l2R01uR1J3cjN0SkVFd252QWZ6Sy13RG40SEFmZEZKY2FL?oc=5"
-  },
-  {
-    "id": 202701020166,
-    "date": "2027-01-02",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "BankInfoSecurity",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "How to Make Post-Quantum Cryptography a Continuous Process",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: BankInfoSecurity).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• How to Make Post-Quantum Cryptography a Continuous Process (Source: BankInfoSecurity).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFFWdlZSbW5wNXMxcGNqdkJQSjh4QWRBSzlUX1k1WXAzTExYa3Z6S1lManFqODA5MEg5c0tvYkJCSXJRdzFHWTJJdndRb0tiblZ1VzYtdTlPelJFcFhLRl9lOWxwN0VXamNuSU5NMkFPbXFRNkVJc3BoSkwybUo3b1plQUpZSG5HX0h6bVk3dGZhQ3lmalN4ZDhEXzlYZw?oc=5"
   },
   {
     "id": 202701020167,
@@ -2628,6 +2628,22 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "BankInfoSecurity",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "How to Make Post-Quantum Cryptography a Continuous Process",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: BankInfoSecurity).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• How to Make Post-Quantum Cryptography a Continuous Process (Source: BankInfoSecurity).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFFWdlZSbW5wNXMxcGNqdkJQSjh4QWRBSzlUX1k1WXAzTExYa3Z6S1lManFqODA5MEg5c0tvYkJCSXJRdzFHWTJJdndRb0tiblZ1VzYtdTlPelJFcFhLRl9lOWxwN0VXamNuSU5NMkFPbXFRNkVJc3BoSkwybUo3b1plQUpZSG5HX0h6bVk3dGZhQ3lmalN4ZDhEXzlYZw?oc=5"
+  },
+  {
+    "id": 202701020169,
+    "date": "2027-01-02",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "TradingView",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
     "title_en": "Ethereum Quantum-Resistant Testnet orb-devnet-2 Launches With 200 Nodes",
@@ -2640,7 +2656,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVXFEaHBINThZalgtMTBPUFN1VjcwT0xndUExclBmaGtaWThEVVYtWk4yaHZ3MmZDTmpLbXU3dnYzYzMxZ3pVbXN3a2NleW1QR245elZubTdTNzVSNzVMQVBRcGI5dWcyT054VXZUR0ExZWtkQV9DbGlyaGxGWjdkYWd2VTVfdXcxR3lJa0s0RExMMmNJT0plZG5TU1EzMlpvM19vS3pwb1pjOUJzQTlFR3E3bEhhV2RLNDc5dHd3WmFLSlloVFlVeWl3Rm9fcXc?oc=5"
   },
   {
-    "id": 202701020169,
+    "id": 202701020170,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2656,7 +2672,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lSTZycm5XbTYtcXBmdXh4LTlyU3RPODNlSVlaNHhqMkE4TlRmeUdhdXh0aFU1RFpiUTN2a2NGOTgxbjUxSjgxcXphLUt5ODluZ3c1VDluRVBZc045NDdQQm1IX3BPMjgzT0tkaV9BU1Y2dGtZNnc?oc=5"
   },
   {
-    "id": 202701020170,
+    "id": 202701020171,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2672,7 +2688,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95bTZ6M3Z6cHUxMktFRHlUaDdTai03c3R4QWhkdHNDWGo4Wm16M3JXNjBqYmxjNDZVWl9ndFdOMDJBVEIxb3hpTHd4MnlVRE5hYkcxYmgybThHWXZCZWQ4NWhuODAwMmhFSEVrY0J5cHlaam5SU2c?oc=5"
   },
   {
-    "id": 202701020171,
+    "id": 202701020172,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2688,39 +2704,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcUlUckVtQU9nYXN5MEMtNDNTb0RBX1Z4QmhGYVdJUUV6ZGhNUFRnazJvcU5aOGU4WHpGRFpCMFI0Tl9lQ2g0aVlwLURGVklpNzVTRmhxR2ozYWo5TGZhcGV0SE5Ua2RrTTZVd3FoVTVmYy1XT0ZzVnNVeHJwbGQ3emtEM3FrUWtqVXFiMjJzMUg2LXhQ?oc=5"
   },
   {
-    "id": 202701020172,
-    "date": "2027-01-02",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "CircleID",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Welcome to 2027: The Quasi-Quantum Days",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: CircleID).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Welcome to 2027: The Quasi-Quantum Days (Source: CircleID).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VTWRZNXJSTl9wdmNUQ0lKLWp6bzNQRTdQRkV3cWJ0Zmh5a1RmX0JodXVfM1lqOFhvUUNqZHZVZUlDam9xcFNlakdRRTVOd2dTZ25NTmxEWmFYVkRXc2l4b3BGVEdwMFItYml0alhOS2JpaVU?oc=5"
-  },
-  {
     "id": 202701020173,
-    "date": "2027-01-02",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Quantum Zeitgeist",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Turkey's Yozgat Bozok University Finds O(4) Quantum Gates Reach 29/40 Entanglement",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Turkey's Yozgat Bozok University Finds O(4) Quantum Gates Reach 29/40 Entanglement (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZE95RDBtem5PN3IwRUVtT2dEdTlYd05vUl9MTFhhNkxpRTRlOVNWLUQzVzFERmZXeGgzZlhEZFNuNk1ndEYtV045U3VwYnBZU3RkeVQ1MXRYUng1UWJSVDNCc05uaWUxWnEtdl80endORDRXU081bVhNdUU3ZUgwbk40ZGtUZUNpSVE?oc=5"
-  },
-  {
-    "id": 202701020174,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2736,20 +2720,36 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNREg5U0RicnVCeFl3UXZ2dFFMMjdpZFBzaWlpUXM4QzU5bXlveVpKRkJNMHhzMllZM012NUZRVEJ2YVBfMWJrZ1JRbk4zX2FYb2JxeEY3RS1jTXZYc2ZWcDNvMmNqZjE0emhYQ3NPWFBSSm1nZTcweDFHVUpsQnFpdFFtX2t1QVRlTXVhTXJLS2dQY2ZTWjJxY25HQjRSQVdON2ZtOW5ZQ1pHdDJra3BOeW8yUHc5TEZSUVBuTnRLdktUdWNpdjUyZUlSTGladnc1dDZSLWFn?oc=5"
   },
   {
-    "id": 202701020175,
+    "id": 202701020174,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "Quantum Zeitgeist",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "A Convergence Theorem For Quantum Networks Simplifies Complex Analysis",
+    "title_en": "Turkey's Yozgat Bozok University Finds O(4) Quantum Gates Reach 29/40 Entanglement",
     "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• A Convergence Theorem For Quantum Networks Simplifies Complex Analysis (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "summary_en": "• Turkey's Yozgat Bozok University Finds O(4) Quantum Gates Reach 29/40 Entanglement (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
     "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdkZRVDlrMXlhV1RJM0xVRXZPRFZqZnVGRV9oSEhORXZLY0FoY3pTZlRWODVBLUE3VXA4SDl3WlF3WFY5UmcyVm1WV2ZZUEg4UXp6REVuUHRlSEd0QlZ5ZVJzNTdaaUU0TzVtU0FLZlZaSEZnY1ZoZnNOQ3JaNE5mS1ZZRGVKdU15NHVfaXVn?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZE95RDBtem5PN3IwRUVtT2dEdTlYd05vUl9MTFhhNkxpRTRlOVNWLUQzVzFERmZXeGgzZlhEZFNuNk1ndEYtV045U3VwYnBZU3RkeVQ1MXRYUng1UWJSVDNCc05uaWUxWnEtdl80endORDRXU081bVhNdUU3ZUgwbk40ZGtUZUNpSVE?oc=5"
+  },
+  {
+    "id": 202701020175,
+    "date": "2027-01-02",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "CircleID",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "Welcome to 2027: The Quasi-Quantum Days",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: CircleID).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Welcome to 2027: The Quasi-Quantum Days (Source: CircleID).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VTWRZNXJSTl9wdmNUQ0lKLWp6bzNQRTdQRkV3cWJ0Zmh5a1RmX0JodXVfM1lqOFhvUUNqZHZVZUlDam9xcFNlakdRRTVOd2dTZ25NTmxEWmFYVkRXc2l4b3BGVEdwMFItYml0alhOS2JpaVU?oc=5"
   },
   {
     "id": 202701020176,
@@ -2772,6 +2772,22 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
+    "source": "Quantum Zeitgeist",
+    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
+    "title_en": "A Convergence Theorem For Quantum Networks Simplifies Complex Analysis",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• A Convergence Theorem For Quantum Networks Simplifies Complex Analysis (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "examAEn": "National Quantum Mission (NQM)",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdkZRVDlrMXlhV1RJM0xVRXZPRFZqZnVGRV9oSEhORXZLY0FoY3pTZlRWODVBLUE3VXA4SDl3WlF3WFY5UmcyVm1WV2ZZUEg4UXp6REVuUHRlSEd0QlZ5ZVJzNTdaaUU0TzVtU0FLZlZaSEZnY1ZoZnNOQ3JaNE5mS1ZZRGVKdU15NHVfaXVn?oc=5"
+  },
+  {
+    "id": 202701020178,
+    "date": "2027-01-02",
+    "category": "సైన్స్ & టెక్",
+    "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "FourWeekMBA",
     "title_te": "ISRO అంతరిక్ష ప్రయోగాలు",
     "title_en": "ISRO Free Space Course 2027: Registration Opens January 16",
@@ -2784,7 +2800,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaTdXamF3MkF5aGhLeDliVWR4MmxvdnI3S2EzcWdkT01tSThjSnIxajdacEc4V1JBUDdsVHdaNENMR0V6ck9obmJTQWk0cFpxYzNIbmFCV2pVTlF3UGczenNyeFF4eHFfZ0MtVVo4V05VNjh4STJsT0UzZzRIcVcxbGNR?oc=5"
   },
   {
-    "id": 202701020178,
+    "id": 202701020179,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2800,7 +2816,7 @@ window.LOCAL_DAILY_NEWS = [
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVmlOdnBHREtNSmhiclRxRkhDd25UeUlqMjZteE5lUDNPLUJaeGJIQ3hsUFZveXBoaUo5R3hsbWJrLWY5c08zdHI2a2hTUy1OQ1d6V3lxcE13Y3dvSFVKZ2d0a0NZOXlTaTRrbDJTbHJtb3NheW1zWThWeS1MM1R2UmlB?oc=5"
   },
   {
-    "id": 202701020179,
+    "id": 202701020180,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
@@ -2814,22 +2830,6 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeEx1X1FVZDhkM0FZNm40WlZOUHo3S3Q0UUdGNFRGVzN1MXYzd01pNnFrd1BLdzZ6WGFRdnZCLUhrRVg5cTJ6dkp1VDFidTZYdWF0dDRMUFRyT08zNmt1MGpaLXh3d1pQLWNVNW5LVzdSZENjQjk2NW90RldzOElUSEw3OWJsMjY5dU55OTc0aw?oc=5"
-  },
-  {
-    "id": 202701020180,
-    "date": "2027-01-02",
-    "category": "సైన్స్ & టెక్",
-    "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "Quantum Zeitgeist",
-    "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "PHOTONIQC Addresses Scalable Quantum Computing",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• PHOTONIQC Addresses Scalable Quantum Computing (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
-    "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
-    "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
-    "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGo1UlhpUG5aZGpKTzlFcDlXeGRwZHVleDFvYkhEOFp5SC12VjJsYWFqQkQtNHNOLVhWVmtyUC14X3N4cFRSTjdkd2NNeTJzOHhfeDhkRVNpYW1zSzJVSWU3S3lfWmhtMTBuVUJVVXdabjRySHJ2YUdKM3hxQ1Fkdm9R?oc=5"
   },
   {
     "id": 202701020181,
@@ -2854,14 +2854,14 @@ window.LOCAL_DAILY_NEWS = [
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "Quantum Zeitgeist",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Ojanvu Publishes Unfiltered Audits To Boost Quantum Credibility",
+    "title_en": "PHOTONIQC Addresses Scalable Quantum Computing",
     "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Ojanvu Publishes Unfiltered Audits To Boost Quantum Credibility (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "summary_en": "• PHOTONIQC Addresses Scalable Quantum Computing (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
     "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWUtaNU92NVZSWTlSTnRRa3dHUlFVbE90RTQxdG1SdjZ1NUEtS01sbDZkQUl1RFBWT0l2NDB6dFdKVkRrZlBUVlB3ZENDSThodVJkQkNQa3FiQzl0ekpNb1N4R2g0YXhNUlE5NnRkZ1ZhN1VFVTB0TklfZFRLWEs4Y01FLTlGZHhzS2xKSA?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbGo1UlhpUG5aZGpKTzlFcDlXeGRwZHVleDFvYkhEOFp5SC12VjJsYWFqQkQtNHNOLVhWVmtyUC14X3N4cFRSTjdkd2NNeTJzOHhfeDhkRVNpYW1zSzJVSWU3S3lfWmhtMTBuVUJVVXdabjRySHJ2YUdKM3hxQ1Fkdm9R?oc=5"
   },
   {
     "id": 202701020183,
@@ -2870,14 +2870,14 @@ window.LOCAL_DAILY_NEWS = [
     "examTag": "UPSC S&T / SSC / RRB / Groups",
     "source": "Quantum Zeitgeist",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "Quantum Optimisation Algorithm Finds Patterns In Time Series Data",
+    "title_en": "Ojanvu Publishes Unfiltered Audits To Boost Quantum Credibility",
     "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• Quantum Optimisation Algorithm Finds Patterns In Time Series Data (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "summary_en": "• Ojanvu Publishes Unfiltered Audits To Boost Quantum Credibility (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
     "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX1F6LWpQbzN1clhFSmNwcG9IUGpEaE4wTlVCazVvemlxOTNfUmlGY3BaTV9lTEg1aHBKdGlwYXUtUW9hdUhlM2IzbWttbkYzSVFJbXFtVXZxaElxQjVOLW5Sek1KREtoQjFWVVhEQWU5VTJOYlpfM2dORjZjenBIbVAwY29mamM?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWUtaNU92NVZSWTlSTnRRa3dHUlFVbE90RTQxdG1SdjZ1NUEtS01sbDZkQUl1RFBWT0l2NDB6dFdKVkRrZlBUVlB3ZENDSThodVJkQkNQa3FiQzl0ekpNb1N4R2g0YXhNUlE5NnRkZ1ZhN1VFVTB0TklfZFRLWEs4Y01FLTlGZHhzS2xKSA?oc=5"
   },
   {
     "id": 202701020184,
@@ -2916,16 +2916,16 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
     "examTag": "UPSC S&T / SSC / RRB / Groups",
-    "source": "The Defiant",
+    "source": "Quantum Zeitgeist",
     "title_te": "క్వాంటం సాంకేతికత అభివృద్ధి",
-    "title_en": "TON Targets March for Post-Quantum Consensus Upgrade",
-    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: The Defiant).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
-    "summary_en": "• TON Targets March for Post-Quantum Consensus Upgrade (Source: The Defiant).\n\t• Exam Point: National Quantum Mission (NQM)",
+    "title_en": "Quantum Optimisation Algorithm Finds Patterns In Time Series Data",
+    "summary_te": "• క్వాంటం సాంకేతికత అభివృద్ధి: క్వాంటం కంప్యూటింగ్ మరియు సురక్షిత కమ్యూనికేషన్ పరిశోధనలపై కొత్త పురోగతి నమోదైంది (మూలం: Quantum Zeitgeist).\n\t• పరీక్షా పాయింట్: క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+    "summary_en": "• Quantum Optimisation Algorithm Finds Patterns In Time Series Data (Source: Quantum Zeitgeist).\n\t• Exam Point: National Quantum Mission (NQM)",
     "examQ": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "examA": "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
     "examQEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "examAEn": "National Quantum Mission (NQM)",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVzRGNndGb3ZnMjZKUnhaVGtzV0g2OUVwVWFYbWFpaDZDNG1Bd0xvcERVX0c4eVFFUmNPalJqZ1FvUndvcmNsNTNOYVlWQXJXSFhvei1oZXR0cDZlZ0FBLURUNVJtc1lvcEhQNVBUVC1mbGNzOEJsOHhGcWlLQjZkVzdneHRpOFpVaUt3aHZJUVhFWnBMTHc?oc=5"
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX1F6LWpQbzN1clhFSmNwcG9IUGpEaE4wTlVCazVvemlxOTNfUmlGY3BaTV9lTEg1aHBKdGlwYXUtUW9hdUhlM2IzbWttbkYzSVFJbXFtVXZxaElxQjVOLW5Sek1KREtoQjFWVVhEQWU5VTJOYlpfM2dORjZjenBIbVAwY29mamM?oc=5"
   },
   {
     "id": 202701020187,
@@ -3172,22 +3172,6 @@ window.LOCAL_DAILY_NEWS = [
     "date": "2027-01-02",
     "category": "ఆర్థికం",
     "examTag": "UPSC Economy / RBI / Banking / SSC",
-    "source": "ETLegalWorld",
-    "title_te": "SEBI నియామకాలు",
-    "title_en": "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
-    "summary_te": "• SEBI నియామకాలు: 7 స్ట్రీమ్‌లలో 184 అసిస్టెంట్ మేనేజర్ పోస్టులకు దరఖాస్తులు ఆహ్వానించింది (మూలం: ETLegalWorld).\n\t• పరీక్షా పాయింట్: సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
-    "summary_en": "• SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms (Source: ETLegalWorld).\n\t• Exam Point: SEBI Act, 1992",
-    "examQ": "SEBI నియామకాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
-    "examA": "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
-    "examQEn": "Which Act granted statutory status to SEBI?",
-    "examAEn": "SEBI Act, 1992",
-    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNay1SOENQQUI4NmVtSTAzY1QySEtpdzN1VUhhME1STnF4QU4tOE1kYU0tSnQxN2RUVlJveURkR28xalF4WUFXVXpzWkwzY3BiNDk2SVBpTWRGRmJ4cHo1ZVlxVEloWjVtZ1FDY0pDdjh1SkVNaWpialQzbGxIQzhaUmwwbVpRcUN2SDRoM3doX0lRTEhBMzBVYkJhQ3VDVmNocGRIR09SQjZDcDFacVNKQ29lOGZQQkZ6NEVmLTRNSjRubHhSZEJxSjhwS3lhMDI3dW1xaEZNRlRsT1pLWGZsN19rT0dONjhIWHFkdlR1cEg3UnktN0ZnQ9IB_gFBVV95cUxQMkl4MW85NEJFMG1VTklGTllTUlpmRFU3NEhNeGVGd0RReHkwaTlGbGtHekFGSDhqOXpZVktWbFBFcTBseXh2YnpXeVBTNE9ac0RJWW0zTzk4RzRrMWUyLWlYcXc3WDR1UW5hajc4WmZMM0QyOW5VZDhSTVBOd3RBenI0OWhvcWNqbnNvNHBwcHRXM3ZLUTZtWmw4VFhKR2pnMFhwNWVVTUk0T051SnhGdl82eGJfaEJ0RFFheWc3Wmh6TFZqZGRXSXZOdnY0ZkxuWDh4R0M5cllnNE1YWG1NNWNkWlZ4MkZrbTEwQ01SdktHNjVUd0l2VW9VZ3FSZw?oc=5"
-  },
-  {
-    "id": 202701020203,
-    "date": "2027-01-02",
-    "category": "ఆర్థికం",
-    "examTag": "UPSC Economy / RBI / Banking / SSC",
     "source": "Livemint",
     "title_te": "SEBI నియామకాలు",
     "title_en": "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise ₹1,500 cr; key details of both issues",
@@ -3198,6 +3182,22 @@ window.LOCAL_DAILY_NEWS = [
     "examQEn": "Which Act granted statutory status to SEBI?",
     "examAEn": "SEBI Act, 1992",
     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUWllS2pZbmdpN1A3WnRXeko4SkQ1QmRKeXBLM2ZsT1RxOXlKZ2dtNUpPQ0llckFwM1BfUVk4V3Y1OHU3c0s0VWxpcFl6YTFSV0NPZEgxNEltRVI3TUs1SW1GY2p0cjJXelBhSXQtbWtmek9sbmRwdDZseDdYWUZCOGUxVkw1bVNjZ1RsWHhfUmoxUUc4VGotRU16ZlB3ZEc2dWY3Q3lCUW1teVJ0NVppTFkzZmFVQzZEMGsxeFdSYnRkSkRaS2FxYXB6b3dkX1NiNXBYcG9WeHVucHVfUTBaU3lxMVdsenFjZV94cUY2cEtkbm0tMDlRQzQ0b2h3dzdKSnpJVkV2RXVWX1E5djJqSmRWRdIBmAJBVV95cUxPM2lucHE1ZUNVbXVrOXNVMVpycUtkelJVenI5V1JPYVgzal9vNTB0WHl1YUVZeG1zWGN1SVlEY1lsTzlUY1luWlNNQ1hRSU51QnRGenJFYUpVenRJTkRjR0ZRNU1Yc1owbUlNNHVIT25FTTEwaUZLM29uSS1pOW9jOTNxaC15QzhXZWZRYUlFTlZyS3g2N0RaZ1VLZWRNN0NUb3JVMzc2VV9nNDduR2E1UUMxRGJXWTJyallUd2NtWENfQklNN2hzcDVJWnlrLVNOZEd2YnpTdVlZSnJKR1JhLVp2b3FTUlpBMFRVVGVnVk1MRFhhUXVJX09wT013OFF1UFFtRGl5bElRbDN1TTI2aWxLa1Biajdu?oc=5"
+  },
+  {
+    "id": 202701020203,
+    "date": "2027-01-02",
+    "category": "ఆర్థికం",
+    "examTag": "UPSC Economy / RBI / Banking / SSC",
+    "source": "ETLegalWorld",
+    "title_te": "SEBI నియామకాలు",
+    "title_en": "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
+    "summary_te": "• SEBI నియామకాలు: 7 స్ట్రీమ్‌లలో 184 అసిస్టెంట్ మేనేజర్ పోస్టులకు దరఖాస్తులు ఆహ్వానించింది (మూలం: ETLegalWorld).\n\t• పరీక్షా పాయింట్: సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
+    "summary_en": "• SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms (Source: ETLegalWorld).\n\t• Exam Point: SEBI Act, 1992",
+    "examQ": "SEBI నియామకాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "examA": "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
+    "examQEn": "Which Act granted statutory status to SEBI?",
+    "examAEn": "SEBI Act, 1992",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNay1SOENQQUI4NmVtSTAzY1QySEtpdzN1VUhhME1STnF4QU4tOE1kYU0tSnQxN2RUVlJveURkR28xalF4WUFXVXpzWkwzY3BiNDk2SVBpTWRGRmJ4cHo1ZVlxVEloWjVtZ1FDY0pDdjh1SkVNaWpialQzbGxIQzhaUmwwbVpRcUN2SDRoM3doX0lRTEhBMzBVYkJhQ3VDVmNocGRIR09SQjZDcDFacVNKQ29lOGZQQkZ6NEVmLTRNSjRubHhSZEJxSjhwS3lhMDI3dW1xaEZNRlRsT1pLWGZsN19rT0dONjhIWHFkdlR1cEg3UnktN0ZnQ9IB_gFBVV95cUxQMkl4MW85NEJFMG1VTklGTllTUlpmRFU3NEhNeGVGd0RReHkwaTlGbGtHekFGSDhqOXpZVktWbFBFcTBseXh2YnpXeVBTNE9ac0RJWW0zTzk4RzRrMWUyLWlYcXc3WDR1UW5hajc4WmZMM0QyOW5VZDhSTVBOd3RBenI0OWhvcWNqbnNvNHBwcHRXM3ZLUTZtWmw4VFhKR2pnMFhwNWVVTUk0T051SnhGdl82eGJfaEJ0RFFheWc3Wmh6TFZqZGRXSXZOdnY0ZkxuWDh4R0M5cllnNE1YWG1NNWNkWlZ4MkZrbTEwQ01SdktHNjVUd0l2VW9VZ3FSZw?oc=5"
   },
   {
     "id": 202701020204,
@@ -6057,7 +6057,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "Indian Space Research Organisation (ISRO)"
     ],
-    "source": "Press Information Bureau, www.pib.gov.in, ISRO"
+    "source": "pib.gov.in, www.pib.gov.in, ISRO"
   },
   {
     "id": 202701020099,
@@ -6147,64 +6147,64 @@ window.LOCAL_DAILY_QUIZ = [
     "id": 202701020103,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "options": [
       "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
       "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
       "భారత రాజ్యాంగంలో శాసనాల న్యాయ సమీక్ష (Judicial Review) అధికారాన్ని ఆర్టికల్ 13, ఆర్టికల్ 32 మరియు ఆర్టికల్ 226 కల్పిస్తాయి."
     ],
     "answer": 2,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
       "Payment and Settlement Systems Act, 2007",
       "SEBI Act, 1992",
-      "National Quantum Mission (NQM)",
+      "Indian Space Research Organisation (ISRO)",
       "Articles 13, 32, and 226"
     ],
-    "source": "orfonline.org"
+    "source": "Madhyamam"
   },
   {
     "id": 202701020104,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "options": [
       "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
       "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
       "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది."
     ],
     "answer": 1,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
       "NABARD Act, 1981",
-      "Indian Space Research Organisation (ISRO)",
+      "National Quantum Mission (NQM)",
       "Payment and Settlement Systems Act, 2007",
       "SEBI Act, 1992"
     ],
-    "source": "Envanter Medya"
+    "source": "orfonline.org"
   },
   {
     "id": 202701020105,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "options": [
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
       "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
       "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
       "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు."
     ],
     "answer": 0,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
-      "National Quantum Mission (NQM)",
+      "Indian Space Research Organisation (ISRO)",
       "SEBI Act, 1992",
       "NABARD Act, 1981",
       "Once every 4 years"
     ],
-    "source": "Vercel"
+    "source": "Envanter Medya"
   },
   {
     "id": 202701020106,
@@ -6225,7 +6225,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1954",
       "National Quantum Mission (NQM)"
     ],
-    "source": "National Security Agency (NSA) (.gov)"
+    "source": "Vercel"
   },
   {
     "id": 202701020107,
@@ -6246,7 +6246,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Once every 4 years"
     ],
-    "source": "The Quantum Insider"
+    "source": "National Security Agency (NSA) (.gov)"
   },
   {
     "id": 202701020108,
@@ -6267,7 +6267,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1954",
       "Godavari River"
     ],
-    "source": "TradingView"
+    "source": "The Quantum Insider"
   },
   {
     "id": 202701020109,
@@ -6288,28 +6288,28 @@ window.LOCAL_DAILY_QUIZ = [
       "Krishna River",
       "Manjeera River (a tributary of the Godavari)"
     ],
-    "source": "Windows Latest"
+    "source": "TradingView"
   },
   {
     "id": 202701020110,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "options": [
       "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు.",
       "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
       "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు.",
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది."
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM)."
     ],
     "answer": 3,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
       "Krishna River",
       "Manjeera River (a tributary of the Godavari)",
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
-      "Indian Space Research Organisation (ISRO)"
+      "National Quantum Mission (NQM)"
     ],
-    "source": "Madhyamam"
+    "source": "Windows Latest"
   },
   {
     "id": 202701020111,
@@ -6336,43 +6336,43 @@ window.LOCAL_DAILY_QUIZ = [
     "id": 202701020112,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "options": [
       "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
       "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు.",
       "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు."
     ],
     "answer": 1,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
       "Chinnakodur mandal, Siddipet district",
-      "Indian Space Research Organisation (ISRO)",
+      "National Quantum Mission (NQM)",
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
       "50 TMC (located in Thoguta mandal, Siddipet district)"
     ],
-    "source": "DT Next"
+    "source": "The Hacker News"
   },
   {
     "id": 202701020113,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "options": [
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
       "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు.",
       "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
       "ప్రసిద్ధ కొమురవెల్లి శ్రీ మల్లికార్జున స్వామి ఆలయం సిద్దిపేట జిల్లా కొమురవెల్లి మండలంలో ఉంది."
     ],
     "answer": 0,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
-      "National Quantum Mission (NQM)",
+      "Indian Space Research Organisation (ISRO)",
       "50 TMC (located in Thoguta mandal, Siddipet district)",
       "Chinnakodur mandal, Siddipet district",
       "Siddipet district"
     ],
-    "source": "The Hacker News"
+    "source": "DT Next"
   },
   {
     "id": 202701020114,
@@ -6435,7 +6435,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "Article 280"
     ],
-    "source": "Yahoo Finance"
+    "source": "The Quantum Insider"
   },
   {
     "id": 202701020117,
@@ -6456,49 +6456,49 @@ window.LOCAL_DAILY_QUIZ = [
       "6 members (3 from RBI and 3 Government nominees)",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "The Quantum Insider"
+    "source": "Yahoo Finance"
   },
   {
     "id": 202701020118,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "options": [
       "RBI ద్రవ్య విధాన కమిటీ (MPC) లో మొత్తం 6 మంది సభ్యులు (3 RBI + 3 కేంద్ర ప్రభుత్వ నామినీలు) ఉంటారు; రెపో రేటు పెరిగితే రుణ వడ్డీ రేట్లు పెరుగుతాయి.",
       "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు.",
       "షెడ్యూల్డ్ ప్రాంతాలకు పంచాయతీరాజ్ విస్తరణ (PESA) చట్టం 1996లో దిలీప్ సింగ్ భూరియా కమిటీ సిఫార్సులతో చేశారు.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM)."
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది."
     ],
     "answer": 3,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
       "6 members (3 from RBI and 3 Government nominees)",
       "Article 279A (101st Constitutional Amendment Act, 2016)",
       "1996 (Bhuria Committee recommendations)",
-      "National Quantum Mission (NQM)"
+      "Indian Space Research Organisation (ISRO)"
     ],
-    "source": "Ars Technica"
+    "source": "The Hindu"
   },
   {
     "id": 202701020119,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "options": [
       "షెడ్యూల్డ్ ప్రాంతాలకు పంచాయతీరాజ్ విస్తరణ (PESA) చట్టం 1996లో దిలీప్ సింగ్ భూరియా కమిటీ సిఫార్సులతో చేశారు.",
       "చిత్తడి నేలల పరిరక్షణకు సంబంధించిన రామ్‌సర్ ఒప్పందం 1971లో ఇరాన్‌లోని రామ్‌సర్ నగరంలో కుదిరింది.",
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
       "101వ రాజ్యాంగ సవరణ చట్టం, 2016 ద్వారా చేర్చిన ఆర్టికల్ 279A కింద GST కౌన్సిల్ ఏర్పాటు చేశారు."
     ],
     "answer": 2,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
       "1996 (Bhuria Committee recommendations)",
       "1971 (in Ramsar, Iran)",
-      "Indian Space Research Organisation (ISRO)",
+      "National Quantum Mission (NQM)",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "The Hindu"
+    "source": "Ars Technica"
   },
   {
     "id": 202701020120,
@@ -6771,7 +6771,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1954",
       "Godavari River"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "WSJ"
   },
   {
     "id": 202701020133,
@@ -6792,7 +6792,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Krishna River",
       "Manjeera River (a tributary of the Godavari)"
     ],
-    "source": "WSJ"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202701020134,
@@ -6918,7 +6918,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Siddipet district"
     ],
-    "source": "Yahoo Finance"
+    "source": "BigGo Finance"
   },
   {
     "id": 202701020140,
@@ -6960,7 +6960,7 @@ window.LOCAL_DAILY_QUIZ = [
       "6 members (3 from RBI and 3 Government nominees)",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "Yahoo Finance"
   },
   {
     "id": 202701020142,
@@ -7002,7 +7002,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "TradingView"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202701020144,
@@ -7023,7 +7023,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1996 (Bhuria Committee recommendations)",
       "1971 (in Ramsar, Iran)"
     ],
-    "source": "Technology Org"
+    "source": "TradingView"
   },
   {
     "id": 202701020145,
@@ -7044,7 +7044,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "BigGo Finance"
+    "source": "Technology Org"
   },
   {
     "id": 202701020146,
@@ -7065,7 +7065,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "National Quantum Mission (NQM)"
     ],
-    "source": "The Next Web"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202701020147,
@@ -7086,7 +7086,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "PostQuantum.com"
+    "source": "BigGo Finance"
   },
   {
     "id": 202701020148,
@@ -7107,7 +7107,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "The Prime Minister of India"
     ],
-    "source": "The Quantum Insider"
+    "source": "The Next Web"
   },
   {
     "id": 202701020149,
@@ -7128,7 +7128,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 226",
       "Articles 13, 32, and 226"
     ],
-    "source": "National Cyber Security Centre"
+    "source": "PostQuantum.com"
   },
   {
     "id": 202701020150,
@@ -7149,28 +7149,28 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "National Quantum Mission (NQM)"
     ],
-    "source": "Oracle Blogs"
+    "source": "The Quantum Insider"
   },
   {
     "id": 202701020151,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "options": [
       "భారతదేశంలో చెల్లింపు మరియు సెటిల్‌మెంట్ వ్యవస్థలను పేమెంట్ అండ్ సెటిల్‌మెంట్ సిస్టమ్స్ చట్టం, 2007 కింద RBI నియంత్రిస్తుంది.",
       "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
       "భారత రాజ్యాంగంలో శాసనాల న్యాయ సమీక్ష (Judicial Review) అధికారాన్ని ఆర్టికల్ 13, ఆర్టికల్ 32 మరియు ఆర్టికల్ 226 కల్పిస్తాయి."
     ],
     "answer": 2,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
       "Payment and Settlement Systems Act, 2007",
       "SEBI Act, 1992",
-      "Indian Space Research Organisation (ISRO)",
+      "National Quantum Mission (NQM)",
       "Articles 13, 32, and 226"
     ],
-    "source": "Jagran Josh"
+    "source": "National Cyber Security Centre"
   },
   {
     "id": 202701020152,
@@ -7191,7 +7191,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "SEBI Act, 1992"
     ],
-    "source": "Decrypt"
+    "source": "Oracle Blogs"
   },
   {
     "id": 202701020153,
@@ -7212,28 +7212,28 @@ window.LOCAL_DAILY_QUIZ = [
       "NABARD Act, 1981",
       "Once every 4 years"
     ],
-    "source": "The Times of India"
+    "source": "Jagran Josh"
   },
   {
     "id": 202701020154,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "options": [
       "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
       "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు.",
       "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM)."
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది."
     ],
     "answer": 3,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
       "NABARD Act, 1981",
       "Once every 4 years",
       "1954",
-      "National Quantum Mission (NQM)"
+      "Indian Space Research Organisation (ISRO)"
     ],
-    "source": "Microsoft Source"
+    "source": "The Times of India"
   },
   {
     "id": 202701020155,
@@ -7254,7 +7254,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Once every 4 years"
     ],
-    "source": "The Hans India"
+    "source": "Decrypt"
   },
   {
     "id": 202701020156,
@@ -7275,7 +7275,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1954",
       "Godavari River"
     ],
-    "source": "TOKENPOST"
+    "source": "Microsoft Source"
   },
   {
     "id": 202701020157,
@@ -7296,28 +7296,28 @@ window.LOCAL_DAILY_QUIZ = [
       "Krishna River",
       "Manjeera River (a tributary of the Godavari)"
     ],
-    "source": "The Quantum Insider"
+    "source": "The Hans India"
   },
   {
     "id": 202701020158,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "options": [
       "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల పథకం (PRLIS) కృష్ణా నది వరద జలాలను ఎత్తిపోసేందుకు నిర్మించారు.",
       "సింగూరు ఆనకట్ట గోదావరి ఉపనది అయిన మంజీరా నదిపై నిర్మించబడింది.",
       "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు.",
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది."
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM)."
     ],
     "answer": 3,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
       "Krishna River",
       "Manjeera River (a tributary of the Godavari)",
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
-      "Indian Space Research Organisation (ISRO)"
+      "National Quantum Mission (NQM)"
     ],
-    "source": "Indian Masterminds"
+    "source": "TOKENPOST"
   },
   {
     "id": 202701020159,
@@ -7338,28 +7338,28 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Manjeera River (a tributary of the Godavari)"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "The Quantum Insider"
   },
   {
     "id": 202701020160,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "options": [
       "రంగనాయకసాగర్ జలాశయం సిద్దిపేట జిల్లా చిన్నకోడూరు మండలంలో కాళేశ్వరం పథకం కింద నిర్మించారు.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
       "కొండపోచమ్మ సాగర్ జలాశయం సిద్దిపేట జిల్లా మర్కూక్ మండలంలో కాళేశ్వరం ఎత్తిపోతల పథకంలో భాగంగా నిర్మించారు.",
       "మల్లన్నసాగర్ జలాశయం సిద్దిపేట జిల్లా తొగుట మండలంలో 50 టీఎంసీల నిల్వ సామర్థ్యంతో నిర్మించారు."
     ],
     "answer": 1,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
       "Chinnakodur mandal, Siddipet district",
-      "National Quantum Mission (NQM)",
+      "Indian Space Research Organisation (ISRO)",
       "Siddipet district (part of the Kaleshwaram Lift Irrigation Project)",
       "50 TMC (located in Thoguta mandal, Siddipet district)"
     ],
-    "source": "DW.com"
+    "source": "Indian Masterminds"
   },
   {
     "id": 202701020161,
@@ -7380,7 +7380,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Chinnakodur mandal, Siddipet district",
       "Siddipet district"
     ],
-    "source": "Photonics Spectra"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202701020162,
@@ -7401,7 +7401,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "DW.com"
   },
   {
     "id": 202701020163,
@@ -7443,7 +7443,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "Article 280"
     ],
-    "source": "NASA (.gov)"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202701020165,
@@ -7464,7 +7464,7 @@ window.LOCAL_DAILY_QUIZ = [
       "6 members (3 from RBI and 3 Government nominees)",
       "Article 279A (101st Constitutional Amendment Act, 2016)"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "NASA (.gov)"
   },
   {
     "id": 202701020166,
@@ -7485,7 +7485,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1996 (Bhuria Committee recommendations)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "BankInfoSecurity"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202701020167,
@@ -7527,7 +7527,7 @@ window.LOCAL_DAILY_QUIZ = [
       "1996 (Bhuria Committee recommendations)",
       "1971 (in Ramsar, Iran)"
     ],
-    "source": "TradingView"
+    "source": "BankInfoSecurity"
   },
   {
     "id": 202701020169,
@@ -7548,7 +7548,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Metro Railways (Construction of Works) Act, 1978 and Metro Railways (Operation and Maintenance) Act, 2002",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "BigGo Finance"
+    "source": "TradingView"
   },
   {
     "id": 202701020170,
@@ -7590,7 +7590,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "National Commission for Women Act, 1990 (ART clinics are regulated under the ART Regulation Act, 2021)"
     ],
-    "source": "The Defiant"
+    "source": "BigGo Finance"
   },
   {
     "id": 202701020172,
@@ -7611,7 +7611,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "The Prime Minister of India"
     ],
-    "source": "CircleID"
+    "source": "The Defiant"
   },
   {
     "id": 202701020173,
@@ -7632,7 +7632,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 226",
       "Articles 13, 32, and 226"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "CoinDesk"
   },
   {
     "id": 202701020174,
@@ -7653,7 +7653,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Payment and Settlement Systems Act, 2007",
       "National Quantum Mission (NQM)"
     ],
-    "source": "CoinDesk"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202701020175,
@@ -7674,7 +7674,7 @@ window.LOCAL_DAILY_QUIZ = [
       "National Quantum Mission (NQM)",
       "Articles 13, 32, and 226"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "CircleID"
   },
   {
     "id": 202701020176,
@@ -7701,43 +7701,43 @@ window.LOCAL_DAILY_QUIZ = [
     "id": 202701020177,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
-    "question": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "question": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "options": [
-      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది.",
+      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM).",
       "సెక్యూరిటీస్ అండ్ ఎక్స్ఛేంజ్ బోర్డ్ ఆఫ్ ఇండియా (SEBI) కు SEBI చట్టం, 1992 ద్వారా చట్టబద్ధ హోదా లభించింది.",
       "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
       "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు."
     ],
     "answer": 0,
-    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
+    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
     "optionsEn": [
-      "Indian Space Research Organisation (ISRO)",
+      "National Quantum Mission (NQM)",
       "SEBI Act, 1992",
       "NABARD Act, 1981",
       "Once every 4 years"
     ],
-    "source": "FourWeekMBA"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202701020178,
     "date": "2027-01-02",
     "category": "సైన్స్ & టెక్",
-    "question": "క్వాంటం సాంకేతికత అభివృద్ధి: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
+    "question": "ISRO అంతరిక్ష ప్రయోగాలు: పరీక్షా దృష్ట్యా ముఖ్య అంశం ఏది?",
     "options": [
       "జాతీయ వ్యవసాయ మరియు గ్రామీణాభివృద్ధి బ్యాంకు (NABARD) ను బి. శివరామన్ కమిటీ సిఫార్సులతో NABARD చట్టం, 1981 కింద ఏర్పాటు చేశారు.",
       "ఆసియా క్రీడలను (Asian Games) సాధారణంగా ప్రతి 4 సంవత్సరాలకు ఒకసారి నిర్వహిస్తారు.",
       "భారతదేశ నాలుగో అత్యున్నత పౌర పురస్కారమైన పద్మశ్రీ అవార్డులను 1954 లో ప్రారంభించారు.",
-      "క్వాంటం కంప్యూటింగ్, కమ్యూనికేషన్ పరిశోధనలను ప్రోత్సహించే కేంద్ర కార్యక్రమం నేషనల్ క్వాంటం మిషన్ (NQM)."
+      "భారతదేశ స్వదేశీ ప్రాంతీయ ఉపగ్రహ నావిగేషన్ వ్యవస్థ NavIC ను భారత అంతరిక్ష పరిశోధన సంస్థ (ISRO) నిర్వహిస్తోంది."
     ],
     "answer": 3,
-    "questionEn": "Which national programme promotes quantum computing and communication R&D in India?",
+    "questionEn": "Which agency operates India's regional navigation satellite system NavIC?",
     "optionsEn": [
       "NABARD Act, 1981",
       "Once every 4 years",
       "1954",
-      "National Quantum Mission (NQM)"
+      "Indian Space Research Organisation (ISRO)"
     ],
-    "source": "Quantum Zeitgeist"
+    "source": "FourWeekMBA"
   },
   {
     "id": 202701020179,
@@ -7905,7 +7905,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Article 315; 6 years or 62 years of age (whichever is earlier)",
       "National Quantum Mission (NQM)"
     ],
-    "source": "The Defiant"
+    "source": "Quantum Zeitgeist"
   },
   {
     "id": 202701020187,
@@ -8241,7 +8241,7 @@ window.LOCAL_DAILY_QUIZ = [
       "Godavari River",
       "SEBI Act, 1992"
     ],
-    "source": "ETLegalWorld"
+    "source": "Livemint"
   },
   {
     "id": 202701020203,
@@ -8262,7 +8262,7 @@ window.LOCAL_DAILY_QUIZ = [
       "SEBI Act, 1992",
       "1954"
     ],
-    "source": "Livemint"
+    "source": "ETLegalWorld"
   },
   {
     "id": 202701020204,
